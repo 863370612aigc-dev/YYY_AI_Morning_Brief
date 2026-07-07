@@ -63,5 +63,57 @@
     "force_refresh": true,
     "recipient": "450623238@qq.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T15:57:15.737683+08:00",
+    "finished_at": "2026-07-07T15:57:57.571036+08:00",
+    "collected_count": 80,
+    "deduped_count": 4,
+    "selected_count": 4,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T15:59:31.180756+08:00",
+    "finished_at": "2026-07-07T16:00:15.026321+08:00",
+    "collected_count": 80,
+    "deduped_count": 5,
+    "selected_count": 5,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T16:00:55.630333+08:00",
+    "finished_at": "2026-07-07T16:01:33.068642+08:00",
+    "collected_count": 80,
+    "deduped_count": 3,
+    "selected_count": 3,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T16:01:57.925799+08:00",
+    "finished_at": "2026-07-07T16:02:40.892025+08:00",
+    "collected_count": 80,
+    "deduped_count": 3,
+    "selected_count": 3,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
   }
 ]

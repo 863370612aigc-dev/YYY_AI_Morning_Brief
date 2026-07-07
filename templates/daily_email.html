@@ -21,11 +21,26 @@
           <p style="margin:0 0 6px;font-size:13px;color:#64748b;font-weight:700;">今日一句话结论</p>
           <p style="margin:0;font-size:18px;line-height:1.6;color:#0f172a;font-weight:700;">{{ report.one_line_conclusion }}</p>
         </div>
+        {% if report.recommendation_summary %}
+        <div style="margin-top:18px;padding:18px 18px;border-radius:18px;background:#fff7ed;border:1px solid #fed7aa;">
+          <p style="margin:0 0 12px;font-size:14px;color:#9a3412;font-weight:800;">今日盘前建议总结（非投资建议）</p>
+          {% for summary in report.recommendation_summary %}
+          <div style="padding:10px 0;border-top:1px solid #fed7aa;">
+            <p style="margin:0 0 4px;font-size:13px;color:#9a3412;font-weight:700;">{{ summary.label }}</p>
+            <p style="margin:0;font-size:14px;line-height:1.65;color:#431407;">{{ summary.text }}</p>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
         <div style="margin-top:18px;">
           <p style="margin:0 0 10px;font-size:13px;color:#64748b;font-weight:700;">今日重点关注方向</p>
+          {% if report.focus_directions %}
           {% for direction in report.focus_directions %}
           <div style="display:inline-block;margin:0 8px 8px 0;padding:8px 11px;border:1px solid #dbe3ef;border-radius:999px;background:#ffffff;color:#1e293b;font-size:13px;">{{ direction.name }}</div>
           {% endfor %}
+          {% else %}
+          <p style="margin:0;font-size:14px;color:#64748b;">等待今日更明确的新闻、公告或政策线索。</p>
+          {% endif %}
         </div>
       </div>
 
@@ -36,13 +51,13 @@
           {% for item in report.us_market.indices %}
           <tr>
             <td style="padding:8px 0;border-bottom:1px solid #eef2f7;font-size:14px;color:#0f172a;">{{ item.name }}</td>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:#64748b;">{{ item.status }}</td>
+            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:{{ item.status_color or '#64748b' }};">{{ item.status }}</td>
           </tr>
           {% endfor %}
           {% for item in report.us_market.stocks[:17] %}
           <tr>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;font-size:14px;color:#0f172a;">{{ item.name }} <span style="color:#94a3b8;">{{ item.ticker }}</span></td>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:#64748b;">{{ item.sector }}</td>
+            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;font-size:14px;color:#0f172a;">{{ item.name }} <span style="color:#94a3b8;">{{ item.ticker }}</span><br><span style="font-size:12px;color:#64748b;">{{ item.sector }}</span></td>
+            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:{{ item.status_color or '#64748b' }};">{{ item.status }}</td>
           </tr>
           {% endfor %}
         </table>
@@ -51,13 +66,17 @@
 
       <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
         <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">AI产业链板块风向</h2>
-        {% for sector in report.sector_signals %}
-        <div style="padding:14px 0;border-top:1px solid #eef2f7;">
-          <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#0f172a;">{{ sector.name }} <span style="font-size:12px;color:#2563eb;border:1px solid #bfdbfe;border-radius:999px;padding:3px 8px;margin-left:6px;">{{ sector.stance }}</span></p>
-          <p style="margin:0 0 6px;font-size:13px;color:#475569;">原因：{{ sector.reason }}</p>
-          <p style="margin:0;font-size:13px;color:#64748b;">关注点：{{ sector.focus }}</p>
-        </div>
-        {% endfor %}
+        {% if report.sector_signals %}
+          {% for sector in report.sector_signals %}
+          <div style="padding:14px 0;border-top:1px solid #eef2f7;">
+            <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#0f172a;">{{ sector.name }} <span style="font-size:12px;color:#2563eb;border:1px solid #bfdbfe;border-radius:999px;padding:3px 8px;margin-left:6px;">{{ sector.stance }}</span></p>
+            <p style="margin:0 0 6px;font-size:13px;color:#475569;">原因：{{ sector.reason }}</p>
+            <p style="margin:0;font-size:13px;color:#64748b;">关注点：{{ sector.focus }}</p>
+          </div>
+          {% endfor %}
+        {% else %}
+          <p style="margin:0;font-size:14px;color:#64748b;">今日新增公开信息尚未与重点板块形成直接命中，后续仅在出现新闻、公告或政策线索时展开板块判断。</p>
+        {% endif %}
       </div>
 
       <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">

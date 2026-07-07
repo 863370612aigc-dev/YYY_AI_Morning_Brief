@@ -104,19 +104,21 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
     catalysts = summarize_catalysts(items)
     china_ai50 = build_china_ai50_module(context.get("china_ai50_config", {}), items)
     one_line = build_one_line_conclusion(items, sector_signals, focus_directions)
+    us_market = context.get("us_market", {})
     return {
         "report_date": report_date,
         "title": "AI产业链盘前情报",
         "subtitle": "美股科技走势｜AI产业链催化｜国内政策风向｜中国AI50",
         "one_line_conclusion": one_line,
-        "us_market": context.get("us_market", {}),
+        "recommendation_summary": build_recommendation_summary(items, sector_signals, focus_directions, us_market),
+        "us_market": us_market,
         "sector_signals": sector_signals,
         "focus_directions": focus_directions,
         "catalysts": catalysts,
         "china_ai50": china_ai50,
         "items": report_items,
         "sections": sections,
-        "risk_tips": build_risk_tips(items),
+        "risk_tips": build_risk_tips(items, us_market),
         "disclaimer": DISCLAIMER,
     }
 
@@ -132,6 +134,87 @@ def build_one_line_conclusion(
     mood = "偏强" if strong_count >= 3 else "中性偏强" if strong_count else "中性"
     focus = "、".join(item["name"] for item in focus_directions[:5] if item.get("name"))
     return f"今日AI产业链情绪{mood}。系统筛选到 {len(items)} 条高相关公开信息，重点关注方向：{focus or '算力基础设施、AI芯片、CPO/光模块'}；所有内容仅作公开信息整理，不构成投资建议。"
+
+
+def build_recommendation_summary(
+    items: list[NewsItem],
+    sector_signals: list[dict[str, Any]],
+    focus_directions: list[dict[str, str]],
+    us_market: dict[str, Any],
+) -> list[dict[str, str]]:
+    return [
+        {
+            "label": "情绪判断",
+            "text": build_market_read(us_market),
+        },
+        {
+            "label": "优先跟踪",
+            "text": build_priority_read(sector_signals, focus_directions),
+        },
+        {
+            "label": "重点线索",
+            "text": build_news_read(items),
+        },
+        {
+            "label": "风险核验",
+            "text": build_risk_read(items, us_market),
+        },
+    ]
+
+
+def build_market_read(us_market: dict[str, Any]) -> str:
+    if not us_market.get("data_available"):
+        return "公开行情接口暂未返回有效美股数据，今日盘前先以已筛选新闻、公告和政策线索为主，行情以交易所或行情软件复核。"
+
+    indices = [item for item in us_market.get("indices", []) if item.get("change_pct")]
+    stocks = [item for item in us_market.get("stocks", []) if item.get("direction") != "unavailable"]
+    index_text = "；".join(f"{item.get('name')} {item.get('change_pct')}" for item in indices[:3])
+    up_count = sum(1 for item in stocks if item.get("direction") == "up")
+    down_count = sum(1 for item in stocks if item.get("direction") == "down")
+    flat_count = sum(1 for item in stocks if item.get("direction") == "flat")
+    base = f"隔夜美股科技映射：{index_text or '主要指数数据待复核'}；AI观察池个股 {up_count} 涨、{down_count} 跌、{flat_count} 平。"
+    return base + "若半导体和云厂商同步走强，可作为国内AI硬件情绪参考；若分化扩大，优先核验个股公告和订单真实性。"
+
+
+def build_priority_read(
+    sector_signals: list[dict[str, Any]],
+    focus_directions: list[dict[str, str]],
+) -> str:
+    if sector_signals:
+        sectors = "、".join(
+            f"{signal.get('name')}({signal.get('item_count', 0)}条)"
+            for signal in sector_signals[:5]
+            if signal.get("name")
+        )
+        return f"今日优先看真实新闻命中的方向：{sectors}。未命中的板块不再单独展开，避免把长期产业逻辑误读成今日催化。"
+
+    fallback = "、".join(direction.get("name", "") for direction in focus_directions[:5] if direction.get("name"))
+    return f"今日新增信息与重点板块的直接命中较少，先跟踪{fallback or '算力基础设施、AI芯片、CPO/光模块'}，等待更明确的公告、政策或订单线索。"
+
+
+def build_news_read(items: list[NewsItem]) -> str:
+    if not items:
+        return "系统未筛选到新的高相关公开资讯，今日邮件以观察池、风险提示和后续跟踪方向为主。"
+    titles = "；".join(short_news(item) for item in items[:3])
+    return f"优先阅读前 {min(len(items), 3)} 条高相关来源：{titles}。后文保留原文链接，便于二次核验。"
+
+
+def build_risk_read(items: list[NewsItem], us_market: dict[str, Any]) -> str:
+    risk_parts = ["所有结论仅做公开信息整理，不构成交易指令或收益判断"]
+    if any("风险催化" in item.catalyst_types for item in items):
+        risk_parts.append("今日含监管、出口管制、供需变化或信息真实性风险线索，需优先查看原文")
+    if not us_market.get("data_available"):
+        risk_parts.append("行情数据暂不可用时，不把美股映射作为单独判断依据")
+    else:
+        risk_parts.append("行情为最近交易日公开接口数据，盘前仍需结合实时盘前行情复核")
+    return "；".join(risk_parts) + "。"
+
+
+def short_news(item: NewsItem, limit: int = 44) -> str:
+    title = " ".join(item.title.split())
+    if len(title) > limit:
+        title = title[: limit - 1].rstrip() + "…"
+    return f"{item.source}：{title}"
 
 
 def item_to_payload(item: NewsItem) -> dict[str, Any]:
@@ -214,10 +297,16 @@ def group_report_items(items: list[dict[str, Any]]) -> dict[str, list[dict[str, 
     return sections
 
 
-def build_risk_tips(items: list[NewsItem]) -> list[str]:
+def build_risk_tips(items: list[NewsItem], us_market: dict[str, Any] | None = None) -> list[str]:
+    us_market = us_market or {}
+    market_tip = (
+        "美股行情为公开接口最近交易日数据，请以交易所、行情软件或公司公告为准。"
+        if us_market.get("data_available")
+        else "美股行情接口暂未返回有效数据时，本邮件仅保留观察池和产业链映射，请以交易所、行情软件或公司公告为准。"
+    )
     tips = [
         "本邮件仅做公开信息整理和产业链映射，不构成交易指令、价格判断或收益预测。",
-        "未接入实时行情的数据模块仅输出观察池和映射结果，请以交易所、行情软件或公司公告为准。",
+        market_tip,
         "政策、订单、扩产、客户验证等信息需继续核验适用范围、落地节奏和业绩传导。"
     ]
     if any("风险催化" in item.catalyst_types for item in items):

@@ -3,7 +3,7 @@ from __future__ import annotations
 import time
 from datetime import datetime
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import feedparser
 import requests
@@ -150,6 +150,8 @@ def parse_public_page(
             continue
         if href in seen or not href.startswith(("http://", "https://")):
             continue
+        if should_skip_page_url(href):
+            continue
         seen.add(href)
         items.append(
             {
@@ -197,11 +199,55 @@ def should_skip_page_title(title: str) -> bool:
         "home",
         "about",
         "contact",
+        "products",
+        "solutions",
+        "support",
+        "downloads",
+        "documentation",
     }
+    static_terms = (
+        "specifications",
+        "specification",
+        "datasheet",
+        "data sheet",
+        "product brief",
+        "product selector",
+        "drivers and support",
+        "download center",
+        "support center",
+        "documentation",
+        "accelerator cards",
+        "app store",
+        "developer resources",
+    )
     if len(title) < 12 or len(title) > 160:
         return True
     if lowered in generic_titles:
         return True
+    if any(term in lowered for term in static_terms):
+        return True
     if lowered.startswith(("skip to", "menu", "search", "subscribe", "sign in", "log in")):
         return True
     return False
+
+
+def should_skip_page_url(url: str) -> bool:
+    path = urlparse(url).path.lower()
+    static_path_parts = (
+        "/products/",
+        "/support/",
+        "/download",
+        "/drivers",
+        "/documentation",
+        "/solutions/",
+        "/developer/resources",
+        "/resources/developer",
+        "/specifications",
+        "/resources/product",
+        "/privacy",
+        "/terms",
+        "/contact",
+        "/login",
+        "/search",
+    )
+    return any(part in path for part in static_path_parts)
