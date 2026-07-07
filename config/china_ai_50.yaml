@@ -1,0 +1,50 @@
+name: 中国AI 50风向标
+description: 用于观察国内AI产业链代表性股票的整体情绪和板块强弱，不构成指数产品或投资建议。
+data_notice: 当前未接入A股实时行情数据源，中国AI 50仅展示相关新闻和产业链映射，涨跌幅数据暂不输出。
+
+stocks:
+  - name: 中际旭创
+    ticker: 300308.SZ
+    sector: CPO/光模块
+  - name: 新易盛
+    ticker: 300502.SZ
+    sector: CPO/光模块
+  - name: 天孚通信
+    ticker: 300394.SZ
+    sector: CPO/光模块
+  - name: 寒武纪
+    ticker: 688256.SH
+    sector: AI芯片
+  - name: 海光信息
+    ticker: 688041.SH
+    sector: AI芯片
+  - name: 工业富联
+    ticker: 601138.SH
+    sector: AI服务器
+  - name: 浪潮信息
+    ticker: 000977.SZ
+    sector: AI服务器
+  - name: 中科曙光
+    ticker: 603019.SH
+    sector: 算力/服务器
+  - name: 沪电股份
+    ticker: 002463.SZ
+    sector: PCB
+  - name: 深南电路
+    ticker: 002916.SZ
+    sector: PCB
+  - name: 长电科技
+    ticker: 600584.SH
+    sector: 先进封装
+  - name: 通富微电
+    ticker: 002156.SZ
+    sector: 先进封装
+  - name: 英维克
+    ticker: 002837.SZ
+    sector: 液冷
+  - name: 三花智控
+    ticker: 002050.SZ
+    sector: 人形机器人
+  - name: 拓普集团
+    ticker: 601689.SH
+    sector: 人形机器人

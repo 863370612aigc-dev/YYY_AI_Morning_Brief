@@ -10,6 +10,7 @@ from .collector import collect_sources, flatten_sources
 from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
 from .email_renderer import build_subject, render_email, write_preview
 from .email_sender import send_email
+from .market_data import build_us_market_overview
 from .summarizer import build_report
 from .utils import (
     CONFIG_DIR,
@@ -55,15 +56,15 @@ def main() -> int:
 
     try:
         if args.send_test:
-            subject = f"【AI日报】SMTP发送测试｜{report_date}"
+            subject = f"AI产业链盘前情报｜SMTP发送测试｜{report_date}"
             html = (
                 "<html><body>"
-                "<h1>AI日报 SMTP 发送测试</h1>"
-                "<p>如果你收到这封邮件，说明本地 .env 中的 QQ 邮箱 SMTP 配置可以正常发信。</p>"
+                "<h1>AI产业链盘前情报 SMTP 发送测试</h1>"
+                "<p>如果你收到这封邮件，说明 SMTP 配置可以正常发信。</p>"
                 "<p>本邮件不包含资讯内容，也不会写入已发送资讯去重记录。</p>"
                 "</body></html>"
             )
-            text = "AI日报 SMTP 发送测试。如果你收到这封邮件，说明 QQ 邮箱 SMTP 配置可以正常发信。"
+            text = "AI产业链盘前情报 SMTP 发送测试。如果你收到这封邮件，说明 SMTP 配置可以正常发信。"
             send_email(subject, html, text)
             email_sent = True
             print(f"Test email sent to {os.getenv('RECIPIENT_EMAIL', '')}")
@@ -71,14 +72,18 @@ def main() -> int:
 
         sources_config = load_yaml(CONFIG_DIR / "sources.yaml")
         keywords_config = load_yaml(CONFIG_DIR / "keywords.yaml")
-        watchlist_config = load_yaml(CONFIG_DIR / "watchlist.yaml")
+        sector_config = load_yaml(CONFIG_DIR / "sector_watchlist.yaml")
+        stock_config = load_yaml(CONFIG_DIR / "stock_watchlist.yaml")
+        policy_config = load_yaml(CONFIG_DIR / "policy_keywords.yaml")
+        us_market_config = load_yaml(CONFIG_DIR / "us_tech_watchlist.yaml")
+        china_ai50_config = load_yaml(CONFIG_DIR / "china_ai_50.yaml")
         sources = flatten_sources(sources_config)
 
         collected, collect_errors = collect_sources(sources, now, max_items_per_day, window_hours)
         errors.extend(collect_errors)
         collected_count = len(collected)
 
-        classified = classify_items(collected, keywords_config, watchlist_config, min_score)
+        classified = classify_items(collected, keywords_config, sector_config, stock_config, policy_config, min_score, now)
         if args.force_refresh:
             deduped, removed_count = dedupe_current_batch(classified)
         else:
@@ -87,7 +92,14 @@ def main() -> int:
         selected = deduped[:max_items_in_email]
         selected_count = len(selected)
 
-        report = build_report(selected, report_date, use_llm=not args.skip_llm)
+        report_context = {
+            "sector_config": sector_config,
+            "stock_config": stock_config,
+            "policy_config": policy_config,
+            "us_market": build_us_market_overview(us_market_config),
+            "china_ai50_config": china_ai50_config,
+        }
+        report = build_report(selected, report_date, report_context, use_llm=not args.skip_llm)
         subject = build_subject(report_date)
         html, text = render_email(report)
 

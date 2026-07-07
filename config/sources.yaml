@@ -19,6 +19,21 @@ global_ai_news:
     url: https://blogs.nvidia.com/feed/
     category: ai_infrastructure
 
+  - name: AMD Newsroom
+    type: rss_or_page
+    url: https://www.amd.com/en/newsroom.html
+    category: ai_infrastructure
+
+  - name: Broadcom News
+    type: rss_or_page
+    url: https://www.broadcom.com/company/news
+    category: ai_infrastructure
+
+  - name: ASML Press Releases
+    type: rss_or_page
+    url: https://www.asml.com/en/news/press-releases
+    category: ai_infrastructure
+
 china_policy:
   - name: 中国政府网
     type: official_site
@@ -45,6 +60,16 @@ china_policy:
     url: https://www.most.gov.cn/
     category: policy
 
+  - name: 财政部
+    type: official_site
+    url: https://www.mof.gov.cn/
+    category: policy
+
+  - name: 中国证监会
+    type: official_site
+    url: https://www.csrc.gov.cn/
+    category: policy
+
 stock_and_filing:
   - name: 上海证券交易所
     type: official_site
@@ -60,3 +85,19 @@ stock_and_filing:
     type: official_site
     url: https://www.hkexnews.hk/
     category: filing
+
+financial_media:
+  - name: 证券时报
+    type: rss_or_page
+    url: https://www.stcn.com/
+    category: market
+
+  - name: 中国证券报
+    type: rss_or_page
+    url: https://www.cs.com.cn/
+    category: market
+
+  - name: 上海证券报
+    type: rss_or_page
+    url: https://www.cnstock.com/
+    category: market

@@ -1,0 +1,178 @@
+sectors:
+  humanoid_robot:
+    name: 人形机器人
+    cn_stocks:
+      - name: 三花智控
+        ticker: 002050.SZ
+      - name: 拓普集团
+        ticker: 601689.SH
+      - name: 鸣志电器
+        ticker: 603728.SH
+      - name: 绿的谐波
+        ticker: 688017.SH
+    us_stocks:
+      - name: Tesla
+        ticker: TSLA
+      - name: NVIDIA
+        ticker: NVDA
+
+  cpo_optical:
+    name: CPO/光模块
+    cn_stocks:
+      - name: 中际旭创
+        ticker: 300308.SZ
+      - name: 新易盛
+        ticker: 300502.SZ
+      - name: 天孚通信
+        ticker: 300394.SZ
+      - name: 光迅科技
+        ticker: 002281.SZ
+    us_stocks:
+      - name: Broadcom
+        ticker: AVGO
+      - name: Marvell
+        ticker: MRVL
+
+  mlcc:
+    name: MLCC
+    cn_stocks:
+      - name: 风华高科
+        ticker: 000636.SZ
+      - name: 三环集团
+        ticker: 300408.SZ
+      - name: 火炬电子
+        ticker: 603678.SH
+    us_stocks: []
+
+  pcb:
+    name: PCB
+    cn_stocks:
+      - name: 沪电股份
+        ticker: 002463.SZ
+      - name: 深南电路
+        ticker: 002916.SZ
+      - name: 生益科技
+        ticker: 600183.SH
+      - name: 鹏鼎控股
+        ticker: 002938.SZ
+    us_stocks: []
+
+  ai_chip:
+    name: AI芯片
+    us_stocks:
+      - name: NVIDIA
+        ticker: NVDA
+      - name: AMD
+        ticker: AMD
+      - name: Broadcom
+        ticker: AVGO
+      - name: TSMC
+        ticker: TSM
+      - name: ASML
+        ticker: ASML
+      - name: ARM
+        ticker: ARM
+    cn_stocks:
+      - name: 寒武纪
+        ticker: 688256.SH
+      - name: 海光信息
+        ticker: 688041.SH
+      - name: 龙芯中科
+        ticker: 688047.SH
+
+  server:
+    name: 服务器
+    us_stocks:
+      - name: Dell
+        ticker: DELL
+      - name: Supermicro
+        ticker: SMCI
+      - name: HPE
+        ticker: HPE
+    cn_stocks:
+      - name: 浪潮信息
+        ticker: 000977.SZ
+      - name: 工业富联
+        ticker: 601138.SH
+      - name: 中科曙光
+        ticker: 603019.SH
+
+  storage:
+    name: 存储
+    us_stocks:
+      - name: Micron
+        ticker: MU
+    cn_stocks:
+      - name: 兆易创新
+        ticker: 603986.SH
+      - name: 北京君正
+        ticker: 300223.SZ
+      - name: 江波龙
+        ticker: 301308.SZ
+
+  advanced_packaging:
+    name: 先进封装
+    cn_stocks:
+      - name: 长电科技
+        ticker: 600584.SH
+      - name: 通富微电
+        ticker: 002156.SZ
+      - name: 华天科技
+        ticker: 002185.SZ
+    us_stocks:
+      - name: TSMC
+        ticker: TSM
+      - name: ASML
+        ticker: ASML
+
+  fiber_cable:
+    name: 光纤光缆
+    cn_stocks:
+      - name: 长飞光纤
+        ticker: 601869.SH
+      - name: 中天科技
+        ticker: 600522.SH
+      - name: 亨通光电
+        ticker: 600487.SH
+    us_stocks: []
+
+  glass_fiber:
+    name: 电子布/玻纤
+    cn_stocks:
+      - name: 中国巨石
+        ticker: 600176.SH
+      - name: 宏和科技
+        ticker: 603256.SH
+      - name: 生益科技
+        ticker: 600183.SH
+    us_stocks: []
+
+  liquid_cooling:
+    name: 液冷
+    cn_stocks:
+      - name: 英维克
+        ticker: 002837.SZ
+      - name: 申菱环境
+        ticker: 301018.SZ
+      - name: 高澜股份
+        ticker: 300499.SZ
+    us_stocks:
+      - name: Vertiv
+        ticker: VRT
+
+  compute_power:
+    name: 算力/智算中心
+    cn_stocks:
+      - name: 中科曙光
+        ticker: 603019.SH
+      - name: 浪潮信息
+        ticker: 000977.SZ
+      - name: 宝信软件
+        ticker: 600845.SH
+    us_stocks:
+      - name: Microsoft
+        ticker: MSFT
+      - name: Amazon
+        ticker: AMZN
+      - name: Oracle
+        ticker: ORCL

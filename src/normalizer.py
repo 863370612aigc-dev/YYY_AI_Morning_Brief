@@ -18,6 +18,12 @@ class NewsItem:
     score: int = 0
     tags: list[str] = field(default_factory=list)
     sectors: list[str] = field(default_factory=list)
+    sector_keys: list[str] = field(default_factory=list)
+    sector_logics: list[str] = field(default_factory=list)
+    matched_stocks: list[dict[str, str]] = field(default_factory=list)
+    catalyst_types: list[str] = field(default_factory=list)
+    event_type: str = ""
+    policy_department: str = ""
     impact: str = ""
     risk: str = ""
 

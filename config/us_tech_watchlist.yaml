@@ -1,0 +1,60 @@
+indices:
+  - name: Nasdaq Composite
+    ticker: ^IXIC
+  - name: Philadelphia Semiconductor Index
+    ticker: ^SOX
+  - name: S&P 500
+    ticker: ^GSPC
+
+stocks:
+  - name: NVIDIA
+    ticker: NVDA
+    sector: AI芯片
+  - name: AMD
+    ticker: AMD
+    sector: AI芯片
+  - name: Broadcom
+    ticker: AVGO
+    sector: AI芯片/CPO
+  - name: Marvell
+    ticker: MRVL
+    sector: CPO/高速互联
+  - name: Microsoft
+    ticker: MSFT
+    sector: 云计算/AI应用
+  - name: Google
+    ticker: GOOGL
+    sector: 云计算/AI模型
+  - name: Meta
+    ticker: META
+    sector: AI应用/AI基础设施
+  - name: Amazon
+    ticker: AMZN
+    sector: 云计算
+  - name: Apple
+    ticker: AAPL
+    sector: 消费电子/端侧AI
+  - name: Tesla
+    ticker: TSLA
+    sector: 人形机器人/自动驾驶
+  - name: Micron
+    ticker: MU
+    sector: 存储/HBM
+  - name: TSMC
+    ticker: TSM
+    sector: 半导体制造
+  - name: ASML
+    ticker: ASML
+    sector: 半导体设备
+  - name: ARM
+    ticker: ARM
+    sector: 芯片架构
+  - name: Oracle
+    ticker: ORCL
+    sector: 云计算/AI基础设施
+  - name: Dell
+    ticker: DELL
+    sector: AI服务器
+  - name: Supermicro
+    ticker: SMCI
+    sector: AI服务器

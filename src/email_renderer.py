@@ -11,7 +11,7 @@ from .utils import DATA_DIR, TEMPLATE_DIR
 
 
 def build_subject(report_date: str) -> str:
-    return f"【AI日报】{report_date}｜全球AI资讯、国内政策与市场影响摘要"
+    return f"AI产业链盘前情报｜{report_date}"
 
 
 def render_email(report: dict[str, Any]) -> tuple[str, str]:

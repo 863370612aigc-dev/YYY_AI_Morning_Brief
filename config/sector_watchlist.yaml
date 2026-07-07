@@ -1,0 +1,167 @@
+sectors:
+  humanoid_robot:
+    name: 人形机器人
+    aliases:
+      - 人形机器人
+      - 具身智能
+      - 机器人本体
+      - 灵巧手
+      - 减速器
+      - 伺服电机
+      - 控制器
+      - Tesla Optimus
+      - Figure AI
+      - NVIDIA Robotics
+      - 机器人
+    logic: 人形机器人量产进展、政策支持、核心零部件订单和海外龙头动态可能影响产业链关注度。
+
+  cpo_optical:
+    name: CPO/光模块
+    aliases:
+      - CPO
+      - 光模块
+      - 硅光
+      - 800G
+      - 1.6T
+      - 光通信
+      - 数据中心互联
+      - 高速光模块
+      - optical module
+      - silicon photonics
+    logic: AI算力需求增长会提升数据中心高速互联需求，进而影响CPO、硅光和高速光模块产业链。
+
+  mlcc:
+    name: MLCC
+    aliases:
+      - MLCC
+      - 多层陶瓷电容
+      - 陶瓷电容
+      - 被动元件
+      - 电容
+      - 高频电容
+      - 车规电容
+    logic: AI服务器、通信设备和智能终端升级会带动高可靠被动元件需求，价格和稼动率变化值得跟踪。
+
+  pcb:
+    name: PCB
+    aliases:
+      - PCB
+      - 印制电路板
+      - 高速PCB
+      - HDI
+      - 服务器主板
+      - 交换机PCB
+      - 高多层板
+      - IC载板
+    logic: AI服务器、交换机和高速互联升级会提升高多层PCB、HDI和IC载板需求。
+
+  ai_chip:
+    name: AI芯片
+    aliases:
+      - GPU
+      - AI芯片
+      - ASIC
+      - HBM
+      - 国产AI芯片
+      - 推理芯片
+      - 训练芯片
+      - NPU
+      - 出口管制
+      - 国产替代
+      - accelerator
+      - AI accelerator
+    logic: 海外GPU、国产AI芯片、HBM供应链和出口管制会直接影响AI芯片板块情绪。
+
+  server:
+    name: 服务器
+    aliases:
+      - AI服务器
+      - GPU服务器
+      - 液冷服务器
+      - 整机柜服务器
+      - ODM
+      - OEM
+      - 服务器电源
+      - 服务器主板
+      - server
+      - rack
+    logic: 海外云厂商资本开支和国内智算中心建设是服务器产业链核心驱动。
+
+  storage:
+    name: 存储
+    aliases:
+      - 存储
+      - HBM
+      - DRAM
+      - NAND
+      - SSD
+      - Micron
+      - 三星存储
+      - SK海力士
+      - 高带宽内存
+    logic: AI训练和推理集群提升对HBM、DRAM和企业级SSD的需求，价格周期和产能扩张会影响板块情绪。
+
+  advanced_packaging:
+    name: 先进封装
+    aliases:
+      - 先进封装
+      - CoWoS
+      - Chiplet
+      - 2.5D封装
+      - 3D封装
+      - HBM封装
+      - 封测
+      - 玻璃基板
+    logic: AI芯片算力提升依赖先进封装产能，CoWoS、Chiplet、HBM封装扩产是核心跟踪变量。
+
+  fiber_cable:
+    name: 光纤光缆
+    aliases:
+      - 光纤
+      - 光缆
+      - 光纤光缆
+      - 光棒
+      - 数据中心光纤
+      - 长距离传输
+    logic: 数据中心互联和算力网络建设会提升高质量光纤光缆需求。
+
+  glass_fiber:
+    name: 电子布/玻纤
+    aliases:
+      - 电子布
+      - 玻纤
+      - 玻璃纤维
+      - 覆铜板
+      - CCL
+      - 低介电
+      - 高速覆铜板
+    logic: 高速PCB和AI服务器需求提升会向上游电子布、玻纤和覆铜板材料传导。
+
+  liquid_cooling:
+    name: 液冷
+    aliases:
+      - 液冷
+      - 冷板液冷
+      - 浸没式液冷
+      - 数据中心散热
+      - 温控设备
+      - CDU
+      - 冷却液
+      - PUE
+      - cooling
+    logic: AI服务器功耗提升会增加数据中心散热压力，推动液冷渗透率提升。
+
+  compute_power:
+    name: 算力/智算中心
+    aliases:
+      - 算力
+      - 智算中心
+      - 数据中心
+      - 云计算
+      - GPU集群
+      - 算力租赁
+      - 算力券
+      - 东数西算
+      - AI infrastructure
+      - cloud capex
+    logic: 大模型训练和推理需求提升会持续推动算力基础设施建设。
