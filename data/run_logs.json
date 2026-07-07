@@ -10,5 +10,19 @@
     "dry_run": false,
     "recipient": "450623238@qq.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T13:43:38.280367+08:00",
+    "finished_at": "2026-07-07T13:43:59.197961+08:00",
+    "collected_count": 65,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": true,
+    "dry_run": false,
+    "recipient": "450623238@qq.com",
+    "errors": [
+      "Deduplicated 2 repeated item(s)."
+    ]
   }
 ]
