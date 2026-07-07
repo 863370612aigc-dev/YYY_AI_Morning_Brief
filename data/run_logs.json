@@ -37,5 +37,18 @@
     "force_refresh": true,
     "recipient": "450623238@qq.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-07-07",
+    "started_at": "2026-07-07T15:08:06.758128+08:00",
+    "finished_at": "2026-07-07T15:08:28.455531+08:00",
+    "collected_count": 80,
+    "deduped_count": 4,
+    "selected_count": 4,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
   }
 ]
