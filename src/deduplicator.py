@@ -25,6 +25,18 @@ def dedupe_items(items: list[NewsItem], now: datetime) -> tuple[list[NewsItem], 
     return result, len(items) - len(result)
 
 
+def dedupe_current_batch(items: list[NewsItem]) -> tuple[list[NewsItem], int]:
+    batch_ids: set[str] = set()
+    result: list[NewsItem] = []
+    for item in items:
+        item_ids = item_identity_set(item)
+        if batch_ids.intersection(item_ids):
+            continue
+        batch_ids.update(item_ids)
+        result.append(item)
+    return result, len(items) - len(result)
+
+
 def mark_seen(items: list[NewsItem], now: datetime) -> None:
     records = load_seen(now)
     for item in items:

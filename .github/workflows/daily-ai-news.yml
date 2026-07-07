@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "0 22 * * *"
   workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: "Ignore seen-items state for this manual run"
+        required: false
+        default: "false"
 
 jobs:
   send-newsletter:
@@ -41,7 +46,12 @@ jobs:
           MAX_ITEMS_IN_EMAIL: "30"
           MIN_RELEVANCE_SCORE: "35"
           COLLECTION_WINDOW_HOURS: "24"
-        run: python -m src.main
+        run: |
+          if [ "${{ github.event.inputs.force_refresh }}" = "true" ]; then
+            python -m src.main --force-refresh
+          else
+            python -m src.main
+          fi
 
       - name: Persist run state
         if: always()

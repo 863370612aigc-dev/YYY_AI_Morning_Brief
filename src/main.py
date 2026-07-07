@@ -7,7 +7,7 @@ from typing import Any
 
 from .classifier import classify_items
 from .collector import collect_sources, flatten_sources
-from .deduplicator import dedupe_items, mark_seen
+from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
 from .email_renderer import build_subject, render_email, write_preview
 from .email_sender import send_email
 from .summarizer import build_report
@@ -28,6 +28,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="Render preview HTML without sending email.")
     parser.add_argument("--skip-llm", action="store_true", help="Use rule-based summary even when LLM is configured.")
     parser.add_argument("--send-test", action="store_true", help="Send a short SMTP test email without collecting news.")
+    parser.add_argument("--force-refresh", action="store_true", help="Ignore previous seen-items state for one manual run.")
     return parser.parse_args()
 
 
@@ -78,7 +79,10 @@ def main() -> int:
         collected_count = len(collected)
 
         classified = classify_items(collected, keywords_config, watchlist_config, min_score)
-        deduped, removed_count = dedupe_items(classified, now)
+        if args.force_refresh:
+            deduped, removed_count = dedupe_current_batch(classified)
+        else:
+            deduped, removed_count = dedupe_items(classified, now)
         deduped_count = len(deduped)
         selected = deduped[:max_items_in_email]
         selected_count = len(selected)
@@ -114,6 +118,7 @@ def main() -> int:
             "selected_count": selected_count,
             "email_sent": email_sent,
             "dry_run": bool(args.dry_run),
+            "force_refresh": bool(args.force_refresh),
             "recipient": os.getenv("RECIPIENT_EMAIL", ""),
             "errors": errors,
         }
