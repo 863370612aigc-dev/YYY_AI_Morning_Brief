@@ -1,5 +1,8 @@
 name: Daily AI Newsletter
 
+permissions:
+  contents: write
+
 on:
   schedule:
     - cron: "0 22 * * *"
@@ -39,3 +42,14 @@ jobs:
           MIN_RELEVANCE_SCORE: "35"
           COLLECTION_WINDOW_HOURS: "24"
         run: python -m src.main
+
+      - name: Persist run state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_items.json data/run_logs.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update newsletter run state [skip ci]"
+            git push
+          fi
