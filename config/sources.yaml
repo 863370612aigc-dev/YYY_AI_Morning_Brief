@@ -1,0 +1,62 @@
+global_ai_news:
+  - name: OpenAI News
+    type: rss
+    url: https://openai.com/news/rss.xml
+    category: global_ai
+
+  - name: Google DeepMind Blog
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+    category: global_ai
+
+  - name: Microsoft AI Blog
+    type: rss_or_page
+    url: https://blogs.microsoft.com/ai/
+    category: global_ai
+
+  - name: NVIDIA News
+    type: rss
+    url: https://blogs.nvidia.com/feed/
+    category: ai_infrastructure
+
+china_policy:
+  - name: 中国政府网
+    type: official_site
+    url: https://www.gov.cn/
+    category: policy
+
+  - name: 工业和信息化部
+    type: official_site
+    url: https://www.miit.gov.cn/
+    category: policy
+
+  - name: 国家互联网信息办公室
+    type: official_site
+    url: https://www.cac.gov.cn/
+    category: policy
+
+  - name: 国家发展改革委
+    type: official_site
+    url: https://www.ndrc.gov.cn/
+    category: policy
+
+  - name: 科学技术部
+    type: official_site
+    url: https://www.most.gov.cn/
+    category: policy
+
+stock_and_filing:
+  - name: 上海证券交易所
+    type: official_site
+    url: https://www.sse.com.cn/
+    category: filing
+
+  - name: 深圳证券交易所
+    type: official_site
+    url: https://www.szse.cn/
+    category: filing
+
+  - name: 港交所披露易
+    type: official_site
+    url: https://www.hkexnews.hk/
+    category: filing

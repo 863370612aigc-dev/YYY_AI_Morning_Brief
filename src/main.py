@@ -1,0 +1,124 @@
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+from typing import Any
+
+from .classifier import classify_items
+from .collector import collect_sources, flatten_sources
+from .deduplicator import dedupe_items, mark_seen
+from .email_renderer import build_subject, render_email, write_preview
+from .email_sender import send_email
+from .summarizer import build_report
+from .utils import (
+    CONFIG_DIR,
+    append_run_log,
+    ensure_data_files,
+    env_int,
+    load_environment,
+    load_yaml,
+    now_in_timezone,
+    sanitize_error,
+)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Send daily AI newsletter.")
+    parser.add_argument("--dry-run", action="store_true", help="Render preview HTML without sending email.")
+    parser.add_argument("--skip-llm", action="store_true", help="Use rule-based summary even when LLM is configured.")
+    parser.add_argument("--send-test", action="store_true", help="Send a short SMTP test email without collecting news.")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    load_environment()
+    ensure_data_files()
+
+    timezone = os.getenv("REPORT_TIMEZONE", "Asia/Shanghai")
+    now = now_in_timezone(timezone)
+    report_date = now.strftime("%Y-%m-%d")
+    started_at = now.isoformat()
+    errors: list[str] = []
+    email_sent = False
+
+    max_items_per_day = env_int("MAX_ITEMS_PER_DAY", 80)
+    max_items_in_email = env_int("MAX_ITEMS_IN_EMAIL", 30)
+    min_score = env_int("MIN_RELEVANCE_SCORE", 60)
+    window_hours = env_int("COLLECTION_WINDOW_HOURS", 24)
+
+    collected_count = 0
+    deduped_count = 0
+    selected_count = 0
+
+    try:
+        if args.send_test:
+            subject = f"【AI日报】SMTP发送测试｜{report_date}"
+            html = (
+                "<html><body>"
+                "<h1>AI日报 SMTP 发送测试</h1>"
+                "<p>如果你收到这封邮件，说明本地 .env 中的 QQ 邮箱 SMTP 配置可以正常发信。</p>"
+                "<p>本邮件不包含资讯内容，也不会写入已发送资讯去重记录。</p>"
+                "</body></html>"
+            )
+            text = "AI日报 SMTP 发送测试。如果你收到这封邮件，说明 QQ 邮箱 SMTP 配置可以正常发信。"
+            send_email(subject, html, text)
+            email_sent = True
+            print(f"Test email sent to {os.getenv('RECIPIENT_EMAIL', '')}")
+            return 0
+
+        sources_config = load_yaml(CONFIG_DIR / "sources.yaml")
+        keywords_config = load_yaml(CONFIG_DIR / "keywords.yaml")
+        watchlist_config = load_yaml(CONFIG_DIR / "watchlist.yaml")
+        sources = flatten_sources(sources_config)
+
+        collected, collect_errors = collect_sources(sources, now, max_items_per_day, window_hours)
+        errors.extend(collect_errors)
+        collected_count = len(collected)
+
+        classified = classify_items(collected, keywords_config, watchlist_config, min_score)
+        deduped, removed_count = dedupe_items(classified, now)
+        deduped_count = len(deduped)
+        selected = deduped[:max_items_in_email]
+        selected_count = len(selected)
+
+        report = build_report(selected, report_date, use_llm=not args.skip_llm)
+        subject = build_subject(report_date)
+        html, text = render_email(report)
+
+        if args.dry_run:
+            preview_path = write_preview(html)
+            print(f"Dry-run preview generated: {preview_path}")
+        else:
+            send_email(subject, html, text)
+            email_sent = True
+            mark_seen(selected, now)
+            print(f"Email sent to {os.getenv('RECIPIENT_EMAIL', '')}")
+
+        if removed_count:
+            errors.append(f"Deduplicated {removed_count} repeated item(s).")
+        return 0
+    except Exception as exc:
+        errors.append(sanitize_error(exc))
+        print(f"Run failed: {sanitize_error(exc)}", file=sys.stderr)
+        return 1
+    finally:
+        finished_at = now_in_timezone(timezone).isoformat()
+        log_entry: dict[str, Any] = {
+            "run_date": report_date,
+            "started_at": started_at,
+            "finished_at": finished_at,
+            "collected_count": collected_count,
+            "deduped_count": deduped_count,
+            "selected_count": selected_count,
+            "email_sent": email_sent,
+            "dry_run": bool(args.dry_run),
+            "recipient": os.getenv("RECIPIENT_EMAIL", ""),
+            "errors": errors,
+        }
+        append_run_log(log_entry)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,65 @@
+sectors:
+  ai_chip:
+    name: AI芯片
+    keywords:
+      - GPU
+      - AI芯片
+      - 英伟达
+      - NVIDIA
+      - AMD
+      - 国产GPU
+      - 半导体
+
+  data_center:
+    name: 数据中心与算力基础设施
+    keywords:
+      - 数据中心
+      - 智算中心
+      - 算力
+      - 液冷
+      - 服务器
+      - IDC
+
+  optical_module:
+    name: 光模块与高速通信
+    keywords:
+      - 光模块
+      - CPO
+      - 800G
+      - 1.6T
+      - 硅光
+
+  ai_application:
+    name: AI应用软件
+    keywords:
+      - Agent
+      - 智能体
+      - 办公AI
+      - 教育AI
+      - 医疗AI
+      - 企业服务
+
+  robotics:
+    name: 机器人与具身智能
+    keywords:
+      - 机器人
+      - 人形机器人
+      - 具身智能
+      - 机械臂
+
+  autonomous_driving:
+    name: 自动驾驶与车路云
+    keywords:
+      - 自动驾驶
+      - 智能驾驶
+      - 车路云
+      - Robotaxi
+
+  policy:
+    name: 政策监管
+    keywords:
+      - 备案
+      - 政策
+      - 监管
+      - 数据安全
+      - 算法治理

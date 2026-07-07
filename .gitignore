@@ -1,0 +1,7 @@
+.env
+.codegraph/
+__pycache__/
+*.py[cod]
+data/preview_daily_email.html
+data/scheduled_task_stdout.log
+data/scheduled_task_stderr.log
