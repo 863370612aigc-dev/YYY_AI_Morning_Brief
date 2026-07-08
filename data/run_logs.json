@@ -281,5 +281,20 @@
     "force_refresh": true,
     "recipient": "450623238@qq.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-07-09",
+    "started_at": "2026-07-09T06:36:30.217110+08:00",
+    "finished_at": "2026-07-09T06:37:05.590053+08:00",
+    "collected_count": 205,
+    "deduped_count": 65,
+    "selected_count": 30,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com",
+    "errors": [
+      "Deduplicated 5 repeated item(s)."
+    ]
   }
 ]
