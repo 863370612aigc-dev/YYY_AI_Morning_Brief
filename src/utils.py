@@ -24,7 +24,10 @@ TEMPLATE_DIR = PROJECT_ROOT / "templates"
 
 
 def load_environment() -> None:
-    load_dotenv(PROJECT_ROOT / ".env")
+    # override=True：本地 .env 优先于 shell 里可能残留的旧环境变量
+    # （例如系统里遗留的过期 SMTP_PASSWORD 会静默覆盖 .env，导致登录失败）。
+    # GitHub Actions 无 .env 文件，此调用为空操作，Secrets 注入的环境变量照常生效。
+    load_dotenv(PROJECT_ROOT / ".env", override=True)
 
 
 def ensure_data_files() -> None:
