@@ -1,60 +1,66 @@
 indices:
-  - name: Nasdaq Composite
+  - name: 纳斯达克综合指数
+    short: 纳指
     ticker: ^IXIC
-  - name: Philadelphia Semiconductor Index
+  - name: 费城半导体指数
+    short: 费半
     ticker: ^SOX
-  - name: S&P 500
+  - name: 标普500
+    short: 标普500
     ticker: ^GSPC
 
 stocks:
-  - name: NVIDIA
+  - name: 英伟达
     ticker: NVDA
     sector: AI芯片
   - name: AMD
     ticker: AMD
     sector: AI芯片
-  - name: Broadcom
+  - name: 博通
     ticker: AVGO
     sector: AI芯片/CPO
-  - name: Marvell
+  - name: 迈威尔科技
     ticker: MRVL
     sector: CPO/高速互联
-  - name: Microsoft
+  - name: 微软
     ticker: MSFT
     sector: 云计算/AI应用
-  - name: Google
+  - name: 谷歌
     ticker: GOOGL
     sector: 云计算/AI模型
   - name: Meta
     ticker: META
-    sector: AI应用/AI基础设施
-  - name: Amazon
+    sector: AI应用/基础设施
+  - name: 亚马逊
     ticker: AMZN
     sector: 云计算
-  - name: Apple
+  - name: 苹果
     ticker: AAPL
     sector: 消费电子/端侧AI
-  - name: Tesla
+  - name: 特斯拉
     ticker: TSLA
     sector: 人形机器人/自动驾驶
-  - name: Micron
+  - name: 美光科技
     ticker: MU
     sector: 存储/HBM
-  - name: TSMC
+  - name: 台积电
     ticker: TSM
     sector: 半导体制造
-  - name: ASML
+  - name: 阿斯麦
     ticker: ASML
     sector: 半导体设备
   - name: ARM
     ticker: ARM
     sector: 芯片架构
-  - name: Oracle
+  - name: 甲骨文
     ticker: ORCL
     sector: 云计算/AI基础设施
-  - name: Dell
+  - name: 戴尔
     ticker: DELL
     sector: AI服务器
-  - name: Supermicro
+  - name: 超微电脑
     ticker: SMCI
     sector: AI服务器
+  - name: 维谛技术
+    ticker: VRT
+    sector: 液冷/数据中心温控

@@ -1,3 +1,4 @@
+# 龙头股关注池：name 用于邮件展示（统一中文），aliases 用于新闻文本匹配。
 sectors:
   humanoid_robot:
     name: 人形机器人
@@ -11,10 +12,12 @@ sectors:
       - name: 绿的谐波
         ticker: 688017.SH
     us_stocks:
-      - name: Tesla
+      - name: 特斯拉
         ticker: TSLA
-      - name: NVIDIA
+        aliases: [Tesla, 特斯拉, Optimus]
+      - name: 英伟达
         ticker: NVDA
+        aliases: [NVIDIA, 英伟达]
 
   cpo_optical:
     name: CPO/光模块
@@ -28,10 +31,12 @@ sectors:
       - name: 光迅科技
         ticker: 002281.SZ
     us_stocks:
-      - name: Broadcom
+      - name: 博通
         ticker: AVGO
-      - name: Marvell
+        aliases: [Broadcom, 博通]
+      - name: 迈威尔科技
         ticker: MRVL
+        aliases: [Marvell, 迈威尔]
 
   mlcc:
     name: MLCC
@@ -60,18 +65,24 @@ sectors:
   ai_chip:
     name: AI芯片
     us_stocks:
-      - name: NVIDIA
+      - name: 英伟达
         ticker: NVDA
+        aliases: [NVIDIA, 英伟达]
       - name: AMD
         ticker: AMD
-      - name: Broadcom
+        aliases: [AMD, 超威半导体]
+      - name: 博通
         ticker: AVGO
-      - name: TSMC
+        aliases: [Broadcom, 博通]
+      - name: 台积电
         ticker: TSM
-      - name: ASML
+        aliases: [TSMC, 台积电]
+      - name: 阿斯麦
         ticker: ASML
+        aliases: [ASML, 阿斯麦]
       - name: ARM
         ticker: ARM
+        aliases: [Arm]
     cn_stocks:
       - name: 寒武纪
         ticker: 688256.SH
@@ -83,12 +94,15 @@ sectors:
   server:
     name: 服务器
     us_stocks:
-      - name: Dell
+      - name: 戴尔
         ticker: DELL
-      - name: Supermicro
+        aliases: [Dell, 戴尔]
+      - name: 超微电脑
         ticker: SMCI
-      - name: HPE
+        aliases: [Supermicro, 超微电脑, 超微]
+      - name: 慧与科技
         ticker: HPE
+        aliases: [HPE, 慧与]
     cn_stocks:
       - name: 浪潮信息
         ticker: 000977.SZ
@@ -100,8 +114,9 @@ sectors:
   storage:
     name: 存储
     us_stocks:
-      - name: Micron
+      - name: 美光科技
         ticker: MU
+        aliases: [Micron, 美光]
     cn_stocks:
       - name: 兆易创新
         ticker: 603986.SH
@@ -120,10 +135,9 @@ sectors:
       - name: 华天科技
         ticker: 002185.SZ
     us_stocks:
-      - name: TSMC
+      - name: 台积电
         ticker: TSM
-      - name: ASML
-        ticker: ASML
+        aliases: [TSMC, 台积电]
 
   fiber_cable:
     name: 光纤光缆
@@ -157,8 +171,9 @@ sectors:
       - name: 高澜股份
         ticker: 300499.SZ
     us_stocks:
-      - name: Vertiv
+      - name: 维谛技术
         ticker: VRT
+        aliases: [Vertiv, 维谛]
 
   compute_power:
     name: 算力/智算中心
@@ -170,9 +185,12 @@ sectors:
       - name: 宝信软件
         ticker: 600845.SH
     us_stocks:
-      - name: Microsoft
+      - name: 微软
         ticker: MSFT
-      - name: Amazon
+        aliases: [Microsoft, 微软]
+      - name: 亚马逊
         ticker: AMZN
-      - name: Oracle
+        aliases: [Amazon, 亚马逊, AWS]
+      - name: 甲骨文
         ticker: ORCL
+        aliases: [Oracle, 甲骨文]

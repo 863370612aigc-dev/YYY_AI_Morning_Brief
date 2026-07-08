@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from .normalizer import NewsItem
+from .utils import keyword_in_text
 
 
 CATALYST_KEYWORDS: dict[str, list[str]] = {
@@ -17,11 +18,11 @@ CATALYST_KEYWORDS: dict[str, list[str]] = {
 
 
 def analyze_catalysts(item: NewsItem) -> tuple[list[str], str]:
-    text = f"{item.title} {item.summary_raw} {item.source}"
+    text = f"{item.title} {item.summary_raw}".lower()
     matched: list[str] = []
     for catalyst, keywords in CATALYST_KEYWORDS.items():
         for keyword in keywords:
-            if keyword.lower() in text.lower():
+            if keyword_in_text(keyword, text):
                 matched.append(catalyst)
                 break
     if not matched:
@@ -49,31 +50,35 @@ def infer_event_type(catalysts: list[str]) -> str:
 
 
 def summarize_catalysts(items: list[NewsItem]) -> dict[str, list[str]]:
-    buckets = {
+    """每条资讯只归入优先级最高的一个催化桶，避免同一标题反复出现。"""
+    buckets: dict[str, list[str]] = {
         "政策催化": [],
-        "海外映射": [],
-        "产业催化": [],
-        "资金面催化": [],
         "风险催化": [],
+        "订单/业绩催化": [],
+        "价格/供需催化": [],
+        "技术/产品催化": [],
+        "海外映射": [],
     }
-    for item in items:
-        target_keys = []
-        if "政策催化" in item.catalyst_types:
-            target_keys.append("政策催化")
-        if "海外映射" in item.catalyst_types or item.category in {"global_ai", "ai_infrastructure"}:
-            target_keys.append("海外映射")
-        if any(value in item.catalyst_types for value in ["订单催化", "业绩催化", "价格催化", "扩产催化", "产品催化", "技术突破", "产业催化"]):
-            target_keys.append("产业催化")
-        if any(value in item.catalyst_types for value in ["业绩催化", "价格催化"]):
-            target_keys.append("资金面催化")
-        if "风险催化" in item.catalyst_types:
-            target_keys.append("风险催化")
-        for key in target_keys:
-            if len(buckets[key]) < 3:
-                buckets[key].append(item.title)
 
-    fallback = "暂未筛选到明确新增催化，继续跟踪公开政策、公告、行情和产业新闻。"
-    for key, values in buckets.items():
-        if not values:
-            buckets[key] = [fallback]
-    return buckets
+    def primary_bucket(item: NewsItem) -> str | None:
+        catalysts = set(item.catalyst_types)
+        if item.policy_department or item.category == "policy":
+            return "政策催化"
+        if "风险催化" in catalysts:
+            return "风险催化"
+        if catalysts & {"订单催化", "业绩催化", "扩产催化"}:
+            return "订单/业绩催化"
+        if "价格催化" in catalysts:
+            return "价格/供需催化"
+        if catalysts & {"技术突破", "产品催化"}:
+            return "技术/产品催化"
+        if "海外映射" in catalysts or item.category in {"global_ai", "ai_infrastructure"}:
+            return "海外映射"
+        return None
+
+    for item in items:
+        key = primary_bucket(item)
+        if key and len(buckets[key]) < 3:
+            buckets[key].append(item.title)
+
+    return {key: values for key, values in buckets.items() if values}

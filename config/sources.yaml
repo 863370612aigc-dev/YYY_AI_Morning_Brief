@@ -1,103 +1,129 @@
+# 数据源配置。
+# 中文源放在最前面，保证国内政策和产业新闻优先采集。
+# type 仅作标注；采集器会自动尝试 RSS，失败后回退为公开页面标题抓取。
+# max_items 为单源采集上限，防止单一来源刷屏。
+
+china_policy:
+  # 注：gov.cn 政策列表页已改为 JS 渲染，静态抓取只能拿到页脚链接，故不再使用。
+  - name: 国家发展改革委
+    type: official_page
+    url: https://www.ndrc.gov.cn/xwdt/
+    category: policy
+    max_items: 8
+
+  - name: 工业和信息化部
+    type: official_page
+    url: https://www.miit.gov.cn/
+    category: policy
+    max_items: 8
+
+  - name: 新华网时政
+    type: official_page
+    url: https://www.news.cn/politics/
+    category: policy
+    max_items: 8
+
+china_tech_media:
+  - name: 36氪
+    type: rss
+    url: https://36kr.com/feed
+    category: cn_industry
+    max_items: 20
+
+  - name: IT之家
+    type: rss
+    url: https://www.ithome.com/rss/
+    category: cn_industry
+    max_items: 30
+
+  - name: 钛媒体
+    type: rss
+    url: https://www.tmtpost.com/feed
+    category: cn_industry
+    max_items: 15
+
+  - name: 爱范儿
+    type: rss
+    url: https://www.ifanr.com/feed
+    category: cn_industry
+    max_items: 12
+
+  - name: 快科技
+    type: rss
+    url: https://rss.mydrivers.com/rss.aspx?Tid=1
+    category: cn_industry
+    max_items: 25
+
+  - name: cnBeta
+    type: rss
+    url: https://www.cnbeta.com.tw/backend.php
+    category: cn_industry
+    max_items: 20
+
+  - name: Solidot
+    type: rss
+    url: https://www.solidot.org/index.rss
+    category: cn_industry
+    max_items: 10
+
+china_finance_media:
+  - name: 证券时报
+    type: page
+    url: https://www.stcn.com/
+    category: market
+    max_items: 10
+
+  - name: 中国证券报
+    type: page
+    url: https://www.cs.com.cn/
+    category: market
+    max_items: 10
+
+  - name: 上海证券报
+    type: page
+    url: https://www.cnstock.com/
+    category: market
+    max_items: 10
+
 global_ai_news:
   - name: OpenAI News
     type: rss
     url: https://openai.com/news/rss.xml
     category: global_ai
+    max_items: 8
 
-  - name: Google DeepMind Blog
+  - name: Google DeepMind
     type: rss
     url: https://deepmind.google/blog/rss.xml
     category: global_ai
+    max_items: 6
 
-  - name: Microsoft AI Blog
-    type: rss_or_page
-    url: https://blogs.microsoft.com/ai/
-    category: global_ai
-
-  - name: NVIDIA News
+  - name: NVIDIA 官方博客
     type: rss
     url: https://blogs.nvidia.com/feed/
     category: ai_infrastructure
+    max_items: 10
+
+  - name: TechCrunch AI
+    type: rss
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: global_ai
+    max_items: 12
+
+  - name: The Verge AI
+    type: rss
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    category: global_ai
+    max_items: 8
 
   - name: AMD Newsroom
-    type: rss_or_page
+    type: page
     url: https://www.amd.com/en/newsroom.html
     category: ai_infrastructure
+    max_items: 6
 
   - name: Broadcom News
-    type: rss_or_page
+    type: page
     url: https://www.broadcom.com/company/news
     category: ai_infrastructure
-
-  - name: ASML Press Releases
-    type: rss_or_page
-    url: https://www.asml.com/en/news/press-releases
-    category: ai_infrastructure
-
-china_policy:
-  - name: 中国政府网
-    type: official_site
-    url: https://www.gov.cn/
-    category: policy
-
-  - name: 工业和信息化部
-    type: official_site
-    url: https://www.miit.gov.cn/
-    category: policy
-
-  - name: 国家互联网信息办公室
-    type: official_site
-    url: https://www.cac.gov.cn/
-    category: policy
-
-  - name: 国家发展改革委
-    type: official_site
-    url: https://www.ndrc.gov.cn/
-    category: policy
-
-  - name: 科学技术部
-    type: official_site
-    url: https://www.most.gov.cn/
-    category: policy
-
-  - name: 财政部
-    type: official_site
-    url: https://www.mof.gov.cn/
-    category: policy
-
-  - name: 中国证监会
-    type: official_site
-    url: https://www.csrc.gov.cn/
-    category: policy
-
-stock_and_filing:
-  - name: 上海证券交易所
-    type: official_site
-    url: https://www.sse.com.cn/
-    category: filing
-
-  - name: 深圳证券交易所
-    type: official_site
-    url: https://www.szse.cn/
-    category: filing
-
-  - name: 港交所披露易
-    type: official_site
-    url: https://www.hkexnews.hk/
-    category: filing
-
-financial_media:
-  - name: 证券时报
-    type: rss_or_page
-    url: https://www.stcn.com/
-    category: market
-
-  - name: 中国证券报
-    type: rss_or_page
-    url: https://www.cs.com.cn/
-    category: market
-
-  - name: 上海证券报
-    type: rss_or_page
-    url: https://www.cnstock.com/
-    category: market
+    max_items: 6

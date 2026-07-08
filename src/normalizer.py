@@ -15,6 +15,7 @@ class NewsItem:
     category: str
     language: str
     collected_at: str
+    translated: bool = False
     score: int = 0
     tags: list[str] = field(default_factory=list)
     sectors: list[str] = field(default_factory=list)

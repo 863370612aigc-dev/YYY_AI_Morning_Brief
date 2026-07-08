@@ -1,8 +1,8 @@
 name: 中国AI 50风向标
-description: 用于观察国内AI产业链代表性股票的整体情绪和板块强弱，不构成指数产品或投资建议。
-data_notice: 当前未接入A股实时行情数据源，中国AI 50仅展示相关新闻和产业链映射，涨跌幅数据暂不输出。
+description: 覆盖客户重点关注的12大AI产业链板块共50只代表性A股，用于观察板块整体情绪和强弱轮动，不构成指数产品或投资建议。
 
 stocks:
+  # CPO/光模块
   - name: 中际旭创
     ticker: 300308.SZ
     sector: CPO/光模块
@@ -12,39 +12,168 @@ stocks:
   - name: 天孚通信
     ticker: 300394.SZ
     sector: CPO/光模块
+  - name: 光迅科技
+    ticker: 002281.SZ
+    sector: CPO/光模块
+  - name: 源杰科技
+    ticker: 688498.SH
+    sector: CPO/光模块
+
+  # AI芯片
   - name: 寒武纪
     ticker: 688256.SH
     sector: AI芯片
   - name: 海光信息
     ticker: 688041.SH
     sector: AI芯片
-  - name: 工业富联
-    ticker: 601138.SH
-    sector: AI服务器
+  - name: 龙芯中科
+    ticker: 688047.SH
+    sector: AI芯片
+  - name: 景嘉微
+    ticker: 300474.SZ
+    sector: AI芯片
+
+  # 服务器/算力硬件
   - name: 浪潮信息
     ticker: 000977.SZ
-    sector: AI服务器
+    sector: 服务器
+  - name: 工业富联
+    ticker: 601138.SH
+    sector: 服务器
   - name: 中科曙光
     ticker: 603019.SH
-    sector: 算力/服务器
+    sector: 服务器
+  - name: 紫光股份
+    ticker: 000938.SZ
+    sector: 服务器
+
+  # 存储
+  - name: 兆易创新
+    ticker: 603986.SH
+    sector: 存储
+  - name: 北京君正
+    ticker: 300223.SZ
+    sector: 存储
+  - name: 江波龙
+    ticker: 301308.SZ
+    sector: 存储
+  - name: 佰维存储
+    ticker: 688525.SH
+    sector: 存储
+  - name: 澜起科技
+    ticker: 688008.SH
+    sector: 存储
+
+  # PCB
   - name: 沪电股份
     ticker: 002463.SZ
     sector: PCB
   - name: 深南电路
     ticker: 002916.SZ
     sector: PCB
+  - name: 生益科技
+    ticker: 600183.SH
+    sector: PCB
+  - name: 鹏鼎控股
+    ticker: 002938.SZ
+    sector: PCB
+  - name: 胜宏科技
+    ticker: 300476.SZ
+    sector: PCB
+
+  # 先进封装
   - name: 长电科技
     ticker: 600584.SH
     sector: 先进封装
   - name: 通富微电
     ticker: 002156.SZ
     sector: 先进封装
-  - name: 英维克
-    ticker: 002837.SZ
-    sector: 液冷
+  - name: 华天科技
+    ticker: 002185.SZ
+    sector: 先进封装
+  - name: 甬矽电子
+    ticker: 688362.SH
+    sector: 先进封装
+
+  # 人形机器人
   - name: 三花智控
     ticker: 002050.SZ
     sector: 人形机器人
   - name: 拓普集团
     ticker: 601689.SH
     sector: 人形机器人
+  - name: 鸣志电器
+    ticker: 603728.SH
+    sector: 人形机器人
+  - name: 绿的谐波
+    ticker: 688017.SH
+    sector: 人形机器人
+  - name: 双环传动
+    ticker: 002472.SZ
+    sector: 人形机器人
+  - name: 埃斯顿
+    ticker: 002747.SZ
+    sector: 人形机器人
+
+  # 液冷
+  - name: 英维克
+    ticker: 002837.SZ
+    sector: 液冷
+  - name: 申菱环境
+    ticker: 301018.SZ
+    sector: 液冷
+  - name: 高澜股份
+    ticker: 300499.SZ
+    sector: 液冷
+
+  # MLCC/被动元件
+  - name: 风华高科
+    ticker: 000636.SZ
+    sector: MLCC
+  - name: 三环集团
+    ticker: 300408.SZ
+    sector: MLCC
+  - name: 火炬电子
+    ticker: 603678.SH
+    sector: MLCC
+
+  # 光纤光缆
+  - name: 长飞光纤
+    ticker: 601869.SH
+    sector: 光纤光缆
+  - name: 中天科技
+    ticker: 600522.SH
+    sector: 光纤光缆
+  - name: 亨通光电
+    ticker: 600487.SH
+    sector: 光纤光缆
+
+  # 电子布/玻纤
+  - name: 中国巨石
+    ticker: 600176.SH
+    sector: 电子布/玻纤
+  - name: 宏和科技
+    ticker: 603256.SH
+    sector: 电子布/玻纤
+
+  # 算力/智算中心
+  - name: 宝信软件
+    ticker: 600845.SH
+    sector: 算力/智算中心
+  - name: 润泽科技
+    ticker: 300442.SZ
+    sector: 算力/智算中心
+  - name: 奥飞数据
+    ticker: 300738.SZ
+    sector: 算力/智算中心
+
+  # 大模型/AI应用
+  - name: 科大讯飞
+    ticker: 002230.SZ
+    sector: 大模型/AI应用
+  - name: 金山办公
+    ticker: 688111.SH
+    sector: 大模型/AI应用
+  - name: 昆仑万维
+    ticker: 300418.SZ
+    sector: 大模型/AI应用

@@ -46,17 +46,24 @@ def collect_sources(
     collected: list[NewsItem] = []
     errors: list[str] = []
 
+    # 关键约束：必须完整遍历所有数据源（中文政策源在后面时尤其重要），
+    # 单源用 max_items 限流，全局上限只作为最后的安全阀。
     for source in sources:
         try:
+            per_source_cap = int(source.get("max_items") or 12)
             raw_items = collect_one_source(session, source, now, window_hours)
+            added = 0
             for raw in raw_items:
+                if added >= per_source_cap:
+                    break
                 item = normalize_item(raw, now)
                 if item.title and item.url:
                     collected.append(item)
-                if len(collected) >= max_items:
-                    return collected, errors
+                    added += 1
         except Exception as exc:
             errors.append(f"{source.get('name', 'Unknown')}: {sanitize_error(exc)}")
+        if len(collected) >= max_items:
+            break
 
     return collected, errors
 
@@ -104,7 +111,7 @@ def parse_feed_entries(
     window_hours: int,
 ) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
-    for entry in entries[:20]:
+    for entry in entries[:40]:
         published_dt = parse_datetime(
             getattr(entry, "published_parsed", None)
             or getattr(entry, "updated_parsed", None)
@@ -219,8 +226,38 @@ def should_skip_page_title(title: str) -> bool:
         "accelerator cards",
         "app store",
         "developer resources",
+        "accessibility",
+        "cookie",
+        "privacy policy",
+        "terms of use",
+        "trademark",
+        "sitemap",
+        "无障碍",
+        "网站地图",
+        "使用条款",
+        "隐私政策",
+        "版权所有",
+        "联系我们",
+        "关于我们",
+        "网上办事",
+        "互动交流",
+        "政府信息公开指南",
+        "icp备",
+        "公网安备",
+        "客户端小程序",
+        "微博、微信",
+        "网站声明",
+        "主办单位",
+        "党课",
+        "党员大会",
+        "军衔",
+        "会见",
+        "现场会",
+        "学习教育",
     )
-    if len(title) < 12 or len(title) > 160:
+    cjk_count = sum(1 for char in title if "一" <= char <= "鿿")
+    min_length = 8 if cjk_count >= 4 else 12
+    if len(title) < min_length or len(title) > 160:
         return True
     if lowered in generic_titles:
         return True
@@ -249,5 +286,10 @@ def should_skip_page_url(url: str) -> bool:
         "/contact",
         "/login",
         "/search",
+        "/site-notifications",
+        "/accessibility",
+        "/legal",
+        "/sitemap",
+        "/cookie",
     )
     return any(part in path for part in static_path_parts)

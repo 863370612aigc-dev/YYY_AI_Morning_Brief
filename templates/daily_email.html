@@ -1,176 +1,442 @@
-{% macro shell(title, body) %}
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">{{ title }}</h2>
-        {{ body }}
-      </div>
-{% endmacro %}
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
     <title>{{ report.title }} {{ report.report_date }}</title>
   </head>
-  <body style="margin:0;background:#f6f8fb;color:#111827;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',Arial,sans-serif;line-height:1.65;">
-    <div style="max-width:820px;margin:0 auto;padding:28px 14px 36px;">
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:24px;padding:30px 28px;box-shadow:0 18px 48px rgba(15,23,42,0.06);">
-        <p style="margin:0 0 8px;font-size:13px;letter-spacing:0;color:#2563eb;font-weight:700;">{{ report.subtitle }}</p>
-        <h1 style="margin:0;font-size:30px;line-height:1.2;color:#0f172a;font-weight:800;">{{ report.title }}</h1>
-        <p style="margin:8px 0 0;font-size:16px;color:#475569;">{{ report.report_date }}</p>
-        <div style="margin-top:24px;padding:18px 18px;border-radius:18px;background:#f8fafc;border:1px solid #e2e8f0;">
-          <p style="margin:0 0 6px;font-size:13px;color:#64748b;font-weight:700;">今日一句话结论</p>
-          <p style="margin:0;font-size:18px;line-height:1.6;color:#0f172a;font-weight:700;">{{ report.one_line_conclusion }}</p>
-        </div>
-        {% if report.recommendation_summary %}
-        <div style="margin-top:18px;padding:18px 18px;border-radius:18px;background:#fff7ed;border:1px solid #fed7aa;">
-          <p style="margin:0 0 12px;font-size:14px;color:#9a3412;font-weight:800;">今日盘前建议总结（非投资建议）</p>
-          {% for summary in report.recommendation_summary %}
-          <div style="padding:10px 0;border-top:1px solid #fed7aa;">
-            <p style="margin:0 0 4px;font-size:13px;color:#9a3412;font-weight:700;">{{ summary.label }}</p>
-            <p style="margin:0;font-size:14px;line-height:1.65;color:#431407;">{{ summary.text }}</p>
-          </div>
-          {% endfor %}
-        </div>
-        {% endif %}
-        <div style="margin-top:18px;">
-          <p style="margin:0 0 10px;font-size:13px;color:#64748b;font-weight:700;">今日重点关注方向</p>
-          {% if report.focus_directions %}
-          {% for direction in report.focus_directions %}
-          <div style="display:inline-block;margin:0 8px 8px 0;padding:8px 11px;border:1px solid #dbe3ef;border-radius:999px;background:#ffffff;color:#1e293b;font-size:13px;">{{ direction.name }}</div>
-          {% endfor %}
-          {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">等待今日更明确的新闻、公告或政策线索。</p>
-          {% endif %}
-        </div>
-      </div>
+  <body style="margin:0;padding:0;background:#edf0f5;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+    <!-- 收件箱预览文字 -->
+    <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">{{ report.one_line_conclusion }}</div>
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">隔夜美股科技股表现</h2>
-        <p style="margin:0 0 14px;font-size:14px;color:#64748b;">{{ report.us_market.notice }}</p>
-        <table role="presentation" cellspacing="0" cellpadding="0" style="width:100%;border-collapse:collapse;">
-          {% for item in report.us_market.indices %}
-          <tr>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;font-size:14px;color:#0f172a;">{{ item.name }}</td>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:{{ item.status_color or '#64748b' }};">{{ item.status }}</td>
-          </tr>
-          {% endfor %}
-          {% for item in report.us_market.stocks[:17] %}
-          <tr>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;font-size:14px;color:#0f172a;">{{ item.name }} <span style="color:#94a3b8;">{{ item.ticker }}</span><br><span style="font-size:12px;color:#64748b;">{{ item.sector }}</span></td>
-            <td style="padding:8px 0;border-bottom:1px solid #eef2f7;text-align:right;font-size:13px;color:{{ item.status_color or '#64748b' }};">{{ item.status }}</td>
-          </tr>
-          {% endfor %}
-        </table>
-        <p style="margin:14px 0 0;font-size:13px;color:#475569;">{{ report.us_market.commentary }}</p>
-      </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#edf0f5;">
+      <tr>
+        <td align="center" style="padding:24px 10px 40px;">
+          <table role="presentation" width="640" cellspacing="0" cellpadding="0" style="width:640px;max-width:100%;">
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">AI产业链板块风向</h2>
-        {% if report.sector_signals %}
-          {% for sector in report.sector_signals %}
-          <div style="padding:14px 0;border-top:1px solid #eef2f7;">
-            <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#0f172a;">{{ sector.name }} <span style="font-size:12px;color:#2563eb;border:1px solid #bfdbfe;border-radius:999px;padding:3px 8px;margin-left:6px;">{{ sector.stance }}</span></p>
-            <p style="margin:0 0 6px;font-size:13px;color:#475569;">原因：{{ sector.reason }}</p>
-            <p style="margin:0;font-size:13px;color:#64748b;">关注点：{{ sector.focus }}</p>
-          </div>
-          {% endfor %}
-        {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">今日新增公开信息尚未与重点板块形成直接命中，后续仅在出现新闻、公告或政策线索时展开板块判断。</p>
-        {% endif %}
-      </div>
+            <!-- ============ 头部：品牌 + 日期 + 核心结论 ============ -->
+            <tr>
+              <td style="background:#0f2440;border-radius:16px;padding:30px 30px 26px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="font-size:21px;font-weight:800;color:#ffffff;letter-spacing:1px;">AI产业链盘前情报</td>
+                    <td align="right" style="font-size:10px;font-weight:700;color:#c8a45c;letter-spacing:2px;">PRE-MARKET BRIEF</td>
+                  </tr>
+                  <tr>
+                    <td colspan="2" style="padding-top:6px;font-size:13px;color:#8fa3c2;">{{ date_display }} · {{ report.subtitle }}</td>
+                  </tr>
+                  <tr><td colspan="2" style="padding-top:18px;border-bottom:1px solid #24395c;"></td></tr>
+                  <tr>
+                    <td colspan="2" style="padding-top:18px;">
+                      <div style="font-size:11px;font-weight:700;color:#c8a45c;letter-spacing:3px;">今日核心结论</div>
+                      <div style="padding-top:8px;font-size:15.5px;line-height:1.8;color:#f4f7fb;font-weight:600;">{{ report.one_line_conclusion }}</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2" style="padding-top:20px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          {% set us_indices = report.us_market.indices if report.us_market and report.us_market.indices else [] %}
+                          {% for index in us_indices[:2] %}
+                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+                            <div style="font-size:15px;font-weight:800;color:{% if index.direction == 'up' %}#ff9d94{% elif index.direction == 'down' %}#52d69a{% else %}#b8c4d9{% endif %};">{{ index.change_pct or '--' }}</div>
+                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">{{ index.short or index.name }}</div>
+                          </td>
+                          <td width="8" style="font-size:0;">&nbsp;</td>
+                          {% endfor %}
+                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+                            {% if report.china_ai50 and report.china_ai50.data_available %}
+                            <div style="font-size:15px;font-weight:800;color:{% if report.china_ai50.avg_pct > 0.005 %}#ff9d94{% elif report.china_ai50.avg_pct < -0.005 %}#52d69a{% else %}#b8c4d9{% endif %};">{{ report.china_ai50.avg_pct_text }}</div>
+                            {% else %}
+                            <div style="font-size:15px;font-weight:800;color:#b8c4d9;">--</div>
+                            {% endif %}
+                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">中国AI50</div>
+                          </td>
+                          <td width="8" style="font-size:0;">&nbsp;</td>
+                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+                            <div style="font-size:15px;font-weight:800;color:#e8eef7;">{{ report['items'] | length }} 条</div>
+                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">今日精选情报</div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">国内政策与产业风向</h2>
-        {% if report.sections.policy %}
-          {% for item in report.sections.policy[:8] %}
-          <div style="padding:14px 0;border-top:1px solid #eef2f7;">
-            <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;">{{ item.title }}</p>
-            <p style="margin:0 0 6px;font-size:12px;color:#64748b;">来源：{{ item.source }}｜发布部门：{{ item.policy_department or '未标注' }}｜涉及板块：{{ item.sectors | join('、') or '待识别' }}</p>
-            <p style="margin:0 0 6px;font-size:13px;color:#334155;">摘要：{{ item.summary }}</p>
-            <p style="margin:0 0 8px;font-size:13px;color:#475569;">潜在影响：{{ item.impact }}</p>
-            <a href="{{ item.url }}" style="color:#2563eb;text-decoration:none;font-size:13px;">查看原文</a>
-          </div>
-          {% endfor %}
-        {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">今日未筛选到新的高相关政策信息，继续跟踪政府官网、部委、交易所和权威媒体公开信息。</p>
-        {% endif %}
-      </div>
+            <!-- ============ 盘前导读 ============ -->
+            {% if report.briefing %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="font-size:16px;font-weight:800;color:#16233c;">盘前导读 <span style="font-size:11px;font-weight:600;color:#98a4b8;letter-spacing:1px;">60秒速览</span></td>
+                  </tr>
+                  {% for entry in report.briefing %}
+                  <tr>
+                    <td style="padding-top:14px;{% if not loop.first %}border-top:1px solid #eef1f6;margin-top:12px;{% endif %}">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="76" valign="top" style="padding-top:2px;">
+                            <span style="display:inline-block;padding:3px 9px;background:#f2ecdf;color:#8a6d2f;font-size:11px;font-weight:700;border-radius:5px;white-space:nowrap;">{{ entry.label }}</span>
+                          </td>
+                          <td style="font-size:13.5px;line-height:1.75;color:#3a4557;">{{ entry.text }}</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </td>
+            </tr>
+            {% endif %}
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">国内AI产业链新闻</h2>
-        {% if report.sections.domestic_industry %}
-          {% for item in report.sections.domestic_industry[:8] %}
-          <div style="padding:14px 0;border-top:1px solid #eef2f7;">
-            <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;">{{ item.title }}</p>
-            <p style="margin:0 0 6px;font-size:12px;color:#64748b;">对应板块：{{ item.sectors | join('、') or '待识别' }}｜事件类型：{{ item.event_type }}</p>
-            <p style="margin:0 0 6px;font-size:13px;color:#334155;">摘要：{{ item.summary }}</p>
-            <p style="margin:0 0 6px;font-size:13px;color:#475569;">可能影响：{{ item.impact }}</p>
-            <p style="margin:0 0 8px;font-size:13px;color:#b45309;">风险提示：{{ item.risk }}</p>
-            <a href="{{ item.url }}" style="color:#2563eb;text-decoration:none;font-size:13px;">查看原文</a>
-          </div>
-          {% endfor %}
-        {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">今日未筛选到新的国内产业链高相关新闻。</p>
-        {% endif %}
-      </div>
+            <!-- ============ 01 隔夜美股 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">01</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">隔夜美股科技股</span>
+                    </td>
+                  </tr>
+                  <tr><td style="padding-top:10px;font-size:12px;color:#8a97ab;">{{ report.us_market.notice }}</td></tr>
+                  {% if report.us_market.data_available %}
+                  <tr>
+                    <td style="padding-top:14px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        {% set stocks = report.us_market.stocks %}
+                        {% set half = ((stocks | length) / 2) | round(0, 'ceil') | int %}
+                        <tr>
+                          <td width="48%" valign="top">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                              {% for stock in stocks[:half] %}
+                              <tr>
+                                <td style="padding:7px 0;border-bottom:1px solid #f0f3f8;font-size:13px;color:#16233c;">{{ stock.name }} <span style="font-size:11px;color:#98a4b8;">{{ stock.ticker }}</span></td>
+                                <td align="right" style="padding:7px 0;border-bottom:1px solid #f0f3f8;font-size:13px;font-weight:700;color:{{ stock.status_color }};">{{ stock.change_pct or '--' }}</td>
+                              </tr>
+                              {% endfor %}
+                            </table>
+                          </td>
+                          <td width="4%">&nbsp;</td>
+                          <td width="48%" valign="top">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                              {% for stock in stocks[half:] %}
+                              <tr>
+                                <td style="padding:7px 0;border-bottom:1px solid #f0f3f8;font-size:13px;color:#16233c;">{{ stock.name }} <span style="font-size:11px;color:#98a4b8;">{{ stock.ticker }}</span></td>
+                                <td align="right" style="padding:7px 0;border-bottom:1px solid #f0f3f8;font-size:13px;font-weight:700;color:{{ stock.status_color }};">{{ stock.change_pct or '--' }}</td>
+                              </tr>
+                              {% endfor %}
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr><td style="padding-top:12px;font-size:12.5px;line-height:1.7;color:#5b6b84;">{{ report.us_market.commentary }}</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">龙头股相关新闻追踪</h2>
-        {% if report.sections.stock_tracking %}
-          {% for item in report.sections.stock_tracking[:10] %}
-          <div style="padding:14px 0;border-top:1px solid #eef2f7;">
-            <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;">{{ item.title }}</p>
-            {% for stock in item.matched_stocks[:4] %}
-            <span style="display:inline-block;margin:0 6px 6px 0;padding:4px 8px;border-radius:999px;background:#f1f5f9;color:#334155;font-size:12px;">{{ stock.name }} {{ stock.ticker }}｜{{ stock.sector }}</span>
-            {% endfor %}
-            <p style="margin:4px 0 6px;font-size:13px;color:#334155;">摘要：{{ item.summary }}</p>
-            <p style="margin:0 0 8px;font-size:13px;color:#475569;">潜在影响：{{ item.impact }}</p>
-            <a href="{{ item.url }}" style="color:#2563eb;text-decoration:none;font-size:13px;">查看原文</a>
-          </div>
-          {% endfor %}
-        {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">今日未筛选到与股票关注池直接匹配的新资讯。</p>
-        {% endif %}
-      </div>
+            <!-- ============ 02 中国AI50 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">02</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">中国AI50风向标</span>
+                    </td>
+                  </tr>
+                  {% if report.china_ai50 and report.china_ai50.data_available %}
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:16px 10px;text-align:center;">
+                            <div style="font-size:24px;font-weight:800;color:{{ report.china_ai50.avg_color }};">{{ report.china_ai50.avg_pct_text }}</div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">50股平均涨跌</div>
+                          </td>
+                          <td width="4%">&nbsp;</td>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:16px 10px;text-align:center;">
+                            <div style="font-size:24px;font-weight:800;color:#16233c;">{{ report.china_ai50.mood }}</div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">{{ report.china_ai50.mood_note }}</div>
+                          </td>
+                          <td width="4%">&nbsp;</td>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:16px 10px;text-align:center;">
+                            <div style="font-size:24px;font-weight:800;color:#16233c;"><span style="color:#d5382e;">{{ report.china_ai50.up_count }}</span> / <span style="color:#1d9d61;">{{ report.china_ai50.down_count }}</span></div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">上涨 / 下跌家数</div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="50%" valign="top" style="padding-right:10px;">
+                            <div style="font-size:12px;font-weight:700;color:#d5382e;">领涨</div>
+                            {% for stock in report.china_ai50.top_gainers %}
+                            <div style="padding-top:6px;font-size:13px;color:#3a4557;">{{ stock.name }} <span style="color:#98a4b8;font-size:11px;">{{ stock.sector }}</span> <span style="float:right;font-weight:700;color:{{ stock.color }};">{{ stock.pct }}</span></div>
+                            {% endfor %}
+                          </td>
+                          <td width="50%" valign="top" style="padding-left:10px;border-left:1px solid #eef1f6;">
+                            <div style="font-size:12px;font-weight:700;color:#1d9d61;">领跌</div>
+                            {% for stock in report.china_ai50.top_losers %}
+                            <div style="padding-top:6px;font-size:13px;color:#3a4557;">{{ stock.name }} <span style="color:#98a4b8;font-size:11px;">{{ stock.sector }}</span> <span style="float:right;font-weight:700;color:{{ stock.color }};">{{ stock.pct }}</span></div>
+                            {% endfor %}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;">板块强弱（按50股均值）</div>
+                      <div style="padding-top:8px;">
+                        {% for sector in report.china_ai50.sector_strength %}
+                        <span style="display:inline-block;margin:0 6px 6px 0;padding:5px 10px;background:#f7f9fc;border:1px solid #e8edf4;border-radius:999px;font-size:12px;color:#3a4557;">{{ sector.name }} <span style="font-weight:700;color:{{ sector.color }};">{{ sector.pct }}</span></span>
+                        {% endfor %}
+                      </div>
+                    </td>
+                  </tr>
+                  <tr><td style="padding-top:10px;font-size:11.5px;color:#98a4b8;">{{ report.china_ai50.notice }}</td></tr>
+                  {% else %}
+                  <tr><td style="padding-top:12px;font-size:13px;color:#8a97ab;">{{ report.china_ai50.notice if report.china_ai50 else 'A股行情数据暂不可用。' }}</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">中国AI 50风向标</h2>
-        <p style="margin:0 0 10px;font-size:14px;color:#475569;">{{ report.china_ai50.description }}</p>
-        <p style="margin:0 0 10px;font-size:13px;color:#b45309;">{{ report.china_ai50.data_notice }}</p>
-        <p style="margin:0;font-size:13px;color:#64748b;">当前维护股票数：{{ report.china_ai50.stock_count }}｜相关新闻映射：{{ report.china_ai50.related_news_count }}｜覆盖方向：{{ report.china_ai50.sectors | join('、') }}</p>
-      </div>
+            <!-- ============ 03 A股龙头板块 ============ -->
+            {% if report.cn_leaders and report.cn_leaders.data_available %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">03</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">A股龙头股温度计</span>
+                      <span style="font-size:11.5px;color:#98a4b8;padding-left:8px;">上一交易日 · {{ report.cn_leaders.up_count }} 涨 {{ report.cn_leaders.down_count }} 跌</span>
+                    </td>
+                  </tr>
+                  {% for sector in report.cn_leaders.sectors %}
+                  {% if sector.stocks %}
+                  <tr>
+                    <td style="padding-top:13px;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <div style="font-size:12.5px;font-weight:700;color:#5b6b84;padding-bottom:6px;">{{ sector.name }}</div>
+                      <div>
+                        {% for stock in sector.stocks %}
+                        <span style="display:inline-block;margin:0 6px 6px 0;padding:5px 10px;background:#f7f9fc;border:1px solid #e8edf4;border-radius:8px;font-size:12.5px;color:#16233c;">{{ stock.name }} <span style="font-size:11px;color:#98a4b8;">{{ stock.code }}</span> <span style="font-weight:700;color:{{ stock.color }};">{{ stock.pct }}</span></span>
+                        {% endfor %}
+                      </div>
+                    </td>
+                  </tr>
+                  {% endif %}
+                  {% endfor %}
+                  <tr><td style="padding-top:8px;font-size:11.5px;color:#98a4b8;">{{ report.cn_leaders.notice }}</td></tr>
+                </table>
+              </td>
+            </tr>
+            {% endif %}
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 14px;font-size:18px;line-height:1.35;color:#0f172a;font-weight:700;">今日核心基本面催化剂</h2>
-        {% for key, values in report.catalysts.items() %}
-        <div style="padding:10px 0;border-top:1px solid #eef2f7;">
-          <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#0f172a;">{{ key }}</p>
-          {% for value in values %}
-          <p style="margin:0 0 4px;font-size:13px;color:#475569;">{{ value }}</p>
-          {% endfor %}
-        </div>
-        {% endfor %}
-      </div>
+            <!-- ============ 04 政策风向 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">04</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">国内政策与产业风向</span>
+                    </td>
+                  </tr>
+                  {% if report.sections.policy %}
+                  {% for item in report.sections.policy[:6] %}
+                  <tr>
+                    <td style="padding:15px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
+                      <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }}{% if item.policy_department and item.policy_department != item.source %} · {{ item.policy_department }}{% endif %}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
+                      {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      <div style="margin-top:8px;padding:7px 12px;background:#faf7f0;border-left:3px solid #c8a45c;font-size:12.5px;line-height:1.65;color:#5c4d28;">{{ item.impact }}</div>
+                      <div style="padding-top:7px;"><a href="{{ item.url }}" style="font-size:12px;color:#1a56db;text-decoration:none;">阅读原文 →</a></div>
+                    </td>
+                  </tr>
+                  {% endfor %}
+                  {% else %}
+                  <tr><td style="padding-top:12px;font-size:13px;color:#8a97ab;">今日未筛选到新增的高相关科技产业政策。“十五五”规划、人工智能+行动、算力基础设施等主线政策将持续跟踪，一有发布即在次日邮件呈现。</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
 
-      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:18px;padding:22px;margin-top:18px;">
-        <h2 style="margin:0 0 12px;font-size:18px;color:#9a3412;">风险提示</h2>
-        {% for tip in report.risk_tips %}
-        <p style="margin:0 0 8px;font-size:13px;color:#9a3412;">{{ tip }}</p>
-        {% endfor %}
-      </div>
+            <!-- ============ 05 国内产业要闻 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">05</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">国内AI产业链要闻</span>
+                    </td>
+                  </tr>
+                  {% if report.sections.domestic %}
+                  {% for item in report.sections.domestic[:10] %}
+                  <tr>
+                    <td style="padding:15px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
+                      <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }} · {{ item.event_type }}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
+                      {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      {% if item.matched_stocks %}
+                      <div style="padding-top:7px;">
+                        {% for stock in item.matched_stocks[:4] %}
+                        <span style="display:inline-block;margin:0 6px 4px 0;padding:3px 9px;background:#eef3fb;border-radius:999px;font-size:11.5px;color:#2b4a80;">{{ stock.name }} {{ stock.ticker }}</span>
+                        {% endfor %}
+                      </div>
+                      {% endif %}
+                      <div style="padding-top:7px;"><a href="{{ item.url }}" style="font-size:12px;color:#1a56db;text-decoration:none;">阅读原文 →</a></div>
+                    </td>
+                  </tr>
+                  {% endfor %}
+                  {% else %}
+                  <tr><td style="padding-top:12px;font-size:13px;color:#8a97ab;">今日未筛选到新增的国内产业链高相关要闻。</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
 
-      <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 10px 30px rgba(15,23,42,0.04);">
-        <h2 style="margin:0 0 12px;font-size:18px;color:#0f172a;">信息来源</h2>
-        {% if report['items'] %}
-          {% for item in report['items'] %}
-          <p style="margin:0 0 8px;font-size:13px;color:#334155;">{{ loop.index }}. {{ item.source }}：<a href="{{ item.url }}" style="color:#2563eb;text-decoration:none;">{{ item.title }}</a></p>
-          {% endfor %}
-        {% else %}
-          <p style="margin:0;font-size:14px;color:#64748b;">本次未筛选出新的来源链接。</p>
-        {% endif %}
-      </div>
+            <!-- ============ 06 海外AI要闻 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">06</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">海外AI要闻</span>
+                      <span style="font-size:11px;color:#98a4b8;padding-left:8px;">已译为中文 · 附原文链接</span>
+                    </td>
+                  </tr>
+                  {% if report.sections.overseas %}
+                  {% for item in report.sections.overseas[:8] %}
+                  <tr>
+                    <td style="padding:15px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
+                      <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }} · {{ item.event_type }}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
+                      {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      <div style="margin-top:8px;padding:7px 12px;background:#f5f8fd;border-left:3px solid #7d9bd1;font-size:12.5px;line-height:1.65;color:#33456b;">{{ item.impact }}</div>
+                      <div style="padding-top:7px;"><a href="{{ item.url }}" style="font-size:12px;color:#1a56db;text-decoration:none;">阅读原文 →</a></div>
+                    </td>
+                  </tr>
+                  {% endfor %}
+                  {% else %}
+                  <tr><td style="padding-top:12px;font-size:13px;color:#8a97ab;">今日未筛选到新增的海外AI高相关要闻。</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
 
-      <p style="margin:18px 4px 0;font-size:12px;line-height:1.7;color:#64748b;">{{ report.disclaimer }}</p>
-    </div>
+            <!-- ============ 07 龙头股新闻雷达 ============ -->
+            {% if report.stock_radar %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">07</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">龙头股新闻雷达</span>
+                      <span style="font-size:11px;color:#98a4b8;padding-left:8px;">今日情报直接关联的关注池个股</span>
+                    </td>
+                  </tr>
+                  {% for slot in report.stock_radar %}
+                  <tr>
+                    <td style="padding:13px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <span style="display:inline-block;padding:4px 11px;background:#16233c;color:#ffffff;font-size:12px;font-weight:700;border-radius:6px;">{{ slot.name }} {{ slot.ticker }}</span>
+                      <span style="font-size:11.5px;color:#98a4b8;padding-left:6px;">{{ slot.sector }}{% if slot.market == 'CN' %} · A股{% else %} · 美股{% endif %}</span>
+                      {% for headline in slot.headlines %}
+                      <div style="padding-top:6px;font-size:13px;line-height:1.6;color:#3a4557;">· <a href="{{ headline.url }}" style="color:#3a4557;text-decoration:none;">{{ headline.title }}</a> <span style="font-size:11px;color:#98a4b8;">{{ headline.source }}</span></div>
+                      {% endfor %}
+                    </td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </td>
+            </tr>
+            {% endif %}
+
+            <!-- ============ 08 催化剂图谱 ============ -->
+            {% if report.catalysts %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">08</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">今日催化剂图谱</span>
+                    </td>
+                  </tr>
+                  {% for key, values in report.catalysts.items() %}
+                  <tr>
+                    <td style="padding:12px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <span style="display:inline-block;padding:3px 10px;background:#f2ecdf;color:#8a6d2f;font-size:11.5px;font-weight:700;border-radius:5px;">{{ key }}</span>
+                      {% for value in values %}
+                      <div style="padding-top:6px;font-size:13px;line-height:1.6;color:#46536b;">· {{ value }}</div>
+                      {% endfor %}
+                    </td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </td>
+            </tr>
+            {% endif %}
+
+            <!-- ============ 风险提示 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#fdf6ec;border:1px solid #f0dfc0;border-radius:16px;padding:22px 28px;">
+                <div style="font-size:14px;font-weight:800;color:#9a6b15;">风险提示</div>
+                {% for tip in report.risk_tips %}
+                <div style="padding-top:8px;font-size:12.5px;line-height:1.7;color:#8a6d2f;">· {{ tip }}</div>
+                {% endfor %}
+              </td>
+            </tr>
+
+            <!-- ============ 信息来源 ============ -->
+            {% if report['items'] %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:22px 28px;">
+                <div style="font-size:14px;font-weight:800;color:#16233c;">信息来源索引</div>
+                {% for item in report['items'] %}
+                <div style="padding-top:7px;font-size:12px;line-height:1.6;color:#5b6b84;">{{ loop.index }}. {{ item.source }} · <a href="{{ item.url }}" style="color:#1a56db;text-decoration:none;">{{ item.title }}</a></div>
+                {% endfor %}
+              </td>
+            </tr>
+            {% endif %}
+
+            <!-- ============ 页脚 ============ -->
+            <tr>
+              <td style="padding:22px 12px 0;">
+                <div style="font-size:11px;line-height:1.8;color:#98a4b8;">{{ report.disclaimer }}</div>
+                <div style="padding-top:10px;font-size:11px;color:#b3bdcc;">本邮件由 AI 产业链情报引擎自动生成 · 数据截至 {{ generated_at }}</div>
+              </td>
+            </tr>
+
+          </table>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>

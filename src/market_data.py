@@ -50,6 +50,7 @@ def enrich_entries(session: requests.Session, entries: list[Any]) -> list[dict[s
 def normalize_entry(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "name": str(entry.get("name") or ""),
+        "short": str(entry.get("short") or entry.get("name") or ""),
         "ticker": str(entry.get("ticker") or ""),
         "sector": str(entry.get("sector") or ""),
     }
@@ -166,10 +167,10 @@ def format_date(timestamp: Any) -> str:
 
 def status_color(direction: str) -> str:
     if direction == "up":
-        return "#dc2626"
+        return "#d5382e"
     if direction == "down":
-        return "#16a34a"
-    return "#64748b"
+        return "#1d9d61"
+    return "#5b6b84"
 
 
 def build_notice(data_available: bool, available: list[dict[str, Any]], unavailable: list[dict[str, Any]]) -> str:
@@ -184,7 +185,7 @@ def build_commentary(indices: list[dict[str, Any]], stocks: list[dict[str, Any]]
         return "美股科技股和半导体指数对国内AI芯片、服务器、CPO、PCB、液冷等方向存在情绪映射作用；当前行情接口不可用时，仅保留观察池供盘前核验。"
 
     index_text = "；".join(
-        f"{item['name']} {item['change_pct']}"
+        f"{item.get('short') or item['name']} {item['change_pct']}"
         for item in indices
         if item.get("change_pct")
     )

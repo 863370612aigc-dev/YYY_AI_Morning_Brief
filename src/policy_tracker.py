@@ -41,4 +41,4 @@ def infer_department(source: str, title: str) -> str:
     for department in departments:
         if department in text:
             return department
-    return source or "未标注"
+    return ""

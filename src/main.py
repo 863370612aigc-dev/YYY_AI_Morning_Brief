@@ -5,13 +5,15 @@ import os
 import sys
 from typing import Any
 
-from .classifier import classify_items
+from .classifier import classify_items, select_balanced
+from .cn_market_data import build_china_ai50_dashboard, build_cn_leaders_overview
 from .collector import collect_sources, flatten_sources
 from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
 from .email_renderer import build_subject, render_email, write_preview
 from .email_sender import send_email
 from .market_data import build_us_market_overview
 from .summarizer import build_report
+from .translator import translate_items_to_chinese
 from .utils import (
     CONFIG_DIR,
     append_run_log,
@@ -89,19 +91,23 @@ def main() -> int:
         else:
             deduped, removed_count = dedupe_items(classified, now)
         deduped_count = len(deduped)
-        selected = deduped[:max_items_in_email]
+        selected = select_balanced(deduped, max_items_in_email)
         selected_count = len(selected)
+
+        # 客户要求纯中文邮件：入选的英文资讯先翻译再进入报告。
+        errors.extend(translate_items_to_chinese(selected))
 
         report_context = {
             "sector_config": sector_config,
             "stock_config": stock_config,
             "policy_config": policy_config,
             "us_market": build_us_market_overview(us_market_config),
-            "china_ai50_config": china_ai50_config,
+            "china_ai50": build_china_ai50_dashboard(china_ai50_config),
+            "cn_leaders": build_cn_leaders_overview(stock_config),
         }
         report = build_report(selected, report_date, report_context, use_llm=not args.skip_llm)
-        subject = build_subject(report_date)
-        html, text = render_email(report)
+        subject = build_subject(report)
+        html, text = render_email(report, generated_at=now.strftime("%Y-%m-%d %H:%M") + "（北京时间）")
 
         if args.dry_run:
             preview_path = write_preview(html)

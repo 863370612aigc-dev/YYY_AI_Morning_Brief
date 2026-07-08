@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from .utils import keyword_in_text
+
 
 def map_item_to_stocks(text: str, stock_config: dict[str, Any]) -> list[dict[str, str]]:
     sectors = stock_config.get("sectors", {})
@@ -26,9 +28,12 @@ def map_item_to_stocks(text: str, stock_config: dict[str, Any]) -> list[dict[str
                 name = str(stock.get("name") or "").strip()
                 ticker = str(stock.get("ticker") or "").strip()
                 aliases = [name, ticker]
+                extra_aliases = stock.get("aliases") or []
+                if isinstance(extra_aliases, list):
+                    aliases.extend(str(alias) for alias in extra_aliases)
                 if ticker and "." in ticker:
                     aliases.append(ticker.split(".", 1)[0])
-                if not any(alias and alias.lower() in lowered for alias in aliases):
+                if not any(alias and keyword_in_text(alias, lowered) for alias in aliases):
                     continue
                 identity = f"{market}:{ticker or name}"
                 if identity in seen:

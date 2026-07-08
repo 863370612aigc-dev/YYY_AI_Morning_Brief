@@ -5,7 +5,9 @@ permissions:
 
 on:
   schedule:
-    - cron: "0 22 * * *"
+    # UTC 21:35 = 北京时间 05:35。GitHub 定时任务通常有 5-25 分钟排队延迟，
+    # 提前触发以保证客户 06:00 前后收到邮件。
+    - cron: "35 21 * * *"
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -42,10 +44,10 @@ jobs:
           LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          MAX_ITEMS_PER_DAY: "80"
+          MAX_ITEMS_PER_DAY: "300"
           MAX_ITEMS_IN_EMAIL: "30"
           MIN_RELEVANCE_SCORE: "35"
-          COLLECTION_WINDOW_HOURS: "24"
+          COLLECTION_WINDOW_HOURS: "26"
         run: |
           if [ "${{ github.event.inputs.force_refresh }}" = "true" ]; then
             python -m src.main --force-refresh

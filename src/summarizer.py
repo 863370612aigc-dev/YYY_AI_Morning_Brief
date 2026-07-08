@@ -7,7 +7,6 @@ from typing import Any
 import requests
 
 from .catalyst_analyzer import summarize_catalysts
-from .china_ai50 import build_china_ai50_module
 from .normalizer import NewsItem
 from .sector_mapper import build_sector_signals, pick_focus_directions
 from .utils import clean_text, sanitize_error
@@ -27,40 +26,316 @@ def build_report(
     use_llm: bool = True,
 ) -> dict[str, Any]:
     context = context or {}
+    report = build_rule_report(items, report_date, context)
     if use_llm:
-        llm_report = try_llm_report(items, report_date, context)
-        if llm_report:
-            return llm_report
-    return build_rule_report(items, report_date, context)
+        enhance_report_with_llm(report, items)
+    return report
 
 
-def try_llm_report(items: list[NewsItem], report_date: str, context: dict[str, Any]) -> dict[str, Any] | None:
+def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str, Any]) -> dict[str, Any]:
+    sector_signals = build_sector_signals(items, context.get("sector_config", {}))
+    focus_directions = pick_focus_directions(sector_signals)
+    report_items = [item_to_report_entry(item) for item in items]
+    sections = group_report_items(report_items)
+    catalysts = summarize_catalysts(items)
+    us_market = context.get("us_market", {})
+    china_ai50 = context.get("china_ai50", {})
+    cn_leaders = context.get("cn_leaders", {})
+
+    return {
+        "report_date": report_date,
+        "date_display": context.get("date_display", report_date),
+        "title": "AI产业链盘前情报",
+        "subtitle": "美股走势 · A股龙头 · 政策风向 · 产业催化",
+        "one_line_conclusion": build_one_line_conclusion(items, sector_signals, focus_directions, us_market, china_ai50),
+        "briefing": build_briefing(items, sections, sector_signals, us_market, china_ai50),
+        "us_market": us_market,
+        "china_ai50": china_ai50,
+        "cn_leaders": cn_leaders,
+        "sector_signals": sector_signals,
+        "focus_directions": focus_directions,
+        "catalysts": catalysts,
+        "items": report_items,
+        "sections": sections,
+        "stock_radar": build_stock_radar(report_items),
+        "risk_tips": build_risk_tips(items, us_market),
+        "disclaimer": DISCLAIMER,
+    }
+
+
+def us_market_tone(us_market: dict[str, Any]) -> tuple[str, str]:
+    """返回 (走势判断, 简短指数描述)。"""
+    if not us_market.get("data_available"):
+        return "待核验", ""
+    indices = [item for item in us_market.get("indices", []) if item.get("change_pct")]
+    index_text = "、".join(
+        f"{item.get('short') or item.get('name')}{item.get('change_pct')}" for item in indices[:2]
+    )
+    up = sum(1 for item in indices if item.get("direction") == "up")
+    down = sum(1 for item in indices if item.get("direction") == "down")
+    if up and not down:
+        return "集体走强", index_text
+    if down and not up:
+        return "集体回调", index_text
+    return "涨跌分化", index_text
+
+
+def build_one_line_conclusion(
+    items: list[NewsItem],
+    sector_signals: list[dict[str, Any]],
+    focus_directions: list[dict[str, str]],
+    us_market: dict[str, Any],
+    china_ai50: dict[str, Any],
+) -> str:
+    parts: list[str] = []
+    tone, index_text = us_market_tone(us_market)
+    if index_text:
+        parts.append(f"隔夜美股科技{tone}（{index_text}）")
+    elif tone == "待核验":
+        parts.append("隔夜美股行情待复核")
+
+    if china_ai50.get("data_available"):
+        parts.append(f"A股AI链上一交易日{china_ai50.get('mood')}（AI50均值{china_ai50.get('avg_pct_text')}）")
+
+    focus = "、".join(direction["name"] for direction in focus_directions[:3] if direction.get("name"))
+    if focus:
+        parts.append(f"今日盘前重点跟踪{focus}方向的消息催化")
+    elif items:
+        parts.append(f"今日筛选出 {len(items)} 条高相关情报，详见正文")
+    else:
+        parts.append("今日新增高相关公开信息较少，以持仓复核和政策跟踪为主")
+
+    return "；".join(parts) + "。"
+
+
+def build_briefing(
+    items: list[NewsItem],
+    sections: dict[str, list[dict[str, Any]]],
+    sector_signals: list[dict[str, Any]],
+    us_market: dict[str, Any],
+    china_ai50: dict[str, Any],
+) -> list[dict[str, str]]:
+    """盘前导读：给忙碌客户的 60 秒速览。"""
+    briefing: list[dict[str, str]] = []
+
+    # 1. 隔夜美股
+    if us_market.get("data_available"):
+        tone, index_text = us_market_tone(us_market)
+        stocks = [item for item in us_market.get("stocks", []) if item.get("direction") != "unavailable"]
+        up = sum(1 for item in stocks if item.get("direction") == "up")
+        down = sum(1 for item in stocks if item.get("direction") == "down")
+        star = ""
+        if stocks:
+            best = max(stocks, key=lambda item: pct_value(item.get("change_pct")))
+            worst = min(stocks, key=lambda item: pct_value(item.get("change_pct")))
+            star = f"，最强 {best.get('name')} {best.get('change_pct')}、最弱 {worst.get('name')} {worst.get('change_pct')}"
+        briefing.append(
+            {
+                "label": "隔夜美股",
+                "text": f"科技板块{tone}：{index_text}；观察池 {up} 涨 {down} 跌{star}。",
+            }
+        )
+    else:
+        briefing.append({"label": "隔夜美股", "text": "公开行情接口暂未返回有效数据，请以行情软件为准。"})
+
+    # 2. A股温度
+    if china_ai50.get("data_available"):
+        strongest = china_ai50.get("sector_strength") or []
+        sector_note = ""
+        if strongest:
+            top = strongest[0]
+            weak = strongest[-1]
+            sector_note = f"；最强板块 {top['name']}（{top['pct']}），最弱 {weak['name']}（{weak['pct']}）"
+        briefing.append(
+            {
+                "label": "A股温度",
+                "text": (
+                    f"中国AI50上一交易日均值 {china_ai50.get('avg_pct_text')}，{china_ai50.get('up_count')} 涨 "
+                    f"{china_ai50.get('down_count')} 跌，整体{china_ai50.get('mood')}{sector_note}。"
+                ),
+            }
+        )
+
+    # 3. 政策要闻
+    policy_items = sections.get("policy") or []
+    if policy_items:
+        top_policy = policy_items[0]
+        briefing.append(
+            {
+                "label": "政策风向",
+                "text": f"{top_policy.get('source')}：{short_text(top_policy.get('title'), 48)}（共 {len(policy_items)} 条政策类线索，详见第4节）。",
+            }
+        )
+    else:
+        briefing.append({"label": "政策风向", "text": "今日暂无新增高相关科技产业政策，持续跟踪“十五五”规划、人工智能+等主线的落地文件。"})
+
+    # 4. 产业焦点
+    domestic_items = sections.get("domestic") or []
+    if domestic_items:
+        titles = "；".join(short_text(entry.get("title"), 34) for entry in domestic_items[:2])
+        briefing.append({"label": "产业焦点", "text": f"{titles}（国内要闻共 {len(domestic_items)} 条，详见第5节）。"})
+
+    # 5. 海外风向
+    overseas_items = sections.get("overseas") or []
+    if overseas_items:
+        titles = "；".join(short_text(entry.get("title"), 34) for entry in overseas_items[:2])
+        briefing.append({"label": "海外风向", "text": f"{titles}（海外要闻共 {len(overseas_items)} 条，详见第6节）。"})
+
+    # 6. 风险提示
+    if any("风险催化" in item.catalyst_types for item in items):
+        briefing.append({"label": "风险提示", "text": "今日情报中含监管、出口管制或供需变化类风险线索，建议优先核验原文后再做决策。"})
+
+    return briefing
+
+
+def pct_value(text: Any) -> float:
+    try:
+        return float(str(text or "0").replace("%", "").replace("+", ""))
+    except ValueError:
+        return 0.0
+
+
+def short_text(value: Any, limit: int = 40) -> str:
+    text = " ".join(str(value or "").split())
+    if len(text) > limit:
+        return text[: limit - 1].rstrip() + "…"
+    return text
+
+
+def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
+    summary = clean_text(item.summary_raw, 150)
+    if not summary or summary == clean_text(item.title, 150):
+        summary = ""
+    if item.category == "policy" or item.policy_department:
+        section = "policy"
+    elif item.language == "zh":
+        section = "domestic"
+    else:
+        section = "overseas"
+    return {
+        "title": clean_text(item.title, 120),
+        "source": item.source,
+        "url": item.url,
+        "published_at": format_published(item.published_at),
+        "category": display_category(item),
+        "section": section,
+        "summary": summary,
+        "impact": item.impact,
+        "risk": item.risk,
+        "tags": item.tags,
+        "sectors": item.sectors,
+        "matched_stocks": item.matched_stocks,
+        "event_type": item.event_type or "产业动态",
+        "catalyst_types": item.catalyst_types,
+        "policy_department": item.policy_department,
+        "translated": item.translated,
+        "score": item.score,
+    }
+
+
+def format_published(raw: str | None) -> str:
+    if not raw:
+        return ""
+    text = str(raw)
+    if "T" in text:
+        date_part = text.split("T", 1)[0]
+        time_part = text.split("T", 1)[1][:5]
+        return f"{date_part} {time_part}"
+    return text[:16]
+
+
+def group_report_items(items: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    sections: dict[str, list[dict[str, Any]]] = {
+        "policy": [],
+        "domestic": [],
+        "overseas": [],
+        "sources": items,
+    }
+    for item in items:
+        sections[item.get("section") or "domestic"].append(item)
+    return sections
+
+
+def build_stock_radar(report_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """龙头股新闻雷达：按个股聚合相关标题。"""
+    radar: dict[str, dict[str, Any]] = {}
+    for entry in report_items:
+        for stock in entry.get("matched_stocks") or []:
+            key = stock.get("ticker") or stock.get("name") or ""
+            if not key:
+                continue
+            slot = radar.setdefault(
+                key,
+                {
+                    "name": stock.get("name"),
+                    "ticker": stock.get("ticker"),
+                    "sector": stock.get("sector"),
+                    "market": stock.get("market"),
+                    "headlines": [],
+                },
+            )
+            if len(slot["headlines"]) < 2:
+                slot["headlines"].append(
+                    {
+                        "title": short_text(entry.get("title"), 56),
+                        "url": entry.get("url"),
+                        "source": entry.get("source"),
+                    }
+                )
+    ranked = sorted(radar.values(), key=lambda slot: len(slot["headlines"]), reverse=True)
+    return ranked[:10]
+
+
+def build_risk_tips(items: list[NewsItem], us_market: dict[str, Any] | None = None) -> list[str]:
+    us_market = us_market or {}
+    tips = [
+        "本邮件仅做公开信息整理和产业链映射，不构成交易指令、价格判断或收益预测。",
+        "行情为公开接口最近交易日数据，盘前请结合实时行情、公司公告复核后再做判断。",
+        "政策、订单、扩产、客户验证等信息需持续核验适用范围、落地节奏和业绩传导。",
+    ]
+    if any("风险催化" in item.catalyst_types for item in items):
+        tips.insert(0, "今日存在监管、出口管制、供需变化或信息真实性相关风险线索，请优先核验原文。")
+    if not us_market.get("data_available"):
+        tips.append("美股行情接口今日不可用，请勿把缺失数据当作情绪判断依据。")
+    return tips
+
+
+def display_category(item: NewsItem) -> str:
+    if item.category == "policy" or item.policy_department:
+        return "政策风向"
+    if item.matched_stocks:
+        return "龙头股动态"
+    if item.category in {"global_ai", "ai_infrastructure"}:
+        return "海外AI"
+    if item.category == "market":
+        return "市场资讯"
+    return "产业新闻"
+
+
+def enhance_report_with_llm(report: dict[str, Any], items: list[NewsItem]) -> None:
+    """有 LLM 配置时，用 LLM 优化核心结论和导读；失败静默回退规则版。"""
     api_key = os.getenv("LLM_API_KEY", "").strip()
     api_base = os.getenv("LLM_API_BASE", "https://api.openai.com/v1").rstrip("/")
-    model = os.getenv("LLM_MODEL", "gpt-4.1-mini").strip()
+    model = os.getenv("LLM_MODEL", "").strip()
     if not api_key or not model or not items:
-        return None
+        return
 
-    payload_items = [item_to_payload(item) for item in items[:30]]
     system_prompt = (
-        "你是一个专业的 AI 产业链研究助理，负责将公开新闻、官方政策、上市公司公告、"
-        "美股科技股走势和产业链信息整理成每日盘前情报。你的输出对象是关注 AI 产业链股票的客户，"
-        "但你不能提供任何买入、卖出、目标价、荐股或收益承诺。你必须只基于输入材料总结，不编造事实；"
-        "所有信息保留来源和链接；优先关注人形机器人、CPO/光模块、MLCC、PCB、AI芯片、服务器、"
-        "存储、先进封装、光纤光缆、电子布/玻纤、液冷、算力/智算中心；识别政策催化、订单催化、"
-        "业绩催化、价格催化、技术催化、海外映射催化和风险催化；用简洁中文输出；内容适合早上快速阅读；"
-        "每条摘要控制在100-150字；不使用夸张用语；不写必涨、爆发、确定性机会、买入、卖出、推荐；"
-        "可以写关注方向、潜在影响、风险提示；对不确定或来源不足的信息标注待验证；输出严格 JSON。"
+        "你是专业的AI产业链盘前研究助理。基于输入的结构化情报，输出简体中文 JSON："
+        '{"one_line_conclusion": "两句话内的盘前核心结论", "briefing_extra": "一条补充观察（可为空字符串）"}。'
+        "只基于输入总结，不编造；不给买卖建议、目标价或收益承诺；语言专业克制。"
     )
-    user_prompt = {
-        "report_date": report_date,
-        "us_market": context.get("us_market", {}),
-        "items": payload_items,
-        "required_schema": {
-            "one_line_conclusion": "今日一句话结论",
-            "items": ["结构化资讯列表"],
-            "risk_tips": ["风险提示"],
+    payload = {
+        "one_line_conclusion": report.get("one_line_conclusion"),
+        "us_market_tone": us_market_tone(report.get("us_market", {})),
+        "china_ai50": {
+            key: report.get("china_ai50", {}).get(key)
+            for key in ("avg_pct_text", "mood", "up_count", "down_count")
         },
+        "top_items": [
+            {"title": item.title, "source": item.source, "sectors": item.sectors, "catalysts": item.catalyst_types}
+            for item in items[:15]
+        ],
     }
     try:
         response = requests.post(
@@ -70,7 +345,7 @@ def try_llm_report(items: list[NewsItem], report_date: str, context: dict[str, A
                 "model": model,
                 "messages": [
                     {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": json.dumps(user_prompt, ensure_ascii=False)},
+                    {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
                 ],
                 "temperature": 0.2,
                 "response_format": {"type": "json_object"},
@@ -79,250 +354,11 @@ def try_llm_report(items: list[NewsItem], report_date: str, context: dict[str, A
         )
         response.raise_for_status()
         parsed = json.loads(response.json()["choices"][0]["message"]["content"])
-        report = build_rule_report(items, report_date, context)
-        conclusion = clean_text(str(parsed.get("one_line_conclusion") or ""), 260)
+        conclusion = clean_text(str(parsed.get("one_line_conclusion") or ""), 220)
         if conclusion:
             report["one_line_conclusion"] = conclusion
-        llm_items = parsed.get("items")
-        if isinstance(llm_items, list) and llm_items:
-            report["items"] = [normalize_report_item(item) for item in llm_items[:30] if isinstance(item, dict)]
-            report["sections"] = group_report_items(report["items"])
-        risk_tips = parsed.get("risk_tips")
-        if isinstance(risk_tips, list) and risk_tips:
-            report["risk_tips"] = [clean_text(str(value), 180) for value in risk_tips[:6]]
-        return report
+        extra = clean_text(str(parsed.get("briefing_extra") or ""), 160)
+        if extra:
+            report["briefing"].append({"label": "补充观察", "text": extra})
     except Exception as exc:
-        print(f"LLM summary skipped: {sanitize_error(exc)}")
-        return None
-
-
-def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str, Any]) -> dict[str, Any]:
-    sector_signals = build_sector_signals(items, context.get("sector_config", {}))
-    focus_directions = pick_focus_directions(sector_signals)
-    report_items = [item_to_report_entry(item) for item in items]
-    sections = group_report_items(report_items)
-    catalysts = summarize_catalysts(items)
-    china_ai50 = build_china_ai50_module(context.get("china_ai50_config", {}), items)
-    one_line = build_one_line_conclusion(items, sector_signals, focus_directions)
-    us_market = context.get("us_market", {})
-    return {
-        "report_date": report_date,
-        "title": "AI产业链盘前情报",
-        "subtitle": "美股科技走势｜AI产业链催化｜国内政策风向｜中国AI50",
-        "one_line_conclusion": one_line,
-        "recommendation_summary": build_recommendation_summary(items, sector_signals, focus_directions, us_market),
-        "us_market": us_market,
-        "sector_signals": sector_signals,
-        "focus_directions": focus_directions,
-        "catalysts": catalysts,
-        "china_ai50": china_ai50,
-        "items": report_items,
-        "sections": sections,
-        "risk_tips": build_risk_tips(items, us_market),
-        "disclaimer": DISCLAIMER,
-    }
-
-
-def build_one_line_conclusion(
-    items: list[NewsItem],
-    sector_signals: list[dict[str, Any]],
-    focus_directions: list[dict[str, str]],
-) -> str:
-    if not items:
-        return "今日AI产业链新增高相关公开信息较少，盘前情绪暂按中性观察；继续关注算力基础设施、人形机器人、AI芯片、CPO/光模块和液冷等方向。"
-    strong_count = sum(1 for signal in sector_signals if signal.get("stance") in {"偏强", "中性偏强"})
-    mood = "偏强" if strong_count >= 3 else "中性偏强" if strong_count else "中性"
-    focus = "、".join(item["name"] for item in focus_directions[:5] if item.get("name"))
-    return f"今日AI产业链情绪{mood}。系统筛选到 {len(items)} 条高相关公开信息，重点关注方向：{focus or '算力基础设施、AI芯片、CPO/光模块'}；所有内容仅作公开信息整理，不构成投资建议。"
-
-
-def build_recommendation_summary(
-    items: list[NewsItem],
-    sector_signals: list[dict[str, Any]],
-    focus_directions: list[dict[str, str]],
-    us_market: dict[str, Any],
-) -> list[dict[str, str]]:
-    return [
-        {
-            "label": "情绪判断",
-            "text": build_market_read(us_market),
-        },
-        {
-            "label": "优先跟踪",
-            "text": build_priority_read(sector_signals, focus_directions),
-        },
-        {
-            "label": "重点线索",
-            "text": build_news_read(items),
-        },
-        {
-            "label": "风险核验",
-            "text": build_risk_read(items, us_market),
-        },
-    ]
-
-
-def build_market_read(us_market: dict[str, Any]) -> str:
-    if not us_market.get("data_available"):
-        return "公开行情接口暂未返回有效美股数据，今日盘前先以已筛选新闻、公告和政策线索为主，行情以交易所或行情软件复核。"
-
-    indices = [item for item in us_market.get("indices", []) if item.get("change_pct")]
-    stocks = [item for item in us_market.get("stocks", []) if item.get("direction") != "unavailable"]
-    index_text = "；".join(f"{item.get('name')} {item.get('change_pct')}" for item in indices[:3])
-    up_count = sum(1 for item in stocks if item.get("direction") == "up")
-    down_count = sum(1 for item in stocks if item.get("direction") == "down")
-    flat_count = sum(1 for item in stocks if item.get("direction") == "flat")
-    base = f"隔夜美股科技映射：{index_text or '主要指数数据待复核'}；AI观察池个股 {up_count} 涨、{down_count} 跌、{flat_count} 平。"
-    return base + "若半导体和云厂商同步走强，可作为国内AI硬件情绪参考；若分化扩大，优先核验个股公告和订单真实性。"
-
-
-def build_priority_read(
-    sector_signals: list[dict[str, Any]],
-    focus_directions: list[dict[str, str]],
-) -> str:
-    if sector_signals:
-        sectors = "、".join(
-            f"{signal.get('name')}({signal.get('item_count', 0)}条)"
-            for signal in sector_signals[:5]
-            if signal.get("name")
-        )
-        return f"今日优先看真实新闻命中的方向：{sectors}。未命中的板块不再单独展开，避免把长期产业逻辑误读成今日催化。"
-
-    fallback = "、".join(direction.get("name", "") for direction in focus_directions[:5] if direction.get("name"))
-    return f"今日新增信息与重点板块的直接命中较少，先跟踪{fallback or '算力基础设施、AI芯片、CPO/光模块'}，等待更明确的公告、政策或订单线索。"
-
-
-def build_news_read(items: list[NewsItem]) -> str:
-    if not items:
-        return "系统未筛选到新的高相关公开资讯，今日邮件以观察池、风险提示和后续跟踪方向为主。"
-    titles = "；".join(short_news(item) for item in items[:3])
-    return f"优先阅读前 {min(len(items), 3)} 条高相关来源：{titles}。后文保留原文链接，便于二次核验。"
-
-
-def build_risk_read(items: list[NewsItem], us_market: dict[str, Any]) -> str:
-    risk_parts = ["所有结论仅做公开信息整理，不构成交易指令或收益判断"]
-    if any("风险催化" in item.catalyst_types for item in items):
-        risk_parts.append("今日含监管、出口管制、供需变化或信息真实性风险线索，需优先查看原文")
-    if not us_market.get("data_available"):
-        risk_parts.append("行情数据暂不可用时，不把美股映射作为单独判断依据")
-    else:
-        risk_parts.append("行情为最近交易日公开接口数据，盘前仍需结合实时盘前行情复核")
-    return "；".join(risk_parts) + "。"
-
-
-def short_news(item: NewsItem, limit: int = 44) -> str:
-    title = " ".join(item.title.split())
-    if len(title) > limit:
-        title = title[: limit - 1].rstrip() + "…"
-    return f"{item.source}：{title}"
-
-
-def item_to_payload(item: NewsItem) -> dict[str, Any]:
-    return {
-        "title": item.title,
-        "source": item.source,
-        "url": item.url,
-        "published_at": item.published_at,
-        "summary_raw": item.summary_raw,
-        "category": item.category,
-        "score": item.score,
-        "tags": item.tags,
-        "sectors": item.sectors,
-        "matched_stocks": item.matched_stocks,
-        "catalyst_types": item.catalyst_types,
-        "event_type": item.event_type,
-        "policy_department": item.policy_department,
-    }
-
-
-def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
-    summary = clean_text(item.summary_raw, 180)
-    if not summary:
-        summary = f"公开来源发布或展示了与“{item.title}”相关的信息，系统保留标题和来源链接，未抓取全文。"
-    return {
-        "title": item.title,
-        "source": item.source,
-        "url": item.url,
-        "published_at": item.published_at or "未标注",
-        "category": display_category(item),
-        "summary": clean_text(summary, 180),
-        "impact": item.impact,
-        "risk": item.risk,
-        "tags": item.tags,
-        "sectors": item.sectors,
-        "matched_stocks": item.matched_stocks,
-        "event_type": item.event_type or "产业催化",
-        "catalyst_types": item.catalyst_types,
-        "policy_department": item.policy_department,
-        "score": item.score,
-    }
-
-
-def normalize_report_item(item: dict[str, Any]) -> dict[str, Any]:
-    return {
-        "title": clean_text(str(item.get("title") or ""), 180),
-        "source": clean_text(str(item.get("source") or ""), 80),
-        "url": str(item.get("url") or "").strip(),
-        "published_at": item.get("published_at") or "未标注",
-        "category": clean_text(str(item.get("category") or "公开信息"), 40),
-        "summary": clean_text(str(item.get("summary") or ""), 200),
-        "impact": clean_text(str(item.get("impact") or ""), 180),
-        "risk": clean_text(str(item.get("risk") or "需继续核验，不构成投资建议。"), 160),
-        "tags": item.get("tags") if isinstance(item.get("tags"), list) else [],
-        "sectors": item.get("sectors") if isinstance(item.get("sectors"), list) else [],
-        "matched_stocks": item.get("matched_stocks") if isinstance(item.get("matched_stocks"), list) else [],
-        "event_type": clean_text(str(item.get("event_type") or "产业催化"), 40),
-        "catalyst_types": item.get("catalyst_types") if isinstance(item.get("catalyst_types"), list) else [],
-        "policy_department": clean_text(str(item.get("policy_department") or ""), 80),
-        "score": int(item.get("score") or 0),
-    }
-
-
-def group_report_items(items: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
-    sections = {
-        "policy": [],
-        "domestic_industry": [],
-        "stock_tracking": [],
-        "sources": items,
-    }
-    for item in items:
-        if item.get("policy_department") or "政策" in str(item.get("category")):
-            sections["policy"].append(item)
-        if any(stock.get("market") == "CN" for stock in item.get("matched_stocks", [])):
-            sections["domestic_industry"].append(item)
-        elif any("中国" in str(item.get("source", "")) or "上海" in str(item.get("source", "")) for _ in [0]):
-            sections["domestic_industry"].append(item)
-        if item.get("matched_stocks"):
-            sections["stock_tracking"].append(item)
-    return sections
-
-
-def build_risk_tips(items: list[NewsItem], us_market: dict[str, Any] | None = None) -> list[str]:
-    us_market = us_market or {}
-    market_tip = (
-        "美股行情为公开接口最近交易日数据，请以交易所、行情软件或公司公告为准。"
-        if us_market.get("data_available")
-        else "美股行情接口暂未返回有效数据时，本邮件仅保留观察池和产业链映射，请以交易所、行情软件或公司公告为准。"
-    )
-    tips = [
-        "本邮件仅做公开信息整理和产业链映射，不构成交易指令、价格判断或收益预测。",
-        market_tip,
-        "政策、订单、扩产、客户验证等信息需继续核验适用范围、落地节奏和业绩传导。"
-    ]
-    if any("风险催化" in item.catalyst_types for item in items):
-        tips.insert(0, "今日存在监管、出口管制、供需变化或信息真实性相关风险线索，需优先核验原文。")
-    return tips
-
-
-def display_category(item: NewsItem) -> str:
-    if item.policy_department:
-        return "政策/产业风向"
-    if item.matched_stocks:
-        return "龙头股追踪"
-    if item.category == "filing":
-        return "公司公告"
-    if item.category == "ai_infrastructure":
-        return "AI基础设施"
-    if item.category == "global_ai":
-        return "海外映射"
-    return "产业链新闻"
+        print(f"LLM enhancement skipped: {sanitize_error(exc)}")

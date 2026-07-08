@@ -3,6 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 from .normalizer import NewsItem
+from .utils import keyword_in_text
 
 
 def map_item_to_sectors(text: str, sector_config: dict[str, Any]) -> list[dict[str, str]]:
@@ -20,7 +21,7 @@ def map_item_to_sectors(text: str, sector_config: dict[str, Any]) -> list[dict[s
             aliases = []
         for alias in aliases:
             token = str(alias).strip()
-            if token and token.lower() in lowered:
+            if token and keyword_in_text(token, lowered):
                 matched.append(
                     {
                         "key": str(key),

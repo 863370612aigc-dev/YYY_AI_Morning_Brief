@@ -141,6 +141,17 @@ def normalize_url(url: str) -> str:
     return clean_url
 
 
+def keyword_in_text(keyword: str, text_lower: str) -> bool:
+    """英文短关键词按词边界匹配，避免 MU 命中 community、AI 命中 email 这类误报。"""
+    token = str(keyword or "").strip().lower()
+    if not token:
+        return False
+    if token.isascii() and len(token) <= 4:
+        pattern = rf"(?<![a-z0-9]){re.escape(token)}(?![a-z0-9])"
+        return re.search(pattern, text_lower) is not None
+    return token in text_lower
+
+
 def stable_hash(*parts: str) -> str:
     joined = "|".join(part.strip().lower() for part in parts if part)
     return hashlib.sha256(joined.encode("utf-8")).hexdigest()[:24]
