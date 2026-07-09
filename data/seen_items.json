@@ -1090,5 +1090,425 @@
     "title": "根据这家贝索斯支持的初创公司，你的游戏数据可能是通用人工智能的秘密",
     "source": "TechCrunch AI",
     "sent_at": "2026-07-09T06:36:30.217110+08:00"
+  },
+  {
+    "id": "eb6bc81e6377847b9e29f94b",
+    "url": "https://36kr.com/newsflashes/3888377221364232?f=rss",
+    "title": "法国对英伟达反垄断调查接近尾声，最高或面临全球年度营收10%罚款",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "3198ab5aa2636a2a1778b54d",
+    "url": "https://36kr.com/newsflashes/3888377221364232?f=rss",
+    "title": "法国对英伟达反垄断调查接近尾声，最高或面临全球年度营收10%罚款",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "0aeba961f2a56a263250c916",
+    "url": "https://www.ithome.com/0/974/782.htm",
+    "title": "消息称特斯拉三代擎天柱人形机器人初步定型，马斯克放话达不成产能目标就开掉整个采购团队",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "fb6837e7fe5f945fbb0af81a",
+    "url": "https://www.ithome.com/0/974/782.htm",
+    "title": "消息称特斯拉三代擎天柱人形机器人初步定型，马斯克放话达不成产能目标就开掉整个采购团队",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "192cdb99fbb3ff3254795478",
+    "url": "https://www.ithome.com/0/974/756.htm",
+    "title": "美光宣布加快美国晶圆厂投资，2035 年总投资额将提高至 2500 亿美元以上",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "e7fc98069934262435baf5e8",
+    "url": "https://www.ithome.com/0/974/756.htm",
+    "title": "美光宣布加快美国晶圆厂投资，2035 年总投资额将提高至 2500 亿美元以上",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "455ecf62bc1b33465c89d8c7",
+    "url": "https://news.mydrivers.com/1/1135/1135339.htm",
+    "title": "iPhone 18 Pro Max成本暴涨2000元！2nm A20 Pro、存储涨价背锅",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "6ae7f766c8e32374e83eb580",
+    "url": "https://news.mydrivers.com/1/1135/1135339.htm",
+    "title": "iPhone 18 Pro Max成本暴涨2000元！2nm A20 Pro、存储涨价背锅",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "59bedfcdc6eaa44717d0f6f9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568512.htm",
+    "title": "NVIDIA亲手打造算力市场 如今公司却遭遇高昂成本带来的回旋镖",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "bd764b132596969b37eeb9fc",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568512.htm",
+    "title": "NVIDIA亲手打造算力市场 如今公司却遭遇高昂成本带来的回旋镖",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b35cc7d9b2dfbd025bb93d4f",
+    "url": "https://news.mydrivers.com/1/1135/1135345.htm",
+    "title": "国产GPU四小龙又一员冲刺上市！燧原科技IPO注册获批",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "77e1459fad78ae94e83dd1da",
+    "url": "https://news.mydrivers.com/1/1135/1135345.htm",
+    "title": "国产GPU四小龙又一员冲刺上市！燧原科技IPO注册获批",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b337ae6991c464de2e466666",
+    "url": "https://36kr.com/newsflashes/3888404789443331?f=rss",
+    "title": "美光科技：计划在2035年前将对美国本土的投资总额提升至超过2500亿美元",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "fbb0df3fe3e5c8e9bc187173",
+    "url": "https://36kr.com/newsflashes/3888404789443331?f=rss",
+    "title": "美光科技：计划在2035年前将对美国本土的投资总额提升至超过2500亿美元",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "97f290d5fbe940644d34e7e8",
+    "url": "https://www.ithome.com/0/974/787.htm",
+    "title": "OpenAI 最强 AI 模型：GPT-5.6 系列正式上线，纳德拉称微软 Copilot 同步接入",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "1cabda651fcd447522985069",
+    "url": "https://www.ithome.com/0/974/787.htm",
+    "title": "OpenAI 最强 AI 模型：GPT-5.6 系列正式上线，纳德拉称微软 Copilot 同步接入",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "e7a421b435a6ce7fbbf61d08",
+    "url": "https://www.ithome.com/0/974/762.htm",
+    "title": "时隔 10 余年重返 PC 芯片市场：消息称三星研发 4nm 制程 AI PC 芯片 Gaia，目标明年量产",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "f1779e1e4bd3649c2f24abf7",
+    "url": "https://www.ithome.com/0/974/762.htm",
+    "title": "时隔 10 余年重返 PC 芯片市场：消息称三星研发 4nm 制程 AI PC 芯片 Gaia，目标明年量产",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "885c63943ecea3b81b4a0bd6",
+    "url": "https://www.tmtpost.com/8059189.html",
+    "title": "跨界算力连遭暴击，逆势加注5.5亿，亿田智能急了?",
+    "source": "钛媒体",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "50db4a9d21975e41c8f28d6d",
+    "url": "https://www.tmtpost.com/8059189.html",
+    "title": "跨界算力连遭暴击，逆势加注5.5亿，亿田智能急了?",
+    "source": "钛媒体",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "5a2d59f73685d7d469d26420",
+    "url": "https://36kr.com/newsflashes/3888405984918025?f=rss",
+    "title": "美股大型科技股盘前跌多涨少，Meta跌超3%",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "97740f07782fc8861fbebb72",
+    "url": "https://36kr.com/newsflashes/3888405984918025?f=rss",
+    "title": "美股大型科技股盘前跌多涨少，Meta跌超3%",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "a1276c19b6b8ef6ad3e9d2e4",
+    "url": "https://36kr.com/p/3887871679347208?f=rss",
+    "title": "自研焊接具身大脑模型，以“智能焊工”切入工业制造具身智能赛道，「昇视唯盛」完成数亿元B轮融资｜36氪首发",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "8ca858ab5af79a4cb7ee5182",
+    "url": "https://36kr.com/p/3887871679347208?f=rss",
+    "title": "自研焊接具身大脑模型，以“智能焊工”切入工业制造具身智能赛道，「昇视唯盛」完成数亿元B轮融资｜36氪首发",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "fe0f7961cbd03de3cede2fdc",
+    "url": "https://www.ithome.com/0/974/755.htm",
+    "title": "紫光闪芯发布企业级 PCIe 4.0 固态硬盘 E4600/E4700，支持连续 5 年 7×24 小时稳态读写擦除",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "e77c5812817ba89c50629b48",
+    "url": "https://www.ithome.com/0/974/755.htm",
+    "title": "紫光闪芯发布企业级 PCIe 4.0 固态硬盘 E4600/E4700，支持连续 5 年 7×24 小时稳态读写擦除",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "9ceb0beac6a47166d8461c25",
+    "url": "https://www.ithome.com/0/974/769.htm",
+    "title": "AMD 确认 7 月 22~23 日 Advancing AI 2026 推出 \"Zen 6\" 处理器",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "0d0515381810ecb933589f72",
+    "url": "https://www.ithome.com/0/974/769.htm",
+    "title": "AMD 确认 7 月 22~23 日 Advancing AI 2026 推出 \"Zen 6\" 处理器",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "a76566763487119511378730",
+    "url": "https://www.ithome.com/0/974/777.htm",
+    "title": "全球首例：美国研究团队远程操控宇树 G1 人形机器人完成活体动物外科手术",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "555e7f3b77fd8f885aa4ed8b",
+    "url": "https://www.ithome.com/0/974/777.htm",
+    "title": "全球首例：美国研究团队远程操控宇树 G1 人形机器人完成活体动物外科手术",
+    "source": "IT之家",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b9d0418e01421dc1c8c1b3ac",
+    "url": "https://news.mydrivers.com/1/1135/1135350.htm",
+    "title": "世界首次！美国医生远程操控宇树人形机器人完成手术",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b35d80c68c41df1d153736ba",
+    "url": "https://news.mydrivers.com/1/1135/1135350.htm",
+    "title": "世界首次！美国医生远程操控宇树人形机器人完成手术",
+    "source": "快科技",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "1dc92c9a7afb83e636e24ec1",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568524.htm",
+    "title": "三星大幅调涨5nm与4nm晶圆报价",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b0ef1d9d827d04d9560d2344",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568524.htm",
+    "title": "三星大幅调涨5nm与4nm晶圆报价",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "1b34ab0eb60f0a91787d09d3",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-toronto-expansion/",
+    "title": "GeForce NOW 以搭载 GeForce RTX 5080 的多伦多服务器提升竞争力",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "d37a17dd2a4bd9b245be5ec1",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-toronto-expansion/",
+    "title": "GeForce NOW 以搭载 GeForce RTX 5080 的多伦多服务器提升竞争力",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "ffbf73e4f7fc97b63aa13146",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568526.htm",
+    "title": "NAND成为苹果iPhone 18 Pro Max的最大成本组成部分 单价超过250美元",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "88c0e958be215cd78e6c9c9f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568526.htm",
+    "title": "NAND成为苹果iPhone 18 Pro Max的最大成本组成部分 单价超过250美元",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "15f33fd1b4cb2f3c519bf3aa",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568506.htm",
+    "title": "AMD宣布EPYC“Venice”Zen 6处理器将于7月22日至23日的活动上发布",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "53d796782544f328f493e36a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1568506.htm",
+    "title": "AMD宣布EPYC“Venice”Zen 6处理器将于7月22日至23日的活动上发布",
+    "source": "cnBeta",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "f3fd15e7ab329929d9206bbc",
+    "url": "https://36kr.com/p/3888567864851204?f=rss",
+    "title": "万勋科技发布“柔韧充”自动充电通用服务引擎，以“0.000s无极容差应变”首创混沌服务、全类通解！",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "e4bea38d3a812997f694bef1",
+    "url": "https://36kr.com/p/3888567864851204?f=rss",
+    "title": "万勋科技发布“柔韧充”自动充电通用服务引擎，以“0.000s无极容差应变”首创混沌服务、全类通解！",
+    "source": "36氪",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "1c41e753863c0f0cd3c3c109",
+    "url": "https://techcrunch.com/2026/07/09/paris-based-ai-voice-startup-gradium-raises-100m-seed-backed-by-nvidia/",
+    "title": "总部位于巴黎的人工智能语音初创公司Gradium获得1亿美元种子资金，由英伟达支持。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "3dc780399b93f7b1194536f2",
+    "url": "https://techcrunch.com/2026/07/09/paris-based-ai-voice-startup-gradium-raises-100m-seed-backed-by-nvidia/",
+    "title": "总部位于巴黎的人工智能语音初创公司Gradium获得1亿美元种子资金，由英伟达支持。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "b98a594ec40e8f26c7968fe7",
+    "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+    "title": "GPT-5.6 现已成为 Microsoft 365 Copilot 的首选型号",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "0842c479376c10225088b550",
+    "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+    "title": "GPT-5.6 现已成为 Microsoft 365 Copilot 的首选型号",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "12becd26729c5f1738d5e1ed",
+    "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+    "title": "OpenAI 正在关闭 Atlas，但其 AI 浏览器的雄心仍在增长",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "dacfdb6684ca463b67b36327",
+    "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+    "title": "OpenAI 正在关闭 Atlas，但其 AI 浏览器的雄心仍在增长",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "2015b07b78a1afecfd58b7e1",
+    "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+    "title": "ChatGPT 现在是你最雄心勃勃工作的合作伙伴",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "416034c9c63dfafc2c06c5e7",
+    "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+    "title": "ChatGPT 现在是你最雄心勃勃工作的合作伙伴",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "fb09c8d68fa6d6c15c6f3c7c",
+    "url": "https://techcrunch.com/2026/07/09/new-york-times-says-openai-hid-evidence-in-chatgpt-copyright-trial/",
+    "title": "《纽约时报》称OpenAI在ChatGPT版权审判中隐瞒了证据",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "76b9be282d994e831377b574",
+    "url": "https://techcrunch.com/2026/07/09/new-york-times-says-openai-hid-evidence-in-chatgpt-copyright-trial/",
+    "title": "《纽约时报》称OpenAI在ChatGPT版权审判中隐瞒了证据",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "437c5d4ba0b1e70221ab4bee",
+    "url": "https://techcrunch.com/2026/07/09/how-did-the-government-decide-openais-frontier-model-was-safe-to-release/",
+    "title": "政府是如何决定OpenAI的前沿模型可以安全发布的？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "8309522ac3c71eba3244de98",
+    "url": "https://techcrunch.com/2026/07/09/how-did-the-government-decide-openais-frontier-model-was-safe-to-release/",
+    "title": "政府是如何决定OpenAI的前沿模型可以安全发布的？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "c5fb8971261eb082f6a273be",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/963654/openai-chatgpt-atlas-ai-browser-shut-down-sunset",
+    "title": "ChatGPT浏览器已经死了",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "344eda011b8d55f4c7f5aeb6",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/963654/openai-chatgpt-atlas-ai-browser-shut-down-sunset",
+    "title": "ChatGPT浏览器已经死了",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "9cf9c4c94b41cfdc26efd51e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/963464/openai-gpt-5-6-codex-chatgpt-work",
+    "title": "OpenAI 在政府批准后推出 GPT-5.6 ——并宣布“ChatGPT 工作”",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "004d1a5e84fa76cdc0266371",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/963464/openai-gpt-5-6-codex-chatgpt-work",
+    "title": "OpenAI 在政府批准后推出 GPT-5.6 ——并宣布“ChatGPT 工作”",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "9683c84e437bc211928e7c9c",
+    "url": "https://techcrunch.com/2026/07/09/meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1/",
+    "title": "Meta 以 Muse Spark 1.1 加入了竞争激烈的 AI 编程大战",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
+  },
+  {
+    "id": "412252ee563421aac29ce003",
+    "url": "https://techcrunch.com/2026/07/09/meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1/",
+    "title": "Meta 以 Muse Spark 1.1 加入了竞争激烈的 AI 编程大战",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-10T06:51:55.025727+08:00"
   }
 ]
