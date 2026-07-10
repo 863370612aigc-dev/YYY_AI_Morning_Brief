@@ -311,5 +311,20 @@
     "errors": [
       "Deduplicated 2 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-07-11",
+    "started_at": "2026-07-11T06:34:50.151711+08:00",
+    "finished_at": "2026-07-11T06:35:21.038384+08:00",
+    "collected_count": 200,
+    "deduped_count": 77,
+    "selected_count": 30,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com",
+    "errors": [
+      "Deduplicated 2 repeated item(s)."
+    ]
   }
 ]
