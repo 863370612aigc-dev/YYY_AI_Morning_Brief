@@ -326,5 +326,20 @@
     "errors": [
       "Deduplicated 2 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-07-12",
+    "started_at": "2026-07-12T06:27:17.676702+08:00",
+    "finished_at": "2026-07-12T06:27:50.321610+08:00",
+    "collected_count": 179,
+    "deduped_count": 50,
+    "selected_count": 30,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com",
+    "errors": [
+      "Deduplicated 6 repeated item(s)."
+    ]
   }
 ]
