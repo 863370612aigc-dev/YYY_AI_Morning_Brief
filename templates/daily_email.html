@@ -249,7 +249,7 @@
             </tr>
             {% endif %}
 
-            <!-- ============ 04 政策风向 ============ -->
+            <!-- ============ 04 大资金流向透视 ============ -->
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
               <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
@@ -257,6 +257,167 @@
                   <tr>
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
                       <span style="font-size:12px;font-weight:800;color:#c8a45c;">04</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">大资金流向透视</span>
+                      <span style="font-size:11px;color:#98a4b8;padding-left:8px;">主力资金 · 量能 · 两融 · 板块联动 · 龙虎榜</span>
+                    </td>
+                  </tr>
+                  {% if report.capital_flow and report.capital_flow.data_available %}
+                  {% set cf = report.capital_flow %}
+                  <!-- 三大总量指标 -->
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:14px 10px;text-align:center;">
+                            <div style="font-size:20px;font-weight:800;color:{{ cf.market.main_net_color }};">{{ cf.market.main_net_text }}</div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">主力资金净流向</div>
+                          </td>
+                          <td width="4%">&nbsp;</td>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:14px 10px;text-align:center;">
+                            <div style="font-size:20px;font-weight:800;color:#16233c;">{{ cf.market.turnover_text }}</div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">两市成交额（{{ cf.market.turnover_note }}）</div>
+                          </td>
+                          <td width="4%">&nbsp;</td>
+                          <td width="30%" style="background:#f7f9fc;border-radius:12px;padding:14px 10px;text-align:center;">
+                            <div style="font-size:20px;font-weight:800;color:#16233c;">{{ cf.market.margin_text }}</div>
+                            <div style="padding-top:4px;font-size:11.5px;color:#8a97ab;">融资余额（{{ cf.market.margin_note }}）</div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- 近5日主力资金 -->
+                  {% if cf.market.recent_flows %}
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;padding-bottom:6px;">近5日主力资金净流向（资金持续性）</div>
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        {% for day in cf.market.recent_flows %}
+                        <tr>
+                          <td width="52" style="padding:3px 0;font-size:11.5px;color:#8a97ab;">{{ day.date }}</td>
+                          <td style="padding:3px 0;">
+                            <div style="height:8px;width:{{ day.width }}%;background:{{ day.color }};border-radius:4px;"></div>
+                          </td>
+                          <td width="86" align="right" style="padding:3px 0;font-size:12px;font-weight:700;color:{{ day.color }};">{{ day.value_text }}</td>
+                        </tr>
+                        {% endfor %}
+                      </table>
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <!-- 全市场板块主线 -->
+                  <tr>
+                    <td style="padding-top:16px;border-top:1px solid #f0f3f8;margin-top:14px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="50%" valign="top" style="padding-right:10px;">
+                            <div style="font-size:12px;font-weight:700;color:#d5382e;">全市场主力净流入 TOP</div>
+                            {% for board in cf.top_inflows %}
+                            <div style="padding-top:6px;font-size:12.5px;color:#3a4557;">{{ board.name }} <span style="color:#98a4b8;font-size:11px;">{{ board.pct_text }}</span> <span style="float:right;font-weight:700;color:{{ board.main_net_color }};">{{ board.main_net_text }}{% if board.d5_same_direction %} ·5日同向{% endif %}</span></div>
+                            {% endfor %}
+                          </td>
+                          <td width="50%" valign="top" style="padding-left:10px;border-left:1px solid #eef1f6;">
+                            <div style="font-size:12px;font-weight:700;color:#1d9d61;">全市场主力净流出 TOP</div>
+                            {% for board in cf.top_outflows %}
+                            <div style="padding-top:6px;font-size:12.5px;color:#3a4557;">{{ board.name }} <span style="color:#98a4b8;font-size:11px;">{{ board.pct_text }}</span> <span style="float:right;font-weight:700;color:{{ board.main_net_color }};">{{ board.main_net_text }}</span></div>
+                            {% endfor %}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- 客户板块资金地图 -->
+                  {% if cf.sector_map %}
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;padding-bottom:4px;">客户关注链条资金地图（板块联动 × 量价关系）</div>
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">板块（对应行情分类）</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">涨跌</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">今日主力</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">5日累计</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">信号</td>
+                        </tr>
+                        {% for row in cf.sector_map %}
+                        <tr>
+                          <td style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12.5px;color:#16233c;font-weight:700;">{{ row.sector }} <span style="font-weight:400;font-size:10.5px;color:#98a4b8;">{{ row.board }}</span></td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;font-weight:700;color:{{ row.pct_color }};">{{ row.pct_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;font-weight:700;color:{{ row.main_net_color }};">{{ row.main_net_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;color:{{ row.d5_color }};">{{ row.d5_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:10.5px;font-weight:700;color:{{ row.tag_color }};">{{ row.tag }}</td>
+                        </tr>
+                        {% endfor %}
+                      </table>
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <!-- 关注池个股资金 -->
+                  {% if cf.stock_inflows or cf.stock_outflows %}
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td width="50%" valign="top" style="padding-right:10px;">
+                            <div style="font-size:12px;font-weight:700;color:#d5382e;">关注池个股主力净流入</div>
+                            {% for stock in cf.stock_inflows %}
+                            <div style="padding-top:6px;font-size:12.5px;color:#3a4557;">{{ stock.name }} <span style="color:#98a4b8;font-size:11px;">{{ stock.pct_text }}{% if stock.note %} · {{ stock.note }}{% endif %}</span> <span style="float:right;font-weight:700;color:{{ stock.main_net_color }};">{{ stock.main_net_text }}</span></div>
+                            {% endfor %}
+                          </td>
+                          <td width="50%" valign="top" style="padding-left:10px;border-left:1px solid #eef1f6;">
+                            <div style="font-size:12px;font-weight:700;color:#1d9d61;">关注池个股主力净流出</div>
+                            {% for stock in cf.stock_outflows %}
+                            <div style="padding-top:6px;font-size:12.5px;color:#3a4557;">{{ stock.name }} <span style="color:#98a4b8;font-size:11px;">{{ stock.pct_text }}{% if stock.note %} · {{ stock.note }}{% endif %}</span> <span style="float:right;font-weight:700;color:{{ stock.main_net_color }};">{{ stock.main_net_text }}</span></div>
+                            {% endfor %}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <!-- 龙虎榜 -->
+                  {% if cf.dragon_hits %}
+                  <tr>
+                    <td style="padding-top:16px;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;padding-bottom:6px;">关注池个股龙虎榜动向</div>
+                      {% for hit in cf.dragon_hits %}
+                      <div style="padding-top:5px;font-size:12.5px;color:#3a4557;">· {{ hit.name }} <span style="font-size:11px;color:#98a4b8;">{{ hit.code }} · {{ hit.reason }}</span> <span style="float:right;font-weight:700;color:{{ hit.net_color }};">席位净额 {{ hit.net_text }}</span></div>
+                      {% endfor %}
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <!-- 资金面专业总结 -->
+                  {% if cf.summary %}
+                  <tr>
+                    <td style="padding-top:18px;">
+                      <div style="background:#faf7f0;border:1px solid #ecdfc3;border-radius:12px;padding:16px 18px;">
+                        <div style="font-size:13px;font-weight:800;color:#8a6d2f;">资金面综合研判</div>
+                        {% for entry in cf.summary %}
+                        <div style="padding-top:10px;">
+                          <span style="display:inline-block;padding:2px 8px;background:#f2ecdf;color:#8a6d2f;font-size:10.5px;font-weight:700;border-radius:4px;">{{ entry.label }}</span>
+                          <div style="padding-top:5px;font-size:12.5px;line-height:1.75;color:#4a4232;">{{ entry.text }}</div>
+                        </div>
+                        {% endfor %}
+                      </div>
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <tr><td style="padding-top:10px;font-size:11px;color:#98a4b8;">{{ cf.notice }}</td></tr>
+                  {% else %}
+                  <tr><td style="padding-top:12px;font-size:13px;color:#8a97ab;">{{ report.capital_flow.notice if report.capital_flow else '资金面数据暂不可用。' }}</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
+
+            <!-- ============ 05 政策风向 ============ -->
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">05</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">国内政策与产业风向</span>
                     </td>
                   </tr>
@@ -279,14 +440,14 @@
               </td>
             </tr>
 
-            <!-- ============ 05 国内产业要闻 ============ -->
+            <!-- ============ 06 国内产业要闻 ============ -->
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
               <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                   <tr>
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
-                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">05</span>
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">06</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">国内AI产业链要闻</span>
                     </td>
                   </tr>
@@ -315,14 +476,14 @@
               </td>
             </tr>
 
-            <!-- ============ 06 海外AI要闻 ============ -->
+            <!-- ============ 07 海外AI要闻 ============ -->
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
               <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                   <tr>
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
-                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">06</span>
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">07</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">海外AI要闻</span>
                       <span style="font-size:11px;color:#98a4b8;padding-left:8px;">已译为中文 · 附原文链接</span>
                     </td>
@@ -346,7 +507,7 @@
               </td>
             </tr>
 
-            <!-- ============ 07 龙头股新闻雷达 ============ -->
+            <!-- ============ 08 龙头股新闻雷达 ============ -->
             {% if report.stock_radar %}
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
@@ -354,7 +515,7 @@
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                   <tr>
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
-                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">07</span>
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">08</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">龙头股新闻雷达</span>
                       <span style="font-size:11px;color:#98a4b8;padding-left:8px;">今日情报直接关联的关注池个股</span>
                     </td>
@@ -375,7 +536,7 @@
             </tr>
             {% endif %}
 
-            <!-- ============ 08 催化剂图谱 ============ -->
+            <!-- ============ 09 催化剂图谱 ============ -->
             {% if report.catalysts %}
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
@@ -383,7 +544,7 @@
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                   <tr>
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
-                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">08</span>
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">09</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">今日催化剂图谱</span>
                     </td>
                   </tr>

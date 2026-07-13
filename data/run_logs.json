@@ -313,6 +313,19 @@
     ]
   },
   {
+    "run_date": "2026-07-10",
+    "started_at": "2026-07-10T16:54:49.172115+08:00",
+    "finished_at": "2026-07-10T16:57:10.540951+08:00",
+    "collected_count": 210,
+    "deduped_count": 88,
+    "selected_count": 30,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
     "run_date": "2026-07-11",
     "started_at": "2026-07-11T06:34:50.151711+08:00",
     "finished_at": "2026-07-11T06:35:21.038384+08:00",
@@ -356,5 +369,57 @@
     "errors": [
       "Deduplicated 4 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-07-13",
+    "started_at": "2026-07-13T08:40:03.443594+08:00",
+    "finished_at": "2026-07-13T08:44:43.709477+08:00",
+    "collected_count": 178,
+    "deduped_count": 58,
+    "selected_count": 30,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-13",
+    "started_at": "2026-07-13T08:49:22.682369+08:00",
+    "finished_at": "2026-07-13T08:53:49.363428+08:00",
+    "collected_count": 178,
+    "deduped_count": 59,
+    "selected_count": 30,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-13",
+    "started_at": "2026-07-13T10:33:30.332314+08:00",
+    "finished_at": "2026-07-13T10:35:57.401580+08:00",
+    "collected_count": 179,
+    "deduped_count": 53,
+    "selected_count": 30,
+    "email_sent": false,
+    "dry_run": true,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-07-13",
+    "started_at": "2026-07-13T10:37:54.199526+08:00",
+    "finished_at": "2026-07-13T10:40:20.813315+08:00",
+    "collected_count": 179,
+    "deduped_count": 53,
+    "selected_count": 30,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": true,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
   }
 ]

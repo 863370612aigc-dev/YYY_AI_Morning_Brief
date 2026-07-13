@@ -5,6 +5,7 @@ import os
 import sys
 from typing import Any
 
+from .capital_flow import build_capital_flow_module
 from .classifier import classify_items, select_balanced
 from .cn_market_data import build_china_ai50_dashboard, build_cn_leaders_overview
 from .collector import collect_sources, flatten_sources
@@ -104,6 +105,7 @@ def main() -> int:
             "us_market": build_us_market_overview(us_market_config),
             "china_ai50": build_china_ai50_dashboard(china_ai50_config),
             "cn_leaders": build_cn_leaders_overview(stock_config),
+            "capital_flow": build_capital_flow_module(stock_config, china_ai50_config),
         }
         report = build_report(selected, report_date, report_context, use_llm=not args.skip_llm)
         subject = build_subject(report)

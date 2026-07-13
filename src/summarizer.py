@@ -41,17 +41,21 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
     us_market = context.get("us_market", {})
     china_ai50 = context.get("china_ai50", {})
     cn_leaders = context.get("cn_leaders", {})
+    capital_flow = context.get("capital_flow", {})
 
     return {
         "report_date": report_date,
         "date_display": context.get("date_display", report_date),
         "title": "AI产业链盘前情报",
-        "subtitle": "美股走势 · A股龙头 · 政策风向 · 产业催化",
-        "one_line_conclusion": build_one_line_conclusion(items, sector_signals, focus_directions, us_market, china_ai50),
-        "briefing": build_briefing(items, sections, sector_signals, us_market, china_ai50),
+        "subtitle": "美股走势 · A股龙头 · 大资金流向 · 政策风向 · 产业催化",
+        "one_line_conclusion": build_one_line_conclusion(
+            items, sector_signals, focus_directions, us_market, china_ai50, capital_flow
+        ),
+        "briefing": build_briefing(items, sections, sector_signals, us_market, china_ai50, capital_flow),
         "us_market": us_market,
         "china_ai50": china_ai50,
         "cn_leaders": cn_leaders,
+        "capital_flow": capital_flow,
         "sector_signals": sector_signals,
         "focus_directions": focus_directions,
         "catalysts": catalysts,
@@ -86,6 +90,7 @@ def build_one_line_conclusion(
     focus_directions: list[dict[str, str]],
     us_market: dict[str, Any],
     china_ai50: dict[str, Any],
+    capital_flow: dict[str, Any] | None = None,
 ) -> str:
     parts: list[str] = []
     tone, index_text = us_market_tone(us_market)
@@ -96,6 +101,11 @@ def build_one_line_conclusion(
 
     if china_ai50.get("data_available"):
         parts.append(f"A股AI链上一交易日{china_ai50.get('mood')}（AI50均值{china_ai50.get('avg_pct_text')}）")
+
+    capital_flow = capital_flow or {}
+    persistence = (capital_flow.get("market") or {}).get("persistence_text")
+    if persistence:
+        parts.append(f"资金面{persistence}")
 
     focus = "、".join(direction["name"] for direction in focus_directions[:3] if direction.get("name"))
     if focus:
@@ -114,6 +124,7 @@ def build_briefing(
     sector_signals: list[dict[str, Any]],
     us_market: dict[str, Any],
     china_ai50: dict[str, Any],
+    capital_flow: dict[str, Any] | None = None,
 ) -> list[dict[str, str]]:
     """盘前导读：给忙碌客户的 60 秒速览。"""
     briefing: list[dict[str, str]] = []
@@ -156,30 +167,48 @@ def build_briefing(
             }
         )
 
-    # 3. 政策要闻
+    # 3. 大资金动向
+    capital_flow = capital_flow or {}
+    if capital_flow.get("data_available"):
+        market = capital_flow.get("market") or {}
+        flow_parts = []
+        if market.get("persistence_text"):
+            flow_parts.append(market["persistence_text"])
+        top_inflows = capital_flow.get("top_inflows") or []
+        if top_inflows:
+            flow_parts.append(
+                "增量方向：" + "、".join(board["name"] for board in top_inflows[:3])
+            )
+        resonant = [row["sector"] for row in capital_flow.get("sector_map") or [] if "共振" in row.get("tag", "")]
+        if resonant:
+            flow_parts.append(f"关注链条中 {'、'.join(resonant[:3])} 呈量价资金共振")
+        if flow_parts:
+            briefing.append({"label": "资金动向", "text": "；".join(flow_parts) + "（详见第4节）。"})
+
+    # 4. 政策要闻
     policy_items = sections.get("policy") or []
     if policy_items:
         top_policy = policy_items[0]
         briefing.append(
             {
                 "label": "政策风向",
-                "text": f"{top_policy.get('source')}：{short_text(top_policy.get('title'), 48)}（共 {len(policy_items)} 条政策类线索，详见第4节）。",
+                "text": f"{top_policy.get('source')}：{short_text(top_policy.get('title'), 48)}（共 {len(policy_items)} 条政策类线索，详见第5节）。",
             }
         )
     else:
         briefing.append({"label": "政策风向", "text": "今日暂无新增高相关科技产业政策，持续跟踪“十五五”规划、人工智能+等主线的落地文件。"})
 
-    # 4. 产业焦点
+    # 5. 产业焦点
     domestic_items = sections.get("domestic") or []
     if domestic_items:
         titles = "；".join(short_text(entry.get("title"), 34) for entry in domestic_items[:2])
-        briefing.append({"label": "产业焦点", "text": f"{titles}（国内要闻共 {len(domestic_items)} 条，详见第5节）。"})
+        briefing.append({"label": "产业焦点", "text": f"{titles}（国内要闻共 {len(domestic_items)} 条，详见第6节）。"})
 
-    # 5. 海外风向
+    # 6. 海外风向
     overseas_items = sections.get("overseas") or []
     if overseas_items:
         titles = "；".join(short_text(entry.get("title"), 34) for entry in overseas_items[:2])
-        briefing.append({"label": "海外风向", "text": f"{titles}（海外要闻共 {len(overseas_items)} 条，详见第6节）。"})
+        briefing.append({"label": "海外风向", "text": f"{titles}（海外要闻共 {len(overseas_items)} 条，详见第7节）。"})
 
     # 6. 风险提示
     if any("风险催化" in item.catalyst_types for item in items):
