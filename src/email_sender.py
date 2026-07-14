@@ -9,13 +9,26 @@ from email.message import EmailMessage
 from .utils import env_bool
 
 
+# BOM/零宽字符：PowerShell 管道写入 Secrets 等场景会混入，SMTP 会因此拒收或崩溃。
+# 依次为 BOM、零宽空格/连接符系列、word joiner、不换行空格。
+INVISIBLE_CHARS = dict.fromkeys(
+    map(ord, '\ufeff\u200b\u200c\u200d\u200e\u200f\u2060\xa0')
+)
+
+EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+def clean_value(raw: str) -> str:
+    return (raw or "").translate(INVISIBLE_CHARS).strip()
+
+
 def parse_recipients(raw: str) -> list[str]:
-    """支持逗号/分号/空格分隔的多收件人。"""
-    parts = re.split(r"[,;，；\s]+", raw or "")
+    """支持逗号/分号/空格分隔的多收件人，并剔除混入的不可见字符。"""
+    parts = re.split(r"[,;，；\s]+", clean_value(raw))
     recipients: list[str] = []
     for part in parts:
-        address = part.strip()
-        if address and "@" in address and address not in recipients:
+        address = clean_value(part)
+        if address and EMAIL_PATTERN.match(address) and address not in recipients:
             recipients.append(address)
     return recipients
 

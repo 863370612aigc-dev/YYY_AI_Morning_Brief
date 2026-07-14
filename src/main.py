@@ -17,14 +17,32 @@ from .summarizer import build_report
 from .translator import translate_items_to_chinese
 from .utils import (
     CONFIG_DIR,
+    DATA_DIR,
     append_run_log,
     ensure_data_files,
     env_int,
     load_environment,
     load_yaml,
     now_in_timezone,
+    read_json,
     sanitize_error,
 )
+
+
+def already_sent_today(report_date: str) -> bool:
+    """备份班次幂等守卫：当天已成功发过真实邮件就不再重复发送。"""
+    logs = read_json(DATA_DIR / "run_logs.json", [])
+    if not isinstance(logs, list):
+        return False
+    for entry in logs:
+        if (
+            isinstance(entry, dict)
+            and entry.get("run_date") == report_date
+            and entry.get("email_sent")
+            and not entry.get("dry_run")
+        ):
+            return True
+    return False
 
 
 def parse_args() -> argparse.Namespace:
@@ -58,6 +76,15 @@ def main() -> int:
     selected_count = 0
 
     try:
+        if (
+            not args.dry_run
+            and not args.send_test
+            and not args.force_refresh
+            and already_sent_today(report_date)
+        ):
+            print(f"Newsletter already sent on {report_date}; skipping (backup run).")
+            return 0
+
         if args.send_test:
             subject = f"AI产业链盘前情报｜SMTP发送测试｜{report_date}"
             html = (

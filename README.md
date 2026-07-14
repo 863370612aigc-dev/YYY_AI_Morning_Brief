@@ -67,7 +67,7 @@ LLM_MODEL=gpt-4.1-mini
 
 `.github/workflows/daily-ai-news.yml`：
 
-- cron 为 **UTC 21:35（北京时间 05:35）**。GitHub 定时任务通常有 5~25 分钟排队延迟，因此实际送达时间在 06:00 前后
+- 双班次定时：主班次 **UTC 20:45**（GitHub 实测排队延迟 50~80 分钟，实际约北京时间 05:35~06:10 运行）；备份班次 **UTC 22:30**，仅在主班次失败当天自动补发（代码内有"当天已发送则跳过"幂等守卫，不会重复发送）
 - 支持手动 `Run workflow`，`force_refresh=true` 可忽略去重记录重发当天邮件
 - 需要在仓库 `Settings -> Secrets and variables -> Actions` 配置：`SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、`SMTP_PASSWORD`、`RECIPIENT_EMAIL`，以及可选的 `LLM_API_BASE`、`LLM_API_KEY`、`LLM_MODEL`
 - 运行后自动把 `data/seen_items.json`、`data/run_logs.json` 提交回仓库用于跨天去重
