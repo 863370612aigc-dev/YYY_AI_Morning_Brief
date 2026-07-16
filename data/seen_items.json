@@ -1,425 +1,5 @@
 [
   {
-    "id": "41f0075463abbc84926db8ba",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568320.htm",
-    "title": "英伟达应对芯片竞品的全新策略 - 与对手携手合作",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "3954521d8d4001913c3c9113",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568320.htm",
-    "title": "英伟达应对芯片竞品的全新策略 - 与对手携手合作",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "31865473f0faefd2060b2758",
-    "url": "https://www.ithome.com/0/974/251.htm",
-    "title": "2026 款机械革命蛟龙 16 Pro 笔记本新增“R9-8945HX + 16G + 1T + RTX5070”版本，10499 元（国补后 8999 元）",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "4d35b2a0d9523fdc12fe47df",
-    "url": "https://www.ithome.com/0/974/251.htm",
-    "title": "2026 款机械革命蛟龙 16 Pro 笔记本新增“R9-8945HX + 16G + 1T + RTX5070”版本，10499 元（国补后 8999 元）",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "209c285e0e8892733fc50ac7",
-    "url": "https://www.tmtpost.com/8057120.html",
-    "title": "英伟达“逼”出全液冷时代：A股哪些公司会受益？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "37b61adba35aba1c03b0b780",
-    "url": "https://www.tmtpost.com/8057120.html",
-    "title": "英伟达“逼”出全液冷时代：A股哪些公司会受益？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "8e8880f64464f49268136225",
-    "url": "https://www.solidot.org/story?sid=84783",
-    "title": "长鑫和长江存储正在扩大产能",
-    "source": "Solidot",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "31f98c93764fa9bfb42b3f73",
-    "url": "https://www.solidot.org/story?sid=84783",
-    "title": "长鑫和长江存储正在扩大产能",
-    "source": "Solidot",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "6fab29e3fb774c2437652f6c",
-    "url": "https://36kr.com/newsflashes/3886980275387136?f=rss",
-    "title": "美股大型科技股盘前跌多涨少，SpaceX涨超1%",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "a06179ecb455f7c3fe46283b",
-    "url": "https://36kr.com/newsflashes/3886980275387136?f=rss",
-    "title": "美股大型科技股盘前跌多涨少，SpaceX涨超1%",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "060b79e2741db9cd758f047f",
-    "url": "https://36kr.com/p/3886400975040520?f=rss",
-    "title": "36氪首发 | 五粮液基金领投，国产高端机床企业获数亿元融资，加速海外市场布局",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "9899891f6f7f59f6400d1171",
-    "url": "https://36kr.com/p/3886400975040520?f=rss",
-    "title": "36氪首发 | 五粮液基金领投，国产高端机床企业获数亿元融资，加速海外市场布局",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "a078b94a92bb7c5830d1bb4a",
-    "url": "https://www.tmtpost.com/8056293.html",
-    "title": "没有终点的攀爬：机器人产业的价值转移，与宇树的向上之路",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "e6a88a587a54984ce8805907",
-    "url": "https://www.tmtpost.com/8056293.html",
-    "title": "没有终点的攀爬：机器人产业的价值转移，与宇树的向上之路",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "2c71d839c2a83ad854716600",
-    "url": "https://www.tmtpost.com/8056786.html",
-    "title": "博通 AVGO：追不上英伟达，反遭 “小弟” 围猎？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "5679df8428d9b98f71f3abf7",
-    "url": "https://www.tmtpost.com/8056786.html",
-    "title": "博通 AVGO：追不上英伟达，反遭 “小弟” 围猎？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "7a07d48b6b6e67cfe3b688c6",
-    "url": "https://news.mydrivers.com/1/1135/1135065.htm",
-    "title": "手机厂造Pocket相机 真能搞出新花活",
-    "source": "快科技",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "8f5e48072dbc26bd34a7050b",
-    "url": "https://news.mydrivers.com/1/1135/1135065.htm",
-    "title": "手机厂造Pocket相机 真能搞出新花活",
-    "source": "快科技",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "7a04a30e5971585dd0b782ec",
-    "url": "https://www.ithome.com/0/974/256.htm",
-    "title": "HMD Skyline 2 手机海报曝光：延续现款机型设计，预计可选蓝 / 黄 / 黑三种配色",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "1a9d02384d3bd10ac4be8d99",
-    "url": "https://www.ithome.com/0/974/256.htm",
-    "title": "HMD Skyline 2 手机海报曝光：延续现款机型设计，预计可选蓝 / 黄 / 黑三种配色",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "fb48280ec29f9520258d9c93",
-    "url": "https://news.mydrivers.com/1/1135/1135042.htm",
-    "title": "苹果砸超300亿美元联手博通造芯！库克：史上最大美国制造承诺",
-    "source": "快科技",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "27ec8bc66584fe7c11061dbf",
-    "url": "https://news.mydrivers.com/1/1135/1135042.htm",
-    "title": "苹果砸超300亿美元联手博通造芯！库克：史上最大美国制造承诺",
-    "source": "快科技",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "d2da5cd017c2a42d7f1f558a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568342.htm",
-    "title": "全球400美元以下智能手机将大幅萎缩 全年出货量预计下滑22%",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "c4fd910f91984b8c79a9ad04",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568342.htm",
-    "title": "全球400美元以下智能手机将大幅萎缩 全年出货量预计下滑22%",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "1c5094c5f9935802ca3ab27f",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/08/detail_2026070810023126.html",
-    "title": "中欧数字协会主席到访中诚华隆 共同开拓太空算力新领域",
-    "source": "中国证券报",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "76623c7beb5a27c41185a88a",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/08/detail_2026070810023126.html",
-    "title": "中欧数字协会主席到访中诚华隆 共同开拓太空算力新领域",
-    "source": "中国证券报",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "07610e55de6cc86b2b508b1d",
-    "url": "https://blogs.nvidia.com/blog/nemotron-langchain-agents-open-stack/",
-    "title": "NVIDIA Nemotron 通过 LangChain Deep Agents 架构实现了基准领先的性能",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "cab4d508b4cb1050ffe56ba4",
-    "url": "https://blogs.nvidia.com/blog/nemotron-langchain-agents-open-stack/",
-    "title": "NVIDIA Nemotron 通过 LangChain Deep Agents 架构实现了基准领先的性能",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "f88fcec9bcb986e974130bea",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/08/detail_2026070810023124.html",
-    "title": "均普智能发布工业具身智能数据平台 软硬件一体化构筑数据闭环",
-    "source": "中国证券报",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "fcbaaac3b84c7f48b4119945",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/08/detail_2026070810023124.html",
-    "title": "均普智能发布工业具身智能数据平台 软硬件一体化构筑数据闭环",
-    "source": "中国证券报",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "667a67c9bb5cf67fbe63ac77",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568340.htm",
-    "title": "硬件玩家自制GPU 用6.4万颗 RISC-V芯片拼出一块显卡",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "11b94254a2aa3dad0fe7f8f5",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568340.htm",
-    "title": "硬件玩家自制GPU 用6.4万颗 RISC-V芯片拼出一块显卡",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "58a867cd6f143f1247d1715a",
-    "url": "https://36kr.com/newsflashes/3886982568032776?f=rss",
-    "title": "亚马逊秘密推进Alexa“智能体”计划，成本高昂引发内部担忧",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "49772812d339009cffd10c48",
-    "url": "https://36kr.com/newsflashes/3886982568032776?f=rss",
-    "title": "亚马逊秘密推进Alexa“智能体”计划，成本高昂引发内部担忧",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "923f95b85608aa97660e25a9",
-    "url": "https://www.ithome.com/0/974/247.htm",
-    "title": "消息称亚马逊推进 Alexa 智能体计划，成本高昂引发内部担忧",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "17e5f6e88478fa506c75ee47",
-    "url": "https://www.ithome.com/0/974/247.htm",
-    "title": "消息称亚马逊推进 Alexa 智能体计划，成本高昂引发内部担忧",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "32104f27cb91b1b0dd8e94b9",
-    "url": "https://36kr.com/p/3886678879727880?f=rss",
-    "title": "氪星晚报｜德国：人工智能推动德国初创企业创纪录增长；雷军回应SkyNomad上市时间；SpaceX AI将于明日向公众开放Grok4.5",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "7ff201d364161967331d95a0",
-    "url": "https://36kr.com/p/3886678879727880?f=rss",
-    "title": "氪星晚报｜德国：人工智能推动德国初创企业创纪录增长；雷军回应SkyNomad上市时间；SpaceX AI将于明日向公众开放Grok4.5",
-    "source": "36氪",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "a8cae20934c32a08bb797bfa",
-    "url": "https://www.ithome.com/0/974/275.htm",
-    "title": "利润超 10 亿美元、ARR 剑指千亿，Anthropic 抢先 OpenAI 冲击 IPO",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "14d1d00b6b69b7ea0abd498a",
-    "url": "https://www.ithome.com/0/974/275.htm",
-    "title": "利润超 10 亿美元、ARR 剑指千亿，Anthropic 抢先 OpenAI 冲击 IPO",
-    "source": "IT之家",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "e00d55023af7c16fccc854fa",
-    "url": "https://openai.com/index/government-national-security-partnerships",
-    "title": "我们对政府与国家安全伙伴关系的态度",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "add0513f90dcb77e8d027ac5",
-    "url": "https://openai.com/index/government-national-security-partnerships",
-    "title": "我们对政府与国家安全伙伴关系的态度",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "e9167e656930e3f1b73261c9",
-    "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
-    "title": "编码评估中信号与噪声的分离",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "6f73e00f99874ae5ea59cf0f",
-    "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
-    "title": "编码评估中信号与噪声的分离",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "3447f8d32f7ed63de07bb855",
-    "url": "https://openai.com/index/k-12-educators-practical-skills",
-    "title": "帮助K–12教育者培养实用的人工智能技能",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "18b714b555bea7848fee5041",
-    "url": "https://openai.com/index/k-12-educators-practical-skills",
-    "title": "帮助K–12教育者培养实用的人工智能技能",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "3fb14968493dc68260e4892e",
-    "url": "https://openai.com/index/introducing-gpt-live",
-    "title": "介绍GPT-Live",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "52253ee3d13b5597349879d0",
-    "url": "https://openai.com/index/introducing-gpt-live",
-    "title": "介绍GPT-Live",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "8bd74d1938d9a441a39a92a2",
-    "url": "https://techcrunch.com/2026/07/08/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise/",
-    "title": "Meta希望它的AI眼镜看起来不那么诡异。它的人工智能策略却表明情况并非如此。",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "1e824381d7524bcc260c8429",
-    "url": "https://techcrunch.com/2026/07/08/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise/",
-    "title": "Meta希望它的AI眼镜看起来不那么诡异。它的人工智能策略却表明情况并非如此。",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "8a466c6596109883e19b61c8",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568318.htm",
-    "title": "OpenAI将于周四公开发布GPT-5.6系列大模型",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "d7c67fe9fb6dd367dfcb9edf",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568318.htm",
-    "title": "OpenAI将于周四公开发布GPT-5.6系列大模型",
-    "source": "cnBeta",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "87e79a974906b32d8a251dd6",
-    "url": "https://techcrunch.com/2026/07/08/this-startup-thinks-robotics-is-about-to-have-its-chatgpt-moment/",
-    "title": "这家初创公司认为机器人即将迎来它的ChatGPT时刻",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "0be41e32a6ba83f4b522a55a",
-    "url": "https://techcrunch.com/2026/07/08/this-startup-thinks-robotics-is-about-to-have-its-chatgpt-moment/",
-    "title": "这家初创公司认为机器人即将迎来它的ChatGPT时刻",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "759ff1091019e13d9f0a3bb5",
-    "url": "https://techcrunch.com/video/why-this-ceo-thinks-video-games-make-better-training-data-than-the-internet/",
-    "title": "为什么这位CEO认为电子游戏比互联网更能提供训练数据",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "d49905ce18980def71fb3699",
-    "url": "https://techcrunch.com/video/why-this-ceo-thinks-video-games-make-better-training-data-than-the-internet/",
-    "title": "为什么这位CEO认为电子游戏比互联网更能提供训练数据",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "afe2544836558c64de1b7673",
-    "url": "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/",
-    "title": "Prime Intellect 筹集 1.3 亿美元 A 轮，帮助企业构建自己的 AI 代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "52ccc8c9d7f8a7c6007428ea",
-    "url": "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/",
-    "title": "Prime Intellect 筹集 1.3 亿美元 A 轮，帮助企业构建自己的 AI 代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "9a8e68c37784a52ec3562625",
-    "url": "https://techcrunch.com/podcast/your-gaming-data-could-be-the-secret-to-agi-according-to-this-bezos-backed-startup/",
-    "title": "根据这家贝索斯支持的初创公司，你的游戏数据可能是通用人工智能的秘密",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
-    "id": "df0ef5de0a00e589e626aeb7",
-    "url": "https://techcrunch.com/podcast/your-gaming-data-could-be-the-secret-to-agi-according-to-this-bezos-backed-startup/",
-    "title": "根据这家贝索斯支持的初创公司，你的游戏数据可能是通用人工智能的秘密",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-09T06:36:30.217110+08:00"
-  },
-  {
     "id": "eb6bc81e6377847b9e29f94b",
     "url": "https://36kr.com/newsflashes/3888377221364232?f=rss",
     "title": "法国对英伟达反垄断调查接近尾声，最高或面临全球年度营收10%罚款",
@@ -3778,5 +3358,425 @@
     "title": "Anthropic、黑石集团押注下一个万亿美元的人工智能业务是实施，而不仅仅是模型",
     "source": "TechCrunch AI",
     "sent_at": "2026-07-16T05:41:12.676471+08:00"
+  },
+  {
+    "id": "7b0629a927cc8e50b90778a1",
+    "url": "https://www.ithome.com/0/977/797.htm",
+    "title": "美光与高通、哈曼等签署长期合作协议，保障 AI 汽车内存供应",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "07decd527400f3e46f74d85d",
+    "url": "https://www.ithome.com/0/977/797.htm",
+    "title": "美光与高通、哈曼等签署长期合作协议，保障 AI 汽车内存供应",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "34fd0b54a787854979311408",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569166.htm",
+    "title": "日本计划购买英伟达Rubin芯片 以打造本土机器人AI模型",
+    "source": "cnBeta",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "0a13f0c550020e881ebb6c04",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569166.htm",
+    "title": "日本计划购买英伟达Rubin芯片 以打造本土机器人AI模型",
+    "source": "cnBeta",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "a455fb354591e3b606311bca",
+    "url": "https://36kr.com/p/3897553391978371?f=rss",
+    "title": "8点1氪丨国行苹果AI功能完成备案；三家共享单车上调起步价；知情人曝DeepSeek开始筹备IPO",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "16198d557b4f7893400a9733",
+    "url": "https://36kr.com/p/3897553391978371?f=rss",
+    "title": "8点1氪丨国行苹果AI功能完成备案；三家共享单车上调起步价；知情人曝DeepSeek开始筹备IPO",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "400696bc6a361a588f5bbcfc",
+    "url": "https://news.mydrivers.com/1/1136/1136999.htm",
+    "title": "上市1小时大定46859台！小鹏MONA L03新车战绩刷新",
+    "source": "快科技",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "8986202db65748349d488473",
+    "url": "https://news.mydrivers.com/1/1136/1136999.htm",
+    "title": "上市1小时大定46859台！小鹏MONA L03新车战绩刷新",
+    "source": "快科技",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "970c44936710d9d692889949",
+    "url": "https://36kr.com/newsflashes/3898269495789188?f=rss",
+    "title": "英伟达发布全新人工智能模型，并扩建日本实体人工智能产业生态",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "d39161cb2e7bc1122ee3cece",
+    "url": "https://36kr.com/newsflashes/3898269495789188?f=rss",
+    "title": "英伟达发布全新人工智能模型，并扩建日本实体人工智能产业生态",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "3f1295389a272a7db12bc153",
+    "url": "https://www.ithome.com/0/977/822.htm",
+    "title": "靳玉志：到今年 8 月底，华为乾崑智驾、鸿蒙座舱总搭载量将先后突破 200 万",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "92440835871b2069ac1152cf",
+    "url": "https://www.ithome.com/0/977/822.htm",
+    "title": "靳玉志：到今年 8 月底，华为乾崑智驾、鸿蒙座舱总搭载量将先后突破 200 万",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "d4387e557969e23714482fdb",
+    "url": "https://news.mydrivers.com/1/1136/1136978.htm",
+    "title": "12.38万元起！小鹏MONA L03上市：纯电增程双动力 搭载满血版第二代VLA",
+    "source": "快科技",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "21969209b4c5529f6019cf16",
+    "url": "https://news.mydrivers.com/1/1136/1136978.htm",
+    "title": "12.38万元起！小鹏MONA L03上市：纯电增程双动力 搭载满血版第二代VLA",
+    "source": "快科技",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "89ad452fbe4b2ed518638589",
+    "url": "https://www.tmtpost.com/8067850.html",
+    "title": "IPO申购狂热之下，长鑫存储还要跨过两重关",
+    "source": "钛媒体",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "f189e45e79b5ab456c42eeb6",
+    "url": "https://www.tmtpost.com/8067850.html",
+    "title": "IPO申购狂热之下，长鑫存储还要跨过两重关",
+    "source": "钛媒体",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "5efc623bc2e75291343123f8",
+    "url": "https://www.solidot.org/story?sid=84843",
+    "title": "AI 公司高管加强个人安保",
+    "source": "Solidot",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "ea873771b293e18734b13868",
+    "url": "https://www.solidot.org/story?sid=84843",
+    "title": "AI 公司高管加强个人安保",
+    "source": "Solidot",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "da3d40fad80fb713091d2335",
+    "url": "https://36kr.com/newsflashes/3898315626825602?f=rss",
+    "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "12342183c99cb5b86a3eab51",
+    "url": "https://36kr.com/newsflashes/3898315626825602?f=rss",
+    "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "fcd0964f6488c775791ad673",
+    "url": "https://36kr.com/newsflashes/3898279922108034?f=rss",
+    "title": "报告称AI收入已达临界点，开始证明数据中心投资的经济合理性",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "5832359dfaa2c1c2d85568d5",
+    "url": "https://36kr.com/newsflashes/3898279922108034?f=rss",
+    "title": "报告称AI收入已达临界点，开始证明数据中心投资的经济合理性",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "43a6937d980a6c1954537b69",
+    "url": "https://www.ithome.com/0/977/803.htm",
+    "title": "小鹏 MONA L03 新车“战绩”刷新，上市 1 小时大定 46859 台",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "bf9db058a9b72c894abb209d",
+    "url": "https://www.ithome.com/0/977/803.htm",
+    "title": "小鹏 MONA L03 新车“战绩”刷新，上市 1 小时大定 46859 台",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "6a34b0ffec2d3227493b9027",
+    "url": "https://www.ithome.com/0/977/800.htm",
+    "title": "澜起科技：公司韩国办公室被首尔中央地方检察厅现场搜查及取证，涉及反垄断法规事宜",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "4a6c8a4dbcb91d457125956e",
+    "url": "https://www.ithome.com/0/977/800.htm",
+    "title": "澜起科技：公司韩国办公室被首尔中央地方检察厅现场搜查及取证，涉及反垄断法规事宜",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "7631c825f965592219fdbdb6",
+    "url": "https://www.ithome.com/0/977/792.htm",
+    "title": "小鹏 MONA L03 新车上市 7 分钟大定突破 2 万台，12.38 万元起",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "376e64a385e202ba44b51847",
+    "url": "https://www.ithome.com/0/977/792.htm",
+    "title": "小鹏 MONA L03 新车上市 7 分钟大定突破 2 万台，12.38 万元起",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "8fd1d556bb6d0350c4176473",
+    "url": "https://36kr.com/newsflashes/3898270285235845?f=rss",
+    "title": "欧盟要求谷歌开放安卓AI功能及搜索数据",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "21bc2b26e0df42fe15e6943e",
+    "url": "https://36kr.com/newsflashes/3898270285235845?f=rss",
+    "title": "欧盟要求谷歌开放安卓AI功能及搜索数据",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "ee8a038d36861bb4c2bc7cac",
+    "url": "https://www.ithome.com/0/977/823.htm",
+    "title": "震撼功夫巨星甄子丹：全球人形机器人自由格斗联赛揭幕战在深圳打响，头掉了还能打",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "1d095718c28513fdd24e4bfd",
+    "url": "https://www.ithome.com/0/977/823.htm",
+    "title": "震撼功夫巨星甄子丹：全球人形机器人自由格斗联赛揭幕战在深圳打响，头掉了还能打",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "b9d02aa0f1ce56e416137121",
+    "url": "https://www.ithome.com/0/977/819.htm",
+    "title": "靳玉志：未来 5 年，华为乾崑在算力研发上将持续投入，达 700 到 800 亿元",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "b47b307b74431ef55ee73768",
+    "url": "https://www.ithome.com/0/977/819.htm",
+    "title": "靳玉志：未来 5 年，华为乾崑在算力研发上将持续投入，达 700 到 800 亿元",
+    "source": "IT之家",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "e1c4b1d78fc43ee2f99951f4",
+    "url": "https://www.solidot.org/story?sid=84844",
+    "title": "因意外关机和过热微软暂停向部分戴尔电脑推送七月安全更新",
+    "source": "Solidot",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "69fe98cc2b6d0e88df207c47",
+    "url": "https://www.solidot.org/story?sid=84844",
+    "title": "因意外关机和过热微软暂停向部分戴尔电脑推送七月安全更新",
+    "source": "Solidot",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "82fd1b486f32873f320ecbd3",
+    "url": "https://techcrunch.com/2026/07/15/microsoft-is-reportedly-training-salespeople-to-talk-down-openai-and-anthropic/",
+    "title": "据报道，微软正在培训销售人员谈论 OpenAI 和 Anthropic",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "2f2b461db08ce7243756206c",
+    "url": "https://techcrunch.com/2026/07/15/microsoft-is-reportedly-training-salespeople-to-talk-down-openai-and-anthropic/",
+    "title": "据报道，微软正在培训销售人员谈论 OpenAI 和 Anthropic",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "8ab0f8b2eba79b0ea540aec0",
+    "url": "https://36kr.com/p/3896586337978244?f=rss",
+    "title": "众筹近400万美金，这家明星AI体育硬件公司做了款多合一教练机器人 ｜产品观察",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "58eaea925a3e72309a7ee0c7",
+    "url": "https://36kr.com/p/3896586337978244?f=rss",
+    "title": "众筹近400万美金，这家明星AI体育硬件公司做了款多合一教练机器人 ｜产品观察",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "76a840d5f106ed808ce37ff7",
+    "url": "https://36kr.com/newsflashes/3898508422514565?f=rss",
+    "title": "英伟达投资企业Fireworks估值达1750亿美元",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "e5b5a2f568ed084962af739f",
+    "url": "https://36kr.com/newsflashes/3898508422514565?f=rss",
+    "title": "英伟达投资企业Fireworks估值达1750亿美元",
+    "source": "36氪",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "95300e42c15814650a6c93b4",
+    "url": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+    "title": "NVIDIA 推出全新 Jetson Thor 计算机以推进主流机器人技术和边缘 AI",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "9c6ab28636395ba89a7d7ea2",
+    "url": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+    "title": "NVIDIA 推出全新 Jetson Thor 计算机以推进主流机器人技术和边缘 AI",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "a907415b440a72c97ae113fe",
+    "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+    "title": "为什么青少年应该获得安全的人工智能",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "45e21a8c58d8855b743138cc",
+    "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+    "title": "为什么青少年应该获得安全的人工智能",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "f47e8f0dcf67a37eae93618a",
+    "url": "https://openai.com/index/cars24",
+    "title": "Cars24 如何利用 OpenAI 扩展对话并加快构建速度",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "d020568f1578886c331450fb",
+    "url": "https://openai.com/index/cars24",
+    "title": "Cars24 如何利用 OpenAI 扩展对话并加快构建速度",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "e677ab81bc6bb1dc462d7043",
+    "url": "https://techcrunch.com/2026/07/16/why-is-openai-selling-a-chatgpt-basketball/",
+    "title": "OpenAI 为什么要销售 ChatGPT 篮球？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "61d0aaf5896e2b28fd2e082d",
+    "url": "https://techcrunch.com/2026/07/16/why-is-openai-selling-a-chatgpt-basketball/",
+    "title": "OpenAI 为什么要销售 ChatGPT 篮球？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "1c40aad62f3bb1a3c09ba4c2",
+    "url": "https://techcrunch.com/2026/07/16/how-a-former-deepmind-researcher-raised-at-a-300m-pre-seed-valuation-before-launching-a-product/",
+    "title": "前 DeepMind 研究员如何在推出产品之前筹集 3 亿美元的种子前估值",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "08954e316289288f4bfa3efb",
+    "url": "https://techcrunch.com/2026/07/16/how-a-former-deepmind-researcher-raised-at-a-300m-pre-seed-valuation-before-launching-a-product/",
+    "title": "前 DeepMind 研究员如何在推出产品之前筹集 3 亿美元的种子前估值",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "5f7650f97d0c70301223167d",
+    "url": "https://techcrunch.com/2026/07/16/google-vids-now-lets-you-star-in-your-own-ai-videos/",
+    "title": "Google Vids 现在可让您在自己的 AI 视频中担任主角",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "fa7395ab8ea30f16ca77e14a",
+    "url": "https://techcrunch.com/2026/07/16/google-vids-now-lets-you-star-in-your-own-ai-videos/",
+    "title": "Google Vids 现在可让您在自己的 AI 视频中担任主角",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "f40f21a3f6d4232b13f0647f",
+    "url": "https://techcrunch.com/2026/07/16/yes-you-can-now-order-doordash-from-the-command-line/",
+    "title": "是的，您现在可以从命令行订购 DoorDash",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "49b749f018f1197c4a188e0a",
+    "url": "https://techcrunch.com/2026/07/16/yes-you-can-now-order-doordash-from-the-command-line/",
+    "title": "是的，您现在可以从命令行订购 DoorDash",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "c3f670f0e59024d03837c269",
+    "url": "https://techcrunch.com/2026/07/16/moonshots-upcoming-kimi-3-is-expected-to-close-the-gap-with-anthropics-opus-4-8/",
+    "title": "Moonshot 即将推出的 Kimi 3 有望缩小与 Anthropic Opus 4.8 的差距",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "90b618248d5431fa1ed42c93",
+    "url": "https://techcrunch.com/2026/07/16/moonshots-upcoming-kimi-3-is-expected-to-close-the-gap-with-anthropics-opus-4-8/",
+    "title": "Moonshot 即将推出的 Kimi 3 有望缩小与 Anthropic Opus 4.8 的差距",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "e73c0bbc64e9a639b3c9f37a",
+    "url": "https://www.theverge.com/tech/966112/google-gemini-notebook-notebooklm",
+    "title": "Google 正在将 NotebookLM 更名为 Gemini Notebook",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
+  },
+  {
+    "id": "2c7cc465f6fd551b8ca6cdd3",
+    "url": "https://www.theverge.com/tech/966112/google-gemini-notebook-notebooklm",
+    "title": "Google 正在将 NotebookLM 更名为 Gemini Notebook",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-17T05:47:21.862506+08:00"
   }
 ]
