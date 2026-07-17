@@ -74,6 +74,8 @@ def collect_one_source(
     now: datetime,
     window_hours: int,
 ) -> list[dict[str, Any]]:
+    if source.get("type") == "sina_7x24":
+        return parse_sina_feed(session, source, now, window_hours)
     url = str(source["url"])
     content, final_url = fetch_url(session, url)
     feed = feedparser.parse(content)
@@ -173,6 +175,67 @@ def parse_public_page(
         if len(items) >= 12:
             break
 
+    return items
+
+
+def parse_sina_feed(
+    session: requests.Session,
+    source: dict[str, Any],
+    now: datetime,
+    window_hours: int,
+) -> list[dict[str, Any]]:
+    """新浪财经7x24快讯 JSON 接口（zhibo_id=152 全球财经）。"""
+    import json as json_module
+    from zoneinfo import ZoneInfo
+
+    items: list[dict[str, Any]] = []
+    for page in (1, 2):
+        response = session.get(
+            "https://zhibo.sina.com.cn/api/zhibo/feed",
+            params={"page": str(page), "page_size": "30", "zhibo_id": "152", "tag_id": "0", "dire": "f", "dpc": "1"},
+            timeout=12,
+        )
+        response.raise_for_status()
+        feed = (((response.json().get("result") or {}).get("data")) or {}).get("feed") or {}
+        for entry in feed.get("list") or []:
+            if not isinstance(entry, dict):
+                continue
+            text = clean_text(str(entry.get("rich_text") or ""), 400)
+            if len(text) < 10:
+                continue
+            published = None
+            try:
+                published = datetime.strptime(
+                    str(entry.get("create_time") or ""), "%Y-%m-%d %H:%M:%S"
+                ).replace(tzinfo=ZoneInfo("Asia/Shanghai"))
+            except ValueError:
+                pass
+            if not is_recent(published, now, window_hours):
+                continue
+            # 快讯常见格式：【标题】正文
+            if text.startswith("【") and "】" in text:
+                title, _, summary = text.partition("】")
+                title = title.lstrip("【")
+            else:
+                title, summary = text[:60], text
+            url = ""
+            try:
+                ext = json_module.loads(str(entry.get("ext") or "{}"))
+                url = normalize_url(str(ext.get("docurl") or ""))
+            except (ValueError, TypeError):
+                pass
+            if not url:
+                url = f"https://finance.sina.com.cn/7x24/#id={entry.get('id')}"
+            items.append(
+                {
+                    "title": clean_text(title, 120),
+                    "url": url,
+                    "source": source["name"],
+                    "published_at": published.isoformat() if published else None,
+                    "summary_raw": clean_text(summary, 320),
+                    "category": source.get("category", "market"),
+                }
+            )
     return items
 
 

@@ -67,6 +67,12 @@ china_tech_media:
     max_items: 10
 
 china_finance_media:
+  - name: 新浪财经7x24
+    type: sina_7x24
+    url: https://zhibo.sina.com.cn/api/zhibo/feed
+    category: market
+    max_items: 20
+
   - name: 证券时报
     type: page
     url: https://www.stcn.com/

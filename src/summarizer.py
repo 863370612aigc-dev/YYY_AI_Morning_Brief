@@ -42,6 +42,9 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
     china_ai50 = context.get("china_ai50", {})
     cn_leaders = context.get("cn_leaders", {})
     capital_flow = context.get("capital_flow", {})
+    technicals = context.get("technicals", {})
+    events = context.get("events", {})
+    sector_matrix = build_sector_matrix(china_ai50, capital_flow, sector_signals)
 
     return {
         "report_date": report_date,
@@ -51,11 +54,16 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
         "one_line_conclusion": build_one_line_conclusion(
             items, sector_signals, focus_directions, us_market, china_ai50, capital_flow
         ),
-        "briefing": build_briefing(items, sections, sector_signals, us_market, china_ai50, capital_flow),
+        "briefing": build_briefing(
+            items, sections, sector_signals, us_market, china_ai50, capital_flow, sector_matrix
+        ),
         "us_market": us_market,
         "china_ai50": china_ai50,
         "cn_leaders": cn_leaders,
         "capital_flow": capital_flow,
+        "sector_matrix": sector_matrix,
+        "technicals": technicals,
+        "events": events,
         "sector_signals": sector_signals,
         "focus_directions": focus_directions,
         "catalysts": catalysts,
@@ -65,6 +73,69 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
         "risk_tips": build_risk_tips(items, us_market),
         "disclaimer": DISCLAIMER,
     }
+
+
+def build_sector_matrix(
+    china_ai50: dict[str, Any],
+    capital_flow: dict[str, Any],
+    sector_signals: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """板块作战地图：行情（AI50板块均值）× 资金（主力今日/5日）× 消息（当日命中数）→ 综合评级。"""
+    strength_rows = china_ai50.get("sector_strength") or []
+    if not strength_rows:
+        return []
+    capital_map = {row.get("sector"): row for row in capital_flow.get("sector_map") or []}
+    news_map = {signal.get("name"): int(signal.get("item_count") or 0) for signal in sector_signals}
+
+    matrix: list[dict[str, Any]] = []
+    for row in strength_rows:
+        name = str(row.get("name") or "")
+        pct = row.get("avg_pct")
+        capital = capital_map.get(name) or {}
+        flow = capital.get("main_net")
+        d5 = capital.get("d5")
+        news_count = news_map.get(name, 0)
+
+        score = 0.0
+        if isinstance(pct, (int, float)):
+            score += 1 if pct > 0.5 else -1 if pct < -0.5 else 0
+        if isinstance(flow, (int, float)):
+            score += 1 if flow > 0 else -1 if flow < 0 else 0
+        if isinstance(d5, (int, float)):
+            score += 0.5 if d5 > 0 else -0.5 if d5 < 0 else 0
+        if news_count >= 2:
+            score += 1
+        elif news_count == 1:
+            score += 0.5
+
+        if score >= 2.5:
+            rating, rating_color = "强", "#d5382e"
+        elif score >= 1.5:
+            rating, rating_color = "偏强", "#c96a3f"
+        elif score > -1.5:
+            rating, rating_color = "中性", "#5b6b84"
+        elif score > -2.5:
+            rating, rating_color = "偏弱", "#3f8f6f"
+        else:
+            rating, rating_color = "弱", "#1d9d61"
+
+        matrix.append(
+            {
+                "name": name,
+                "score": score,
+                "pct_text": row.get("pct") or "--",
+                "pct_color": row.get("color") or "#5b6b84",
+                "flow_text": capital.get("main_net_text") or "--",
+                "flow_color": capital.get("main_net_color") or "#8a97ab",
+                "d5_text": capital.get("d5_text") or "--",
+                "d5_color": capital.get("d5_color") or "#8a97ab",
+                "news_text": f"{news_count} 条" if news_count else "--",
+                "rating": rating,
+                "rating_color": rating_color,
+            }
+        )
+    matrix.sort(key=lambda entry: entry["score"], reverse=True)
+    return matrix
 
 
 def us_market_tone(us_market: dict[str, Any]) -> tuple[str, str]:
@@ -125,6 +196,7 @@ def build_briefing(
     us_market: dict[str, Any],
     china_ai50: dict[str, Any],
     capital_flow: dict[str, Any] | None = None,
+    sector_matrix: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, str]]:
     """盘前导读：给忙碌客户的 60 秒速览。"""
     briefing: list[dict[str, str]] = []
@@ -184,6 +256,19 @@ def build_briefing(
             flow_parts.append(f"关注链条中 {'、'.join(resonant[:3])} 呈量价资金共振")
         if flow_parts:
             briefing.append({"label": "资金动向", "text": "；".join(flow_parts) + "（详见第4节）。"})
+
+    # 3.5 作战地图速览
+    sector_matrix = sector_matrix or []
+    if sector_matrix:
+        strong = [row["name"] for row in sector_matrix if row["rating"] in ("强", "偏强")]
+        weak = [row["name"] for row in sector_matrix if row["rating"] in ("弱", "偏弱")]
+        matrix_parts = []
+        if strong:
+            matrix_parts.append(f"综合评级偏强：{'、'.join(strong[:4])}")
+        if weak:
+            matrix_parts.append(f"偏弱回避：{'、'.join(weak[:4])}")
+        if matrix_parts:
+            briefing.append({"label": "作战地图", "text": "；".join(matrix_parts) + "（行情×资金×消息三维交叉，详见下方地图）。"})
 
     # 4. 政策要闻
     policy_items = sections.get("policy") or []

@@ -94,6 +94,58 @@
             </tr>
             {% endif %}
 
+            <!-- ============ 板块作战地图 ============ -->
+            {% if report.sector_matrix %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="font-size:16px;font-weight:800;color:#16233c;">板块作战地图 <span style="font-size:11px;font-weight:600;color:#98a4b8;letter-spacing:1px;">行情 × 资金 × 消息 三维交叉</span></td>
+                  </tr>
+                  <tr>
+                    <td style="padding-top:12px;">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                          <td style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">板块</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">昨日行情</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">今日主力</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">5日资金</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">消息</td>
+                          <td align="right" style="padding:6px 0;font-size:11px;color:#98a4b8;border-bottom:1px solid #eef1f6;">评级</td>
+                        </tr>
+                        {% for row in report.sector_matrix %}
+                        <tr>
+                          <td style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12.5px;color:#16233c;font-weight:700;">{{ row.name }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;font-weight:700;color:{{ row.pct_color }};">{{ row.pct_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;color:{{ row.flow_color }};">{{ row.flow_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;color:{{ row.d5_color }};">{{ row.d5_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;font-size:12px;color:#5b6b84;">{{ row.news_text }}</td>
+                          <td align="right" style="padding:7px 0;border-bottom:1px solid #f4f6fa;"><span style="display:inline-block;padding:2px 10px;border-radius:999px;background:{{ row.rating_color }};color:#ffffff;font-size:11px;font-weight:700;">{{ row.rating }}</span></td>
+                        </tr>
+                        {% endfor %}
+                      </table>
+                    </td>
+                  </tr>
+                  {% if report.events and (report.events.earnings or report.events.lifts) %}
+                  <tr>
+                    <td style="padding-top:14px;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;padding-bottom:4px;">事件前瞻（关注池 · 未来两周）</div>
+                      {% for event in report.events.earnings %}
+                      <div style="padding-top:5px;font-size:12.5px;color:#3a4557;">· {{ event.date }} <span style="font-weight:700;">{{ event.name }}</span> <span style="color:#2b4a80;">{{ event.label }}</span></div>
+                      {% endfor %}
+                      {% for event in report.events.lifts %}
+                      <div style="padding-top:5px;font-size:12.5px;color:#3a4557;">· {{ event.date }} <span style="font-weight:700;">{{ event.name }}</span> <span style="color:#b45309;">{{ event.label }}</span></div>
+                      {% endfor %}
+                    </td>
+                  </tr>
+                  {% endif %}
+                  <tr><td style="padding-top:10px;font-size:11px;color:#98a4b8;">评级为行情、主力资金、5日资金、消息热度的加权交叉，仅反映客观信号强弱，不构成投资建议。</td></tr>
+                </table>
+              </td>
+            </tr>
+            {% endif %}
+
             <!-- ============ 01 隔夜美股 ============ -->
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
@@ -243,6 +295,31 @@
                   </tr>
                   {% endif %}
                   {% endfor %}
+                  {% if report.technicals and report.technicals.data_available and report.technicals.has_signals %}
+                  <tr>
+                    <td style="padding-top:14px;border-top:1px solid #f0f3f8;">
+                      <div style="font-size:12px;font-weight:700;color:#5b6b84;padding-bottom:6px;">技术信号雷达（关注池50股 · 20日窗口）</div>
+                      {% if report.technicals.new_high %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#fbeae8;color:#d5382e;font-size:11px;font-weight:700;border-radius:4px;">创20日新高</span> {% for s in report.technicals.new_high %}{{ s.name }}{% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                      {% if report.technicals.cross_up %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#fbeae8;color:#c96a3f;font-size:11px;font-weight:700;border-radius:4px;">上穿20日线</span> {% for s in report.technicals.cross_up %}{{ s.name }}{% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                      {% if report.technicals.streak_up %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#fbeae8;color:#c96a3f;font-size:11px;font-weight:700;border-radius:4px;">连涨动能</span> {% for s in report.technicals.streak_up %}{{ s.name }}({{ s.note }}){% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                      {% if report.technicals.new_low %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#e7f4ee;color:#1d9d61;font-size:11px;font-weight:700;border-radius:4px;">创20日新低</span> {% for s in report.technicals.new_low %}{{ s.name }}{% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                      {% if report.technicals.cross_down %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#e7f4ee;color:#3f8f6f;font-size:11px;font-weight:700;border-radius:4px;">跌破20日线</span> {% for s in report.technicals.cross_down %}{{ s.name }}{% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                      {% if report.technicals.streak_down %}
+                      <div style="padding-top:4px;font-size:12.5px;color:#3a4557;"><span style="display:inline-block;padding:2px 8px;background:#e7f4ee;color:#3f8f6f;font-size:11px;font-weight:700;border-radius:4px;">连跌风险</span> {% for s in report.technicals.streak_down %}{{ s.name }}({{ s.note }}){% if not loop.last %}、{% endif %}{% endfor %}</div>
+                      {% endif %}
+                    </td>
+                  </tr>
+                  {% endif %}
                   <tr><td style="padding-top:8px;font-size:11.5px;color:#98a4b8;">{{ report.cn_leaders.notice }}</td></tr>
                 </table>
               </td>

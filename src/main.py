@@ -8,6 +8,8 @@ from typing import Any
 from .capital_flow import build_capital_flow_module
 from .classifier import classify_items, select_balanced
 from .cn_market_data import build_china_ai50_dashboard, build_cn_leaders_overview
+from .event_calendar import build_event_calendar
+from .technicals import build_technical_signals
 from .collector import collect_sources, flatten_sources
 from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
 from .email_renderer import build_subject, render_email, write_preview
@@ -133,6 +135,8 @@ def main() -> int:
             "china_ai50": build_china_ai50_dashboard(china_ai50_config),
             "cn_leaders": build_cn_leaders_overview(stock_config),
             "capital_flow": build_capital_flow_module(stock_config, china_ai50_config),
+            "technicals": build_technical_signals(china_ai50_config.get("stocks") or []),
+            "events": build_event_calendar(china_ai50_config.get("stocks") or [], report_date),
         }
         report = build_report(selected, report_date, report_context, use_llm=not args.skip_llm)
         subject = build_subject(report)
