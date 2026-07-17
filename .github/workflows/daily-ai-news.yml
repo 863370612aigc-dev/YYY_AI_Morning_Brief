@@ -50,7 +50,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           MAX_ITEMS_PER_DAY: "300"
-          MAX_ITEMS_IN_EMAIL: "30"
+          MAX_ITEMS_IN_EMAIL: "26"
           MIN_RELEVANCE_SCORE: "35"
           COLLECTION_WINDOW_HOURS: "26"
         run: |

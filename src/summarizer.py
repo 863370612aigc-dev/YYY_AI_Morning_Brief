@@ -317,7 +317,7 @@ def short_text(value: Any, limit: int = 40) -> str:
 
 
 def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
-    summary = clean_text(item.summary_raw, 150)
+    summary = clean_text(item.summary_raw, 110)
     if not summary or summary == clean_text(item.title, 150):
         summary = ""
     if item.category == "policy" or item.policy_department:
@@ -391,13 +391,13 @@ def build_stock_radar(report_items: list[dict[str, Any]]) -> list[dict[str, Any]
             if len(slot["headlines"]) < 2:
                 slot["headlines"].append(
                     {
-                        "title": short_text(entry.get("title"), 56),
+                        "title": short_text(entry.get("title"), 42),
                         "url": entry.get("url"),
                         "source": entry.get("source"),
                     }
                 )
     ranked = sorted(radar.values(), key=lambda slot: len(slot["headlines"]), reverse=True)
-    return ranked[:10]
+    return ranked[:8]
 
 
 def build_risk_tips(items: list[NewsItem], us_market: dict[str, Any] | None = None) -> list[str]:
