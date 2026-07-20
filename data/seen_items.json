@@ -1,845 +1,5 @@
 [
   {
-    "id": "ab0553716cb2a381311549d9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568762.htm",
-    "title": "初创公司Spectral Compute开发可在AMD硬件上运行的新型CUDA编译器",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "0aa779db4c89adc60fe821e9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568762.htm",
-    "title": "初创公司Spectral Compute开发可在AMD硬件上运行的新型CUDA编译器",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "19aa7265b2e27761b570403a",
-    "url": "https://news.mydrivers.com/1/1135/1135830.htm",
-    "title": "数周大跌超20%！ 存储芯片底层逻辑面临重估",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "8af155521454bc9a0e9c3bb9",
-    "url": "https://news.mydrivers.com/1/1135/1135830.htm",
-    "title": "数周大跌超20%！ 存储芯片底层逻辑面临重估",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "300ac334e9899acc12d158c8",
-    "url": "https://news.mydrivers.com/1/1135/1135843.htm",
-    "title": "太疯狂了！AMD要上FSR 8倍多帧生成：反超NVIDIA、Intel",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "dc39459c93534086c08330a1",
-    "url": "https://news.mydrivers.com/1/1135/1135843.htm",
-    "title": "太疯狂了！AMD要上FSR 8倍多帧生成：反超NVIDIA、Intel",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "27c4834508b4178b6d7fd978",
-    "url": "https://36kr.com/newsflashes/3892556678543880?f=rss",
-    "title": "AI热潮太费电，燃气轮机价格3年涨了300%",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "450c9502dda80a7bf01f8f5c",
-    "url": "https://36kr.com/newsflashes/3892556678543880?f=rss",
-    "title": "AI热潮太费电，燃气轮机价格3年涨了300%",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "c75d5a531b8129ccb36948e4",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568736.htm",
-    "title": "台积电无法满足CoWoS需求 先进封装订单外溢至英特尔及本土竞争对手",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "a9e61ef97c0aa91301435404",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568736.htm",
-    "title": "台积电无法满足CoWoS需求 先进封装订单外溢至英特尔及本土竞争对手",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "c0722170ba3dba08065aad2f",
-    "url": "https://news.mydrivers.com/1/1135/1135826.htm",
-    "title": "摩根士丹利举办英伟达高层路演：营收高增趋势不变",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "9c90c3ff39afa03656d83392",
-    "url": "https://news.mydrivers.com/1/1135/1135826.htm",
-    "title": "摩根士丹利举办英伟达高层路演：营收高增趋势不变",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "8e85173f0a2c8e72478de6e1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568760.htm",
-    "title": "三星正研制PC专用AI芯片\"GAIA\" 惠普与联想已开启原型测试",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "65932f4278ca94cf1197fa73",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568760.htm",
-    "title": "三星正研制PC专用AI芯片\"GAIA\" 惠普与联想已开启原型测试",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "2e29c815fb68940454c50fa2",
-    "url": "https://www.ithome.com/0/975/825.htm",
-    "title": "七彩虹橘宝 R16 Ultra 笔记本新增“R9 9850HX + 16G + 1T + RTX5070”规格，12299 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "aad1423011995015d937ffe3",
-    "url": "https://www.ithome.com/0/975/825.htm",
-    "title": "七彩虹橘宝 R16 Ultra 笔记本新增“R9 9850HX + 16G + 1T + RTX5070”规格，12299 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "d0c45cc91e92a560537d0713",
-    "url": "https://36kr.com/newsflashes/3892553594895109?f=rss",
-    "title": "赛力斯：预计上半年净亏损15亿元-18亿元",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "7c2aaf1db2ce452f3789a4ee",
-    "url": "https://36kr.com/newsflashes/3892553594895109?f=rss",
-    "title": "赛力斯：预计上半年净亏损15亿元-18亿元",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "0ffac12bbf9818085213f6aa",
-    "url": "https://www.ithome.com/0/975/794.htm",
-    "title": "全球首款可变形个人机器人，上纬新材启元 T1 亮相",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "829326bfe64adc818e3d3b70",
-    "url": "https://www.ithome.com/0/975/794.htm",
-    "title": "全球首款可变形个人机器人，上纬新材启元 T1 亮相",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "968ebaadf8b20939517ef211",
-    "url": "https://www.ithome.com/0/975/828.htm",
-    "title": "大众、小鹏合作第二款车型与众 09 下半年上市，号称“智能化水平跻身第一梯队”",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "476513045e551b6f82f2a911",
-    "url": "https://www.ithome.com/0/975/828.htm",
-    "title": "大众、小鹏合作第二款车型与众 09 下半年上市，号称“智能化水平跻身第一梯队”",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "efee8502e754b9e838c838b1",
-    "url": "https://www.tmtpost.com/8061647.html",
-    "title": "算力基建，遭遇急刹车？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "2e97274a346994b24c59068f",
-    "url": "https://www.tmtpost.com/8061647.html",
-    "title": "算力基建，遭遇急刹车？",
-    "source": "钛媒体",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "14df70025ba410ced2ea6d36",
-    "url": "https://news.mydrivers.com/1/1135/1135831.htm",
-    "title": "AI卡皇Rubin跳票到28年不属实 NVIDIA黄仁勋回应：明年出货",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "bbdb746ea06d6fb926d8a3da",
-    "url": "https://news.mydrivers.com/1/1135/1135831.htm",
-    "title": "AI卡皇Rubin跳票到28年不属实 NVIDIA黄仁勋回应：明年出货",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "77a008dafb73bd43fb48a11b",
-    "url": "https://www.ithome.com/0/975/816.htm",
-    "title": "微软研究院推出开源可视化中间语言 Flint，让 AI 智能体“一句话生成专业图表”",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "9e0c8df78554e41e3dca85b7",
-    "url": "https://www.ithome.com/0/975/816.htm",
-    "title": "微软研究院推出开源可视化中间语言 Flint，让 AI 智能体“一句话生成专业图表”",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "a425838f689ddda920db857f",
-    "url": "https://www.cnbeta.com.tw/articles/science/1568730.htm",
-    "title": "日本科学家研发出可像芯片般控制热量的可编程智能材料",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "6f7424e213a92b95b12aab5f",
-    "url": "https://www.cnbeta.com.tw/articles/science/1568730.htm",
-    "title": "日本科学家研发出可像芯片般控制热量的可编程智能材料",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4738cf2cb5fe8e478a031605",
-    "url": "https://news.mydrivers.com/1/1135/1135835.htm",
-    "title": "7499元！七彩虹橘宝R16 Pro笔记本新增RTX 5050款：配双通道16GB内存",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4dd2602e285f13b23079c047",
-    "url": "https://news.mydrivers.com/1/1135/1135835.htm",
-    "title": "7499元！七彩虹橘宝R16 Pro笔记本新增RTX 5050款：配双通道16GB内存",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "a478d96198149201ffc9db4e",
-    "url": "https://36kr.com/newsflashes/3892557082737416?f=rss",
-    "title": "中信证券：港股扰动趋缓卖空料将收敛，短期推荐创新药、航空、机器人及工业金属",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "ad3326dd57ece40861e9d69c",
-    "url": "https://36kr.com/newsflashes/3892557082737416?f=rss",
-    "title": "中信证券：港股扰动趋缓卖空料将收敛，短期推荐创新药、航空、机器人及工业金属",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "7c47d2cb8581d500c09f1b12",
-    "url": "https://36kr.com/newsflashes/3892554879515140?f=rss",
-    "title": "今年A股最大IPO要来了",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "642e0f2a4be33ad5eaaaca3f",
-    "url": "https://36kr.com/newsflashes/3892554879515140?f=rss",
-    "title": "今年A股最大IPO要来了",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "06dc365d3ff8fedf5168a37f",
-    "url": "https://36kr.com/newsflashes/3892351687850501?f=rss",
-    "title": "金山办公：WPS已完成初步存储管理能力优化，正式稳定版本预计7月底陆续推送",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4f0cd83ee3cb14b5bccf8682",
-    "url": "https://36kr.com/newsflashes/3892351687850501?f=rss",
-    "title": "金山办公：WPS已完成初步存储管理能力优化，正式稳定版本预计7月底陆续推送",
-    "source": "36氪",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "32f33066b325bb0d867be0fa",
-    "url": "https://www.ithome.com/0/975/831.htm",
-    "title": "酷冷至尊推出雷霆金系列金牌全模组电源：可选 750/850W，499 元起",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "a5df093b5f7d3af91fb750a9",
-    "url": "https://www.ithome.com/0/975/831.htm",
-    "title": "酷冷至尊推出雷霆金系列金牌全模组电源：可选 750/850W，499 元起",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "b62a61789d52ac8e3a5100ed",
-    "url": "https://www.ithome.com/0/975/820.htm",
-    "title": "机械师 14 Ultra 轻薄笔记本电脑实机展出：酷睿 Ultra X7 358H、70Wh、1.1kg",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "3c2853ac9378c3e186dfb743",
-    "url": "https://www.ithome.com/0/975/820.htm",
-    "title": "机械师 14 Ultra 轻薄笔记本电脑实机展出：酷睿 Ultra X7 358H、70Wh、1.1kg",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "284c9c4ab40fb3b61a237cd4",
-    "url": "https://www.ithome.com/0/975/819.htm",
-    "title": "零刻 ME Pro 两盘位 NAS 新增英特尔奔腾银牌 J5005 款，准系统 999 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4240f9fc03d05b81494770b8",
-    "url": "https://www.ithome.com/0/975/819.htm",
-    "title": "零刻 ME Pro 两盘位 NAS 新增英特尔奔腾银牌 J5005 款，准系统 999 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "97debb4de2bbb4a64ecce814",
-    "url": "https://news.mydrivers.com/1/1135/1135827.htm",
-    "title": "定价低于159元！2026款诺基亚102 4G功能机曝光：重回Pure字体",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4d45f8d227b3316c22d3ae99",
-    "url": "https://news.mydrivers.com/1/1135/1135827.htm",
-    "title": "定价低于159元！2026款诺基亚102 4G功能机曝光：重回Pure字体",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "4578dbd26d9f4c695034f697",
-    "url": "https://www.stcn.com/article/detail/4012997.html",
-    "title": "利好来了！AI算力，一则消息刷屏！AI硬件板块后市如何走？",
-    "source": "证券时报",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "0e3f02333f0804001cf3297f",
-    "url": "https://www.stcn.com/article/detail/4012997.html",
-    "title": "利好来了！AI算力，一则消息刷屏！AI硬件板块后市如何走？",
-    "source": "证券时报",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "3f698ac8542995009679dd94",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/12/detail_2026071210023858.html",
-    "title": "产线满负荷运转 花园新能源高端铜箔乘“算力东风”加速跑",
-    "source": "中国证券报",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "1c74647b530c1796f7709185",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/07/12/detail_2026071210023858.html",
-    "title": "产线满负荷运转 花园新能源高端铜箔乘“算力东风”加速跑",
-    "source": "中国证券报",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "58f76752060e68ad4167cc62",
-    "url": "https://www.ithome.com/0/975/795.htm",
-    "title": "华硕 ROG 龙王 4 颜值版水冷散热器新增 AMD 联名版本，2699 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "667793961fb2f4e713717a41",
-    "url": "https://www.ithome.com/0/975/795.htm",
-    "title": "华硕 ROG 龙王 4 颜值版水冷散热器新增 AMD 联名版本，2699 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "70509e162402e7a9b10d0e2d",
-    "url": "https://news.mydrivers.com/1/1135/1135823.htm",
-    "title": "先马推出LA100-360一体式水冷散热器：六年质保 黑白双色均279元",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "06fc652955fbc92dac17736c",
-    "url": "https://news.mydrivers.com/1/1135/1135823.htm",
-    "title": "先马推出LA100-360一体式水冷散热器：六年质保 黑白双色均279元",
-    "source": "快科技",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "1dbb10ceec9d2e3e8c8d0f56",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/964539/lorde-says-ray-ban-meta-ai-glasses-are-not-sexy",
-    "title": "Lorde说Ray-Ban Meta AI眼镜“一点都不性感”",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "bb252770d87272b60bafceaa",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/964539/lorde-says-ray-ban-meta-ai-glasses-are-not-sexy",
-    "title": "Lorde说Ray-Ban Meta AI眼镜“一点都不性感”",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "8b32daa86337d052c216add6",
-    "url": "https://www.theverge.com/tech/964519/apple-silicon-self-driving-car-ai-m7-ultra",
-    "title": "苹果失败的自动驾驶汽车项目留下了强大AI芯片的遗产",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "37ac7f0dea50460029d53de6",
-    "url": "https://www.theverge.com/tech/964519/apple-silicon-self-driving-car-ai-m7-ultra",
-    "title": "苹果失败的自动驾驶汽车项目留下了强大AI芯片的遗产",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "3343e363d4b95ce83830bbcf",
-    "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
-    "title": "与人工智能数据中心的斗争才刚刚开始",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "6d0303062d3a5e3b43849681",
-    "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
-    "title": "与人工智能数据中心的斗争才刚刚开始",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T06:27:30.641891+08:00"
-  },
-  {
-    "id": "ab0553716cb2a381311549d9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568762.htm",
-    "title": "初创公司Spectral Compute开发可在AMD硬件上运行的新型CUDA编译器",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "0aa779db4c89adc60fe821e9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568762.htm",
-    "title": "初创公司Spectral Compute开发可在AMD硬件上运行的新型CUDA编译器",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "3152a6ddb7ea8ee0362f9a3b",
-    "url": "https://www.ithome.com/0/975/865.htm",
-    "title": "黄仁勋：英伟达季度收入逼近千亿美元，Rubin Ultra 架构未延期",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "efc660b5b93ea803c5f1b8c1",
-    "url": "https://www.ithome.com/0/975/865.htm",
-    "title": "黄仁勋：英伟达季度收入逼近千亿美元，Rubin Ultra 架构未延期",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "d174c989ad5a43a85b4cde49",
-    "url": "https://www.tmtpost.com/8061844.html",
-    "title": "【钛晨报】加快推进新一代通信网、算力网建设，国常会最新部署；三星电子计划将龙仁首座芯片工厂的投产时间提前至2029年；美国消费信贷自2024年以来首次下降",
-    "source": "钛媒体",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "33b3a59137d47d68cbb62b7c",
-    "url": "https://www.tmtpost.com/8061844.html",
-    "title": "【钛晨报】加快推进新一代通信网、算力网建设，国常会最新部署；三星电子计划将龙仁首座芯片工厂的投产时间提前至2029年；美国消费信贷自2024年以来首次下降",
-    "source": "钛媒体",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "af3e3af3b0ad53e4ddb28dbc",
-    "url": "https://36kr.com/p/3893305996442118?f=rss",
-    "title": "8点1氪丨SK海力士CEO称史上最大存储短缺将在明年到来；苹果起诉OpenAI窃取商业机密‌；赛力斯预计上半年净亏损15亿元-18亿元",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "ba4322e63b35d23804167d30",
-    "url": "https://36kr.com/p/3893305996442118?f=rss",
-    "title": "8点1氪丨SK海力士CEO称史上最大存储短缺将在明年到来；苹果起诉OpenAI窃取商业机密‌；赛力斯预计上半年净亏损15亿元-18亿元",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "a0c977d0e1e00d8a76649ba4",
-    "url": "https://news.mydrivers.com/1/1135/1135897.htm",
-    "title": "AI需求外溢成熟制程 台积电新一轮涨价潮来袭",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "b444f83f8051e6877e482766",
-    "url": "https://news.mydrivers.com/1/1135/1135897.htm",
-    "title": "AI需求外溢成熟制程 台积电新一轮涨价潮来袭",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "597a9dc7c5d9c7baec45a4ca",
-    "url": "https://news.mydrivers.com/1/1135/1135890.htm",
-    "title": "美国越卡脖子国产设备越猛！中微5nm刻蚀机打入台积电：国产率飙到21%",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "c291f55830933d1c4df1c9c6",
-    "url": "https://news.mydrivers.com/1/1135/1135890.htm",
-    "title": "美国越卡脖子国产设备越猛！中微5nm刻蚀机打入台积电：国产率飙到21%",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "c75d5a531b8129ccb36948e4",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568736.htm",
-    "title": "台积电无法满足CoWoS需求 先进封装订单外溢至英特尔及本土竞争对手",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "a9e61ef97c0aa91301435404",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568736.htm",
-    "title": "台积电无法满足CoWoS需求 先进封装订单外溢至英特尔及本土竞争对手",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "54bd301f60a39a8ef2a40690",
-    "url": "https://www.ithome.com/0/975/868.htm",
-    "title": "光模块龙头中际旭创：二季度业绩严重不及预期、故意压制股价都是谣言",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "260daddbfe9860445f906a77",
-    "url": "https://www.ithome.com/0/975/868.htm",
-    "title": "光模块龙头中际旭创：二季度业绩严重不及预期、故意压制股价都是谣言",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "af95cbf5b98b31adbeee4cb4",
-    "url": "https://www.ithome.com/0/975/879.htm",
-    "title": "韩国央行：AI 驱动的半导体超级周期未结束，供应扩张受限将支撑长期增长",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "c20690698aa23a2fd1f87135",
-    "url": "https://www.ithome.com/0/975/879.htm",
-    "title": "韩国央行：AI 驱动的半导体超级周期未结束，供应扩张受限将支撑长期增长",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "a4dddf189b1717ee73d69943",
-    "url": "https://www.ifanr.com/1671746?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜曝苹果M7 Ultra最高支持1.5TB内存/海力士CEO:明年将迎史上最严峻储存短缺/马斯克奥特曼再次公开对垒",
-    "source": "爱范儿",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "b5d20c693ee52fc34a6ca490",
-    "url": "https://www.ifanr.com/1671746?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜曝苹果M7 Ultra最高支持1.5TB内存/海力士CEO:明年将迎史上最严峻储存短缺/马斯克奥特曼再次公开对垒",
-    "source": "爱范儿",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "8e85173f0a2c8e72478de6e1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568760.htm",
-    "title": "三星正研制PC专用AI芯片\"GAIA\" 惠普与联想已开启原型测试",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "65932f4278ca94cf1197fa73",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1568760.htm",
-    "title": "三星正研制PC专用AI芯片\"GAIA\" 惠普与联想已开启原型测试",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "5a8c5c3f3e1e9b95f043944c",
-    "url": "https://36kr.com/newsflashes/3893440881621760?f=rss",
-    "title": "高盛：AI或引爆美国通胀，存储暴涨是核心推手",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "63ee44967db602e4f2423486",
-    "url": "https://36kr.com/newsflashes/3893440881621760?f=rss",
-    "title": "高盛：AI或引爆美国通胀，存储暴涨是核心推手",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "d1d389e4571c20ca6da0d404",
-    "url": "https://36kr.com/p/3885232033378308?f=rss",
-    "title": "头部人形机器人关节公司半年再获新融资，同创伟业领投数亿元｜硬氪首发",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "88f47abff696388982556281",
-    "url": "https://36kr.com/p/3885232033378308?f=rss",
-    "title": "头部人形机器人关节公司半年再获新融资，同创伟业领投数亿元｜硬氪首发",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "348cf9255576758705e66915",
-    "url": "https://news.mydrivers.com/1/1135/1135878.htm",
-    "title": "宏碁Sospiro A15发布：小米17 Pro同款背屏设计 紫光展锐T615芯片",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "57cf42e713e1893e00257718",
-    "url": "https://news.mydrivers.com/1/1135/1135878.htm",
-    "title": "宏碁Sospiro A15发布：小米17 Pro同款背屏设计 紫光展锐T615芯片",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "9ed2aba87b82a3455859c4ab",
-    "url": "https://www.ithome.com/0/975/871.htm",
-    "title": "小鹏 MONA L03 将于 7 月 16 日慕尼黑全球上市，同步公布物理 AI 新进展",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "42252248fad6eb753a1a2da2",
-    "url": "https://www.ithome.com/0/975/871.htm",
-    "title": "小鹏 MONA L03 将于 7 月 16 日慕尼黑全球上市，同步公布物理 AI 新进展",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "f78a7bb9b40132633d1748b4",
-    "url": "https://www.ithome.com/0/975/885.htm",
-    "title": "努比亚 AI 宠物机器人 iMoochi 定档 7 月 17 日上线，主打情感陪伴与拟生命交互",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "d816fcb4b5c7f4145d3074e8",
-    "url": "https://www.ithome.com/0/975/885.htm",
-    "title": "努比亚 AI 宠物机器人 iMoochi 定档 7 月 17 日上线，主打情感陪伴与拟生命交互",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "7bae7b68274a483597330d0e",
-    "url": "https://www.ithome.com/0/975/862.htm",
-    "title": "宏碁 Sospiro A15 手机海外发布：1.88 寸背屏、紫光展锐 T615 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "3281d5915b9ace856ca60a5c",
-    "url": "https://www.ithome.com/0/975/862.htm",
-    "title": "宏碁 Sospiro A15 手机海外发布：1.88 寸背屏、紫光展锐 T615 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "a425838f689ddda920db857f",
-    "url": "https://www.cnbeta.com.tw/articles/science/1568730.htm",
-    "title": "日本科学家研发出可像芯片般控制热量的可编程智能材料",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "6f7424e213a92b95b12aab5f",
-    "url": "https://www.cnbeta.com.tw/articles/science/1568730.htm",
-    "title": "日本科学家研发出可像芯片般控制热量的可编程智能材料",
-    "source": "cnBeta",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "27cf390bd4d0e37feea1f881",
-    "url": "https://36kr.com/newsflashes/3893421931887111?f=rss",
-    "title": "韩国首尔综指下跌5%",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "91ea57732713e4ae8a657e56",
-    "url": "https://36kr.com/newsflashes/3893421931887111?f=rss",
-    "title": "韩国首尔综指下跌5%",
-    "source": "36氪",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "98c5c838d3e8cee999fb8810",
-    "url": "https://www.ithome.com/0/975/861.htm",
-    "title": "2025 年爱尔兰数据中心耗电量占全国 23%，逼近居民用电总量",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "bddfe153d222562056fdf8a7",
-    "url": "https://www.ithome.com/0/975/861.htm",
-    "title": "2025 年爱尔兰数据中心耗电量占全国 23%，逼近居民用电总量",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "5e82ad41927edefe7825bb43",
-    "url": "https://www.ithome.com/0/975/853.htm",
-    "title": "微星“超神”液冷 MEG CORELIQUID E15 360 发售，2599 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "cf21ddb1d187205693c3c67c",
-    "url": "https://www.ithome.com/0/975/853.htm",
-    "title": "微星“超神”液冷 MEG CORELIQUID E15 360 发售，2599 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "4b01e41b50f1cf862cbf9ccf",
-    "url": "https://news.mydrivers.com/1/1135/1135888.htm",
-    "title": "贾跃亭：孩子痴迷我们机器人哭着不肯下课 妈妈买了一台才罢休",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "2f7710263d32f01d07ddd612",
-    "url": "https://news.mydrivers.com/1/1135/1135888.htm",
-    "title": "贾跃亭：孩子痴迷我们机器人哭着不肯下课 妈妈买了一台才罢休",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "0981a199840d7a34621e079a",
-    "url": "https://news.mydrivers.com/1/1135/1135885.htm",
-    "title": "MSI Afterburner即将加入VF热图：GPU Boost可视化",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "db1c85033845f8337af6a2b6",
-    "url": "https://news.mydrivers.com/1/1135/1135885.htm",
-    "title": "MSI Afterburner即将加入VF热图：GPU Boost可视化",
-    "source": "快科技",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "5b1297f0e77daeea34e885e2",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_a1dcaacc0394430fa13197ef3946dece.html",
-    "title": "工业和信息化部举行“亚太经合组织（APEC）2026年数字和人工智能部长会议及数字周相关活动新闻通气会”",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "3ce913e97cd404502e31b53d",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_a1dcaacc0394430fa13197ef3946dece.html",
-    "title": "工业和信息化部举行“亚太经合组织（APEC）2026年数字和人工智能部长会议及数字周相关活动新闻通气会”",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "2384f6e2ae8d7b225546f02c",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7b206a82ae3844fd981ff3e42daf0267.html",
-    "title": "李乐成率团出席联合国人工智能治理全球对话首次会议等系列活动",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "6538c27ac1e1193ad996f09c",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7b206a82ae3844fd981ff3e42daf0267.html",
-    "title": "李乐成率团出席联合国人工智能治理全球对话首次会议等系列活动",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "1dbb10ceec9d2e3e8c8d0f56",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/964539/lorde-says-ray-ban-meta-ai-glasses-are-not-sexy",
-    "title": "Lorde说Ray-Ban Meta AI眼镜“一点都不性感”",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "bb252770d87272b60bafceaa",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/964539/lorde-says-ray-ban-meta-ai-glasses-are-not-sexy",
-    "title": "Lorde说Ray-Ban Meta AI眼镜“一点都不性感”",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "56eadaf8fef1096afad18fe7",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260710_1406433.html",
-    "title": "关于第四监管周期省级电网输配电价、区域电网输电价格及有关事项的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "7dfb68641c38b59c0e6df6f7",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260710_1406433.html",
-    "title": "关于第四监管周期省级电网输配电价、区域电网输电价格及有关事项的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "2741422df89d9d841cbf105d",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202606/t20260625_1406081.html",
-    "title": "关于印发《新型能源体系建设“十五五”规划》的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "6c6a231a897e8a407e6b0e4e",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202606/t20260625_1406081.html",
-    "title": "关于印发《新型能源体系建设“十五五”规划》的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "8b32daa86337d052c216add6",
-    "url": "https://www.theverge.com/tech/964519/apple-silicon-self-driving-car-ai-m7-ultra",
-    "title": "苹果失败的自动驾驶汽车项目留下了强大AI芯片的遗产",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "37ac7f0dea50460029d53de6",
-    "url": "https://www.theverge.com/tech/964519/apple-silicon-self-driving-car-ai-m7-ultra",
-    "title": "苹果失败的自动驾驶汽车项目留下了强大AI芯片的遗产",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "3343e363d4b95ce83830bbcf",
-    "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
-    "title": "与人工智能数据中心的斗争才刚刚开始",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
-    "id": "6d0303062d3a5e3b43849681",
-    "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
-    "title": "与人工智能数据中心的斗争才刚刚开始",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-13T10:37:54.199526+08:00"
-  },
-  {
     "id": "2d44601f5a011106212be425",
     "url": "https://36kr.com/p/3879780282495236?f=rss",
     "title": "AI家庭智能硬件公司获数千万元融资，首款产品今年上线海外｜硬氪首发",
@@ -3974,5 +3134,369 @@
     "title": "我讨厌我不讨厌这首和Suno一起做的歌",
     "source": "The Verge AI",
     "sent_at": "2026-07-20T05:36:22.361516+08:00"
+  },
+  {
+    "id": "5ed7621c8125776ba97f47c6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569614.htm",
+    "title": "微软与AMD扩大合作 将在Azure部署下一代AI芯片",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "ae4ada91de38b2b3bb6379f6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569614.htm",
+    "title": "微软与AMD扩大合作 将在Azure部署下一代AI芯片",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "91391c7f89efdc2cb4cbe4bf",
+    "url": "https://www.ithome.com/0/979/235.htm",
+    "title": "微软将在 Azure 云服务上部署 AMD Helios 机架系统，用于 AI 推理",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "4bb0108b81fcfb7eb747849f",
+    "url": "https://www.ithome.com/0/979/235.htm",
+    "title": "微软将在 Azure 云服务上部署 AMD Helios 机架系统，用于 AI 推理",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "e34cb401c7e817cf615eef07",
+    "url": "https://36kr.com/p/3903710346790535?f=rss",
+    "title": "氪星晚报｜SpaceX将“星舰”第13次试飞推迟至7月23日；马斯克称特斯拉FSD会模仿驾驶风格；我国人形机器人整机产品超全球半数",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9e9d9c6b3e449a31dcbde47a",
+    "url": "https://36kr.com/p/3903710346790535?f=rss",
+    "title": "氪星晚报｜SpaceX将“星舰”第13次试飞推迟至7月23日；马斯克称特斯拉FSD会模仿驾驶风格；我国人形机器人整机产品超全球半数",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "7a1369392e2013f60a054637",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569596.htm",
+    "title": "三星V10 NAND产能助力却恐引发AI基础设施行业供应紧缺",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "c8c93be364a56cbd885d3441",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569596.htm",
+    "title": "三星V10 NAND产能助力却恐引发AI基础设施行业供应紧缺",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "6c5682c2f9276a66781ab556",
+    "url": "https://www.ithome.com/0/979/250.htm",
+    "title": "消息称小鹏汽车 AI Infra 负责人陆思渊将离职，下一站是 OpenAI",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "e11b3e672b7987e1d9a052d9",
+    "url": "https://www.ithome.com/0/979/250.htm",
+    "title": "消息称小鹏汽车 AI Infra 负责人陆思渊将离职，下一站是 OpenAI",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9608bde9b0fc027873c8c7a4",
+    "url": "https://36kr.com/p/3903687507904387?f=rss",
+    "title": "WAIC上，AI开始接管人类的欲望",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "24e8d8e844723a5d357fae86",
+    "url": "https://36kr.com/p/3903687507904387?f=rss",
+    "title": "WAIC上，AI开始接管人类的欲望",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9af2f5cd23db0dbea4dae8b6",
+    "url": "https://36kr.com/p/3903761449617027?f=rss",
+    "title": "硬氪首发 | 一台80cm高的毛绒人形机器人，配一套面向未来的自研OS系统",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "8796ca5ccea5655164f47611",
+    "url": "https://36kr.com/p/3903761449617027?f=rss",
+    "title": "硬氪首发 | 一台80cm高的毛绒人形机器人，配一套面向未来的自研OS系统",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "f24c77a02ea76a4900087058",
+    "url": "https://www.solidot.org/story?sid=84869",
+    "title": "LibreOffice 再次谴责微软文档使用的私有格式",
+    "source": "Solidot",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "7041dd51f85db5123cf771b7",
+    "url": "https://www.solidot.org/story?sid=84869",
+    "title": "LibreOffice 再次谴责微软文档使用的私有格式",
+    "source": "Solidot",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "a26a6589cab8f78ef0fba2f3",
+    "url": "https://36kr.com/p/3903739699005058?f=rss",
+    "title": "硬氪首发 | 离子束装备商获超亿元融资，已批量导入光通信、核聚变、量子计算头部客户",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "a6dea1239115106e58fa0754",
+    "url": "https://36kr.com/p/3903739699005058?f=rss",
+    "title": "硬氪首发 | 离子束装备商获超亿元融资，已批量导入光通信、核聚变、量子计算头部客户",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "711f8b5a47e6123ef567ad8a",
+    "url": "https://www.ithome.com/0/979/251.htm",
+    "title": "消息称谷歌正研发全新 Frozen v2 芯片，可大幅提升 Gemini 模型运行效率",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "314f615a02f6b3028b97c21b",
+    "url": "https://www.ithome.com/0/979/251.htm",
+    "title": "消息称谷歌正研发全新 Frozen v2 芯片，可大幅提升 Gemini 模型运行效率",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "30b4e98447d8f746e9abc222",
+    "url": "https://www.ithome.com/0/979/234.htm",
+    "title": "调查显示：苹果产品涨价致超九成用户调整购买行为，超 1/3 将降低升级频率",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "d85f2cd14d4901c8e66cf54d",
+    "url": "https://www.ithome.com/0/979/234.htm",
+    "title": "调查显示：苹果产品涨价致超九成用户调整购买行为，超 1/3 将降低升级频率",
+    "source": "IT之家",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "da6e0e1cd543ed5c7686d966",
+    "url": "https://news.mydrivers.com/1/1137/1137788.htm",
+    "title": "机圈冰火两重天！大盘跌了2% 华为却逆势大涨",
+    "source": "快科技",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "07e62d88db92455cbb985ab2",
+    "url": "https://news.mydrivers.com/1/1137/1137788.htm",
+    "title": "机圈冰火两重天！大盘跌了2% 华为却逆势大涨",
+    "source": "快科技",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "5e5c5853d36b6a9cc5d11fbc",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569612.htm",
+    "title": "谷歌研发全新“Frozen”专用芯片 大幅提升AI模型运行效率",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "26fcdf8ea8ad1e3ceb7afb7a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1569612.htm",
+    "title": "谷歌研发全新“Frozen”专用芯片 大幅提升AI模型运行效率",
+    "source": "cnBeta",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "d81973a4913a3b3f7c126e04",
+    "url": "https://36kr.com/newsflashes/3903980483331717?f=rss",
+    "title": "美股大型科技股盘前多数上涨，闪迪涨超3%",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "778ac3f5ac86f3e53984cf86",
+    "url": "https://36kr.com/newsflashes/3903980483331717?f=rss",
+    "title": "美股大型科技股盘前多数上涨，闪迪涨超3%",
+    "source": "36氪",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "3c80faf05b225c0adbb9dc2d",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-21/doc-iniipats8130955.shtml",
+    "title": "微软与AMD拓展Azure AI和HPC基础设施。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "38167ec1b7084f4c66fb3f2e",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-21/doc-iniipats8130955.shtml",
+    "title": "微软与AMD拓展Azure AI和HPC基础设施。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "e38c35998e1a92896af7d2a1",
+    "url": "https://newsroom.amd.com/news/microsoft-azure-ai-infrastructure/",
+    "title": "Microsoft 将部署下一代 AMD Instinct 和 AMD EPYC 处理器，以扩大长期战略合作关系",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "413ee15749f9397726299912",
+    "url": "https://newsroom.amd.com/news/microsoft-azure-ai-infrastructure/",
+    "title": "Microsoft 将部署下一代 AMD Instinct 和 AMD EPYC 处理器，以扩大长期战略合作关系",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "c40f97dfdbde4701f9dfe95a",
+    "url": "https://blogs.nvidia.com/blog/siggraph-news-2026/",
+    "title": "在SIGGRAPH，NVIDIA推动图形与仿真与代理人工智能的发展",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "c98dc91fa199366864fc90e0",
+    "url": "https://blogs.nvidia.com/blog/siggraph-news-2026/",
+    "title": "在SIGGRAPH，NVIDIA推动图形与仿真与代理人工智能的发展",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "af4560cf6a7ce28d6136fb71",
+    "url": "https://blogs.nvidia.com/blog/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin/",
+    "title": "百时美施贵宝在NVIDIA Vera Rubin打造生命科学行业最先进的人工智能工厂",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "37d0ca88a851574f3a4fc5f1",
+    "url": "https://blogs.nvidia.com/blog/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin/",
+    "title": "百时美施贵宝在NVIDIA Vera Rubin打造生命科学行业最先进的人工智能工厂",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "50bfae33d262a4f8c0f6bfb9",
+    "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_810b809dc0c4454ca8186b06757333b1.html",
+    "title": "习近平主席出席二〇二六世界人工智能大会暨人工智能全球治理高级别会议系列活动纪实",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "2c49b2670ee27bfdd0345242",
+    "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_810b809dc0c4454ca8186b06757333b1.html",
+    "title": "习近平主席出席二〇二六世界人工智能大会暨人工智能全球治理高级别会议系列活动纪实",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "cfac7e4a8a63c85d8c2b3330",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_eff1f6a667254e58876fa95279c2766d.html",
+    "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主席声明（全文）",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "22605295b32e1b8025313c90",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_eff1f6a667254e58876fa95279c2766d.html",
+    "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主席声明（全文）",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "a5ab872c216c2f944ec77d4d",
+    "url": "https://openai.com/index/safety-alignment-long-horizon-models",
+    "title": "长视野模型时代的安全性与对齐",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "2e7de235aec58a46244e51f5",
+    "url": "https://openai.com/index/safety-alignment-long-horizon-models",
+    "title": "长视野模型时代的安全性与对齐",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "f43c3eb424ffaf3264cdbd4f",
+    "url": "https://techcrunch.com/2026/07/20/openai-is-scared-of-open-weight-models-should-the-us-be/",
+    "title": "OpenAI害怕开放权重模型。美国应该这样吗？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "637f19ed6d8034a13d2e4fcb",
+    "url": "https://techcrunch.com/2026/07/20/openai-is-scared-of-open-weight-models-should-the-us-be/",
+    "title": "OpenAI害怕开放权重模型。美国应该这样吗？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "28429de772d3a99fdfef26ef",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/967781/chinese-ai-models-open-source-moonshot-kimi-k3-alibaba-qwen",
+    "title": "中国对美国人工智能主导地位的双重打击",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "aaeede7b98350c92c5af557b",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/967781/chinese-ai-models-open-source-moonshot-kimi-k3-alibaba-qwen",
+    "title": "中国对美国人工智能主导地位的双重打击",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "88aa02fac6f5078862a710ff",
+    "url": "https://techcrunch.com/2026/07/20/google-is-working-on-a-new-ai-chip-designed-to-make-gemini-more-efficient/",
+    "title": "谷歌正在研发一款新型人工智能芯片，旨在提升Gemini的效率",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "d208b7958ea3bb9ff04d05bc",
+    "url": "https://techcrunch.com/2026/07/20/google-is-working-on-a-new-ai-chip-designed-to-make-gemini-more-efficient/",
+    "title": "谷歌正在研发一款新型人工智能芯片，旨在提升Gemini的效率",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9fe76ef940d5426ed0344436",
+    "url": "https://techcrunch.com/2026/07/20/ais-most-important-protocol-is-getting-a-little-bit-easier-to-use/",
+    "title": "人工智能最重要的协议正在变得更易使用一些",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "cb1b616760e2488fab7f8636",
+    "url": "https://techcrunch.com/2026/07/20/ais-most-important-protocol-is-getting-a-little-bit-easier-to-use/",
+    "title": "人工智能最重要的协议正在变得更易使用一些",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9dadea69d5264d665c5c8b69",
+    "url": "https://techcrunch.com/2026/07/20/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai/",
+    "title": "Adobe 相机应用的新功能将利用 AI 对你的照片进行点评",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
+  },
+  {
+    "id": "9aed9e5304ee88f608b5e992",
+    "url": "https://techcrunch.com/2026/07/20/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai/",
+    "title": "Adobe 相机应用的新功能将利用 AI 对你的照片进行点评",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-21T05:50:06.917968+08:00"
   }
 ]
