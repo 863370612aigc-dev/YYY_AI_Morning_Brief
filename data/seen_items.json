@@ -2546,5 +2546,369 @@
     "title": "Monday.com 是最新一家将裁员归咎于人工智能的科技公司——这里还有另外20家",
     "source": "TechCrunch AI",
     "sent_at": "2026-07-27T05:41:27.370392+08:00"
+  },
+  {
+    "id": "82b41c67166e41737b8b81b7",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-28/doc-inikhyqk8182076.shtml",
+    "title": "苹果市值超越英伟达重回全球第一",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "50e848b1d7074c5e59614d41",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-28/doc-inikhyqk8182076.shtml",
+    "title": "苹果市值超越英伟达重回全球第一",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "8b9a74b675c0d9b4fe1b1f1e",
+    "url": "https://news.mydrivers.com/1/1139/1139426.htm",
+    "title": "全球市值冠军再易主！苹果总市值超越英伟达 重返全球第一",
+    "source": "快科技",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "da18d1b390f5a0b44dff1652",
+    "url": "https://news.mydrivers.com/1/1139/1139426.htm",
+    "title": "全球市值冠军再易主！苹果总市值超越英伟达 重返全球第一",
+    "source": "快科技",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "ae59804e0a3a8b99db95a0cf",
+    "url": "https://www.ithome.com/0/982/264.htm",
+    "title": "英伟达 CUDA 的 20 年护城河一个周末崩了，Claude 独自跑通 AMD 新 GPU",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "cee99d551f5138aa8cfbc9d3",
+    "url": "https://www.ithome.com/0/982/264.htm",
+    "title": "英伟达 CUDA 的 20 年护城河一个周末崩了，Claude 独自跑通 AMD 新 GPU",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "f19360d036ab3e1985f317dd",
+    "url": "https://www.tmtpost.com/8080820.html",
+    "title": "维谛技术田军：电链与冷链将重构AI算力基础设施",
+    "source": "钛媒体",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "3300ad3079c17761b691e72a",
+    "url": "https://www.tmtpost.com/8080820.html",
+    "title": "维谛技术田军：电链与冷链将重构AI算力基础设施",
+    "source": "钛媒体",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "86e9239f2f85e351a9c9c1ba",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-28/doc-inikhyqk8149642.shtml",
+    "title": "7月28日美股成交额前20：芯片股普跌，SK海力士破发",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "545f3d874ca8272424e2c203",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-28/doc-inikhyqk8149642.shtml",
+    "title": "7月28日美股成交额前20：芯片股普跌，SK海力士破发",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "b63d992787946bd5fe381bdf",
+    "url": "https://www.ithome.com/0/982/251.htm",
+    "title": "英伟达投资 OpenAI 联合创始人苏茨克维 AI 实验室 SSI，进一步拓展自身算力版图",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "58c9003a7ef1e77322427a8e",
+    "url": "https://www.ithome.com/0/982/251.htm",
+    "title": "英伟达投资 OpenAI 联合创始人苏茨克维 AI 实验室 SSI，进一步拓展自身算力版图",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "64acff85b25a1a555af4a60f",
+    "url": "https://www.ithome.com/0/982/250.htm",
+    "title": "股价持续承压，微软面临算力分配关键抉择",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "fcb36690e9bc88b5348a079b",
+    "url": "https://www.ithome.com/0/982/250.htm",
+    "title": "股价持续承压，微软面临算力分配关键抉择",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "f48e7fd72b5d5a0f747943e7",
+    "url": "https://36kr.com/p/3913320648971395?f=rss",
+    "title": "氪星晚报｜美国大型企业告别裁员潮重启招聘；英伟达、微软、IBM等数十家企业成立新联盟，旨在共同保障AI安全；《光伏行业成本核算模型通则》发布，引导行业有序竞争",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "23efde8cd7d71cf513504543",
+    "url": "https://36kr.com/p/3913320648971395?f=rss",
+    "title": "氪星晚报｜美国大型企业告别裁员潮重启招聘；英伟达、微软、IBM等数十家企业成立新联盟，旨在共同保障AI安全；《光伏行业成本核算模型通则》发布，引导行业有序竞争",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "8d2016d5d36eeed63dcee9c7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570518.htm",
+    "title": "英伟达押注OpenAI联合创始人全新AI实验室 拓宽算力布局版图",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "4881d121a3fd94c13fd0a9c0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570518.htm",
+    "title": "英伟达押注OpenAI联合创始人全新AI实验室 拓宽算力布局版图",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "5a8bd803803837433d28595c",
+    "url": "https://www.ithome.com/0/982/260.htm",
+    "title": "科技行业力挺开源 AI，Anthropic 因保持沉默遭同行批评",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "53780f585a810991403b8515",
+    "url": "https://www.ithome.com/0/982/260.htm",
+    "title": "科技行业力挺开源 AI，Anthropic 因保持沉默遭同行批评",
+    "source": "IT之家",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "e6a48dba73929b227b331529",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570510.htm",
+    "title": "新加坡初创公司推出GELIX 1 AI芯片 宣称可本地运行千亿参数模型",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "d52213b8cddff7f8fc4e99a3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570510.htm",
+    "title": "新加坡初创公司推出GELIX 1 AI芯片 宣称可本地运行千亿参数模型",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "7cea6aa1509c7a46d34b5ed2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570502.htm",
+    "title": "NVIDIA联合微软等科技巨头成立开放安全AI联盟 倡导开源模型安全防御",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "4fe10189183041f79dbec420",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570502.htm",
+    "title": "NVIDIA联合微软等科技巨头成立开放安全AI联盟 倡导开源模型安全防御",
+    "source": "cnBeta",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "b8985b0487398f44d9dd88e5",
+    "url": "https://www.solidot.org/story?sid=84928",
+    "title": "华为据报道在建造内存芯片工厂",
+    "source": "Solidot",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "f57f7d06061ce6a4dc0d36aa",
+    "url": "https://www.solidot.org/story?sid=84928",
+    "title": "华为据报道在建造内存芯片工厂",
+    "source": "Solidot",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "61c016514a9f8cecbfc6fcbc",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/971281/nvidia-open-secure-ai-alliance-cybersecurity",
+    "title": "英伟达、Microsoft推出开放AI安全联盟——不含OpenAI、谷歌或Anthropic",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "dcbfccf5e0b046862f8e1aa2",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/971281/nvidia-open-secure-ai-alliance-cybersecurity",
+    "title": "英伟达、Microsoft推出开放AI安全联盟——不含OpenAI、谷歌或Anthropic",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "181618e43cf8bf9dc4ad9ab2",
+    "url": "https://news.mydrivers.com/1/1139/1139430.htm",
+    "title": "全球首次！天舟十号完成400V高压电源在轨验证 太空供电迎来革新",
+    "source": "快科技",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "a43ad7e49fad64dba9333e12",
+    "url": "https://news.mydrivers.com/1/1139/1139430.htm",
+    "title": "全球首次！天舟十号完成400V高压电源在轨验证 太空供电迎来革新",
+    "source": "快科技",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "1b1599569c42fc6498ad2046",
+    "url": "https://36kr.com/newsflashes/3913888329782406?f=rss",
+    "title": "美股大型科技股盘前普涨，特斯拉涨超1%",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "88f70b577844604cc93f0ab4",
+    "url": "https://36kr.com/newsflashes/3913888329782406?f=rss",
+    "title": "美股大型科技股盘前普涨，特斯拉涨超1%",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "0512006c9b427ef5b5d3f696",
+    "url": "https://36kr.com/p/3913736066028932?f=rss",
+    "title": "清华博士团队创业，这家公司要给飞机做氢能「心脏」｜36氪首发",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "60261a80f4722204f69a224a",
+    "url": "https://36kr.com/p/3913736066028932?f=rss",
+    "title": "清华博士团队创业，这家公司要给飞机做氢能「心脏」｜36氪首发",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "f06eb8a51c0c6aa075bfee8f",
+    "url": "https://36kr.com/newsflashes/3913855181018503?f=rss",
+    "title": "长芯博创：控股子公司签署约45亿元光纤光缆销售长期合作协议",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "7ec036848af54d328a16dbfc",
+    "url": "https://36kr.com/newsflashes/3913855181018503?f=rss",
+    "title": "长芯博创：控股子公司签署约45亿元光纤光缆销售长期合作协议",
+    "source": "36氪",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "3dd770bab6d8178351d7a8cb",
+    "url": "https://techcrunch.com/2026/07/27/power-up-your-ai-infrastructure-a-first-look-at-the-smart-systems-stage-agenda-at-techcrunch-disrupt-2026/",
+    "title": "为你的人工智能基础设施提供动力！TechCrunch Disrupt 2026智能系统阶段议程的首次预览",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "be26f85fa90dae1d812477cc",
+    "url": "https://techcrunch.com/2026/07/27/power-up-your-ai-infrastructure-a-first-look-at-the-smart-systems-stage-agenda-at-techcrunch-disrupt-2026/",
+    "title": "为你的人工智能基础设施提供动力！TechCrunch Disrupt 2026智能系统阶段议程的首次预览",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "6c204c425234342b8e0fa942",
+    "url": "https://blogs.nvidia.com/blog/vera-cpu-eda/",
+    "title": "NVIDIA 利用 Vera CPU 加速下一代 CPU 和 GPU 的设计",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "a6a7a459e1731d8d72f182ee",
+    "url": "https://blogs.nvidia.com/blog/vera-cpu-eda/",
+    "title": "NVIDIA 利用 Vera CPU 加速下一代 CPU 和 GPU 的设计",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "dd98f963f3b250f71b382733",
+    "url": "https://techcrunch.com/2026/07/27/microsoft-launches-its-first-cyber-model-and-a-new-agentic-cybersecurity-system/",
+    "title": "Microsoft推出首个网络安全模型，并推出新的代理型网络安全系统",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "19a5d34249da3d11cb918d7a",
+    "url": "https://techcrunch.com/2026/07/27/microsoft-launches-its-first-cyber-model-and-a-new-agentic-cybersecurity-system/",
+    "title": "Microsoft推出首个网络安全模型，并推出新的代理型网络安全系统",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "f98543da0b639b26ac89d156",
+    "url": "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/",
+    "title": "Ilya Sutskever的Safe Superintelligence与英伟达合作，推动其人工智能研究规模化",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "78905163e52343dc64c7d632",
+    "url": "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/",
+    "title": "Ilya Sutskever的Safe Superintelligence与英伟达合作，推动其人工智能研究规模化",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "534e0e777dc12da35ef1e2f6",
+    "url": "https://newsroom.amd.com/news/amd-and-korea-s-ministry-of-science-and-ict-partner-to-advance-a-sovereign-ai-ecosystem/",
+    "title": "AMD与韩国科学与信息通信技术部携手推进主权人工智能生态系统",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "44e34766969ece07e73650ad",
+    "url": "https://newsroom.amd.com/news/amd-and-korea-s-ministry-of-science-and-ict-partner-to-advance-a-sovereign-ai-ecosystem/",
+    "title": "AMD与韩国科学与信息通信技术部携手推进主权人工智能生态系统",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "9a5f660e760ee4a4fc27f9b5",
+    "url": "https://techcrunch.com/2026/07/27/satya-nadella-says-companies-that-trust-one-ai-for-everything-may-not-survive/",
+    "title": "萨蒂亚·纳德拉表示，完全信任一个人工智能处理一切的公司可能难以存活",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "34ebc3129274867f6907e6d2",
+    "url": "https://techcrunch.com/2026/07/27/satya-nadella-says-companies-that-trust-one-ai-for-everything-may-not-survive/",
+    "title": "萨蒂亚·纳德拉表示，完全信任一个人工智能处理一切的公司可能难以存活",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "db9d0913513df69e6eee2103",
+    "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
+    "title": "人工智能如何拓展人们的工作内容",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "c8e6b0f5900bbafe47701e66",
+    "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
+    "title": "人工智能如何拓展人们的工作内容",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "a0ef9ae849bd185a3defc348",
+    "url": "https://techcrunch.com/2026/07/27/openais-hugging-face-breach-has-reignited-the-debate-over-alignment-and-control/",
+    "title": "OpenAI的Hugging Face泄露事件重新点燃了关于阵营和控制权的争论",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
+  },
+  {
+    "id": "fb0359f2b80bd06f100273cc",
+    "url": "https://techcrunch.com/2026/07/27/openais-hugging-face-breach-has-reignited-the-debate-over-alignment-and-control/",
+    "title": "OpenAI的Hugging Face泄露事件重新点燃了关于阵营和控制权的争论",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-28T05:49:08.689051+08:00"
   }
 ]
