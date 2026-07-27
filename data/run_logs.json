@@ -910,5 +910,18 @@
     "errors": [
       "Deduplicated 6 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-07-28",
+    "started_at": "2026-07-28T07:33:09.394722+08:00",
+    "finished_at": "2026-07-28T07:33:09.394982+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
   }
 ]
