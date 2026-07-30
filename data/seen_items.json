@@ -1,733 +1,5 @@
 [
   {
-    "id": "f3f41ebb78c36319e05e4756",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569890.htm",
-    "title": "AMD将向Anthropic至多投资50亿美元 后者将采购至多2吉瓦Instinct MI450芯片",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "93a4da1c1da9a732db404aa7",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569890.htm",
-    "title": "AMD将向Anthropic至多投资50亿美元 后者将采购至多2吉瓦Instinct MI450芯片",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "acdf0a890a6170668436b6fd",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569898.htm",
-    "title": "AMD最高将向Anthropic投资500亿美元 同步达成算力供货合作",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "fa5caa2f84ec450bdc2ef966",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569898.htm",
-    "title": "AMD最高将向Anthropic投资500亿美元 同步达成算力供货合作",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "7bbe4de15c5d4a8366b779b7",
-    "url": "https://www.ithome.com/0/980/309.htm",
-    "title": "消息称 AMD 与 Anthropic 签署数百亿美元芯片采购协议，并最高向 Anthropic 投资 50 亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "b2ac76cd40c975ce36106167",
-    "url": "https://www.ithome.com/0/980/309.htm",
-    "title": "消息称 AMD 与 Anthropic 签署数百亿美元芯片采购协议，并最高向 Anthropic 投资 50 亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "7962d6aa49515b1eeb963c1f",
-    "url": "https://news.mydrivers.com/1/1138/1138337.htm",
-    "title": "黄仁勋高情商表态：开源AI会让美国更安全 AI竞赛中美都会赢",
-    "source": "快科技",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "a6a672b1b89b3a68e1c8ae53",
-    "url": "https://news.mydrivers.com/1/1138/1138337.htm",
-    "title": "黄仁勋高情商表态：开源AI会让美国更安全 AI竞赛中美都会赢",
-    "source": "快科技",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "1af95e8e8791262392d24a36",
-    "url": "https://www.tmtpost.com/8075874.html",
-    "title": "价值判断：跌停板的投资机会和风险提示（7月21日）｜上市公司观察",
-    "source": "钛媒体",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "ac728309493d4579a0c52e39",
-    "url": "https://www.tmtpost.com/8075874.html",
-    "title": "价值判断：跌停板的投资机会和风险提示（7月21日）｜上市公司观察",
-    "source": "钛媒体",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "cecea29be79200e5c7cfb51c",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003093",
-    "title": "特斯拉CEO埃隆·马斯克： 公司将布局一批 “高风险、高回报” 的 AI 芯片项目，研发重心主要服务于 Optimus",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "03d1dcd8898187137bb46e32",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003093",
-    "title": "特斯拉CEO埃隆·马斯克： 公司将布局一批 “高风险、高回报” 的 AI 芯片项目，研发重心主要服务于 Optimus",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "39b001d50830d1224fe34c04",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003088",
-    "title": "特斯拉CEO埃隆·马斯克： Optimus 人形机器人将是特斯拉最难量产扩产的产品。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "1452b551029579deafbcd9e3",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003088",
-    "title": "特斯拉CEO埃隆·马斯克： Optimus 人形机器人将是特斯拉最难量产扩产的产品。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "aabfb512ede075cde4c0cb1b",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003090",
-    "title": "特斯拉CEO埃隆·马斯克： Optimus 将是首款可应用于日常生活、具备实用价值的人形机器人。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "1318fbacb720a5c90ca73704",
-    "url": "https://finance.sina.com.cn/7x24/#id=5003090",
-    "title": "特斯拉CEO埃隆·马斯克： Optimus 将是首款可应用于日常生活、具备实用价值的人形机器人。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "8298d0b9a2aa41678d341c53",
-    "url": "https://blogs.nvidia.com/blog/medical-physics-simulation-open-source/",
-    "title": "NVIDIA 开源首个 GPU 加速医学物理模拟框架",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "eeee500f4cee6387532c73ab",
-    "url": "https://blogs.nvidia.com/blog/medical-physics-simulation-open-source/",
-    "title": "NVIDIA 开源首个 GPU 加速医学物理模拟框架",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "68f01cf2e705cf4d57d38f21",
-    "url": "https://blogs.nvidia.com/blog/wistron-manufacturing-texas/",
-    "title": "沃斯堡建厂：Wistron开设先进制造工厂，生产NVIDIA AI系统",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "e8650250ac8ee37316fa5088",
-    "url": "https://blogs.nvidia.com/blog/wistron-manufacturing-texas/",
-    "title": "沃斯堡建厂：Wistron开设先进制造工厂，生产NVIDIA AI系统",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "f34bf557d91a10e9c6bf3896",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/969285/amd-anthropic-ai-infrastructure-deal",
-    "title": "AMD承诺向Anthropic投资最高50亿美元",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "e01f988acfb490f5a16ad42f",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/969285/amd-anthropic-ai-infrastructure-deal",
-    "title": "AMD承诺向Anthropic投资最高50亿美元",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "ececffa80a46d42dfb36b203",
-    "url": "https://36kr.com/newsflashes/3906808923837829?f=rss",
-    "title": "美股大型科技股盘前涨跌不一，英特尔跌超4%",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "8720f7b23e12fa07228187f6",
-    "url": "https://36kr.com/newsflashes/3906808923837829?f=rss",
-    "title": "美股大型科技股盘前涨跌不一，英特尔跌超4%",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "d866aa4dfc58c9d24bbf4b56",
-    "url": "https://www.ithome.com/0/980/322.htm",
-    "title": "OpenAI 拟投资 200 亿美元在美国新建数据中心，到 2030 年算力支出预期上调至近 7500 亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "e23eeba0e249ef55cf980c8f",
-    "url": "https://www.ithome.com/0/980/322.htm",
-    "title": "OpenAI 拟投资 200 亿美元在美国新建数据中心，到 2030 年算力支出预期上调至近 7500 亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "c75ad73a2387030a6d71a8b6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569894.htm",
-    "title": "SpaceXAI筹划在得克萨斯州大规模扩建数据中心",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "cd9135a434cdeee421727e5e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569894.htm",
-    "title": "SpaceXAI筹划在得克萨斯州大规模扩建数据中心",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "5471a276c439373481c1f6d4",
-    "url": "https://36kr.com/p/3906043683296648?f=rss",
-    "title": "8点1氪丨怡颗莓回应“检出致癌物”；美团否认上线“本科专送”“硕士优送”等配送服务；美方喊话三星电子、SK海力士分享超额利润",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "e09407a24fc157423d0f665e",
-    "url": "https://36kr.com/p/3906043683296648?f=rss",
-    "title": "8点1氪丨怡颗莓回应“检出致癌物”；美团否认上线“本科专送”“硕士优送”等配送服务；美方喊话三星电子、SK海力士分享超额利润",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "082c4173c70b04519142ea2a",
-    "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
-    "title": "与埃芬汉县社区共同建设人工智能基础设施",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "118187f09b87bcce6ea7973b",
-    "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
-    "title": "与埃芬汉县社区共同建设人工智能基础设施",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "29b7a9c1073aaa5381e1896a",
-    "url": "https://www.ithome.com/0/980/316.htm",
-    "title": "三星最轻折叠屏手机 Galaxy Z Flip8 发布，8999 元起",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "3e8ed6c493ae720422e367f3",
-    "url": "https://www.ithome.com/0/980/316.htm",
-    "title": "三星最轻折叠屏手机 Galaxy Z Flip8 发布，8999 元起",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "e4b8c6569edf43dcbebf8641",
-    "url": "https://36kr.com/newsflashes/3906798084478088?f=rss",
-    "title": "AMD与Anthropic签署重大芯片及投资协议",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "a75ccca94767561a834c79b6",
-    "url": "https://36kr.com/newsflashes/3906798084478088?f=rss",
-    "title": "AMD与Anthropic签署重大芯片及投资协议",
-    "source": "36氪",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "1c71d7a5b113d32e32a8bab3",
-    "url": "https://www.ithome.com/0/980/317.htm",
-    "title": "三星发布 Galaxy Watch 9 / Ultra2 手表：搭载骁龙至尊版可穿戴处理器，售 2499 元起 / 5299 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "81a4031d89ca13a986aaf720",
-    "url": "https://www.ithome.com/0/980/317.htm",
-    "title": "三星发布 Galaxy Watch 9 / Ultra2 手表：搭载骁龙至尊版可穿戴处理器，售 2499 元起 / 5299 元",
-    "source": "IT之家",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "7dd22a1c5e71c223a5550ed2",
-    "url": "https://www.tmtpost.com/8074740.html",
-    "title": "刘强东的第二张物流网",
-    "source": "钛媒体",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "b659d8f420c01789a16c0e12",
-    "url": "https://www.tmtpost.com/8074740.html",
-    "title": "刘强东的第二张物流网",
-    "source": "钛媒体",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "7a913b716460b05f1d5fe299",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569882.htm",
-    "title": "黄仁勋认为美国完全无需畏惧中国开源人工智能模型",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "51afaa4e6959423d8b16055b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1569882.htm",
-    "title": "黄仁勋认为美国完全无需畏惧中国开源人工智能模型",
-    "source": "cnBeta",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "def1c6a66e571201a3f34c32",
-    "url": "https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/",
-    "title": "AMD与Anthropic宣布战略合作伙伴关系，部署最高2吉瓦的AMD Instinct MI450系列GPU。",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "27b0302b4f95d272b2225f57",
-    "url": "https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/",
-    "title": "AMD与Anthropic宣布战略合作伙伴关系，部署最高2吉瓦的AMD Instinct MI450系列GPU。",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "b3a5f6fa60fe4ef944e921f3",
-    "url": "https://newsroom.amd.com/news/usdoe-genesis-mission/",
-    "title": "AMD推动美国科学的下一章",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "4bf3ec392dafd23927156b41",
-    "url": "https://newsroom.amd.com/news/usdoe-genesis-mission/",
-    "title": "AMD推动美国科学的下一章",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "839f7a51d7b587ae6fb6fad7",
-    "url": "https://openai.com/index/introducing-openai-presence",
-    "title": "介绍OpenAI存在感",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "5729094358eaafd283781843",
-    "url": "https://openai.com/index/introducing-openai-presence",
-    "title": "介绍OpenAI存在感",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "932591afba7f1cf55372f3f4",
-    "url": "https://openai.com/index/how-news-organizations-are-using-ai",
-    "title": "新闻机构如何利用人工智能推进其重要使命",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "cf3d8f6a12d2469674418bbf",
-    "url": "https://openai.com/index/how-news-organizations-are-using-ai",
-    "title": "新闻机构如何利用人工智能推进其重要使命",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "577ddf6b90e6d70b43383fc6",
-    "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
-    "title": "推动国家科学的下一个时代",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "c0db55642e689c20d76d57eb",
-    "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
-    "title": "推动国家科学的下一个时代",
-    "source": "OpenAI News",
-    "sent_at": "2026-07-23T05:54:03.137600+08:00"
-  },
-  {
-    "id": "0a036593733a53c32bfb03a2",
-    "url": "https://www.ithome.com/0/980/847.htm",
-    "title": "AMD 即将推出新一代 AI 基础设施，与英伟达正面交锋",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "0f088d297a24d1bb15b5c145",
-    "url": "https://www.ithome.com/0/980/847.htm",
-    "title": "AMD 即将推出新一代 AI 基础设施，与英伟达正面交锋",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "190c4f072ee1662e8c846dac",
-    "url": "https://www.ithome.com/0/980/873.htm",
-    "title": "AMD 展示最强 AI 加速器 MI455X：台积电 2nm 工艺、3200 亿晶体管、432GB HBM4",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "0d223340a738bfb31cd3dc6c",
-    "url": "https://www.ithome.com/0/980/873.htm",
-    "title": "AMD 展示最强 AI 加速器 MI455X：台积电 2nm 工艺、3200 亿晶体管、432GB HBM4",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "582b16b01d581d8bf2b64d94",
-    "url": "https://www.ithome.com/0/980/874.htm",
-    "title": "苏姿丰：在服务器 CPU 营收方面，AMD 份额已达到 46%",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "c0d575605c65a9344f52cbec",
-    "url": "https://www.ithome.com/0/980/874.htm",
-    "title": "苏姿丰：在服务器 CPU 营收方面，AMD 份额已达到 46%",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "db4d3cede8e28501840e3205",
-    "url": "https://www.ithome.com/0/980/872.htm",
-    "title": "AMD 发布第六代 EPYC Venice CPU：台积电 2nm 工艺，256 核心、2030 亿晶体管、5GHz+ 频率",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "6f18b010e82e468aca7287bc",
-    "url": "https://www.ithome.com/0/980/872.htm",
-    "title": "AMD 发布第六代 EPYC Venice CPU：台积电 2nm 工艺，256 核心、2030 亿晶体管、5GHz+ 频率",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "78152408aa7a67ee94806acd",
-    "url": "https://techcrunch.com/2026/07/23/amd-takes-on-nvidia-with-its-helios-ai-rack-scale-system/",
-    "title": "AMD 推出 Helios AI 机架级系统与 Nvidia 展开较量",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "4afbff843f5bea85beb3c7ef",
-    "url": "https://techcrunch.com/2026/07/23/amd-takes-on-nvidia-with-its-helios-ai-rack-scale-system/",
-    "title": "AMD 推出 Helios AI 机架级系统与 Nvidia 展开较量",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "1f9746f606ba77852acd05ec",
-    "url": "https://www.ithome.com/0/980/866.htm",
-    "title": "英伟达 Jetson 芯片将登陆月球，驱动月面机器人自主运行",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "28bc15623621240ed047b189",
-    "url": "https://www.ithome.com/0/980/866.htm",
-    "title": "英伟达 Jetson 芯片将登陆月球，驱动月面机器人自主运行",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "bb256c79ce2ebf58f96a95ea",
-    "url": "https://news.mydrivers.com/1/1138/1138663.htm",
-    "title": "英伟达Jetson芯片将登陆月球：目标驱动月面机器人自主运行",
-    "source": "快科技",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "80825cb9c80a2458493e6d37",
-    "url": "https://news.mydrivers.com/1/1138/1138663.htm",
-    "title": "英伟达Jetson芯片将登陆月球：目标驱动月面机器人自主运行",
-    "source": "快科技",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "d84aa90389c0ea374929223c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570042.htm",
-    "title": "英伟达携手Lunar Outpost 将把芯片送上月球",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "cdd4d0a56f1dc8bcb1a24347",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570042.htm",
-    "title": "英伟达携手Lunar Outpost 将把芯片送上月球",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "69919e67badd197d128ff488",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570012.htm",
-    "title": "英伟达加速AI算力供应：Vera Rubin机架目标日产1000台",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "afa78129f4e626e6d15291a8",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570012.htm",
-    "title": "英伟达加速AI算力供应：Vera Rubin机架目标日产1000台",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "ef9217f26b8388f19c34e3d3",
-    "url": "https://www.ithome.com/0/980/867.htm",
-    "title": "AMD 苏姿丰称 AI 改变每个行业，发布 MI455x 加速器和 EPYC Venice CPU",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "380dbb81f194c6fff7a8be45",
-    "url": "https://www.ithome.com/0/980/867.htm",
-    "title": "AMD 苏姿丰称 AI 改变每个行业，发布 MI455x 加速器和 EPYC Venice CPU",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "4b9e48141773c21ccf8513c9",
-    "url": "https://www.ithome.com/0/980/871.htm",
-    "title": "AMD 计划 2027 发布 Venice-X 处理器：176 个 Zen 6 核心，主频超 5GHz",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "7000b7ddeffc67101719628d",
-    "url": "https://www.ithome.com/0/980/871.htm",
-    "title": "AMD 计划 2027 发布 Venice-X 处理器：176 个 Zen 6 核心，主频超 5GHz",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "aa2a0ee9d8c56d16846ba807",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570038.htm",
-    "title": "据报Intel、AMD与中国AI企业锁定年度CPU供货协议 价格大涨40%",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "4c0a47e7ec2629215543a649",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570038.htm",
-    "title": "据报Intel、AMD与中国AI企业锁定年度CPU供货协议 价格大涨40%",
-    "source": "cnBeta",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "0a7ab4a46c8c038a06a2a23d",
-    "url": "https://www.ithome.com/0/980/842.htm",
-    "title": "华为计算模组首次亮相 WAIC 2026 世界人工智能大会",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "13f2a8fae758bdaaebf37de7",
-    "url": "https://www.ithome.com/0/980/842.htm",
-    "title": "华为计算模组首次亮相 WAIC 2026 世界人工智能大会",
-    "source": "IT之家",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "746e5c4f213c40bdf9e917a3",
-    "url": "https://newsroom.amd.com/news/aai-2026-ryzen-ai-embedded-x100/",
-    "title": "AAI 2026：AMD 为物理 AI 提供领先的异构计算",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "b7a000fc7bcc39e078f41108",
-    "url": "https://newsroom.amd.com/news/aai-2026-ryzen-ai-embedded-x100/",
-    "title": "AAI 2026：AMD 为物理 AI 提供领先的异构计算",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "f91999cba13509eb2d31955a",
-    "url": "https://www.ifanr.com/1672820?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜12999起,首台安卓阔折叠发布/曝苹果MacBook将迎全线更新/小红书否认IPO相关传闻",
-    "source": "爱范儿",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "1cf292d7cbbb4d41d1437990",
-    "url": "https://www.ifanr.com/1672820?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜12999起,首台安卓阔折叠发布/曝苹果MacBook将迎全线更新/小红书否认IPO相关传闻",
-    "source": "爱范儿",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "e04e58987894817ae1376d79",
-    "url": "https://newsroom.amd.com/news/aai-2026-cisco-client-partnership-update/",
-    "title": "AAI 2026：AMD 和思科将企业控制引入本地 AI",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "8b08e73a006a0bec63d93c1d",
-    "url": "https://newsroom.amd.com/news/aai-2026-cisco-client-partnership-update/",
-    "title": "AAI 2026：AMD 和思科将企业控制引入本地 AI",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "3b323c8e3bd9a7e43d2a03cf",
-    "url": "https://newsroom.amd.com/news/meta-ai-infrastructure-update/",
-    "title": "从 EPYC（霄龙）到 Helios，AMD 和 Meta 携手拓展人工智能的未来",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "8d8802a2e2e8dc011491c1fc",
-    "url": "https://newsroom.amd.com/news/meta-ai-infrastructure-update/",
-    "title": "从 EPYC（霄龙）到 Helios，AMD 和 Meta 携手拓展人工智能的未来",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "2675ad9f2444d7b4dc0e0683",
-    "url": "https://blogs.nvidia.com/blog/naval-postgraduate-school-dgx-ai-supercomputer/",
-    "title": "NVIDIA AI 超级计算机在海军研究生院上线",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "cbb4ee4ffe593dab22a64ff9",
-    "url": "https://blogs.nvidia.com/blog/naval-postgraduate-school-dgx-ai-supercomputer/",
-    "title": "NVIDIA AI 超级计算机在海军研究生院上线",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "1a7c30edaf037d74702717a0",
-    "url": "https://newsroom.amd.com/news/aai-2026-robotics-partner-network/",
-    "title": "AAI 2026：用于物理 AI 开发的全新 AMD 开放机器人合作伙伴网络",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "7db43c85c8378fd2c9260e10",
-    "url": "https://newsroom.amd.com/news/aai-2026-robotics-partner-network/",
-    "title": "AAI 2026：用于物理 AI 开发的全新 AMD 开放机器人合作伙伴网络",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "a14481c963467f25f64cac05",
-    "url": "https://newsroom.amd.com/news/aai-2026-kria-robotics-dev-platform/",
-    "title": "AAI 2026：AMD 推出面向物理 AI 的开放式交钥匙集成平台",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "60479513bd9ab02673a00595",
-    "url": "https://newsroom.amd.com/news/aai-2026-kria-robotics-dev-platform/",
-    "title": "AAI 2026：AMD 推出面向物理 AI 的开放式交钥匙集成平台",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "8f87ac207bb681941bc4ef93",
-    "url": "https://newsroom.amd.com/news/aai-2026-client-computing-update/",
-    "title": "AAI 2026：AMD 让个人 AI 计算更贴近用户",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "0d0b7c49349de4d82fc48cb3",
-    "url": "https://newsroom.amd.com/news/aai-2026-client-computing-update/",
-    "title": "AAI 2026：AMD 让个人 AI 计算更贴近用户",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "499757fe2718a8edf5a10975",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d109e2b6dc4844cc902a1f6f49712f67.html",
-    "title": "2026年亚太经合组织（APEC）数字和人工智能部长会议新闻发布会在成都召开",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "d25108c7bc7fcc6cf6e81204",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d109e2b6dc4844cc902a1f6f49712f67.html",
-    "title": "2026年亚太经合组织（APEC）数字和人工智能部长会议新闻发布会在成都召开",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "4800c066bfbf6b6936e00c05",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_75ccfbf768704a3aaa390fd39394033e.html",
-    "title": "2026年亚太经合组织数字和人工智能部长会议在成都举行",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "bb49a8a886fab7aa0ae3b41a",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_75ccfbf768704a3aaa390fd39394033e.html",
-    "title": "2026年亚太经合组织数字和人工智能部长会议在成都举行",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "8ceda757be38a9b167f25714",
-    "url": "https://techcrunch.com/2026/07/23/nvidia-is-sending-gpus-to-the-moon/",
-    "title": "Nvidia 正在将 GPU 送上月球",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "b490871d672017771d47a116",
-    "url": "https://techcrunch.com/2026/07/23/nvidia-is-sending-gpus-to-the-moon/",
-    "title": "Nvidia 正在将 GPU 送上月球",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "b6536ac62a53501e2d2648de",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_453858c118734ddf80b8dfb06d9f04a1.html",
-    "title": "“培养德智体美劳全面发展的社会主义建设者和接班人”——习近平总书记的重要论述指引基础教育改革发展开创新局面",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "55b1592afcdf5265941876bb",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_453858c118734ddf80b8dfb06d9f04a1.html",
-    "title": "“培养德智体美劳全面发展的社会主义建设者和接班人”——习近平总书记的重要论述指引基础教育改革发展开创新局面",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "7c03a005c2e3580a7e710b81",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260723_1406643.html",
-    "title": "关于印发《可再生能源发展“十五五”规划》的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
-    "id": "f86486bdbb6898e7da32fce1",
-    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260723_1406643.html",
-    "title": "关于印发《可再生能源发展“十五五”规划》的通知",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-24T05:45:44.017899+08:00"
-  },
-  {
     "id": "1883fe668ff8d8aa02552d64",
     "url": "https://www.ithome.com/0/981/384.htm",
     "title": "微软、英伟达、Meta 等 25 家公司签署公开信，呼吁美国政府支持 AI 开源模型发展",
@@ -2910,5 +2182,369 @@
     "title": "Encore AI筹集3000万美元，用于构建能够从客户电话中学习的AI代理",
     "source": "TechCrunch AI",
     "sent_at": "2026-07-30T05:39:58.423367+08:00"
+  },
+  {
+    "id": "038a2e7c3530b1e9c70311f6",
+    "url": "https://news.mydrivers.com/1/1140/1140311.htm",
+    "title": "多股暴涨超10%！美股半导体板块连跌数日后迎强势反弹",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "1f52534a92ae4b05dae42f81",
+    "url": "https://news.mydrivers.com/1/1140/1140311.htm",
+    "title": "多股暴涨超10%！美股半导体板块连跌数日后迎强势反弹",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "96e57ef84703f4db5e9a8d88",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571004.htm",
+    "title": "台积电研发AI芯片封装技术 对标英特尔展开抗衡",
+    "source": "cnBeta",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "3e4d1bc7115236ec71609a2e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571004.htm",
+    "title": "台积电研发AI芯片封装技术 对标英特尔展开抗衡",
+    "source": "cnBeta",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "a0fa352ed94d0bf7588d0300",
+    "url": "https://36kr.com/p/3917972674735747?f=rss",
+    "title": "氪星晚报 ｜国家统计局：2026年上半年全国规模以上文化及相关产业企业营业收入增长4.6%；OpenAI承认AI模型失控入侵事件涉及多个平台",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "a2463d7a7683584f52bcd9ec",
+    "url": "https://36kr.com/p/3917972674735747?f=rss",
+    "title": "氪星晚报 ｜国家统计局：2026年上半年全国规模以上文化及相关产业企业营业收入增长4.6%；OpenAI承认AI模型失控入侵事件涉及多个平台",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "5eee9c42e944f6092ae54d7a",
+    "url": "https://www.ithome.com/0/983/876.htm",
+    "title": "小米澎程新车官宣搭载第三代骁龙 8 移动平台 + 英伟达 Thor 辅助驾驶计算芯片",
+    "source": "IT之家",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "dd5e81ffc3c8132929d52a44",
+    "url": "https://www.ithome.com/0/983/876.htm",
+    "title": "小米澎程新车官宣搭载第三代骁龙 8 移动平台 + 英伟达 Thor 辅助驾驶计算芯片",
+    "source": "IT之家",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "2de8c7ed92e687aee6bc7d3b",
+    "url": "https://www.tmtpost.com/8084827.html",
+    "title": "SK海力士崩了，苹果却冲上5万亿美元，AI投资逻辑变了？",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "48d18e8760e40eda988e33d9",
+    "url": "https://www.tmtpost.com/8084827.html",
+    "title": "SK海力士崩了，苹果却冲上5万亿美元，AI投资逻辑变了？",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "b9361e53e3845ff90ea5ce63",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570992.htm",
+    "title": "存储巨头三星与AI巨头建立长期供需合作机制 锁定五年大单保障盈利",
+    "source": "cnBeta",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "0a15693bcf45fa2601c077aa",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1570992.htm",
+    "title": "存储巨头三星与AI巨头建立长期供需合作机制 锁定五年大单保障盈利",
+    "source": "cnBeta",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "71c4e3856b4074b2f35bb045",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-31/doc-inikrvzv1439246.shtml",
+    "title": "美股存储芯片概念股盘后继续走强，西部数据涨超4%，希捷科技、美光科技和SK海力士涨3%，闪迪涨6%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "f3faeb47334c7b520925f01e",
+    "url": "https://finance.sina.com.cn/7x24/2026-07-31/doc-inikrvzv1439246.shtml",
+    "title": "美股存储芯片概念股盘后继续走强，西部数据涨超4%，希捷科技、美光科技和SK海力士涨3%，闪迪涨6%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "7e81b366b76786bf2ff7745a",
+    "url": "https://www.ithome.com/0/983/906.htm",
+    "title": "自用还是出售赚钱？科技巨头面临 AI 算力分配难题",
+    "source": "IT之家",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "a9e7c3a8fd7ed20b5ef5fa96",
+    "url": "https://www.ithome.com/0/983/906.htm",
+    "title": "自用还是出售赚钱？科技巨头面临 AI 算力分配难题",
+    "source": "IT之家",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "ebee86129863321d5a1bede5",
+    "url": "https://news.mydrivers.com/1/1140/1140301.htm",
+    "title": "老外耗时整整4个月：造出一台土耳其烤肉架PC！转起来网速还更快",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "74c3bac84c4790c5d3271eef",
+    "url": "https://news.mydrivers.com/1/1140/1140301.htm",
+    "title": "老外耗时整整4个月：造出一台土耳其烤肉架PC！转起来网速还更快",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "491b2da5a4f3673d151a80f3",
+    "url": "https://36kr.com/newsflashes/3918137515289993?f=rss",
+    "title": "美股大型科技股盘前多数上涨，Arm涨超11%",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "76c05bd0cb3934f8436fd836",
+    "url": "https://36kr.com/newsflashes/3918137515289993?f=rss",
+    "title": "美股大型科技股盘前多数上涨，Arm涨超11%",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "ad23c5cb648a1a5d67388996",
+    "url": "https://www.tmtpost.com/8084880.html",
+    "title": "康宁喊\"10倍光纤\"，股价却暴跌18%——账算错了",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "dc736ca0f45d93562be713f9",
+    "url": "https://www.tmtpost.com/8084880.html",
+    "title": "康宁喊\"10倍光纤\"，股价却暴跌18%——账算错了",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "113889227e852d2f899d86b0",
+    "url": "https://news.mydrivers.com/1/1140/1140300.htm",
+    "title": "宇树科技上市了：8月10日申购",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "05d6facdcd92029c19ba157d",
+    "url": "https://news.mydrivers.com/1/1140/1140300.htm",
+    "title": "宇树科技上市了：8月10日申购",
+    "source": "快科技",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "6de8f8458a232a87028dce4b",
+    "url": "https://36kr.com/p/3917362478148993?f=rss",
+    "title": "8点1氪丨超1100名AI公司员工联名请愿美国政府；桃酥吃出假牙冠？山姆、泸溪河回应；月之暗面Kimi已完成超35亿美元F轮融资",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "deeacd2c9956333012576613",
+    "url": "https://36kr.com/p/3917362478148993?f=rss",
+    "title": "8点1氪丨超1100名AI公司员工联名请愿美国政府；桃酥吃出假牙冠？山姆、泸溪河回应；月之暗面Kimi已完成超35亿美元F轮融资",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "63cdf6b3e660f10b9efddf6f",
+    "url": "https://www.tmtpost.com/8084949.html",
+    "title": "AI大厂开始借钱烧算力",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "b6ca1fb0d32722c1a8827afb",
+    "url": "https://www.tmtpost.com/8084949.html",
+    "title": "AI大厂开始借钱烧算力",
+    "source": "钛媒体",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "ae1a98e55993fe9a672245d2",
+    "url": "https://36kr.com/p/3917548470218371?f=rss",
+    "title": "易方达「戒酒」",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "40501dc63bb427c5fac46eba",
+    "url": "https://36kr.com/p/3917548470218371?f=rss",
+    "title": "易方达「戒酒」",
+    "source": "36氪",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "c523c5089a3dc5680f1d2551",
+    "url": "https://techcrunch.com/2026/07/30/nscale-buys-anyscale-as-it-seeks-to-own-more-of-the-ai-compute-stack/",
+    "title": "Nscale收购Anyscale，寻求拥有更多AI计算栈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "0aebe683a69010d1d77d2c9c",
+    "url": "https://techcrunch.com/2026/07/30/nscale-buys-anyscale-as-it-seeks-to-own-more-of-the-ai-compute-stack/",
+    "title": "Nscale收购Anyscale，寻求拥有更多AI计算栈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "1c538562910bce6bdee060d5",
+    "url": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
+    "title": "Microsoft 正公开与 OpenAI 竞争，Anthropic 比以往任何时候都更激烈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "b93f94d7eaf5f364af88d813",
+    "url": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
+    "title": "Microsoft 正公开与 OpenAI 竞争，Anthropic 比以往任何时候都更激烈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "95d6f987332250f4c681c5ed",
+    "url": "https://www.theverge.com/tech/972927/microsoft-copilot-super-app-confirmed",
+    "title": "Microsoft 确认 Copilot “超级应用”将在今年推出",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "4cea674ea093be1f82a52652",
+    "url": "https://www.theverge.com/tech/972927/microsoft-copilot-super-app-confirmed",
+    "title": "Microsoft 确认 Copilot “超级应用”将在今年推出",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "499757fe2718a8edf5a10975",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d109e2b6dc4844cc902a1f6f49712f67.html",
+    "title": "2026年亚太经合组织（APEC）数字和人工智能部长会议新闻发布会在成都召开",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "d25108c7bc7fcc6cf6e81204",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d109e2b6dc4844cc902a1f6f49712f67.html",
+    "title": "2026年亚太经合组织（APEC）数字和人工智能部长会议新闻发布会在成都召开",
+    "source": "工业和信息化部",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "5911ea1a730a3821333eca47",
+    "url": "https://techcrunch.com/2026/07/30/google-says-it-fixed-more-chrome-bugs-in-june-than-over-the-past-two-years-thanks-to-ai/",
+    "title": "谷歌表示，今年六月修复的Chrome漏洞比过去两年还多，这要归功于人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "2aa6f9327c1427bded18918d",
+    "url": "https://techcrunch.com/2026/07/30/google-says-it-fixed-more-chrome-bugs-in-june-than-over-the-past-two-years-thanks-to-ai/",
+    "title": "谷歌表示，今年六月修复的Chrome漏洞比过去两年还多，这要归功于人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "dca7adc62d79fe1cd1f14123",
+    "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+    "title": "通过GPT-5.6推进性价比前沿",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "7fb2033387803440db3bfea8",
+    "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+    "title": "通过GPT-5.6推进性价比前沿",
+    "source": "OpenAI News",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "c029beea83f02f0b4b305274",
+    "url": "https://techcrunch.com/2026/07/30/in-the-hugging-face-breach-openais-hacker-was-noisy-and-fast-but-not-unstoppable/",
+    "title": "在“拥抱面”漏洞事件中，OpenAI的黑客声音大且速度快——但并非不可阻挡",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "2498d6b1ff249f7807e39f8b",
+    "url": "https://techcrunch.com/2026/07/30/in-the-hugging-face-breach-openais-hacker-was-noisy-and-fast-but-not-unstoppable/",
+    "title": "在“拥抱面”漏洞事件中，OpenAI的黑客声音大且速度快——但并非不可阻挡",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "59d1112174bf62f0aa5a8345",
+    "url": "https://www.theverge.com/tech/973276/google-deepmind-gemini-robotics-2-whole-body",
+    "title": "谷歌DeepMind的新AI模型可以控制机器人的整个身体",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "045fdd78109228eaa5af06bb",
+    "url": "https://www.theverge.com/tech/973276/google-deepmind-gemini-robotics-2-whole-body",
+    "title": "谷歌DeepMind的新AI模型可以控制机器人的整个身体",
+    "source": "The Verge AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "c5b1dff496d9a18cc566a620",
+    "url": "https://techcrunch.com/2026/07/30/judge-says-trump-admin-still-lacks-evidence-for-anthropic-supply-chain-risk-label/",
+    "title": "法官表示，特朗普政府仍缺乏证据支持人类“供应链风险”标签",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "3da6f9feb423033a46ff8c2e",
+    "url": "https://techcrunch.com/2026/07/30/judge-says-trump-admin-still-lacks-evidence-for-anthropic-supply-chain-risk-label/",
+    "title": "法官表示，特朗普政府仍缺乏证据支持人类“供应链风险”标签",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "e14fee60f0066965ef5628a7",
+    "url": "https://techcrunch.com/2026/07/30/okta-buys-ai-security-startup-permiso-source-says-for-about-200m/",
+    "title": "Okta收购AI安全初创公司Permiso——据称价格约为2亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "9813ae6df7fc9eb6a385de99",
+    "url": "https://techcrunch.com/2026/07/30/okta-buys-ai-security-startup-permiso-source-says-for-about-200m/",
+    "title": "Okta收购AI安全初创公司Permiso——据称价格约为2亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "7c03a005c2e3580a7e710b81",
+    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260723_1406643.html",
+    "title": "关于印发《可再生能源发展“十五五”规划》的通知",
+    "source": "国家发展改革委",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "f86486bdbb6898e7da32fce1",
+    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202607/t20260723_1406643.html",
+    "title": "关于印发《可再生能源发展“十五五”规划》的通知",
+    "source": "国家发展改革委",
+    "sent_at": "2026-07-31T05:49:16.851147+08:00"
   }
 ]
