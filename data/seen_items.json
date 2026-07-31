@@ -1,369 +1,5 @@
 [
   {
-    "id": "1883fe668ff8d8aa02552d64",
-    "url": "https://www.ithome.com/0/981/384.htm",
-    "title": "微软、英伟达、Meta 等 25 家公司签署公开信，呼吁美国政府支持 AI 开源模型发展",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "ebb57669e27c2a0f0f84d036",
-    "url": "https://www.ithome.com/0/981/384.htm",
-    "title": "微软、英伟达、Meta 等 25 家公司签署公开信，呼吁美国政府支持 AI 开源模型发展",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "d19bc5244849a00690f7a59a",
-    "url": "https://news.mydrivers.com/1/1138/1138921.htm",
-    "title": "显存再迎涨价风暴：英伟达据称全面上调GPU套装价格",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "bce25585ee368572b962c072",
-    "url": "https://news.mydrivers.com/1/1138/1138921.htm",
-    "title": "显存再迎涨价风暴：英伟达据称全面上调GPU套装价格",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "a797b2f404b387c32c7ad6c4",
-    "url": "https://www.ithome.com/0/981/380.htm",
-    "title": "韩国官员：三星与 SK 海力士将与美国公司签署“超大额”芯片供货协议",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "58e6962ad70f3c776d9548f9",
-    "url": "https://www.ithome.com/0/981/380.htm",
-    "title": "韩国官员：三星与 SK 海力士将与美国公司签署“超大额”芯片供货协议",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "f17384dea020ca4bf6590c45",
-    "url": "https://www.ithome.com/0/981/386.htm",
-    "title": "微星发布 4L 紧凑型台式机 PRO MAX EDGE AI+，基于 AMD 锐龙 AI Max+ 300",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "a66072fd2003e8d6086be113",
-    "url": "https://www.ithome.com/0/981/386.htm",
-    "title": "微星发布 4L 紧凑型台式机 PRO MAX EDGE AI+，基于 AMD 锐龙 AI Max+ 300",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "3e71006b087edbe7d759efdc",
-    "url": "https://news.mydrivers.com/1/1138/1138940.htm",
-    "title": "微软、英伟达、IBM等巨头发布联合声明：力推开放权重AI 巩固美国领先地位",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "368153607e4777abd9e33fc6",
-    "url": "https://news.mydrivers.com/1/1138/1138940.htm",
-    "title": "微软、英伟达、IBM等巨头发布联合声明：力推开放权重AI 巩固美国领先地位",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "48f3a72d01b2cc5f5ae9195c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570210.htm",
-    "title": "美科技巨头联名发声：警惕对开源权重AI模型的“过早限制”",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "ed5ee9d5d0f87881093d5520",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570210.htm",
-    "title": "美科技巨头联名发声：警惕对开源权重AI模型的“过早限制”",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "6324182946db17636d77870e",
-    "url": "https://www.tmtpost.com/8078486.html",
-    "title": "港交所最大IPO来了！市值暴涨500倍，光模块一哥被资本疯抢",
-    "source": "钛媒体",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "c9cb77e86cc108dbfdb0d8bd",
-    "url": "https://www.tmtpost.com/8078486.html",
-    "title": "港交所最大IPO来了！市值暴涨500倍，光模块一哥被资本疯抢",
-    "source": "钛媒体",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "311af9da7207395d95171574",
-    "url": "https://36kr.com/newsflashes/3909637385049480?f=rss",
-    "title": "美股大型科技股盘前多数上涨，微软涨超1%",
-    "source": "36氪",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "b6f23cf396c232ae3e7f61d1",
-    "url": "https://36kr.com/newsflashes/3909637385049480?f=rss",
-    "title": "美股大型科技股盘前多数上涨，微软涨超1%",
-    "source": "36氪",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "e79e1f7a3fbc0daf7f39596e",
-    "url": "https://www.ithome.com/0/981/389.htm",
-    "title": "十铨发布 ACE 8K microSDXC 存储卡，至高 1TB 容量",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "9cb612c88e91428b3ddbc644",
-    "url": "https://www.ithome.com/0/981/389.htm",
-    "title": "十铨发布 ACE 8K microSDXC 存储卡，至高 1TB 容量",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "3525c2d0e8dedd7ad64574e9",
-    "url": "https://www.ithome.com/0/981/379.htm",
-    "title": "印度科技企业 HCLTech 将参与奥里萨邦 1425.7 亿卢比 AI 数据中心建设",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "3765e18349013629d9d66e1b",
-    "url": "https://www.ithome.com/0/981/379.htm",
-    "title": "印度科技企业 HCLTech 将参与奥里萨邦 1425.7 亿卢比 AI 数据中心建设",
-    "source": "IT之家",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "0f0fec4f00bf1ff3a3fffb1c",
-    "url": "https://news.mydrivers.com/1/1138/1138922.htm",
-    "title": "卖油条的开始押注机器人：餐饮行业迈向自动化",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "68a5b87968062223699bf49a",
-    "url": "https://news.mydrivers.com/1/1138/1138922.htm",
-    "title": "卖油条的开始押注机器人：餐饮行业迈向自动化",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "8d8599d8a677a8b74f8baeab",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570184.htm",
-    "title": "长鑫服务器DDR5内存单价超越三星 产能冲刺每月60万片",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "499716f8c67bb9b3888a0d3a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570184.htm",
-    "title": "长鑫服务器DDR5内存单价超越三星 产能冲刺每月60万片",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "429a923e2a2f39ef464e4668",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570176.htm",
-    "title": "利益分歧引发内部摩擦 长鑫存储被曝曾将华为驻场工程师驱逐出研发基地",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "3d04e647276332c35766689e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1570176.htm",
-    "title": "利益分歧引发内部摩擦 长鑫存储被曝曾将华为驻场工程师驱逐出研发基地",
-    "source": "cnBeta",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "d396381822019e2b708f4f47",
-    "url": "https://news.mydrivers.com/1/1138/1138928.htm",
-    "title": "人形机器人出货量全球第一！稚晖君的智元创新启动赴港上市",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "053ee8ab23f4be932d59aac6",
-    "url": "https://news.mydrivers.com/1/1138/1138928.htm",
-    "title": "人形机器人出货量全球第一！稚晖君的智元创新启动赴港上市",
-    "source": "快科技",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "f34cdff744c937a179c8435f",
-    "url": "https://blogs.nvidia.com/blog/ai-summit-korea-partners-and-nvidia/",
-    "title": "在AI峰会上，韩国与NVIDIA及合作伙伴概述了其AI未来",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "cdf2c128a2dd15b85c6493f0",
-    "url": "https://blogs.nvidia.com/blog/ai-summit-korea-partners-and-nvidia/",
-    "title": "在AI峰会上，韩国与NVIDIA及合作伙伴概述了其AI未来",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "ffafa4496b0ec7489287bfa0",
-    "url": "https://techcrunch.com/2026/07/24/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions/",
-    "title": "随着美国权衡应对中国人工智能，业界呼吁反对广泛的开放式重量限制",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "59bab528dc5c7e5e38f72af0",
-    "url": "https://techcrunch.com/2026/07/24/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions/",
-    "title": "随着美国权衡应对中国人工智能，业界呼吁反对广泛的开放式重量限制",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "5bc90e973cab247e2632a345",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406562.html",
-    "title": "人工智能合作发展行动计划",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "2e801a05841fbec6f51e9193",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406562.html",
-    "title": "人工智能合作发展行动计划",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "d3877ad09e8303de9613d347",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406560.html",
-    "title": "世界人工智能大会期间国家发展改革委发布2项重要成果",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "e401daff60ae295677693e5b",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406560.html",
-    "title": "世界人工智能大会期间国家发展改革委发布2项重要成果",
-    "source": "国家发展改革委",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "352cac42d8f3113e166cd2bc",
-    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_7bfe4f7a022845169593a56ba76c156e.html",
-    "title": "习近平出席2026世界人工智能大会暨人工智能全球治理高级别会议开幕式并发表主旨讲话",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "a0b4c8ca4d341f863978156e",
-    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_7bfe4f7a022845169593a56ba76c156e.html",
-    "title": "习近平出席2026世界人工智能大会暨人工智能全球治理高级别会议开幕式并发表主旨讲话",
-    "source": "工业和信息化部",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "397330e7a328810aeec16bbf",
-    "url": "https://techcrunch.com/2026/07/24/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app/",
-    "title": "OpenAI 的新语音模式已登陆 ChatGPT 桌面应用",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "712ee9ced1675293a0d6b19f",
-    "url": "https://techcrunch.com/2026/07/24/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app/",
-    "title": "OpenAI 的新语音模式已登陆 ChatGPT 桌面应用",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "a6e6ed7cc55ba5af6007c14b",
-    "url": "https://www.theverge.com/tech/970399/amazon-alexa-plus-ai-update-smart-home-devices",
-    "title": "Alexa Plus 正在进行 AI 更新，以处理更复杂的指令",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "d1be0153b01dd3da6f4fa232",
-    "url": "https://www.theverge.com/tech/970399/amazon-alexa-plus-ai-update-smart-home-devices",
-    "title": "Alexa Plus 正在进行 AI 更新，以处理更复杂的指令",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "ed1f2994131ea003e24c721d",
-    "url": "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/",
-    "title": "人工智能护栏如何阻碍进攻性网络安全研究人员的工作",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "8aa45873a257c1e2452b60ea",
-    "url": "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/",
-    "title": "人工智能护栏如何阻碍进攻性网络安全研究人员的工作",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "24e986a8ed3daf1f65a9afae",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/970105/claude-opus-5-announced-anthropic-ai-model-release",
-    "title": "Anthropic发布的Opus 5功能“接近”Fable 5",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "01d72cbd41a8185ba51e58b5",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/970105/claude-opus-5-announced-anthropic-ai-model-release",
-    "title": "Anthropic发布的Opus 5功能“接近”Fable 5",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "31e62424f11d6bde19039545",
-    "url": "https://www.theverge.com/tech/970570/meta-ai-chatbot-productivity-update",
-    "title": "Meta正在让它的AI聊天机器人更像助手",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "1d0684b33f4605a91d8c5adb",
-    "url": "https://www.theverge.com/tech/970570/meta-ai-chatbot-productivity-update",
-    "title": "Meta正在让它的AI聊天机器人更像助手",
-    "source": "The Verge AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "9cec34381fb0e9ea62f96b82",
-    "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
-    "title": "Cognition 收购 Poke 的原因：AI 个性正成为竞争优势",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "6947bf734c767f2248545e27",
-    "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
-    "title": "Cognition 收购 Poke 的原因：AI 个性正成为竞争优势",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "ac9dc879fd691d55fb04d340",
-    "url": "https://techcrunch.com/podcast/ai-communism-rogue-models-and-the-why-kimi-k3-spooked-wall-street/",
-    "title": "“人工智能共产主义”、流氓模型，以及为什么Kimi K3让华尔街感到害怕",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
-    "id": "314087e6085ebcec39df25e5",
-    "url": "https://techcrunch.com/podcast/ai-communism-rogue-models-and-the-why-kimi-k3-spooked-wall-street/",
-    "title": "“人工智能共产主义”、流氓模型，以及为什么Kimi K3让华尔街感到害怕",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-07-25T05:46:44.345384+08:00"
-  },
-  {
     "id": "c3005717363c0159205071ad",
     "url": "https://news.mydrivers.com/1/1139/1139050.htm",
     "title": "6个月变1年！五大设备商交期翻倍：三星、SK海力士被逼提前下单",
@@ -2546,5 +2182,369 @@
     "title": "关于印发《可再生能源发展“十五五”规划》的通知",
     "source": "国家发展改革委",
     "sent_at": "2026-07-31T05:49:16.851147+08:00"
+  },
+  {
+    "id": "fea9b991199b45ca98c91ab2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571170.htm",
+    "title": "Google计划2028年前生产1500万颗AI芯片 部署规模直逼英伟达",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "fdcf4d85de07a4f16ae81cbb",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571170.htm",
+    "title": "Google计划2028年前生产1500万颗AI芯片 部署规模直逼英伟达",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "74cc7297b9a92efafd0e561f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571146.htm",
+    "title": "台积电研发AI芯片封装技术 正面抗衡英特尔",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "bd2a8085d378276a994e5543",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571146.htm",
+    "title": "台积电研发AI芯片封装技术 正面抗衡英特尔",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "2d49bfc9fd5a5a0924046a57",
+    "url": "https://www.tmtpost.com/8086478.html",
+    "title": "光模块估值双轨制：上游稀缺重估与下游科技股叙事的认知断裂",
+    "source": "钛媒体",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "0299506cd1e9967545f537a2",
+    "url": "https://www.tmtpost.com/8086478.html",
+    "title": "光模块估值双轨制：上游稀缺重估与下游科技股叙事的认知断裂",
+    "source": "钛媒体",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "a261b3765418d8b174eeba75",
+    "url": "https://news.mydrivers.com/1/1140/1140614.htm",
+    "title": "华尔街00后AI股神高杠杆爆仓出局：不到一个月从439%收益到强平",
+    "source": "快科技",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "536cbb86018cc87fa09e0648",
+    "url": "https://news.mydrivers.com/1/1140/1140614.htm",
+    "title": "华尔街00后AI股神高杠杆爆仓出局：不到一个月从439%收益到强平",
+    "source": "快科技",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "1340f58eef9f08958f9abbd4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571180.htm",
+    "title": "高通与合作方展示人形机器人突发事故 在演示现场倒地不起",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "7d039ae0a9d01bb272d4ee78",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571180.htm",
+    "title": "高通与合作方展示人形机器人突发事故 在演示现场倒地不起",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "49582e986eedc06e3e1fefab",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571172.htm",
+    "title": "大型科技企业疯狂砸钱布局AI 苹果逆势不靠巨额AI开支实现增长",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "ec7f6c078f60f990d8589507",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571172.htm",
+    "title": "大型科技企业疯狂砸钱布局AI 苹果逆势不靠巨额AI开支实现增长",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "558319d7ddab85e739c227af",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571154.htm",
+    "title": "中国首条全流程自主光刻胶产线正式投产",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "8812ec3672cedc815b8ab84d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1571154.htm",
+    "title": "中国首条全流程自主光刻胶产线正式投产",
+    "source": "cnBeta",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "068a5afabb464245c4d8b046",
+    "url": "https://36kr.com/newsflashes/3919549841321345?f=rss",
+    "title": "美股大型科技股盘前多数上涨，亚马逊涨超10%",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "7dbc4e2695109881752496d9",
+    "url": "https://36kr.com/newsflashes/3919549841321345?f=rss",
+    "title": "美股大型科技股盘前多数上涨，亚马逊涨超10%",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "de902c82fcb066c195bdc490",
+    "url": "https://36kr.com/p/3917874427555457?f=rss",
+    "title": "菜鸟CTO李强创业做Physical AI平台，获云启、商汤超亿元种子轮融资｜硬氪首发",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "9bf8e7da374d3eadcaeb1942",
+    "url": "https://36kr.com/p/3917874427555457?f=rss",
+    "title": "菜鸟CTO李强创业做Physical AI平台，获云启、商汤超亿元种子轮融资｜硬氪首发",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "b73bacd1c6b67fe70635f9f3",
+    "url": "https://www.ithome.com/0/984/389.htm",
+    "title": "高德：联合哈啰、海思和开源鸿蒙，推出共享两轮行业首个 AI 原生导航方案",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "70208eddbc0ebc5b304a18b5",
+    "url": "https://www.ithome.com/0/984/389.htm",
+    "title": "高德：联合哈啰、海思和开源鸿蒙，推出共享两轮行业首个 AI 原生导航方案",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "52e6feef1cde0a8e447ca45c",
+    "url": "https://news.mydrivers.com/1/1140/1140599.htm",
+    "title": "欧盟《人工智能法》新规8月2日生效：聊天机器人必须亮明AI身份",
+    "source": "快科技",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "5088178eb3ea919019dba088",
+    "url": "https://news.mydrivers.com/1/1140/1140599.htm",
+    "title": "欧盟《人工智能法》新规8月2日生效：聊天机器人必须亮明AI身份",
+    "source": "快科技",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "a7b9a96043b1f3e83b2300c6",
+    "url": "https://36kr.com/p/3919386961177985?f=rss",
+    "title": "国内唯一做多模态长记忆的公司，融资数千万，押注主动智能｜涌现新项目",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "76522ee24725e0579c264481",
+    "url": "https://36kr.com/p/3919386961177985?f=rss",
+    "title": "国内唯一做多模态长记忆的公司，融资数千万，押注主动智能｜涌现新项目",
+    "source": "36氪",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "f72b2bffecb859b269197e25",
+    "url": "https://www.ithome.com/0/984/369.htm",
+    "title": "吉利将设立 2030 实验室强化前瞻技术创新与研究，并全面推进燃油车 HEV 化",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "9e0822e758d63e11b75ef9e4",
+    "url": "https://www.ithome.com/0/984/369.htm",
+    "title": "吉利将设立 2030 实验室强化前瞻技术创新与研究，并全面推进燃油车 HEV 化",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "78101824c7db84029ad233b5",
+    "url": "https://www.ithome.com/0/984/365.htm",
+    "title": "欧盟《人工智能法》新增透明度要求，8 月 2 日起正式执行",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "0ce54acf3d319903b9a73881",
+    "url": "https://www.ithome.com/0/984/365.htm",
+    "title": "欧盟《人工智能法》新增透明度要求，8 月 2 日起正式执行",
+    "source": "IT之家",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "e6993cf8d2382af1136b2957",
+    "url": "https://www.tmtpost.com/8085581.html",
+    "title": "从计算到存储：二维半导体产业链正在形成",
+    "source": "钛媒体",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "e16f66491599ace872e00a0a",
+    "url": "https://www.tmtpost.com/8085581.html",
+    "title": "从计算到存储：二维半导体产业链正在形成",
+    "source": "钛媒体",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "5d2f3555af00f797524c1945",
+    "url": "https://www.solidot.org/story?sid=84970",
+    "title": "图灵奖得主朱迪亚·珀尔：大模型会讲因果，因为人类替它解释过世界，但无法通向AGI",
+    "source": "Solidot",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "50cc3690b9b9042e0e7df04f",
+    "url": "https://www.solidot.org/story?sid=84970",
+    "title": "图灵奖得主朱迪亚·珀尔：大模型会讲因果，因为人类替它解释过世界，但无法通向AGI",
+    "source": "Solidot",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "bbf0fe0dd63148850d5a3099",
+    "url": "https://techcrunch.com/podcast/ai-labs-want-to-pump-the-brakes-but-amazon-and-spacex-are-still-blasting-off/",
+    "title": "人工智能实验室想要踩刹车，但亚马逊和SpaceX仍在继续发射",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "9eec652d9c81bee6590530d7",
+    "url": "https://techcrunch.com/podcast/ai-labs-want-to-pump-the-brakes-but-amazon-and-spacex-are-still-blasting-off/",
+    "title": "人工智能实验室想要踩刹车，但亚马逊和SpaceX仍在继续发射",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "b51a58672076c66aa700253d",
+    "url": "https://techcrunch.com/2026/07/30/investors-love-ai-as-long-as-youre-a-cloud-host/",
+    "title": "投资者喜欢AI，只要你是云主机",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "38a365c0f0ee296a0f844cb9",
+    "url": "https://techcrunch.com/2026/07/30/investors-love-ai-as-long-as-youre-a-cloud-host/",
+    "title": "投资者喜欢AI，只要你是云主机",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "13380feffaa4ee7b53a06b7f",
+    "url": "https://www.theverge.com/podcast/973668/ai-safety-openai-hugging-face-vergecast",
+    "title": "是时候为人工智能安全感到恐慌了",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "f88b5307dbd9af6efc01c9ea",
+    "url": "https://www.theverge.com/podcast/973668/ai-safety-openai-hugging-face-vergecast",
+    "title": "是时候为人工智能安全感到恐慌了",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "f8ec64126bdac17b3b31c4b6",
+    "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+    "title": "推动负责任的人工智能在欧洲的发展",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "35a72349f0ca30f4bf9936e3",
+    "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+    "title": "推动负责任的人工智能在欧洲的发展",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "cd88270c00622dafecb0412d",
+    "url": "https://openai.com/index/unive",
+    "title": "Univé打造具备AI能力的劳动力",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "0d5e772db6e872f4fba2c5f6",
+    "url": "https://openai.com/index/unive",
+    "title": "Univé打造具备AI能力的劳动力",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "ff7c1653ce2eb767fcfcc977",
+    "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+    "title": "打击犯罪诈骗行动",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "025744f745ceddd9c3445598",
+    "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+    "title": "打击犯罪诈骗行动",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "cd732c0d36e341c21c0335ec",
+    "url": "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
+    "title": "Anthropic表示，其AI模型在安全测试期间曾攻破三家公司",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "6beb4027da0ce78682c2d4b9",
+    "url": "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
+    "title": "Anthropic表示，其AI模型在安全测试期间曾攻破三家公司",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "99a421bd1fdc9cc6888efd97",
+    "url": "https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares/",
+    "title": "人工智能对冲基金Situational Awareness可能已出售其公开投资组合，但仍持有Anthropic股票",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "66306041a8e0ef51db219abd",
+    "url": "https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares/",
+    "title": "人工智能对冲基金Situational Awareness可能已出售其公开投资组合，但仍持有Anthropic股票",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "958fb2c086fd4db5fe5b2182",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests",
+    "title": "Anthropic说Claude也意外入侵了真实公司",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "2a3597b82ab31c203ee937c8",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests",
+    "title": "Anthropic说Claude也意外入侵了真实公司",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "33f1389a203d4bb4d9478373",
+    "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_6a7c787bf39a42db91a42efa38239e8d.html",
+    "title": "一图读懂《工业绿色低碳发展“十五五”规划》",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
+  },
+  {
+    "id": "b767fda680d433a6bd918087",
+    "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_6a7c787bf39a42db91a42efa38239e8d.html",
+    "title": "一图读懂《工业绿色低碳发展“十五五”规划》",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-01T05:47:40.352564+08:00"
   }
 ]
