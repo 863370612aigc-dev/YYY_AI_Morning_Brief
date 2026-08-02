@@ -1080,5 +1080,18 @@
       "上海证券报: HTTPSConnectionPool(host='www.cnstock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError( , 'Connection to www.cnstock.com timed out. (connect timeout=15)'))",
       "Deduplicated 2 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-08-03",
+    "started_at": "2026-08-03T07:28:14.647301+08:00",
+    "finished_at": "2026-08-03T07:28:14.647653+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
   }
 ]
