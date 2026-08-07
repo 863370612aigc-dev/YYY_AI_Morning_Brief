@@ -21,16 +21,33 @@ def load_logs() -> list[dict[str, Any]]:
     return [entry for entry in logs if isinstance(entry, dict)]
 
 
+# 客户要的是"06:00 前后收到"。超过这个点才送达，等于当天盘前情报已经失去意义，
+# 即使邮件最终发出去了也要告警——2026-08-07 就是延迟到 09:01 才送达。
+ON_TIME_DEADLINE = "07:30"
+
+
 def sent_on(report_date: str, logs: list[dict[str, Any]] | None = None) -> bool:
     """当天是否已成功发过一封真实（非 dry-run）邮件。"""
+    return successful_entry(report_date, logs) is not None
+
+
+def successful_entry(
+    report_date: str, logs: list[dict[str, Any]] | None = None
+) -> dict[str, Any] | None:
     for entry in logs if logs is not None else load_logs():
         if (
             entry.get("run_date") == report_date
             and entry.get("email_sent")
             and not entry.get("dry_run")
         ):
-            return True
-    return False
+            return entry
+    return None
+
+
+def delivery_time(entry: dict[str, Any]) -> str:
+    """从日志条目取送达时刻 HH:MM（北京时间），取不到返回空串。"""
+    raw = str(entry.get("finished_at") or entry.get("started_at") or "")
+    return raw[11:16] if len(raw) >= 16 else ""
 
 
 def last_success_date(logs: list[dict[str, Any]] | None = None) -> str:
@@ -86,9 +103,21 @@ def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, l
     notes: list[str] = []
     healthy = True
 
-    if require_today and not sent_on(today, logs):
+    today_entry = successful_entry(today, logs)
+    if require_today and today_entry is None:
         healthy = False
         notes.append(f"今天（{today}）没有任何成功投递记录。")
+    elif today_entry is not None:
+        sent_at = delivery_time(today_entry)
+        if sent_at and sent_at > ON_TIME_DEADLINE:
+            healthy = False
+            notes.append(
+                f"今天的日报延迟送达：{sent_at}（目标 06:00 前后，超过 {ON_TIME_DEADLINE} 即视为迟到）。"
+                "邮件已发出，但盘前时效已受影响——通常是 GitHub 定时任务排队延迟，"
+                "本机兜底触发（scripts/backup_trigger.ps1）可以把这种情况压回 07:15 前。"
+            )
+        elif sent_at:
+            notes.append(f"今天的日报已于 {sent_at} 正常送达。")
 
     last = last_success_date(logs)
     if last:

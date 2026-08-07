@@ -59,8 +59,10 @@ def handle_health_check(now: datetime, report_date: str) -> int:
     if healthy:
         print(f"Health check OK for {report_date}.")
         return 0
+    delivered = any("延迟送达" in note for note in notes)
+    subject = f"⚠ 盘前情报延迟送达｜{report_date}" if delivered else f"⚠ 盘前情报未送达｜{report_date}"
     try:
-        send_alert(f"⚠ 盘前情报未送达｜{report_date}", notes)
+        send_alert(subject, notes)
         print("Alert email sent.")
     except Exception as exc:
         print(f"Alert email failed: {sanitize_error(exc)}", file=sys.stderr)
