@@ -5,12 +5,19 @@ permissions:
 
 on:
   schedule:
-    # 主班次：UTC 20:45 = 北京 04:45。实测 GitHub 定时排队延迟 50-80 分钟，
-    # 实际运行约在北京时间 05:35-06:10，保证 06:00 前后送达。
-    - cron: "45 20 * * *"
-    # 备份班次：UTC 22:30 = 北京 06:30（实际约 07:20-07:50）。
-    # 主班次已成功时代码内幂等守卫会直接跳过，不会重复发送。
-    - cron: "30 22 * * *"
+    # GitHub 的 schedule 是"尽力而为"：高峰期会整场丢弃，且不会留下任何 run 记录。
+    # 2026-08-07 就是这么漏发的——当天两个班次全部没有被派发，Actions 页面上看不出异常。
+    # 因此这里排 5 个班次，并刻意避开 :00/:15/:30/:45 这些最拥挤的整点分钟。
+    #
+    # 实测排队延迟 50-80 分钟，下面的"预计送达"已计入该延迟。
+    - cron: "44 20 * * *"   # 北京 04:44 → 预计送达 05:40-06:05（主班次）
+    - cron: "17 21 * * *"   # 北京 05:17 → 预计送达 06:10-06:40
+    - cron: "03 22 * * *"   # 北京 06:03 → 预计送达 07:00-07:25
+    - cron: "38 23 * * *"   # 北京 07:38 → 预计送达 08:30-09:00
+    - cron: "26 02 * * *"   # 北京 10:26 → 兜底补发，晚发也好过不发
+    #
+    # 当天已成功发过时，代码内的幂等守卫（monitor.sent_on）会直接跳过，
+    # 空跑一次约 15 秒，不会重复发送、也几乎不消耗额度。
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -66,7 +73,38 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/seen_items.json data/run_logs.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Update newsletter run state [skip ci]"
-            git push
+          if git diff --cached --quiet; then
+            echo "No state change to persist."
+            exit 0
           fi
+          git commit -m "Update newsletter run state [skip ci]"
+          # 班次密集后两次运行可能重叠：push 被拒时必须 rebase 重试。
+          # 丢掉这次提交 = 丢掉"今天已发送"的记录 = 下一班次会重复发送。
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "State pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebasing onto latest main..."
+            git pull --rebase --autostash origin main || exit 1
+            sleep $((RANDOM % 5 + 2))
+          done
+          echo "::error::Failed to persist run state after 5 attempts."
+          exit 1
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_USE_SSL: "true"
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_TIMEZONE: Asia/Shanghai
+        run: |
+          python -m src.main --alert \
+            "本次运行失败（run ${{ github.run_id }}）。后续班次会自动重试；若今天始终没收到日报，请查看 Actions 日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            || echo "Alert email could not be sent."

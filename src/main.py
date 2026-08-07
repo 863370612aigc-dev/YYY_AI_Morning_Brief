@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+from datetime import datetime
 from typing import Any
 
 from .capital_flow import build_capital_flow_module
@@ -14,37 +15,22 @@ from .collector import collect_sources, flatten_sources
 from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
 from .email_renderer import build_subject, render_email, write_preview
 from .email_sender import send_email
+from .kr_market import build_kr_market_overview
+from .kr_news import build_kr_news
 from .market_data import build_us_market_overview
+from .monitor import run_health_check, send_alert, sent_on
 from .summarizer import build_report
 from .translator import translate_items_to_chinese
 from .utils import (
     CONFIG_DIR,
-    DATA_DIR,
     append_run_log,
     ensure_data_files,
     env_int,
     load_environment,
     load_yaml,
     now_in_timezone,
-    read_json,
     sanitize_error,
 )
-
-
-def already_sent_today(report_date: str) -> bool:
-    """备份班次幂等守卫：当天已成功发过真实邮件就不再重复发送。"""
-    logs = read_json(DATA_DIR / "run_logs.json", [])
-    if not isinstance(logs, list):
-        return False
-    for entry in logs:
-        if (
-            isinstance(entry, dict)
-            and entry.get("run_date") == report_date
-            and entry.get("email_sent")
-            and not entry.get("dry_run")
-        ):
-            return True
-    return False
 
 
 def parse_args() -> argparse.Namespace:
@@ -53,7 +39,33 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--skip-llm", action="store_true", help="Use rule-based summary even when LLM is configured.")
     parser.add_argument("--send-test", action="store_true", help="Send a short SMTP test email without collecting news.")
     parser.add_argument("--force-refresh", action="store_true", help="Ignore previous seen-items state for one manual run.")
+    parser.add_argument(
+        "--health-check",
+        action="store_true",
+        help="Check whether today's newsletter was delivered; alert and exit non-zero if not.",
+    )
+    parser.add_argument(
+        "--alert",
+        default="",
+        help="Send a delivery failure alert with the given message and exit.",
+    )
     return parser.parse_args()
+
+
+def handle_health_check(now: datetime, report_date: str) -> int:
+    healthy, notes = run_health_check(now)
+    for note in notes:
+        print(note)
+    if healthy:
+        print(f"Health check OK for {report_date}.")
+        return 0
+    try:
+        send_alert(f"⚠ 盘前情报未送达｜{report_date}", notes)
+        print("Alert email sent.")
+    except Exception as exc:
+        print(f"Alert email failed: {sanitize_error(exc)}", file=sys.stderr)
+    # 退出码非 0 会让 Actions 标红，GitHub 自带的失败通知作为第二条告警通道
+    return 1
 
 
 def main() -> int:
@@ -77,12 +89,20 @@ def main() -> int:
     deduped_count = 0
     selected_count = 0
 
+    if args.health_check:
+        return handle_health_check(now, report_date)
+
+    if args.alert:
+        send_alert(f"⚠ 盘前情报运行异常｜{report_date}", [args.alert])
+        print("Alert email sent.")
+        return 0
+
     try:
         if (
             not args.dry_run
             and not args.send_test
             and not args.force_refresh
-            and already_sent_today(report_date)
+            and sent_on(report_date)
         ):
             print(f"Newsletter already sent on {report_date}; skipping (backup run).")
             return 0
@@ -109,6 +129,7 @@ def main() -> int:
         policy_config = load_yaml(CONFIG_DIR / "policy_keywords.yaml")
         us_market_config = load_yaml(CONFIG_DIR / "us_tech_watchlist.yaml")
         china_ai50_config = load_yaml(CONFIG_DIR / "china_ai_50.yaml")
+        kr_config = load_yaml(CONFIG_DIR / "kr_watchlist.yaml")
         sources = flatten_sources(sources_config)
 
         collected, collect_errors = collect_sources(sources, now, max_items_per_day, window_hours)
@@ -132,6 +153,8 @@ def main() -> int:
             "stock_config": stock_config,
             "policy_config": policy_config,
             "us_market": build_us_market_overview(us_market_config),
+            "kr_market": build_kr_market_overview(kr_config),
+            "kr_news": build_kr_news(kr_config, now),
             "china_ai50": build_china_ai50_dashboard(china_ai50_config),
             "cn_leaders": build_cn_leaders_overview(stock_config),
             "capital_flow": build_capital_flow_module(stock_config, china_ai50_config),

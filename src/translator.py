@@ -59,13 +59,17 @@ def translate_items_to_chinese(items: list[NewsItem]) -> list[str]:
     return warnings
 
 
-def translate_batch(texts: list[str]) -> tuple[list[str], str]:
-    """按缓存去重后批量翻译，失败逐级降级：Edge -> Google -> 原文。"""
+def translate_batch(texts: list[str], source_lang: str = "en") -> tuple[list[str], str]:
+    """按缓存去重后批量翻译，失败逐级降级：Edge -> Google -> 原文。
+
+    source_lang 需要显式传入（英文资讯 en、韩股要闻 ko）：Edge 接口按 from 参数
+    直译，源语言标错会得到乱七八糟的结果。
+    """
     results = list(texts)
     todo_indexes = []
     todo_texts = []
     for index, text in enumerate(texts):
-        cached = _cache.get(text)
+        cached = _cache.get(f"{source_lang}:{text}")
         if cached is not None:
             results[index] = cached
         else:
@@ -76,22 +80,23 @@ def translate_batch(texts: list[str]) -> tuple[list[str], str]:
         return results, ""
 
     warning = ""
-    translated = try_edge_translate(todo_texts)
+    translated = try_edge_translate(todo_texts, source_lang)
     if translated is None:
-        translated, warning = try_google_translate(todo_texts)
+        translated, warning = try_google_translate(todo_texts, source_lang)
 
     if translated:
         for index, text, result in zip(todo_indexes, todo_texts, translated):
             if result:
-                _cache[text] = result
+                _cache[f"{source_lang}:{text}"] = result
                 results[index] = result
     return results, warning
 
 
-def try_edge_translate(texts: list[str]) -> list[str] | None:
+def try_edge_translate(texts: list[str], source_lang: str = "en") -> list[str] | None:
     global _edge_token, _edge_disabled
     if _edge_disabled:
         return None
+    params = {"from": source_lang, "to": "zh-Hans", "api-version": "3.0"}
     try:
         translated: list[str] = []
         for start in range(0, len(texts), 25):
@@ -99,7 +104,7 @@ def try_edge_translate(texts: list[str]) -> list[str] | None:
             token = get_edge_token()
             response = requests.post(
                 EDGE_TRANSLATE_URL,
-                params={"from": "en", "to": "zh-Hans", "api-version": "3.0"},
+                params=params,
                 headers={
                     **REQUEST_HEADERS,
                     "Authorization": f"Bearer {token}",
@@ -113,7 +118,7 @@ def try_edge_translate(texts: list[str]) -> list[str] | None:
                 token = get_edge_token()
                 response = requests.post(
                     EDGE_TRANSLATE_URL,
-                    params={"from": "en", "to": "zh-Hans", "api-version": "3.0"},
+                    params=params,
                     headers={
                         **REQUEST_HEADERS,
                         "Authorization": f"Bearer {token}",
@@ -144,11 +149,11 @@ def get_edge_token() -> str:
     return _edge_token
 
 
-def try_google_translate(texts: list[str]) -> tuple[list[str] | None, str]:
+def try_google_translate(texts: list[str], source_lang: str = "en") -> tuple[list[str] | None, str]:
     translated: list[str] = []
     failures = 0
     for text in texts:
-        result = google_translate_one(text)
+        result = google_translate_one(text, source_lang)
         if result:
             translated.append(result)
         else:
@@ -163,11 +168,11 @@ def try_google_translate(texts: list[str]) -> tuple[list[str] | None, str]:
     return translated, warning
 
 
-def google_translate_one(text: str) -> str:
+def google_translate_one(text: str, source_lang: str = "en") -> str:
     try:
         response = requests.get(
             GOOGLE_GTX_URL,
-            params={"client": "gtx", "sl": "auto", "tl": "zh-CN", "dt": "t", "q": text[:1500]},
+            params={"client": "gtx", "sl": source_lang or "auto", "tl": "zh-CN", "dt": "t", "q": text[:1500]},
             headers=REQUEST_HEADERS,
             timeout=10,
         )

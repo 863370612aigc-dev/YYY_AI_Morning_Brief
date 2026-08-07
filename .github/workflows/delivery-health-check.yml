@@ -1,0 +1,50 @@
+name: Delivery Health Check
+
+# 独立巡检：每天中午确认"今天到底发出去了没有"。
+#
+# 存在的理由：2026-08-07 GitHub 把当天所有 schedule 事件静默丢弃，
+# 没有任何 run 记录、没有失败通知，Actions 页面一切正常，只是什么都没发生。
+# 这类"沉默的失败"只能靠一个独立的巡检发现——它自己也可能被丢弃，
+# 但两条独立的 cron 同时被丢弃的概率远低于一条。
+#
+# 巡检发现漏发时会做两件事：
+#   1) 发告警邮件（走同一套 SMTP，含 Gmail 备用发件通道）
+#   2) 以非零码退出，让本次 workflow 标红，触发 GitHub 自带的失败通知邮件
+# 两条通道互相独立，避免"告警本身也发不出去"。
+
+permissions:
+  contents: read
+
+on:
+  schedule:
+    - cron: "09 04 * * *"   # 北京 12:09，此时当天所有发送班次都早已跑完
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check today's delivery
+        env:
+          REPORT_TIMEZONE: Asia/Shanghai
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_USE_SSL: "true"
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python -m src.main --health-check

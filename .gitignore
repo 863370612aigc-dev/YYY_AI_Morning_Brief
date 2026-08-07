@@ -5,3 +5,4 @@ __pycache__/
 data/preview_daily_email.html
 data/scheduled_task_stdout.log
 data/scheduled_task_stderr.log
+data/backup_trigger.log

@@ -13,6 +13,21 @@ from .utils import DATA_DIR, TEMPLATE_DIR
 
 WEEKDAY_CN = ["一", "二", "三", "四", "五", "六", "日"]
 
+# Gmail 会把超过约 102KB 的正文截断（"[邮件已截断]"），尾部小节整段丢失。
+# 留出余量后按 96KB 作为预算：各数据源丰俭不一（资金流模块在数据齐全时能到 11KB），
+# 固定条数无法保证不超限，所以改为按预算逐级收紧展示条数。
+EMAIL_BUDGET_BYTES = 96 * 1024
+
+# 从宽到紧的展示档位；越靠后保留的条目越少，但各小节始终都在。
+DISPLAY_TIERS: list[dict[str, int]] = [
+    {"policy": 5, "domestic": 8, "overseas": 6, "radar": 6, "kr_news": 6},
+    {"policy": 5, "domestic": 7, "overseas": 5, "radar": 5, "kr_news": 5},
+    {"policy": 4, "domestic": 6, "overseas": 4, "radar": 4, "kr_news": 5},
+    {"policy": 4, "domestic": 5, "overseas": 4, "radar": 3, "kr_news": 4},
+    {"policy": 3, "domestic": 4, "overseas": 3, "radar": 2, "kr_news": 4},
+    {"policy": 3, "domestic": 3, "overseas": 3, "radar": 0, "kr_news": 3},
+]
+
 
 def build_subject(report: dict[str, Any]) -> str:
     """主题行直接携带关键行情，客户不点开也能看到隔夜方向。"""
@@ -46,6 +61,7 @@ def format_date_cn(report_date: str) -> str:
 
 
 def render_email(report: dict[str, Any], generated_at: str = "") -> tuple[str, str]:
+    """按体积预算渲染：逐档收紧条目数，直到正文不会被 Gmail 截断。"""
     environment = Environment(
         loader=FileSystemLoader(str(TEMPLATE_DIR)),
         autoescape=select_autoescape(["html", "xml"]),
@@ -53,14 +69,23 @@ def render_email(report: dict[str, Any], generated_at: str = "") -> tuple[str, s
         lstrip_blocks=True,
     )
     template = environment.get_template("daily_email.html")
-    html = template.render(
-        report=report,
-        generated_at=generated_at,
-        date_display=format_date_cn(report.get("report_date", "")),
-    )
-    html = minify_html(html)
-    text = html_to_text(html)
-    return html, text
+    date_display = format_date_cn(report.get("report_date", ""))
+
+    html = ""
+    for tier in DISPLAY_TIERS:
+        report["limits"] = tier
+        html = minify_html(
+            template.render(report=report, generated_at=generated_at, date_display=date_display)
+        )
+        if len(html.encode("utf-8")) <= EMAIL_BUDGET_BYTES:
+            break
+    else:
+        print(
+            f"Email still {len(html.encode('utf-8')) // 1024}KB at the tightest tier; "
+            "Gmail may clip the tail."
+        )
+
+    return html, html_to_text(html)
 
 
 def minify_html(html: str) -> str:

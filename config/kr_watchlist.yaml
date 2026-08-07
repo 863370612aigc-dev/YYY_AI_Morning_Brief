@@ -1,0 +1,248 @@
+# 韩国股市模块配置。
+# 行情来自 Naver Finance 公开页面/接口；资讯来自韩国主流财经媒体公开 RSS。
+# 邮件在北京时间 06:00 前后发出（首尔 07:00），此时韩股尚未开盘，
+# 取到的是上一交易日收盘快照；若在盘中补发，模块会自动标注"盘中"。
+
+name: 韩国股市
+description: KOSPI / KOSDAQ 收盘全景、涨跌幅前十与市场要闻
+
+indices:
+  - code: KOSPI
+    name: 韩国综合指数
+    short: KOSPI
+  - code: KOSDAQ
+    name: 科斯达克指数
+    short: KOSDAQ
+
+# 美元/韩元是韩股最重要的外部变量：韩元贬值通常压制外资净买入。
+fx:
+  ticker: "KRW=X"
+  name: 美元/韩元
+
+movers:
+  top_n: 10
+  # 成交额过滤：Naver 原始涨跌幅榜前排几乎全是涨停的低价仙股，
+  # 对看盘分析没有意义。按"成交额 = 现价 × 成交量"过滤后才是有真实资金参与的标的。
+  min_turnover_krw: 3000000000   # 30亿韩元 ≈ 200万美元
+  min_price_krw: 1000
+  # 过滤后若不足 top_n 只，按成交额从高到低放宽补齐，保证榜单不空。
+  relax_if_short: true
+  # ETF / ETN / 杠杆反向产品 / SPAC 会混进涨跌幅榜，但不是个股，必须剔除。
+  # 前缀按词首匹配（各家 ETF 品牌名），关键词按任意位置匹配。
+  exclude_name_prefixes:
+    [TIGER, KODEX, PLUS, ACE, RISE, SOL, HANARO, KOSEF, ARIRANG, KBSTAR,
+     TIMEFOLIO, SMART, FOCUS, WOORI, KIWOOM, HK, BNK, 마이다스, 파워, 마이티]
+  exclude_name_keywords:
+    [레버리지, 인버스, 선물, ETN, 합성, 스팩, 커버드콜, TR, 채권액티브]
+
+news:
+  max_items: 6
+  # 单源采集上限，防止某一家刷屏
+  per_feed_cap: 25
+  window_hours: 30
+  feeds:
+    - name: 韩联社经济
+      url: https://www.yna.co.kr/rss/economy.xml
+      weight: 3
+    - name: 韩联社产业
+      url: https://www.yna.co.kr/rss/industry.xml
+      weight: 3
+    - name: 每日经济证券
+      url: https://www.mk.co.kr/rss/50200011/
+      weight: 3
+    - name: 每日经济
+      url: https://www.mk.co.kr/rss/30100041/
+      weight: 2
+    - name: 朝鲜Biz证券
+      url: https://biz.chosun.com/arc/outboundfeeds/rss/category/stock/?outputType=xml
+      weight: 3
+    - name: 亚洲经济证券
+      url: https://view.asiae.co.kr/rss/stock.htm
+      weight: 2
+    - name: 电子新闻
+      url: https://rss.etnews.com/Section901.xml
+      weight: 2
+    - name: KED Global
+      url: https://www.kedglobal.com/rss/kedglobal.xml
+      weight: 2
+
+  # 命中即加分，用于把"真正影响盘面的大事"顶到前面
+  priority_keywords:
+    macro: [코스피, 코스닥, 외국인, 기관, 순매수, 순매도, 환율, 원/달러, 금리, 한국은행, 기준금리, 수출, 무역수지, 경상수지, GDP, 물가]
+    semi: [반도체, 삼성전자, SK하이닉스, HBM, 메모리, D램, 디램, 낸드, 파운드리, 웨이퍼, 감산, 증설, 엔비디아, TSMC, ASML]
+    ai: [인공지능, AI, 데이터센터, 클라우드, 챗GPT, 오픈AI, GPU, 소버린]
+    corp: [실적, 영업이익, 어닝서프라이즈, 어닝쇼크, 인수, 합병, 유상증자, 무상증자, 자사주, 배당, 상장, IPO, 공모, 수주, 계약]
+    # 거래소 已刻意剔除：韩国个股稿几乎都有"한국거래소에 따르면"这句套话，会误判成政策
+    policy: [정부, 금융위, 금감원, 규제, 세제, 세액공제, 보조금, 관세, 지원책, 추경, 밸류업, 국정과제, 특별법, 시행령]
+    sector: [이차전지, 배터리, 전기차, 바이오, 제약, 조선, 방산, 원전, 로봇, 디스플레이, 자동차, 화학, 철강]
+
+  # 命中即丢弃：讣告/人事/天气/娱乐/体育等与盘面无关的栏目
+  noise_keywords:
+    [부고, 인사, 동정, 날씨, 운세, 스포츠, 연예, 골프, 프로야구, 축구, 야구, 부음, 신간,
+     포토, 사설, 칼럼, 기고, 만평, 오늘의, 주간날씨, 로또, 영화, 드라마, 아이돌, 결혼, 별세]
+
+# 韩文公司名 → 中文/通用名。命中则显示中文名，未命中保留韩文原名 + 6位代码，
+# 不做机器翻译（小盘股机翻公司名极易出错，宁可保留原文）。
+company_names:
+  삼성전자: 三星电子
+  삼성전자우: 三星电子(优先股)
+  SK하이닉스: SK海力士
+  LG에너지솔루션: LG新能源
+  삼성바이오로직스: 三星生物
+  현대차: 现代汽车
+  기아: 起亚
+  POSCO홀딩스: 浦项控股
+  NAVER: NAVER
+  카카오: Kakao
+  LG화학: LG化学
+  삼성SDI: 三星SDI
+  셀트리온: Celltrion
+  KB금융: KB金融
+  신한지주: 新韩金融
+  하나금융지주: 韩亚金融
+  우리금융지주: 友利金融
+  삼성물산: 三星物产
+  현대모비스: 现代摩比斯
+  LG전자: LG电子
+  SK이노베이션: SK创新
+  한화에어로스페이스: 韩华航空航天
+  두산에너빌리티: 斗山能源
+  HD현대중공업: HD现代重工
+  한미반도체: 韩美半导体
+  리노공업: Leeno工业
+  이오테크닉스: EO Technics
+  주성엔지니어링: Jusung工程
+  원익IPS: Wonik IPS
+  에코프로비엠: EcoPro BM
+  에코프로: EcoPro
+  포스코퓨처엠: 浦项未来M
+  알테오젠: Alteogen
+  HLB: HLB
+  삼성전기: 三星电机
+  LG디스플레이: LG显示
+  SK스퀘어: SK Square
+  크래프톤: Krafton
+  엔씨소프트: NCSoft
+  넷마블: Netmarble
+  아모레퍼시픽: 爱茉莉太平洋
+  LG생활건강: LG生活健康
+  KT: KT
+  SK텔레콤: SK电讯
+  한국전력: 韩国电力
+  현대건설: 现代建设
+  대한항공: 大韩航空
+  삼성생명: 三星生命
+  삼성화재: 三星火灾
+  카카오뱅크: Kakao银行
+  하이브: HYBE
+  SK바이오팜: SK Biopharm
+  유한양행: 柳韩洋行
+  셀트리온제약: Celltrion制药
+  리가켐바이오: LigaChem Bio
+  펄어비스: Pearl Abyss
+  위메이드: Wemade
+  레인보우로보틱스: Rainbow Robotics
+  두산로보틱스: 斗山机器人
+  한온시스템: Hanon Systems
+  현대로템: 现代Rotem
+  LIG넥스원: LIG Nex1
+  한국항공우주: 韩国航空宇宙
+  고려아연: 高丽亚铅
+  롯데쇼핑: 乐天购物
+  신세계: 新世界
+  이마트: 易买得
+  CJ제일제당: CJ第一制糖
+  오리온: 好丽友
+  농심: 农心
+  한미약품: 韩美药品
+  대웅제약: 大熊制药
+  녹십자: 绿十字
+  씨젠: Seegene
+  실리콘투: Silicon2
+  파마리서치: Pharma Research
+  클래시스: Classys
+  에스티팜: ST Pharm
+  솔브레인: Soulbrain
+  동진쎄미켐: Dongjin Semichem
+  SKC: SKC
+  넥스틴: Nextin
+  티씨케이: TCK
+  하나마이크론: Hana Micron
+  네패스: Nepes
+  덕산네오룩스: Duksan Neolux
+  피에스케이: PSK
+  유진테크: Eugene Technology
+  테스: TES
+  APS: APS
+  두산: 斗山
+  한화오션: 韩华海洋
+  HD한국조선해양: HD韩国造船海洋
+  삼성중공업: 三星重工
+  현대글로비스: 现代格罗唯视
+  포스코인터내셔널: 浦项国际
+  LS일렉트릭: LS电气
+  효성중공업: 晓星重工
+  HD현대일렉트릭: HD现代电气
+  일진전기: 一进电气
+  대한전선: 大韩电线
+  한화솔루션: 韩华思路信
+  엘앤에프: L&F
+  케이씨텍: KCTech
+  피에스케이홀딩스: PSK控股
+  오이솔루션: OE Solutions
+  빛과전자: Lightron
+  두산퓨얼셀: 斗山燃料电池
+  한진칼: 韩进KAL
+  한국금융지주: 韩国投资控股
+  삼아알미늄: Sam-A铝业
+  보로노이: Voronoi
+  한올바이오파마: HanAll生物制药
+  S-Oil: S-Oil
+  현대약품: 现代药品
+  중앙첨단소재: 中央尖端素材
+  대동기어: 大同齿轮
+  KBI메탈: KBI金属
+  JW신약: JW新药
+  SK디앤디: SK D&D
+  자이에스앤디: Xi S&D
+  SGC에너지: SGC能源
+  세아베스틸지주: 世亚Besteel控股
+  풍산: 丰山
+  한국타이어앤테크놀로지: 韩泰轮胎
+  금호석유: 锦湖石油化学
+  롯데케미칼: 乐天化学
+  대한유화: 大韩油化
+  OCI홀딩스: OCI控股
+  한화시스템: 韩华系统
+  현대오토에버: 现代Autoever
+  삼성에스디에스: 三星SDS
+  더존비즈온: Douzone Bizon
+  케이엠더블유: KMW
+  RFHIC: RFHIC
+  이수페타시스: 一收Peta系统
+  심텍: Simmtech
+  대덕전자: 大德电子
+  해성디에스: Haesung DS
+  isc: ISC
+  티에스이: TSE
+  엘비세미콘: LB Semicon
+  SFA반도체: SFA半导体
+  코미코: KoMiCo
+  월덱스: Wonik Wondex
+  에스앤에스텍: S&S Tech
+  파크시스템스: Park Systems
+  고영: Koh Young
+  뷰웍스: Vieworks
+  루닛: Lunit
+  뷰노: VUNO
+  제이엘케이: JLK
+  솔트룩스: Saltlux
+  코난테크놀로지: Konan Technology
+  폴라리스오피스: Polaris Office
+  가온칩스: Gaonchips
+  칩스앤미디어: Chips&Media
+  오픈엣지테크놀로지: Openedges
+  퀄리타스반도체: Qualitas半导体
+  텔레칩스: Telechips
+  어보브반도체: ABOV半导体
+  제주반도체: 济州半导体

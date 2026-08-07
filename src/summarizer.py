@@ -44,13 +44,17 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
     capital_flow = context.get("capital_flow", {})
     technicals = context.get("technicals", {})
     events = context.get("events", {})
+    kr_market = context.get("kr_market", {})
+    kr_news = context.get("kr_news", {})
     sector_matrix = build_sector_matrix(china_ai50, capital_flow, sector_signals)
 
     return {
         "report_date": report_date,
         "date_display": context.get("date_display", report_date),
+        # 渲染时按邮件体积预算覆盖（见 email_renderer.DISPLAY_TIERS），这里只作兜底
+        "limits": {"policy": 5, "domestic": 8, "overseas": 6, "radar": 6, "kr_news": 6},
         "title": "AI产业链盘前情报",
-        "subtitle": "美股走势 · A股龙头 · 大资金流向 · 政策风向 · 产业催化",
+        "subtitle": "美股走势 · 韩国股市 · A股龙头 · 大资金流向 · 政策风向 · 产业催化",
         "one_line_conclusion": build_one_line_conclusion(
             items, sector_signals, focus_directions, us_market, china_ai50, capital_flow
         ),
@@ -58,6 +62,8 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
             items, sections, sector_signals, us_market, china_ai50, capital_flow, sector_matrix
         ),
         "us_market": us_market,
+        "kr_market": kr_market,
+        "kr_news": kr_news,
         "china_ai50": china_ai50,
         "cn_leaders": cn_leaders,
         "capital_flow": capital_flow,
