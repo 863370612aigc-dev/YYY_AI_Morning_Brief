@@ -17,6 +17,7 @@ from typing import Any
 import requests
 from bs4 import BeautifulSoup
 
+from .translator import translate_batch
 from .utils import sanitize_error
 
 
@@ -189,7 +190,10 @@ def fetch_movers(
         if pct is None or price is None or price <= 0:
             continue
 
-        code_match = re.search(r"code=(\d{6})", link.get("href") or "")
+        # 取不到 6 位代码的行无法回查原股，公司名又可能是机翻，直接丢弃
+        code_match = re.search(r"code=(\w{6})", link.get("href") or "")
+        if not code_match:
+            continue
         name_kr = link.get_text(strip=True)
         raw_change = texts[COL_CHANGE]
         turnover = price * volume if volume else 0.0
@@ -200,8 +204,10 @@ def fetch_movers(
                 "rank": to_number(texts[COL_RANK]) or 0,
                 "name_kr": name_kr,
                 "name": names_map.get(name_kr, name_kr),
+                # translated = 命中人工对照表；machine_translated = 兜底机翻
                 "translated": name_kr in names_map,
-                "code": code_match.group(1) if code_match else "",
+                "machine_translated": False,
+                "code": code_match.group(1),
                 "price": format_krw(price),
                 "price_value": price,
                 "change": raw_change,
@@ -261,6 +267,53 @@ def select_movers(rows: list[dict[str, Any]], movers_config: dict[str, Any]) -> 
     for index, row in enumerate(selected, start=1):
         row["display_rank"] = index
     return selected
+
+
+def translate_unmapped_names(markets: list[dict[str, Any]]) -> str:
+    """人工对照表没收录的公司名，机器翻译成中文；翻不好的退回英文罗马音。
+
+    客户读不懂韩文，所以榜单里不能留韩文原名。但纯韩语品牌名容易被当成普通名词
+    直译（스피어→"矛"、마키나락스→"机械放松"），这种错名比韩文更糟——查都查不到。
+    因此对这类结果改用 ko→en 的罗马音（Sphere、Machinalax），至少可读可搜。
+    每行都带 6 位代码，任何情况下都能回查原股。
+    """
+    rows = [
+        row
+        for market in markets
+        for key in ("gainers", "losers")
+        for row in market.get(key) or []
+        if not row["translated"]
+    ]
+    if not rows:
+        return ""
+
+    # 同一只股票可能同时出现在两个市场榜单里，按韩文名去重后再翻译
+    unique_names = list({row["name_kr"] for row in rows})
+    zh_results, warning = translate_batch(unique_names, source_lang="ko")
+    zh_map = dict(zip(unique_names, zh_results))
+
+    # 中译结果没有中文字符（整串还是韩文/拉丁）或只剩一个字时，判定为直译失败
+    suspect = [
+        name
+        for name in unique_names
+        if not has_cjk(zh_map.get(name, "")) or len(zh_map.get(name, "").strip()) <= 1
+    ]
+    if suspect:
+        en_results, _ = translate_batch(suspect, source_lang="ko", target_lang="en")
+        for name, english in zip(suspect, en_results):
+            if english and english.strip():
+                zh_map[name] = english.strip()
+
+    for row in rows:
+        candidate = (zh_map.get(row["name_kr"]) or "").strip()
+        if candidate:
+            row["name"] = candidate
+            row["machine_translated"] = True
+    return warning
+
+
+def has_cjk(text: str) -> bool:
+    return any("一" <= char <= "鿿" for char in text)
 
 
 def looks_stale(markets: list[dict[str, Any]]) -> bool:
@@ -366,6 +419,10 @@ def build_kr_market_overview(config: dict[str, Any]) -> dict[str, Any]:
         notes.append("涨跌幅榜数据疑似尚未刷新（全部标的涨跌幅接近 0），本次不展示榜单。")
         markets = []
 
+    translate_warning = translate_unmapped_names(markets)
+    if translate_warning:
+        notes.append(translate_warning)
+
     try:
         fx = fetch_usdkrw(session, config.get("fx") or {})
     except Exception as exc:
@@ -387,7 +444,7 @@ def build_kr_market_overview(config: dict[str, Any]) -> dict[str, Any]:
         "markets": markets,
         "fx": fx,
         "commentary": build_commentary(indices, markets, fx),
-        "notice": build_notice(data_available, as_of, session_label, notes, movers_config),
+        "notice": build_notice(data_available, as_of, session_label, notes, movers_config, markets),
         "notes": notes,
     }
 
@@ -435,15 +492,28 @@ def build_notice(
     session_label: str,
     notes: list[str],
     movers_config: dict[str, Any],
+    markets: list[dict[str, Any]] | None = None,
 ) -> str:
     if not data_available:
         return "韩国行情接口本次未返回有效数据，请以韩国交易所或行情软件为准。"
     threshold = format_eok(float(movers_config.get("min_turnover_krw") or 0))
+    machine = sum(
+        1
+        for market in markets or []
+        for key in ("gainers", "losers")
+        for row in market.get(key) or []
+        if row.get("machine_translated")
+    )
     text = (
         f"数据为韩国交易所 {as_of} {session_label}，来自公开行情接口；"
         f"涨跌幅榜已剔除 ETF/ETN 等基金类产品，以及成交额低于 {threshold} 的低流动性标的；"
-        "未收录在中文名对照表内的公司保留韩文原名与代码。"
+        "金额单位为亿韩元。"
     )
+    if machine:
+        text += (
+            f"其中 {machine} 只个股不在人工中文名对照表内，公司名为机器翻译"
+            "（品牌名可能音译或直译失真），请以每行后面的 6 位韩股代码为准。"
+        )
     if notes:
         text += f"（{len(notes)} 项子数据未取到）"
     return text
