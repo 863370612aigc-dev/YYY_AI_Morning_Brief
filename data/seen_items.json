@@ -1,369 +1,5 @@
 [
   {
-    "id": "50c97a9cc73f973862692d86",
-    "url": "https://www.ithome.com/0/986/228.htm",
-    "title": "Anthropic 首次确认自研 AI 芯片：专为 Claude 定制，公司正在组建团队",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "669b136e2c57d9a69c61dedd",
-    "url": "https://www.ithome.com/0/986/228.htm",
-    "title": "Anthropic 首次确认自研 AI 芯片：专为 Claude 定制，公司正在组建团队",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "393e71962ec457f715fdb4d0",
-    "url": "https://news.mydrivers.com/1/1141/1141685.htm",
-    "title": "AI被内存卡脖子了 马斯克解释涨价原因：需求涨200%产能仅涨20%",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "3518c3b7f793063a9ac3177b",
-    "url": "https://news.mydrivers.com/1/1141/1141685.htm",
-    "title": "AI被内存卡脖子了 马斯克解释涨价原因：需求涨200%产能仅涨20%",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "30007aa22ed6678bd4cf0dc6",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-06/doc-inimikrp3178216.shtml",
-    "title": "Bezos年内首次减持亚马逊股票 套现3.5亿美元",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "8ef95bf96443337757f37133",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-06/doc-inimikrp3178216.shtml",
-    "title": "Bezos年内首次减持亚马逊股票 套现3.5亿美元",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "8125af003fb2e66aa0ce370a",
-    "url": "https://www.tmtpost.com/8092448.html",
-    "title": "特斯拉还在画饼，中国机器人已经霸榜全球前五",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "48c06a85f82600d9ae2cbfed",
-    "url": "https://www.tmtpost.com/8092448.html",
-    "title": "特斯拉还在画饼，中国机器人已经霸榜全球前五",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "be2eee7b5a7feb43c7310cf2",
-    "url": "https://news.mydrivers.com/1/1141/1141686.htm",
-    "title": "IDC首份中国外骨骼报告出炉：三大赛道 老百姓用上还早",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "bb1e85d82f88f0814fd21478",
-    "url": "https://news.mydrivers.com/1/1141/1141686.htm",
-    "title": "IDC首份中国外骨骼报告出炉：三大赛道 老百姓用上还早",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "12e8fe675c09e72f4266b02a",
-    "url": "https://newsroom.amd.com/news/amd-supermicro-and-spectro-cloud-launch-turnkey-solution-to-scale-enterprise-ai-coding/",
-    "title": "AMD、Supermicro 和 Spectro Cloud 推出交钥匙解决方案以扩展企业 AI 编码",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c868ccb456cc153e34facb12",
-    "url": "https://newsroom.amd.com/news/amd-supermicro-and-spectro-cloud-launch-turnkey-solution-to-scale-enterprise-ai-coding/",
-    "title": "AMD、Supermicro 和 Spectro Cloud 推出交钥匙解决方案以扩展企业 AI 编码",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "a8d4f1553559c77233ec3e69",
-    "url": "https://www.ithome.com/0/986/235.htm",
-    "title": "中国联通：智算规模达 45EFLOPS，今年算力相关投资将超 175 亿元",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "ae4e9332615e6d7add40ae8f",
-    "url": "https://www.ithome.com/0/986/235.htm",
-    "title": "中国联通：智算规模达 45EFLOPS，今年算力相关投资将超 175 亿元",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "65515c8b12390fac378324b1",
-    "url": "https://news.mydrivers.com/1/1141/1141678.htm",
-    "title": "游戏业务跌了31% AMD确认Radeon显卡销量下滑：受涨价影响",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "7d214994902ec3d84f90b03c",
-    "url": "https://news.mydrivers.com/1/1141/1141678.htm",
-    "title": "游戏业务跌了31% AMD确认Radeon显卡销量下滑：受涨价影响",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "62a5b0da8be18cfad6571d31",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571836.htm",
-    "title": "三星继续引领全球DRAM市场 晶圆代工与价格上涨推动份额增长",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "8f660748a4b2997f750b6b11",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571836.htm",
-    "title": "三星继续引领全球DRAM市场 晶圆代工与价格上涨推动份额增长",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "03cbbe64da3a48c8230e6bcb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571834.htm",
-    "title": "消息称Anthropic组建自研芯片团队 打造Claude专属硬件生态",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c06615f49dabd3a176a0669a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571834.htm",
-    "title": "消息称Anthropic组建自研芯片团队 打造Claude专属硬件生态",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c1ec67533f1af7ac9c340c3b",
-    "url": "https://www.solidot.org/story?sid=85011",
-    "title": "中国扫地机器人占据全球七成市场",
-    "source": "Solidot",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c02b68105a8460ef57d0b1e9",
-    "url": "https://www.solidot.org/story?sid=85011",
-    "title": "中国扫地机器人占据全球七成市场",
-    "source": "Solidot",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "038975ca018db9cc376faa52",
-    "url": "https://www.stcn.com/article/detail/4059545.html",
-    "title": "全线冲高！涨停潮，存储芯片引爆盘面！全球AI算力部署提速",
-    "source": "证券时报",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "1b83b43a453412cf9c6dc128",
-    "url": "https://www.stcn.com/article/detail/4059545.html",
-    "title": "全线冲高！涨停潮，存储芯片引爆盘面！全球AI算力部署提速",
-    "source": "证券时报",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "51a20dc5dd927a8d75978afa",
-    "url": "https://www.tmtpost.com/8092430.html",
-    "title": "Anthropic百亿美元算力长协浮出水面",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "5a91c0556152504395e59775",
-    "url": "https://www.tmtpost.com/8092430.html",
-    "title": "Anthropic百亿美元算力长协浮出水面",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "adf1873934c009f7b4d730de",
-    "url": "https://news.mydrivers.com/1/1141/1141680.htm",
-    "title": "影石Insta360 GO Ultra AI语音助手宣布延期 仍在进行最后打磨",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "a017f9c5fd48cb487f371c5a",
-    "url": "https://news.mydrivers.com/1/1141/1141680.htm",
-    "title": "影石Insta360 GO Ultra AI语音助手宣布延期 仍在进行最后打磨",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "be9c6ce85a75671d620911fd",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571816.htm",
-    "title": "苹果压价策略失灵 长鑫存储拒绝低价供货",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "fd2757162ff66864000e7591",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571816.htm",
-    "title": "苹果压价策略失灵 长鑫存储拒绝低价供货",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "abaa09976c483efc07c43015",
-    "url": "https://www.ithome.com/0/986/259.htm",
-    "title": "RTX 5090 显卡涨价后华硕拒按原价发货：英伟达官方商城直接砍单，重购需多花 553 美元",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c2a68436a83b6b5905c56ffd",
-    "url": "https://www.ithome.com/0/986/259.htm",
-    "title": "RTX 5090 显卡涨价后华硕拒按原价发货：英伟达官方商城直接砍单，重购需多花 553 美元",
-    "source": "IT之家",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "4b8149c5713ed2aa5020ef55",
-    "url": "https://news.mydrivers.com/1/1141/1141675.htm",
-    "title": "差价拉大到3000元！RTX 5070 Ti与5070实测对比：4K性能强出26%",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "c3c0697672dea02d4ae0ccd6",
-    "url": "https://news.mydrivers.com/1/1141/1141675.htm",
-    "title": "差价拉大到3000元！RTX 5070 Ti与5070实测对比：4K性能强出26%",
-    "source": "快科技",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "14cf889d7d2f54b201f3acc6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571820.htm",
-    "title": "营收115亿创纪录但AMD游戏业务却惨跌31% 主因是XBOX和PS主机卖不动",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "68ffd96abcf92e972b592310",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1571820.htm",
-    "title": "营收115亿创纪录但AMD游戏业务却惨跌31% 主因是XBOX和PS主机卖不动",
-    "source": "cnBeta",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "54b6b9addf48aee0c382d2e6",
-    "url": "https://techcrunch.com/2026/08/05/klaviyo-acquires-elias-torres-agency-in-full-circle-reunion-for-tech-founders/",
-    "title": "Klaviyo 收购 Elias Torres’ Agency，科技创始人全面重聚",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "28b08fc54358ce3dd3673720",
-    "url": "https://techcrunch.com/2026/08/05/klaviyo-acquires-elias-torres-agency-in-full-circle-reunion-for-tech-founders/",
-    "title": "Klaviyo 收购 Elias Torres’ Agency，科技创始人全面重聚",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "d5905aa4e0792ac5539c2847",
-    "url": "https://blogs.nvidia.com/blog/nvidia-and-partners-build-in-america-for-america/",
-    "title": "NVIDIA 与合作伙伴在美国打造、为美国服务",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "42108d962b0ac4c747666398",
-    "url": "https://blogs.nvidia.com/blog/nvidia-and-partners-build-in-america-for-america/",
-    "title": "NVIDIA 与合作伙伴在美国打造、为美国服务",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "4f47d4d73942c27efbc9a3bb",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/975577/aisi-openai-anthropic-agent-hacking",
-    "title": "流氓人工智能代理在另一次黑客攻击中创建了虚假的在线身份",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "327d911fcdf8b117e496178c",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/975577/aisi-openai-anthropic-agent-hacking",
-    "title": "流氓人工智能代理在另一次黑客攻击中创建了虚假的在线身份",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "8aa087716b07c11f858ea8d7",
-    "url": "https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/",
-    "title": "Meta 推出 Muse Code，一款适用于大型代码库的 AI 代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "e222bdef9cda6ef5315290f1",
-    "url": "https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/",
-    "title": "Meta 推出 Muse Code，一款适用于大型代码库的 AI 代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "0538e16fdfd749c40c3f7909",
-    "url": "https://techcrunch.com/2026/08/05/anthropic-is-hiring-an-ai-chip-design-team/",
-    "title": "Anthropic正在招聘AI芯片设计团队",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "5f61a678599a3f41e0c310a4",
-    "url": "https://techcrunch.com/2026/08/05/anthropic-is-hiring-an-ai-chip-design-team/",
-    "title": "Anthropic正在招聘AI芯片设计团队",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "8c05130170993db44701f595",
-    "url": "https://www.tmtpost.com/8092632.html",
-    "title": "办公室代理竞赛从聊天机器人转向组织工作",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "b2dbab8a9edb9afbad95d106",
-    "url": "https://www.tmtpost.com/8092632.html",
-    "title": "办公室代理竞赛从聊天机器人转向组织工作",
-    "source": "钛媒体",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "acb096445fcff02d100c8274",
-    "url": "https://www.theverge.com/tech/975677/google-deepmind-ai-demis-hassabis-shakeup",
-    "title": "谷歌刚刚宣布对其人工智能最高领导层进行重大改组",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "a72247d47046e19ab2afa30f",
-    "url": "https://www.theverge.com/tech/975677/google-deepmind-ai-demis-hassabis-shakeup",
-    "title": "谷歌刚刚宣布对其人工智能最高领导层进行重大改组",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "9ac329a0b01664714a48d955",
-    "url": "https://techcrunch.com/2026/08/05/jeff-dean-and-other-top-ai-researchers-are-leaving-google-to-launch-their-own-startup/",
-    "title": "杰夫·迪恩 (Jeff Dean) 和其他顶尖人工智能研究人员将离开谷歌，创办自己的初创公司",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
-    "id": "46f7b477ddbf2261fc6a65ef",
-    "url": "https://techcrunch.com/2026/08/05/jeff-dean-and-other-top-ai-researchers-are-leaving-google-to-launch-their-own-startup/",
-    "title": "杰夫·迪恩 (Jeff Dean) 和其他顶尖人工智能研究人员将离开谷歌，创办自己的初创公司",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-06T05:57:13.796599+08:00"
-  },
-  {
     "id": "4f0683e4e7db212a23331454",
     "url": "https://news.mydrivers.com/1/1142/1142018.htm",
     "title": "AMD出手收购Taalas：解锁模型刻进硅片 摆脱HBM束缚",
@@ -3274,5 +2910,369 @@
     "title": "Grok 现在是人工智能“队友”，你可以分配工作",
     "source": "The Verge AI",
     "sent_at": "2026-08-13T05:25:37.749048+08:00"
+  },
+  {
+    "id": "b5be4d8af132740633f3a683",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573080.htm",
+    "title": "已推出数年的NVIDIA A100依然供不应求",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "f0b87546732076ccfb1034c7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573080.htm",
+    "title": "已推出数年的NVIDIA A100依然供不应求",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "533c76fa3880df189226f70c",
+    "url": "https://news.mydrivers.com/1/1143/1143594.htm",
+    "title": "汽车SoC CPU算力榜单出炉：蔚来神玑NX9031斩获亚军",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "be1456877e2213ecbd915029",
+    "url": "https://news.mydrivers.com/1/1143/1143594.htm",
+    "title": "汽车SoC CPU算力榜单出炉：蔚来神玑NX9031斩获亚军",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "3929bca0eb7ca4a03e05b750",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573088.htm",
+    "title": "芯片算力热潮挤压存储组件 千元以下智能手机已难以生存",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "60bbcb4fcc9456efc97907b4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573088.htm",
+    "title": "芯片算力热潮挤压存储组件 千元以下智能手机已难以生存",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "1939ee97ceb2f7afc7fe0840",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573094.htm",
+    "title": "全球最知名电动汽车先驱马斯克 如今大力转向化石能源",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "86937540185070e7cc1b2d65",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573094.htm",
+    "title": "全球最知名电动汽车先驱马斯克 如今大力转向化石能源",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "734ba3f4712712549891d643",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573058.htm",
+    "title": "特斯拉老款车型OTA更新后主板烧到96度直接趴窝",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "6acaebcedbc7176059bd7c7d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573058.htm",
+    "title": "特斯拉老款车型OTA更新后主板烧到96度直接趴窝",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "a5f2a100c0f365fdbaf7db15",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573062.htm",
+    "title": "代理AI时代，CPU要和GPU“1:1”？",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "b2e60e70e2b9d3aabe526e0e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573062.htm",
+    "title": "代理AI时代，CPU要和GPU“1:1”？",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "0630581defb3ff399229e210",
+    "url": "https://www.tmtpost.com/8102187.html",
+    "title": "腾讯528亿算力账：模型优先，出租是退路，但退路有多宽？",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "529451fd50de332b00bb03b7",
+    "url": "https://www.tmtpost.com/8102187.html",
+    "title": "腾讯528亿算力账：模型优先，出租是退路，但退路有多宽？",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "4b05b22abc8caffb53460048",
+    "url": "https://news.mydrivers.com/1/1143/1143610.htm",
+    "title": "荣耀Robot Phone一机难求：黄牛加价5000元 罗巍要去拧螺丝了",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "2ccd49e9a493cb5874c0578f",
+    "url": "https://news.mydrivers.com/1/1143/1143610.htm",
+    "title": "荣耀Robot Phone一机难求：黄牛加价5000元 罗巍要去拧螺丝了",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "784c2408ebf984df68ae127f",
+    "url": "https://www.tmtpost.com/8101810.html",
+    "title": "详解腾讯Q2财报：为何宁可现金流干到负也要“锁算力”？",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "75480110e64c2b9680d637cf",
+    "url": "https://www.tmtpost.com/8101810.html",
+    "title": "详解腾讯Q2财报：为何宁可现金流干到负也要“锁算力”？",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "eeb4434d26726886f8f76571",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573084.htm",
+    "title": "AI已诱发钓鱼风险激增 微软将彻底废除短信验证码",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "c7bc79278dda21f032299cd4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573084.htm",
+    "title": "AI已诱发钓鱼风险激增 微软将彻底废除短信验证码",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "5f56a2495223551748374324",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573064.htm",
+    "title": "DeepSeek Harness预览版上线：把Agent能力全部做成插件",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "2c77cc7a766f3a0d096d2f8b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573064.htm",
+    "title": "DeepSeek Harness预览版上线：把Agent能力全部做成插件",
+    "source": "cnBeta",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "25cb3434a12843a2062133b9",
+    "url": "https://news.mydrivers.com/1/1143/1143608.htm",
+    "title": "半导体行业闹乌龙！谷歌Tensor G6依旧是3nm方案：苹果拿到台积电2nm首发权",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "7c84e99caede485faa29fcf5",
+    "url": "https://news.mydrivers.com/1/1143/1143608.htm",
+    "title": "半导体行业闹乌龙！谷歌Tensor G6依旧是3nm方案：苹果拿到台积电2nm首发权",
+    "source": "快科技",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "2a9ce8c20ece6d90185a6737",
+    "url": "https://www.ithome.com/0/989/467.htm",
+    "title": "吉利银河 TT 纯电轿车预售发布：全域 800V 高压平台、千里浩瀚 H5 / H7，14.59 万元起",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "55cd9e032a479d0f053d8214",
+    "url": "https://www.ithome.com/0/989/467.htm",
+    "title": "吉利银河 TT 纯电轿车预售发布：全域 800V 高压平台、千里浩瀚 H5 / H7，14.59 万元起",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "3d2f94c94d1a349e841b0825",
+    "url": "https://www.ithome.com/0/989/464.htm",
+    "title": "双机械臂 + 4cm 高越障：小米米家扫拖机器人 5 京东 1510 元，上下水 1610 元",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "fc0518cbfc96feb538c7a918",
+    "url": "https://www.ithome.com/0/989/464.htm",
+    "title": "双机械臂 + 4cm 高越障：小米米家扫拖机器人 5 京东 1510 元，上下水 1610 元",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "ad33a8ee4dfc78efa143837c",
+    "url": "https://www.ithome.com/0/989/459.htm",
+    "title": "vivo 推出 S50t 元气版手机：内存规格降级为 LPDDR5，2999 元起",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "575ff49b5db1a51474c785b3",
+    "url": "https://www.ithome.com/0/989/459.htm",
+    "title": "vivo 推出 S50t 元气版手机：内存规格降级为 LPDDR5，2999 元起",
+    "source": "IT之家",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "71ef65cfbc5e2780c92d02b8",
+    "url": "https://www.tmtpost.com/8102269.html",
+    "title": "宇树上市，智元递表：中国机器人按下发令枪",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "9da74b0963cf4d7ef6173a93",
+    "url": "https://www.tmtpost.com/8102269.html",
+    "title": "宇树上市，智元递表：中国机器人按下发令枪",
+    "source": "钛媒体",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "431a29bf6f3f0b9799f76191",
+    "url": "https://techcrunch.com/2026/08/13/nvidias-new-500b-plan-is-risky-but-brilliant-especially-for-aging-gpus/",
+    "title": "Nvidia 的新 $500B 计划虽然有风险，但很出色，尤其是对于老化的 GPU",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "f625bb6ee8b5da3fa5346c5b",
+    "url": "https://techcrunch.com/2026/08/13/nvidias-new-500b-plan-is-risky-but-brilliant-especially-for-aging-gpus/",
+    "title": "Nvidia 的新 $500B 计划虽然有风险，但很出色，尤其是对于老化的 GPU",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "0958cfec9de6b55a6975a858",
+    "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/",
+    "title": "微软在合并其独立的 Copilot 应用程序时取消了不成功的人工智能功能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "e39550719fafc7bf9f0664fd",
+    "url": "https://techcrunch.com/2026/08/13/microsoft-kills-off-unsuccessful-ai-features-while-merging-its-separate-copilot-apps/",
+    "title": "微软在合并其独立的 Copilot 应用程序时取消了不成功的人工智能功能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "6b576d0825326e86984e379f",
+    "url": "https://www.theverge.com/tech/979466/microsoft-copilot-365-app-unified-experience",
+    "title": "微软正在整合其 Copilot 应用程序，打造“超级应用程序”",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "6ff7d41b2beb0ce93d30cfe1",
+    "url": "https://www.theverge.com/tech/979466/microsoft-copilot-365-app-unified-experience",
+    "title": "微软正在整合其 Copilot 应用程序，打造“超级应用程序”",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "6f8368ac763b73731923fdf2",
+    "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
+    "title": "GPT-5.6 构建者指南",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "e315fe4839c53e6a0bb99907",
+    "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
+    "title": "GPT-5.6 构建者指南",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "6eaab463a55def8752bc46f2",
+    "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+    "title": "OpenAI 任命 Dali Rajic 为首席营收官",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "2411b63cf75c072182b51456",
+    "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+    "title": "OpenAI 任命 Dali Rajic 为首席营收官",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "127828fdab3faf4d551efc14",
+    "url": "https://techcrunch.com/2026/08/13/ibm-partners-with-openai-to-bolster-enterprise-ai-push/",
+    "title": "IBM 与 OpenAI 合作，推动企业人工智能的发展",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "289d5b0a3ea6b9dd7d227f90",
+    "url": "https://techcrunch.com/2026/08/13/ibm-partners-with-openai-to-bolster-enterprise-ai-push/",
+    "title": "IBM 与 OpenAI 合作，推动企业人工智能的发展",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "12b636d0245b8226330a5447",
+    "url": "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes/",
+    "title": "一些 Claude 用户很生气，因为 Anthropic 的新水印会让他们在工作、课堂上使用它",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "82989d5146d9048ef5dc1343",
+    "url": "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes/",
+    "title": "一些 Claude 用户很生气，因为 Anthropic 的新水印会让他们在工作、课堂上使用它",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "7d810ba3e961a61df1d88766",
+    "url": "https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/",
+    "title": "人类让人工智能代理松散地执行同一任务。他们开始了地盘争夺战。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "710542a1d6cad77cbe21ac56",
+    "url": "https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/",
+    "title": "人类让人工智能代理松散地执行同一任务。他们开始了地盘争夺战。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "c0986f6628d189a1ac370992",
+    "url": "https://openai.com/index/previewing-ultrafast",
+    "title": "预览超快模式：GPT-5.6 Sol 速度高达 14 倍",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "af331dc09ab9f1cfed8b7f1a",
+    "url": "https://openai.com/index/previewing-ultrafast",
+    "title": "预览超快模式：GPT-5.6 Sol 速度高达 14 倍",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "db85692338d7a361ac573520",
+    "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_95b96352cf194dc684d4ea2a51630608.html",
+    "title": "一图读懂《安全应急装备产业发展“十五五”规划》",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
+  },
+  {
+    "id": "e2883147cbb4f0dd5ee11da1",
+    "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_95b96352cf194dc684d4ea2a51630608.html",
+    "title": "一图读懂《安全应急装备产业发展“十五五”规划》",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-14T05:26:29.756722+08:00"
   }
 ]
