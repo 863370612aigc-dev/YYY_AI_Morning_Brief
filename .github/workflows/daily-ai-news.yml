@@ -29,9 +29,29 @@ jobs:
   send-newsletter:
     runs-on: ubuntu-latest
 
+    # 放在 job 级：step 自己的 env 在它自己的 if 表达式里读不到，
+    # 而 secrets 上下文本来就不能用在 if 里
+    env:
+      WORKBENCH_TOKEN: ${{ secrets.WORKBENCH_TOKEN }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      # 投研工作台（YYY-Candle）是另一个仓库。拉下来是为了把当日晨报导出成
+      # 它的 docs/brief.json —— 那个页面是纯静态的，只能读同源文件。
+      # 没配 WORKBENCH_TOKEN 时整步跳过，发信流程一行不受影响。
+      - name: Checkout workbench repo
+        id: wb
+        if: env.WORKBENCH_TOKEN != ''
+        # token 过期、权限被收回、对方仓库改名 —— 任何一种都不该让今天的邮件发不出去。
+        # 出错就跳过导出，邮件照发，工作台那页显示的还是昨天的晨报（有日期，看得出来）
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: 863370612aigc-dev/YYY-Candle
+          token: ${{ secrets.WORKBENCH_TOKEN }}
+          path: workbench
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -60,12 +80,31 @@ jobs:
           MAX_ITEMS_IN_EMAIL: "26"
           MIN_RELEVANCE_SCORE: "35"
           COLLECTION_WINDOW_HOURS: "26"
+          # 上一步没拉到工作台仓库时这个目录不存在，导出会记一条 error 后继续，
+          # 不影响发信 —— 邮件才是这个任务的本职
+          WORKBENCH_DOCS_DIR: ${{ steps.wb.outcome == 'success' && 'workbench/docs' || '' }}
         run: |
           if [ "${{ github.event.inputs.force_refresh }}" = "true" ]; then
             python -m src.main --force-refresh
           else
             python -m src.main
           fi
+
+      # 推回去之后 Cloudflare Pages 会自动重新部署，客户刷新就能看到当天的晨报。
+      # 只在真的有改动时提交：晨报没跑成、或内容与昨天一模一样时不该留空提交。
+      - name: Publish brief to workbench
+        if: steps.wb.outcome == 'success'
+        working-directory: workbench
+        run: |
+          if [ -z "$(git status --porcelain docs/brief.json)" ]; then
+            echo "brief.json 无变化，跳过"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/brief.json
+          git commit -m "晨报数据 $(date -u +%Y-%m-%d)"
+          git push
 
       - name: Persist run state
         if: always()
