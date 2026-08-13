@@ -13,6 +13,7 @@ from .event_calendar import build_event_calendar
 from .technicals import build_technical_signals
 from .collector import collect_sources, flatten_sources
 from .deduplicator import dedupe_current_batch, dedupe_items, mark_seen
+from .brief_export import build_brief_payload, write_brief_json
 from .email_renderer import build_subject, render_email, write_preview
 from .email_sender import send_email
 from .kr_market import build_kr_market_overview
@@ -39,6 +40,15 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--skip-llm", action="store_true", help="Use rule-based summary even when LLM is configured.")
     parser.add_argument("--send-test", action="store_true", help="Send a short SMTP test email without collecting news.")
     parser.add_argument("--force-refresh", action="store_true", help="Ignore previous seen-items state for one manual run.")
+    parser.add_argument(
+        "--brief-json",
+        default="",
+        help=(
+            "把同一份数据导出成投研工作台能读的 brief.json，写到给定目录"
+            "（通常是 YYY-Candle/docs）。留空则读环境变量 WORKBENCH_DOCS_DIR，"
+            "两者都没有就跳过导出。"
+        ),
+    )
     parser.add_argument(
         "--health-check",
         action="store_true",
@@ -164,6 +174,24 @@ def main() -> int:
             "events": build_event_calendar(china_ai50_config.get("stocks") or [], report_date),
         }
         report = build_report(selected, report_date, report_context, use_llm=not args.skip_llm)
+
+        # 导出给投研工作台（YYY-Candle）。它是纯静态页面、没有后端，只能读同源的
+        # 文件，所以融合方式就是把同一份数据多写一份到它的 docs/ 下。
+        # 导出失败不影响发信 —— 邮件才是这个任务的本职，工作台是附带的。
+        brief_target = args.brief_json or os.getenv("WORKBENCH_DOCS_DIR", "")
+        if brief_target:
+            try:
+                payload = build_brief_payload(
+                    report,
+                    generated_at=now.isoformat(timespec="seconds"),
+                    configs=(china_ai50_config, stock_config),
+                )
+                written = write_brief_json(payload, brief_target)
+                print(f"Workbench brief written: {written}")
+            except Exception as exc:  # noqa: BLE001 - 导出问题不该拖垮发信
+                errors.append(f"brief.json export failed: {sanitize_error(exc)}")
+                print(f"Workbench brief export failed: {sanitize_error(exc)}", file=sys.stderr)
+
         subject = build_subject(report)
         html, text = render_email(report, generated_at=now.strftime("%Y-%m-%d %H:%M") + "（北京时间）")
 
