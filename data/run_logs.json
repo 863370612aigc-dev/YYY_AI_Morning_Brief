@@ -1,21 +1,6 @@
 [
   {
     "run_date": "2026-07-08",
-    "started_at": "2026-07-08T09:46:37.966812+08:00",
-    "finished_at": "2026-07-08T09:51:45.354358+08:00",
-    "collected_count": 200,
-    "deduped_count": 71,
-    "selected_count": 30,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": true,
-    "recipient": "450623238@qq.com",
-    "errors": [
-      "Connection unexpectedly closed: The read operation timed out"
-    ]
-  },
-  {
-    "run_date": "2026-07-08",
     "started_at": "2026-07-08T09:51:57.451562+08:00",
     "finished_at": "2026-07-08T09:57:06.568186+08:00",
     "collected_count": 200,
@@ -1648,6 +1633,19 @@
     "run_date": "2026-08-17",
     "started_at": "2026-08-17T05:37:43.465240+08:00",
     "finished_at": "2026-08-17T05:37:43.465603+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-08-17",
+    "started_at": "2026-08-17T06:31:37.203582+08:00",
+    "finished_at": "2026-08-17T06:31:37.203959+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
