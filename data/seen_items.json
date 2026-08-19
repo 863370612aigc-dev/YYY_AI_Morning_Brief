@@ -1,369 +1,5 @@
 [
   {
-    "id": "2f9ef0150f3bccbc356c0db7",
-    "url": "https://www.tmtpost.com/8098887.html",
-    "title": "英伟达调动5000亿美元，算力金融化加速",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "18448c074fefac45d2f4dbd7",
-    "url": "https://www.tmtpost.com/8098887.html",
-    "title": "英伟达调动5000亿美元，算力金融化加速",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "7d7c4ab038d0ef8b35a47117",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/08/11/detail_2026081110030742.html",
-    "title": "鹏鼎控股：上半年实现营收172.17亿元 加快拓展服务器与光模块业务",
-    "source": "中国证券报",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "16ff7bcad139fd12e1441474",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/08/11/detail_2026081110030742.html",
-    "title": "鹏鼎控股：上半年实现营收172.17亿元 加快拓展服务器与光模块业务",
-    "source": "中国证券报",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "473ac3e1261c15df0dabea9d",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-12/doc-inimyxfy5497365.shtml",
-    "title": "超微电脑CFO：第四季度，企业及渠道客户在升级计算、存储与网络基础设施方面的需求有所回暖。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "bf10740f6b6355bdbdb25d64",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-12/doc-inimyxfy5497365.shtml",
-    "title": "超微电脑CFO：第四季度，企业及渠道客户在升级计算、存储与网络基础设施方面的需求有所回暖。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "38a0519a43d4c8dc1965e217",
-    "url": "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
-    "title": "为什么扩展人工智能计算性能需要新的电源架构",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "11d9dcfb8a0eb9c380225bf1",
-    "url": "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
-    "title": "为什么扩展人工智能计算性能需要新的电源架构",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "09c5c5fb60edebceb0eb0bc7",
-    "url": "https://news.mydrivers.com/1/1143/1143013.htm",
-    "title": "苹果的买方霸权第一次在中国失效：想低价买内存 结果被拒",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "d6be1de9a788907c83a7b994",
-    "url": "https://news.mydrivers.com/1/1143/1143013.htm",
-    "title": "苹果的买方霸权第一次在中国失效：想低价买内存 结果被拒",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a7245faa4bd52464d32ff51a",
-    "url": "https://www.ifanr.com/1674633?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果20周年iPhone或因良率问题取消/小米校招AI岗位增加50%/极氪回应7X充电场站过热",
-    "source": "爱范儿",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "5a40ccbbba8839c4e64ffe1e",
-    "url": "https://www.ifanr.com/1674633?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果20周年iPhone或因良率问题取消/小米校招AI岗位增加50%/极氪回应7X充电场站过热",
-    "source": "爱范儿",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "2c9c48c4a824988e90b4fa73",
-    "url": "https://news.mydrivers.com/1/1143/1143028.htm",
-    "title": "定价直接突破1万元！iPhone 18 Pro维持256GB起步：成苹果史上最贵Pro",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "462dbf8c24e5e192bf485b74",
-    "url": "https://news.mydrivers.com/1/1143/1143028.htm",
-    "title": "定价直接突破1万元！iPhone 18 Pro维持256GB起步：成苹果史上最贵Pro",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "7f370587c1db802380dab2fa",
-    "url": "https://www.tmtpost.com/8098819.html",
-    "title": "中国机器人公司上市潮：宇树之后，如何定价？",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "ffe57437b4de339b8aef317c",
-    "url": "https://www.tmtpost.com/8098819.html",
-    "title": "中国机器人公司上市潮：宇树之后，如何定价？",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "3d4a8b39c4102a7d68bab6f0",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-12/doc-inimyxfv7098982.shtml",
-    "title": "CoreWeave 首席执行官： 短期算力产能实际上已全部售罄，由此达成的签约承诺，合同条款正变得愈发有利。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a5218ee7391b0c9bd2213977",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-12/doc-inimyxfv7098982.shtml",
-    "title": "CoreWeave 首席执行官： 短期算力产能实际上已全部售罄，由此达成的签约承诺，合同条款正变得愈发有利。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "206612dd3a39f9ac825a6fc5",
-    "url": "https://www.solidot.org/story?sid=85064",
-    "title": "微软大幅上涨 Windows 11 的 OEM 授权费",
-    "source": "Solidot",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "74d45ecc7a582cc377a6a722",
-    "url": "https://www.solidot.org/story?sid=85064",
-    "title": "微软大幅上涨 Windows 11 的 OEM 授权费",
-    "source": "Solidot",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a1d86fa1579a5f537df7ffa5",
-    "url": "https://www.solidot.org/story?sid=85062",
-    "title": "Google Play Store 美区上架了第一个替代应用商店",
-    "source": "Solidot",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "c9b7822cc5340ac74e32ea98",
-    "url": "https://www.solidot.org/story?sid=85062",
-    "title": "Google Play Store 美区上架了第一个替代应用商店",
-    "source": "Solidot",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "8de47ce542abd912aa351fc0",
-    "url": "https://www.ithome.com/0/988/524.htm",
-    "title": "消息称英伟达开发万亿参数开源 AI 模型 Nemotron 4，目标挑战全球顶级",
-    "source": "IT之家",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "b90615247c6fe861b4e382b9",
-    "url": "https://www.ithome.com/0/988/524.htm",
-    "title": "消息称英伟达开发万亿参数开源 AI 模型 Nemotron 4，目标挑战全球顶级",
-    "source": "IT之家",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a1f2b9c9be3ade48ace8cf33",
-    "url": "https://news.mydrivers.com/1/1143/1143014.htm",
-    "title": "内存涨疯了！卢伟冰：大家一定会感觉REDMI K100 Pro越来越香",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "1336b042f16b54f3c18ce164",
-    "url": "https://news.mydrivers.com/1/1143/1143014.htm",
-    "title": "内存涨疯了！卢伟冰：大家一定会感觉REDMI K100 Pro越来越香",
-    "source": "快科技",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "5edd34b28d1bb53a4d377c72",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1572748.htm",
-    "title": "英伟达推出首款开源AI模型Nemotron 3.5 Lightning",
-    "source": "cnBeta",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "ea47f13e744ce146bce4bd1f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1572748.htm",
-    "title": "英伟达推出首款开源AI模型Nemotron 3.5 Lightning",
-    "source": "cnBeta",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "82a1b397d389adf881a576a3",
-    "url": "https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron/",
-    "title": "NVIDIA 和本地 AI 社区推动开源模型和智能代理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "d5b8607815ee13bdb67c7b79",
-    "url": "https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron/",
-    "title": "NVIDIA 和本地 AI 社区推动开源模型和智能代理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "8090502e4098e4e68bcc4808",
-    "url": "https://www.ithome.com/0/988/526.htm",
-    "title": "Ulefone 推出 Armor 22 Pro/24 Pro 三防手机，联发科 Helio G200 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "5d4ba4f287cc3e781b92ed7d",
-    "url": "https://www.ithome.com/0/988/526.htm",
-    "title": "Ulefone 推出 Armor 22 Pro/24 Pro 三防手机，联发科 Helio G200 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "da572230b7b89e664099d39b",
-    "url": "https://www.tmtpost.com/8099434.html",
-    "title": "昀冢科技定增豪赌MLCC背后：连亏4年，资产负债率超92%",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "d523803114c6d17564688ef6",
-    "url": "https://www.tmtpost.com/8099434.html",
-    "title": "昀冢科技定增豪赌MLCC背后：连亏4年，资产负债率超92%",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "6ca3a552f35dcb94b2c22f14",
-    "url": "https://www.tmtpost.com/8098899.html",
-    "title": "苹果的买方霸权，第一次在中国失效",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "5b490db23ffd6f6deb47c51f",
-    "url": "https://www.tmtpost.com/8098899.html",
-    "title": "苹果的买方霸权，第一次在中国失效",
-    "source": "钛媒体",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a5d33a53da63c012026772ba",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1572754.htm",
-    "title": "iOS 27新特性：苹果为高阶iCloud+订阅用户推出智能家居独家权益",
-    "source": "cnBeta",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "888c33096e8dd6133067793a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1572754.htm",
-    "title": "iOS 27新特性：苹果为高阶iCloud+订阅用户推出智能家居独家权益",
-    "source": "cnBeta",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "b19ec562c455e753267b0e04",
-    "url": "https://openai.com/index/testing-ads-in-chatgpt",
-    "title": "在 ChatGPT 中测试广告",
-    "source": "OpenAI News",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "160aae3a082501c13622339d",
-    "url": "https://openai.com/index/testing-ads-in-chatgpt",
-    "title": "在 ChatGPT 中测试广告",
-    "source": "OpenAI News",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "ff47b8bea69571c6cc986443",
-    "url": "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/",
-    "title": "OpenAI 推出适用于 Linux 的 ChatGPT 桌面应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "34783ad70c5dc4dfe0c9969b",
-    "url": "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/",
-    "title": "OpenAI 推出适用于 Linux 的 ChatGPT 桌面应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "0212f9770ddac1d8870a713d",
-    "url": "https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/",
-    "title": "随着 AI 主导的攻击倍增，OpenAI 推出新的网络模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "9a8370212e07b6ae11401921",
-    "url": "https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/",
-    "title": "随着 AI 主导的攻击倍增，OpenAI 推出新的网络模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "0cccc9a6cf1b43b78143aa88",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/978048/brad-lightcap-openai-executive-departure",
-    "title": "另一位 OpenAI 高管离职",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "763bed770b6b4dbc9ac52ede",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/978048/brad-lightcap-openai-executive-departure",
-    "title": "另一位 OpenAI 高管离职",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "a8ba0b0ace9187dbca9cb50c",
-    "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/",
-    "title": "NVIDIA Nemotron 3.5 Lightning 和 NeMo Switchyard 提供更快、更智能、更高效的代理 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "8f24f7ee0fd377926fa67c84",
-    "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/",
-    "title": "NVIDIA Nemotron 3.5 Lightning 和 NeMo Switchyard 提供更快、更智能、更高效的代理 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "6d1c60f6173d76629ee86ad6",
-    "url": "https://techcrunch.com/2026/08/11/googles-gemini-app-surges-to-one-billion-users/",
-    "title": "谷歌 Gemini 应用用户数量激增至 10 亿",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "d3f1fe9f76fe019f7252e78c",
-    "url": "https://techcrunch.com/2026/08/11/googles-gemini-app-surges-to-one-billion-users/",
-    "title": "谷歌 Gemini 应用用户数量激增至 10 亿",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "4a3a16344e7faccbc1ec3285",
-    "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
-    "title": "General Catalyst 领投 2 个月大的 River AI 融资 1.1 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
-    "id": "82e95e9536bf276bca8dd1ab",
-    "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
-    "title": "General Catalyst 领投 2 个月大的 River AI 融资 1.1 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-12T05:26:36.127692+08:00"
-  },
-  {
     "id": "8418358036cfc6f640bfdd63",
     "url": "https://www.ithome.com/0/988/969.htm",
     "title": "腾讯：预计今年底至明年初 GPU 资源将更加充足，从而进一步提升云服务能力",
@@ -2910,5 +2546,369 @@
     "title": "关于印发《煤炭工业发展“十五五”规划》的通知",
     "source": "国家发展改革委",
     "sent_at": "2026-08-19T04:56:58.471385+08:00"
+  },
+  {
+    "id": "d6feecdecfc23ab05f63b97f",
+    "url": "https://www.solidot.org/story?sid=85133",
+    "title": "DDR5 内存条价格在 12 个月内上涨 500%",
+    "source": "Solidot",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "e8d9c37746a9c4d1bb328345",
+    "url": "https://www.solidot.org/story?sid=85133",
+    "title": "DDR5 内存条价格在 12 个月内上涨 500%",
+    "source": "Solidot",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "94f42ccd621a78e4c9090ef1",
+    "url": "https://news.mydrivers.com/1/1144/1144946.htm",
+    "title": "三星已上调晶圆代工订单价格 先进制程涨幅最高达15%",
+    "source": "快科技",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "df94acfa6ddfabc7b7bfba3e",
+    "url": "https://news.mydrivers.com/1/1144/1144946.htm",
+    "title": "三星已上调晶圆代工订单价格 先进制程涨幅最高达15%",
+    "source": "快科技",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "a4a40239b8adeaa6e9aa0c8f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573954.htm",
+    "title": "北京中关村AI酒吧走红 进店能白嫖DeepSeek算力",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "bc1cfa76f2121c1863ecc9d7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573954.htm",
+    "title": "北京中关村AI酒吧走红 进店能白嫖DeepSeek算力",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "3dfc0f55e8f71c40e2bad12f",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_18a2e30182d44a4ea7c2c1295704dfee.html",
+    "title": "2026世界机器人大会在京开幕",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "bb2f1e2b5f5319b2b46f4c64",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_18a2e30182d44a4ea7c2c1295704dfee.html",
+    "title": "2026世界机器人大会在京开幕",
+    "source": "工业和信息化部",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "1e86785fccd44beac1a51bf9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573966.htm",
+    "title": "三星先进制程代工涨价最高15% AI芯片需求推动产能趋紧",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "2959c31a09c464fedf060369",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573966.htm",
+    "title": "三星先进制程代工涨价最高15% AI芯片需求推动产能趋紧",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "722b8b500b034743f839df71",
+    "url": "https://www.cnbeta.com.tw/articles/science/1573968.htm",
+    "title": "科学家将量子存储器间纠缠距离提升至420公里",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "4f9b02ca6a7a8f51c0a685b8",
+    "url": "https://www.cnbeta.com.tw/articles/science/1573968.htm",
+    "title": "科学家将量子存储器间纠缠距离提升至420公里",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "6592e6d0e0dada84a8901ba1",
+    "url": "https://www.solidot.org/story?sid=85137",
+    "title": "量子存储器间纠缠距离提升至 420 公里",
+    "source": "Solidot",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "fb9f46e1dd659bbb63e44f64",
+    "url": "https://www.solidot.org/story?sid=85137",
+    "title": "量子存储器间纠缠距离提升至 420 公里",
+    "source": "Solidot",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "4a1017058a24e8a36f8ee732",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-20/doc-ininwxzz6842886.shtml",
+    "title": "美国商品期货交易委员会（CFTC）就算力期货合约公开征求意见",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "99e255bd54369f143f96332e",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-20/doc-ininwxzz6842886.shtml",
+    "title": "美国商品期货交易委员会（CFTC）就算力期货合约公开征求意见",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "2f6aea3beebde47bf7ac65cd",
+    "url": "https://www.ithome.com/0/991/848.htm",
+    "title": "小米新一代人形机器人与观众实时互动视频发布：由大模型驱动，自主理解、判断并完成动作",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "72647ab4fdb9399a32dca8fe",
+    "url": "https://www.ithome.com/0/991/848.htm",
+    "title": "小米新一代人形机器人与观众实时互动视频发布：由大模型驱动，自主理解、判断并完成动作",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "22b863581d8023de50d9b636",
+    "url": "https://www.ithome.com/0/991/842.htm",
+    "title": "王力宏：演出前一晚机器人出现 Bug，宇树团队通宵写代码解决",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "2903acb41bbbf6683ed701e8",
+    "url": "https://www.ithome.com/0/991/842.htm",
+    "title": "王力宏：演出前一晚机器人出现 Bug，宇树团队通宵写代码解决",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "06512e8b3912226fc9c2bbf3",
+    "url": "https://www.ithome.com/0/991/841.htm",
+    "title": "“AI 教母”李飞飞：身为科技从业者，应把“AI 能带来什么好处”讲得更清楚",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "20eb3d9cd330209ca6c676d3",
+    "url": "https://www.ithome.com/0/991/841.htm",
+    "title": "“AI 教母”李飞飞：身为科技从业者，应把“AI 能带来什么好处”讲得更清楚",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "7843e5daa828372658d76b6f",
+    "url": "https://www.ithome.com/0/991/838.htm",
+    "title": "荣耀自研机器人闪电和元气仔官宣参加第二届人形机器人运动会",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "6b5610b920eadebe58594519",
+    "url": "https://www.ithome.com/0/991/838.htm",
+    "title": "荣耀自研机器人闪电和元气仔官宣参加第二届人形机器人运动会",
+    "source": "IT之家",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "d553040879b923c6b614072c",
+    "url": "https://www.tmtpost.com/8108840.html",
+    "title": "告别“堆卡”：2026，中国算力开启“Token价值产出”大考",
+    "source": "钛媒体",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "f9a17f069a97ce7ed7c7032c",
+    "url": "https://www.tmtpost.com/8108840.html",
+    "title": "告别“堆卡”：2026，中国算力开启“Token价值产出”大考",
+    "source": "钛媒体",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "e71b9a59ba41b632625765e3",
+    "url": "https://news.mydrivers.com/1/1144/1144959.htm",
+    "title": "宇树上市首日造富：天使投资人账面回报超800倍 DeepSeek配售浮盈近7亿元",
+    "source": "快科技",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "a5c3efac749098153055263d",
+    "url": "https://news.mydrivers.com/1/1144/1144959.htm",
+    "title": "宇树上市首日造富：天使投资人账面回报超800倍 DeepSeek配售浮盈近7亿元",
+    "source": "快科技",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "f6772e33600813d4eea8a7ad",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573958.htm",
+    "title": "外媒：宇树IPO暴涨成中国机器人产业里程碑 拉开更多同行上市序幕",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "5a112f5f590821aef61d7809",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1573958.htm",
+    "title": "外媒：宇树IPO暴涨成中国机器人产业里程碑 拉开更多同行上市序幕",
+    "source": "cnBeta",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "ba035f9e4f2ffab3b8c5844a",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/19/detail_2026081910032441.html",
+    "title": "视源股份旗下MAXHUB机器人发布多场景解决方案 聚焦全栈自研与生态建设",
+    "source": "中国证券报",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "7680f9238ce690c00493da37",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/19/detail_2026081910032441.html",
+    "title": "视源股份旗下MAXHUB机器人发布多场景解决方案 聚焦全栈自研与生态建设",
+    "source": "中国证券报",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "de72dcd6254c5f390192f320",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/19/detail_2026081910032429.html",
+    "title": "盛合晶微：上半年实现营收34.07亿元 加速布局先进封装业务",
+    "source": "中国证券报",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "cac0d7ceaf246a04765a613f",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/19/detail_2026081910032429.html",
+    "title": "盛合晶微：上半年实现营收34.07亿元 加速布局先进封装业务",
+    "source": "中国证券报",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "d00ad7f8fa8a6f6c0de13c8c",
+    "url": "https://www.tmtpost.com/8109004.html",
+    "title": "字节跳动悄悄关闭了其短命的付费小说应用程序",
+    "source": "钛媒体",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "76d97794439377bbb00d5326",
+    "url": "https://www.tmtpost.com/8109004.html",
+    "title": "字节跳动悄悄关闭了其短命的付费小说应用程序",
+    "source": "钛媒体",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "0b0a4999d31d775fabff3f18",
+    "url": "https://newsroom.amd.com/news/secihti-amd-develop-ai-supercomputing-talent-mexico/",
+    "title": "Secihti 和 AMD 将在墨西哥培养人工智能和超级计算人才",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "e117cbd3f60885369ed2023c",
+    "url": "https://newsroom.amd.com/news/secihti-amd-develop-ai-supercomputing-talent-mexico/",
+    "title": "Secihti 和 AMD 将在墨西哥培养人工智能和超级计算人才",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "9d8a9b8bf88a2be11484a45e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/981668/nvidias-goldman-blackrock-gpu-compute-asset",
+    "title": "英伟达的新财务战略并没有计算在内",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "9934dd514b3e7ea588f3dd39",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/981668/nvidias-goldman-blackrock-gpu-compute-asset",
+    "title": "英伟达的新财务战略并没有计算在内",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "cbb0bedef34cedf0287b55fc",
+    "url": "https://newsroom.amd.com/news/amd-appoints-tim-ryan-board-of-directors/",
+    "title": "AMD 任命 Tim Ryan 为董事会成员",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "9d17af9d0a4416b62c349915",
+    "url": "https://newsroom.amd.com/news/amd-appoints-tim-ryan-board-of-directors/",
+    "title": "AMD 任命 Tim Ryan 为董事会成员",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "c1c7e913fcf6f9fb30bff7c2",
+    "url": "https://techcrunch.com/2026/08/19/amazon-makes-its-ai-powered-alexa-free-on-fire-tv-no-prime-required/",
+    "title": "亚马逊在 Fire TV 上免费提供人工智能驱动的 Alexa+，无需 Prime 会员",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "94e8d9a047831a2665a29c2a",
+    "url": "https://techcrunch.com/2026/08/19/amazon-makes-its-ai-powered-alexa-free-on-fire-tv-no-prime-required/",
+    "title": "亚马逊在 Fire TV 上免费提供人工智能驱动的 Alexa+，无需 Prime 会员",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "e24875277dd9c8e666419966",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/982323/openai-hit-brakes-voluntary-pacing-ai",
+    "title": "OpenAI 踩了刹车。现在怎么办？",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "924a833500c913ceb40af38f",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/982323/openai-hit-brakes-voluntary-pacing-ai",
+    "title": "OpenAI 踩了刹车。现在怎么办？",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "df8f12302a5b421ac18657dd",
+    "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+    "title": "为前沿模型提供零数据保留",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "3996c69d70fa1b7fbc71560e",
+    "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+    "title": "为前沿模型提供零数据保留",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "22089e63ddc30296ac694bf6",
+    "url": "https://techcrunch.com/2026/08/19/google-launches-new-study-tools-for-students-across-search-and-gemini/",
+    "title": "谷歌为搜索和 Gemini 提供新的人工智能研究工具",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "5514fd84e50ab2af036f28db",
+    "url": "https://techcrunch.com/2026/08/19/google-launches-new-study-tools-for-students-across-search-and-gemini/",
+    "title": "谷歌为搜索和 Gemini 提供新的人工智能研究工具",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "f05312c96fe3c2220a092d85",
+    "url": "https://www.theverge.com/tech/982270/meta-ai-mac-app",
+    "title": "Meta AI 即将推出 Mac 应用程序",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
+  },
+  {
+    "id": "6ad0ad2285c0efc202b8dd1c",
+    "url": "https://www.theverge.com/tech/982270/meta-ai-mac-app",
+    "title": "Meta AI 即将推出 Mac 应用程序",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-20T04:58:39.286663+08:00"
   }
 ]
