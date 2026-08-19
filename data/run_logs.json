@@ -1,21 +1,6 @@
 [
   {
     "run_date": "2026-07-14",
-    "started_at": "2026-07-14T06:30:58.658309+08:00",
-    "finished_at": "2026-07-14T06:33:26.477123+08:00",
-    "collected_count": 200,
-    "deduped_count": 61,
-    "selected_count": 30,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "﻿450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "'ascii' codec can't encode character '\\ufeff' in position 1: ordinal not in range(128)"
-    ]
-  },
-  {
-    "run_date": "2026-07-14",
     "started_at": "2026-07-14T09:25:30.365560+08:00",
     "finished_at": "2026-07-14T09:26:44.948090+08:00",
     "collected_count": 204,
@@ -1636,6 +1621,19 @@
     "run_date": "2026-08-20",
     "started_at": "2026-08-20T05:44:19.911135+08:00",
     "finished_at": "2026-08-20T05:44:19.911587+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-08-20",
+    "started_at": "2026-08-20T06:35:01.987501+08:00",
+    "finished_at": "2026-08-20T06:35:01.988005+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
