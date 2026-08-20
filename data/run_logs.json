@@ -1,21 +1,6 @@
 [
   {
     "run_date": "2026-07-15",
-    "started_at": "2026-07-15T05:39:56.226885+08:00",
-    "finished_at": "2026-07-15T05:41:37.439747+08:00",
-    "collected_count": 207,
-    "deduped_count": 76,
-    "selected_count": 30,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "Deduplicated 6 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-07-15",
     "started_at": "2026-07-15T07:24:02.000194+08:00",
     "finished_at": "2026-07-15T07:24:02.000405+08:00",
     "collected_count": 0,
@@ -1638,5 +1623,20 @@
     "force_refresh": false,
     "recipient": "450623238@qq.com,863370612aigc@gmail.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-08-21",
+    "started_at": "2026-08-21T05:01:09.136303+08:00",
+    "finished_at": "2026-08-21T05:05:27.459191+08:00",
+    "collected_count": 204,
+    "deduped_count": 53,
+    "selected_count": 26,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": [
+      "Deduplicated 4 repeated item(s)."
+    ]
   }
 ]
