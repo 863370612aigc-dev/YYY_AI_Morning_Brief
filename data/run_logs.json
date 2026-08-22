@@ -1,18 +1,5 @@
 [
   {
-    "run_date": "2026-07-17",
-    "started_at": "2026-07-17T11:25:33.925995+08:00",
-    "finished_at": "2026-07-17T11:31:04.059635+08:00",
-    "collected_count": 221,
-    "deduped_count": 80,
-    "selected_count": 26,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": true,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": []
-  },
-  {
     "run_date": "2026-07-18",
     "started_at": "2026-07-18T05:36:07.496841+08:00",
     "finished_at": "2026-07-18T05:39:46.478451+08:00",
@@ -1636,5 +1623,21 @@
     "force_refresh": false,
     "recipient": "450623238@qq.com,863370612aigc@gmail.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-08-23",
+    "started_at": "2026-08-23T04:56:36.644034+08:00",
+    "finished_at": "2026-08-23T04:59:52.732533+08:00",
+    "collected_count": 178,
+    "deduped_count": 58,
+    "selected_count": 26,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": [
+      "翻译接口暂不可用，部分海外资讯保留英文原文。",
+      "Deduplicated 4 repeated item(s)."
+    ]
   }
 ]
