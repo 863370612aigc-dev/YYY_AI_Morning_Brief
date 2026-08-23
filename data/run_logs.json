@@ -1,21 +1,6 @@
 [
   {
     "run_date": "2026-07-20",
-    "started_at": "2026-07-20T05:36:22.361516+08:00",
-    "finished_at": "2026-07-20T05:38:20.166540+08:00",
-    "collected_count": 200,
-    "deduped_count": 65,
-    "selected_count": 26,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "Deduplicated 11 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-07-20",
     "started_at": "2026-07-20T10:55:22.114038+08:00",
     "finished_at": "2026-07-20T10:55:22.114340+08:00",
     "collected_count": 0,
@@ -1635,5 +1620,22 @@
     "force_refresh": false,
     "recipient": "450623238@qq.com,863370612aigc@gmail.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-08-24",
+    "started_at": "2026-08-24T04:55:56.778954+08:00",
+    "finished_at": "2026-08-24T04:59:42.563087+08:00",
+    "collected_count": 165,
+    "deduped_count": 53,
+    "selected_count": 26,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": [
+      "上海证券报: HTTPSConnectionPool(host='www.cnstock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError( , 'Connection to www.cnstock.com timed out. (connect timeout=15)'))",
+      "翻译接口暂不可用，部分海外资讯保留英文原文。",
+      "Deduplicated 4 repeated item(s)."
+    ]
   }
 ]

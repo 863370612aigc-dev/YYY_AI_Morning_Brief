@@ -1,369 +1,5 @@
 [
   {
-    "id": "467d2d25eaf5839d103e9618",
-    "url": "https://news.mydrivers.com/1/1144/1144089.htm",
-    "title": "地平线CEO余凯：J7会是全球最强悍自动驾驶芯片",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "d87883c9c9e3dceafe18062b",
-    "url": "https://news.mydrivers.com/1/1144/1144089.htm",
-    "title": "地平线CEO余凯：J7会是全球最强悍自动驾驶芯片",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "6a87d1e16259428d8cd6b687",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573436.htm",
-    "title": "英伟达据称锁定台积电A16工艺 下一代“费曼”GPU有望于2028年下半年量产",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "a71655e7e940f5f4fabc8e97",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573436.htm",
-    "title": "英伟达据称锁定台积电A16工艺 下一代“费曼”GPU有望于2028年下半年量产",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "24bf44109da1654a0b32f777",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573444.htm",
-    "title": "群联CEO发出预警：NAND闪存供不应求将持续四年 SSD高价或锁定至2030年",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "632856bb676607d8a694d938",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573444.htm",
-    "title": "群联CEO发出预警：NAND闪存供不应求将持续四年 SSD高价或锁定至2030年",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "b12fb7d35de21d82580dc749",
-    "url": "https://www.tmtpost.com/8104729.html",
-    "title": "超节点绕行英伟达：国产算力换了一条赛道",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "9e7eb4f08629c27a4567cd1e",
-    "url": "https://www.tmtpost.com/8104729.html",
-    "title": "超节点绕行英伟达：国产算力换了一条赛道",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "4e7d97db0c1fc41acdc1b390",
-    "url": "https://www.tmtpost.com/8104976.html",
-    "title": "光模块没有死，但\"可插拔\"死了：英伟达CPO量产的产业链账",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "8ee097b05fa209a64fc534c1",
-    "url": "https://www.tmtpost.com/8104976.html",
-    "title": "光模块没有死，但\"可插拔\"死了：英伟达CPO量产的产业链账",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "258ff2f4ff75318046461f7c",
-    "url": "https://news.mydrivers.com/1/1144/1144091.htm",
-    "title": "闪迪计划2027年推出首个HBF样品 并在2028年实现量产",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "971888e7bad38c81857bcfd8",
-    "url": "https://news.mydrivers.com/1/1144/1144091.htm",
-    "title": "闪迪计划2027年推出首个HBF样品 并在2028年实现量产",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "898d2c8bd8d711d59358ddea",
-    "url": "https://news.mydrivers.com/1/1144/1144105.htm",
-    "title": "7nm+96TOPS！芯擎AI加速芯片“天工100”量产交付",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "ec5fecc40f900dc7570d6be9",
-    "url": "https://news.mydrivers.com/1/1144/1144105.htm",
-    "title": "7nm+96TOPS！芯擎AI加速芯片“天工100”量产交付",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "2375f39eeb9a7d9872f86f76",
-    "url": "https://www.ithome.com/0/990/389.htm",
-    "title": "人形机器人运动会赛前冲刺备战“家政赛”：30 分钟内完成收纳叠衣等多项任务，AI 大模型助力持续学习",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "a7078b9d761ef77fe447e056",
-    "url": "https://www.ithome.com/0/990/389.htm",
-    "title": "人形机器人运动会赛前冲刺备战“家政赛”：30 分钟内完成收纳叠衣等多项任务，AI 大模型助力持续学习",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "91e298b29af581c5114c7670",
-    "url": "https://www.tmtpost.com/8104860.html",
-    "title": "中国科技板块的资金偏好正在改变：为什么是硬件先拿到钱",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "2b512cfb552ecae5f3786cb3",
-    "url": "https://www.tmtpost.com/8104860.html",
-    "title": "中国科技板块的资金偏好正在改变：为什么是硬件先拿到钱",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "6dd429dbe10d11687acc3581",
-    "url": "https://news.mydrivers.com/1/1144/1144109.htm",
-    "title": "NAND短缺比想象更严重！群联CEO：SSD涨价要持续到2030年",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "64c8a71101cee7e8644c02c4",
-    "url": "https://news.mydrivers.com/1/1144/1144109.htm",
-    "title": "NAND短缺比想象更严重！群联CEO：SSD涨价要持续到2030年",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "a96b8a865fc8daf0b26b42cc",
-    "url": "https://news.mydrivers.com/1/1144/1144108.htm",
-    "title": "内存涨价逼出行业大分裂！CPU接口也将有贫富差距：普通人别想新U了",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "150ce84733d8b090d4bf55bd",
-    "url": "https://news.mydrivers.com/1/1144/1144108.htm",
-    "title": "内存涨价逼出行业大分裂！CPU接口也将有贫富差距：普通人别想新U了",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "02717facbb1eeb751c35955a",
-    "url": "https://www.tmtpost.com/8105159.html",
-    "title": "星链之后，马斯克为什么又盯上了太空算力？",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "0cd3c730181c23510ff7b3ac",
-    "url": "https://www.tmtpost.com/8105159.html",
-    "title": "星链之后，马斯克为什么又盯上了太空算力？",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "1d65ed9a2b5cc8437931fd07",
-    "url": "https://www.tmtpost.com/8104953.html",
-    "title": "机器人赛道进入洗牌期",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "b2030b6c7d3d1630653fc314",
-    "url": "https://www.tmtpost.com/8104953.html",
-    "title": "机器人赛道进入洗牌期",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "9023d1b096584a8223a45d88",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573438.htm",
-    "title": "Waymo获批大幅扩张加州运营范围 机器人出租车服务将覆盖18个县",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "852a8c9450e87c9cf6a21750",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573438.htm",
-    "title": "Waymo获批大幅扩张加州运营范围 机器人出租车服务将覆盖18个县",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "d75d9305559cbb1564b54ef6",
-    "url": "https://news.mydrivers.com/1/1144/1144110.htm",
-    "title": "禁止送测的AMD RX 9050显卡：还是有人搞到一块实测！",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "36a3430929757bde38d1ece5",
-    "url": "https://news.mydrivers.com/1/1144/1144110.htm",
-    "title": "禁止送测的AMD RX 9050显卡：还是有人搞到一块实测！",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "0ab2d51bbe95890e9bda8d2c",
-    "url": "https://news.mydrivers.com/1/1144/1144098.htm",
-    "title": "国产内存第一次！长鑫DDR5迎新品",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "9dbd00a612e96e4e0d5193a5",
-    "url": "https://news.mydrivers.com/1/1144/1144098.htm",
-    "title": "国产内存第一次！长鑫DDR5迎新品",
-    "source": "快科技",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "4080eaf163e1948428e5ae73",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573468.htm",
-    "title": "ZOTAC母公司预警2026下半年入门级显卡将迎严重短缺与价格飙涨",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "4f4bfad368e8a44791a2cc1f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1573468.htm",
-    "title": "ZOTAC母公司预警2026下半年入门级显卡将迎严重短缺与价格飙涨",
-    "source": "cnBeta",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "0b8954ef9d93794bc2abd20c",
-    "url": "https://www.ithome.com/0/990/388.htm",
-    "title": "英特尔副总裁确认 Nova Lake 处理器平台率先登陆桌面端",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "2b8179bed02b51303997a8ef",
-    "url": "https://www.ithome.com/0/990/388.htm",
-    "title": "英特尔副总裁确认 Nova Lake 处理器平台率先登陆桌面端",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "874b2d8f86e25e4753acd56c",
-    "url": "https://www.ithome.com/0/990/382.htm",
-    "title": "京东京造带来 3S 系列 2.5\" SATA 固态硬盘，128GB~1TB 容量",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "b82bc4e92d101eaca374b115",
-    "url": "https://www.ithome.com/0/990/382.htm",
-    "title": "京东京造带来 3S 系列 2.5\" SATA 固态硬盘，128GB~1TB 容量",
-    "source": "IT之家",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "f4e9740d2d62f7d10dd81b12",
-    "url": "https://www.tmtpost.com/8104888.html",
-    "title": "【数智周报】 华为云OfficeClaw升级为OfficeAce；Meta发布轻量化AI模型，单张显卡即可运行；千问办公助理收费；智谱宣布ZCode全面升级",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "b28f0f179b6cd1a0a51ae5fa",
-    "url": "https://www.tmtpost.com/8104888.html",
-    "title": "【数智周报】 华为云OfficeClaw升级为OfficeAce；Meta发布轻量化AI模型，单张显卡即可运行；千问办公助理收费；智谱宣布ZCode全面升级",
-    "source": "钛媒体",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "4de802dffba384069179e2d7",
-    "url": "https://www.stcn.com/article/detail/4079081.html",
-    "title": "“人形机器人第一股”来袭，五大基金经理最新研判",
-    "source": "证券时报",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "e260a29fc429a6cf9c3e24cd",
-    "url": "https://www.stcn.com/article/detail/4079081.html",
-    "title": "“人形机器人第一股”来袭，五大基金经理最新研判",
-    "source": "证券时报",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "8ccd370b2e0a729360bb7740",
-    "url": "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai",
-    "title": "流氓人工智能不再是科幻小说",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "bc94839d866c99be84e41067",
-    "url": "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai",
-    "title": "流氓人工智能不再是科幻小说",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "31bad0791a5e5c625b64142e",
-    "url": "https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/",
-    "title": "Anthropic首席执行官表示，人工智能的强烈反对“从根本上来说是一场信任危机”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "10118d3195029d562c2740b3",
-    "url": "https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/",
-    "title": "Anthropic首席执行官表示，人工智能的强烈反对“从根本上来说是一场信任危机”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "9a585195e787c793719b157f",
-    "url": "https://techcrunch.com/2026/08/16/why-people-arent-buying-mark-zuckerbergs-ai-future/",
-    "title": "为什么人们不相信马克·扎克伯格的人工智能未来",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "c0d938fe970487b72cb2ac60",
-    "url": "https://techcrunch.com/2026/08/16/why-people-arent-buying-mark-zuckerbergs-ai-future/",
-    "title": "为什么人们不相信马克·扎克伯格的人工智能未来",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "47c8acd498f0c0e42c48b5f8",
-    "url": "https://techcrunch.com/2026/08/15/woman-claims-her-stepfather-used-grok-to-transform-childhood-photo-into-explicit-imagery/",
-    "title": "女子声称她的继父使用 Grok 将童年照片变成露骨图像",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "7d6bc859226600b3ca624711",
-    "url": "https://techcrunch.com/2026/08/15/woman-claims-her-stepfather-used-grok-to-transform-childhood-photo-into-explicit-imagery/",
-    "title": "女子声称她的继父使用 Grok 将童年照片变成露骨图像",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "99f79a191e7351c97c8dd35e",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
-    "title": "ChatGPT 的计算机历史记录跟踪您的点击和击键",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
-    "id": "9ed489291514db260649d5c4",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
-    "title": "ChatGPT 的计算机历史记录跟踪您的点击和击键",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-17T04:54:50.868770+08:00"
-  },
-  {
     "id": "b72d0bf60595a471598951cb",
     "url": "https://www.ithome.com/0/990/834.htm",
     "title": "黄仁勋：OpenAI 承诺在 2030 年前部署约 12GW 英伟达算力",
@@ -2546,5 +2182,369 @@
     "title": "Over 1 million people have clicked LinkedIn’s AI slop button",
     "source": "The Verge AI",
     "sent_at": "2026-08-23T04:56:36.644034+08:00"
+  },
+  {
+    "id": "62843010d2526d2453db4182",
+    "url": "https://news.mydrivers.com/1/1145/1145762.htm",
+    "title": "存储涨价压垮DIY！桌面CPU出货暴跌20%：AMD却迎来最高光时刻",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "0bec299e6a69a854e4ae41cf",
+    "url": "https://news.mydrivers.com/1/1145/1145762.htm",
+    "title": "存储涨价压垮DIY！桌面CPU出货暴跌20%：AMD却迎来最高光时刻",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "cc805246178c5c84da62d530",
+    "url": "https://news.mydrivers.com/1/1145/1145767.htm",
+    "title": "PC玩家雪上加霜！NVIDIA为天价内存续命",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "d69c73dab53d23a8b9388655",
+    "url": "https://news.mydrivers.com/1/1145/1145767.htm",
+    "title": "PC玩家雪上加霜！NVIDIA为天价内存续命",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "a4166c8eece6ca01c3bc3464",
+    "url": "https://www.ithome.com/0/993/313.htm",
+    "title": "获英伟达投资，美国初创 Starcloud 研发 GPU 卫星欲建太空数据中心",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "eaa8166f341af982a008030b",
+    "url": "https://www.ithome.com/0/993/313.htm",
+    "title": "获英伟达投资，美国初创 Starcloud 研发 GPU 卫星欲建太空数据中心",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "9acb10ad4fbe5b8073237e64",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1574562.htm",
+    "title": "荣耀机器人打破400米人类纪录 获马斯克转发点赞",
+    "source": "cnBeta",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "45f7a75434b000c89efe3ed6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1574562.htm",
+    "title": "荣耀机器人打破400米人类纪录 获马斯克转发点赞",
+    "source": "cnBeta",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "ad547f0079463b29c51cd611",
+    "url": "https://www.tmtpost.com/8113330.html",
+    "title": "价值判断：涨停板的投资机会和风险提示（8月21日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "55eb33ee361c643277ef15a6",
+    "url": "https://www.tmtpost.com/8113330.html",
+    "title": "价值判断：涨停板的投资机会和风险提示（8月21日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "b970cc41a0d7bff6847db837",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/23/detail_2026082310033310.html",
+    "title": "营收417.78亿元 中际旭创上半年业绩印证AI算力高景气度",
+    "source": "中国证券报",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "c22140eee37c9939e35d8ebf",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/08/23/detail_2026082310033310.html",
+    "title": "营收417.78亿元 中际旭创上半年业绩印证AI算力高景气度",
+    "source": "中国证券报",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "304371c70a7e86b258f18b8f",
+    "url": "https://www.ithome.com/0/993/296.htm",
+    "title": "众擎 CEO 赵同阳：通用人形机器人单台成本已降至十万元以下",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "00459a6b07eaffc186be8910",
+    "url": "https://www.ithome.com/0/993/296.htm",
+    "title": "众擎 CEO 赵同阳：通用人形机器人单台成本已降至十万元以下",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "b7fc7b520ec2c90e635d95fe",
+    "url": "https://news.mydrivers.com/1/1145/1145752.htm",
+    "title": "同比暴涨3倍！国产金属3D打印设备全球爆单：订单已排到年底",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "81c60fdf92808d1c5fea4357",
+    "url": "https://news.mydrivers.com/1/1145/1145752.htm",
+    "title": "同比暴涨3倍！国产金属3D打印设备全球爆单：订单已排到年底",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "b22553ad8542615c75238956",
+    "url": "https://www.tmtpost.com/8113335.html",
+    "title": "价值判断：跌停板的投资机会和风险提示（8月21日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "64e115aebf330b4dabd6e558",
+    "url": "https://www.tmtpost.com/8113335.html",
+    "title": "价值判断：跌停板的投资机会和风险提示（8月21日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "8257a62f8f30caa7afb200ff",
+    "url": "https://news.mydrivers.com/1/1145/1145751.htm",
+    "title": "顺丰升级城市迷你仓2.0：可远程完成物品存取、寄递",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "2eba5db0f28fa460e5c3f634",
+    "url": "https://news.mydrivers.com/1/1145/1145751.htm",
+    "title": "顺丰升级城市迷你仓2.0：可远程完成物品存取、寄递",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "3fbc73bb96af610a0a3a8cf8",
+    "url": "https://news.mydrivers.com/1/1145/1145750.htm",
+    "title": "闪存材料大变革！SemiAnalysis：300层以上NAND必须由钨转钼",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "f29b43bc6f2066fe39452fa5",
+    "url": "https://news.mydrivers.com/1/1145/1145750.htm",
+    "title": "闪存材料大变革！SemiAnalysis：300层以上NAND必须由钨转钼",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "84db45c1f67c1697fb712e70",
+    "url": "https://www.ithome.com/0/993/310.htm",
+    "title": "2 分 21 秒 63，天卓队使用天工 Ultra 夺得人形机器人 1500 米冠军",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "c32558bd6c0a3e29c52922fe",
+    "url": "https://www.ithome.com/0/993/310.htm",
+    "title": "2 分 21 秒 63，天卓队使用天工 Ultra 夺得人形机器人 1500 米冠军",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "f66e93056b71f296f580e9b8",
+    "url": "https://www.ithome.com/0/993/297.htm",
+    "title": "荣耀晒“闪电”机器人最新战报：打破半马、峰值速度等 5 项人类世界纪录",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "30b0a80789f23509ac5e958c",
+    "url": "https://www.ithome.com/0/993/297.htm",
+    "title": "荣耀晒“闪电”机器人最新战报：打破半马、峰值速度等 5 项人类世界纪录",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "a6f9b65dc1ca9a0a490351db",
+    "url": "https://www.ithome.com/0/993/292.htm",
+    "title": "第二届世界人形机器人运动会：智元精灵 G2 成功摘取“消防应急场景”“图书场景”两枚金牌",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "62f1990c2c00cefaf553fc27",
+    "url": "https://www.ithome.com/0/993/292.htm",
+    "title": "第二届世界人形机器人运动会：智元精灵 G2 成功摘取“消防应急场景”“图书场景”两枚金牌",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "65e743e39fcfab08a4189d5d",
+    "url": "https://www.ithome.com/0/993/288.htm",
+    "title": "2027 北京亦庄人形机器人半程马拉松大赛开启全球邀请，赛事规格再升级",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "aee8109e1316edef9faf10d6",
+    "url": "https://www.ithome.com/0/993/288.htm",
+    "title": "2027 北京亦庄人形机器人半程马拉松大赛开启全球邀请，赛事规格再升级",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "d0175faa60ea931cbd460a72",
+    "url": "https://www.ithome.com/0/993/286.htm",
+    "title": "第二届世界人形机器人运动会 400 米小型组田径决赛：天工 Omni 以 45.66 秒夺冠",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "e8a3410fff5656717d9e2653",
+    "url": "https://www.ithome.com/0/993/286.htm",
+    "title": "第二届世界人形机器人运动会 400 米小型组田径决赛：天工 Omni 以 45.66 秒夺冠",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "2e3d12b1faf4b59b83cd9108",
+    "url": "https://news.mydrivers.com/1/1145/1145761.htm",
+    "title": "退出内存市场40年后 Intel卷土重来：手握XBM、ZAM两大王牌",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "e1011f90f0da3227bb8a5fc0",
+    "url": "https://news.mydrivers.com/1/1145/1145761.htm",
+    "title": "退出内存市场40年后 Intel卷土重来：手握XBM、ZAM两大王牌",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "d0057c3b74e4e2be295db321",
+    "url": "https://www.solidot.org/story?sid=85169",
+    "title": "机器人短跑超越人类，但刹住是问题",
+    "source": "Solidot",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "03f5f02b909dc4a45a466874",
+    "url": "https://www.solidot.org/story?sid=85169",
+    "title": "机器人短跑超越人类，但刹住是问题",
+    "source": "Solidot",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "0bcce29dfd6415dba70a28fc",
+    "url": "https://news.mydrivers.com/1/1145/1145764.htm",
+    "title": "CPU骗局三天踩坑两次！连收两个空盒：锐龙5 9600X不翼而飞",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "ca7ba96241b5416dbfd04de6",
+    "url": "https://news.mydrivers.com/1/1145/1145764.htm",
+    "title": "CPU骗局三天踩坑两次！连收两个空盒：锐龙5 9600X不翼而飞",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "985d1303e128f7348c184c54",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-24/doc-inipiynh6436745.shtml",
+    "title": "英伟达远期市盈率跌至多年低位，财报将检验AI行情持续性",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "d8fcc441e6503e6517c6c64b",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-24/doc-inipiynh6436745.shtml",
+    "title": "英伟达远期市盈率跌至多年低位，财报将检验AI行情持续性",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "5da3b774acb4cfb3e2c1cad9",
+    "url": "https://news.mydrivers.com/1/1145/1145753.htm",
+    "title": "接近估价10倍！黄仁勋亲签RTX Pro 6000 Blackwell拍出5.7万美元",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "69c7718a664615882bf507f7",
+    "url": "https://news.mydrivers.com/1/1145/1145753.htm",
+    "title": "接近估价10倍！黄仁勋亲签RTX Pro 6000 Blackwell拍出5.7万美元",
+    "source": "快科技",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "419d3b7794e54ccfa90f720a",
+    "url": "https://www.ithome.com/0/993/291.htm",
+    "title": "能像“骑马”一样操控，大咖机器人 DaxAI 展示骐骥系列四足机器马",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "4e625732bc6efb219d061bb4",
+    "url": "https://www.ithome.com/0/993/291.htm",
+    "title": "能像“骑马”一样操控，大咖机器人 DaxAI 展示骐骥系列四足机器马",
+    "source": "IT之家",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "1538fb9c10b7b42ce2426be3",
+    "url": "https://techcrunch.com/2026/08/23/whos-behind-the-new-stealth-model-ox-alpha/",
+    "title": "Who’s behind the new ‘stealth model’ Ox Alpha?",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "f40d491638ebb94cf6934e2a",
+    "url": "https://techcrunch.com/2026/08/23/whos-behind-the-new-stealth-model-ox-alpha/",
+    "title": "Who’s behind the new ‘stealth model’ Ox Alpha?",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "3ece450dabbeaa26d9a5793a",
+    "url": "https://techcrunch.com/2026/08/23/linkdazes-smart-calendar-is-built-to-run-a-household-not-just-track-a-schedule/",
+    "title": "Linkdaze’s smart calendar is built to run a household, not just track a schedule",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "d4edd347485b6dbad0cd7557",
+    "url": "https://techcrunch.com/2026/08/23/linkdazes-smart-calendar-is-built-to-run-a-household-not-just-track-a-schedule/",
+    "title": "Linkdaze’s smart calendar is built to run a household, not just track a schedule",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "736c2f98ab12883c108e293b",
+    "url": "https://techcrunch.com/2026/08/23/is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated/",
+    "title": "Is it legal to train AI models on copyrighted books? It’s complicated",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "b21f6022e6f23e84249742d8",
+    "url": "https://techcrunch.com/2026/08/23/is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated/",
+    "title": "Is it legal to train AI models on copyrighted books? It’s complicated",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "43e4c0bbdfb21c5558e02cf9",
+    "url": "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/",
+    "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
+  },
+  {
+    "id": "66c9a338e18ebfd2f65c5017",
+    "url": "https://techcrunch.com/2026/08/22/harvards-699-startup-bootcamp-offers-ai-avatars-of-its-instructors/",
+    "title": "Harvard’s $699 startup bootcamp offers AI avatars of its instructors",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-24T04:55:56.778954+08:00"
   }
 ]
