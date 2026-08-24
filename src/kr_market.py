@@ -18,7 +18,22 @@ import requests
 from bs4 import BeautifulSoup
 
 from .translator import translate_batch
-from .utils import sanitize_error
+from .utils import CONFIG_DIR, read_json, sanitize_error
+
+
+def load_brand_names() -> dict[str, str]:
+    """韩文公司名 -> 官网域名品牌名（由 scripts/build_kr_names.py 从 KRX 名录生成）。
+
+    用途是给人工对照表没收录的中小盘股一个**确定性**的可读名字。
+    机器翻译对纯韩语品牌名会直译成普通名词（기도산업→"祈祷业"、
+    이노메트리→"计量学"），客户根本无法分辨对错、也搜不到；
+    品牌名来自公司自己的官网域名，不会编造，因此排在机翻之前。
+    """
+    payload = read_json(CONFIG_DIR / "kr_company_names.json", {})
+    names = payload.get("names") if isinstance(payload, dict) else None
+    if not isinstance(names, dict):
+        return {}
+    return {str(key): str(value) for key, value in names.items() if key and value}
 
 
 NAVER_INDEX_API = "https://polling.finance.naver.com/api/realtime/domestic/index/{code}"
@@ -166,6 +181,7 @@ def fetch_movers(
     market: str,
     direction: str,
     names_map: dict[str, str],
+    brand_map: dict[str, str] | None = None,
 ) -> list[dict[str, Any]]:
     """抓取某市场的涨幅榜或跌幅榜（Naver 已按涨跌幅排序，取首页 50 条）。"""
     response = session.get(
@@ -203,9 +219,15 @@ def fetch_movers(
                 "market": market,
                 "rank": to_number(texts[COL_RANK]) or 0,
                 "name_kr": name_kr,
-                "name": names_map.get(name_kr, name_kr),
-                # translated = 命中人工对照表；machine_translated = 兜底机翻
-                "translated": name_kr in names_map,
+                # 取名优先级：人工中文对照表 > KRX 官网品牌名 > 机翻(后续补) > 韩文原名
+                "name": names_map.get(name_kr) or (brand_map or {}).get(name_kr) or name_kr,
+                # name_source 决定小节说明怎么写，不能笼统说成"机器翻译"
+                "name_source": (
+                    "curated" if name_kr in names_map
+                    else "brand" if name_kr in (brand_map or {})
+                    else "raw"
+                ),
+                "translated": name_kr in names_map or name_kr in (brand_map or {}),
                 "machine_translated": False,
                 "code": code_match.group(1),
                 "price": format_krw(price),
@@ -223,6 +245,14 @@ def fetch_movers(
             }
         )
     return rows
+
+
+def is_preferred_share(name: str) -> bool:
+    """优先股（우선주）与普通股是同一家公司，流动性低，占着榜单名额没有信息量。
+
+    韩股优先股命名规则：普通股名后缀 우 / 우B / 우C（如 삼성전자우、삼성물산우B）。
+    """
+    return bool(re.search(r"우[A-Z]?$", name or ""))
 
 
 def is_fund_product(name: str, prefixes: list[str], keywords: list[str]) -> bool:
@@ -243,7 +273,13 @@ def select_movers(rows: list[dict[str, Any]], movers_config: dict[str, Any]) -> 
     prefixes = [str(value) for value in movers_config.get("exclude_name_prefixes") or []]
     keywords = [str(value) for value in movers_config.get("exclude_name_keywords") or []]
 
-    stocks = [row for row in rows if not is_fund_product(row["name_kr"], prefixes, keywords)]
+    exclude_preferred = movers_config.get("exclude_preferred", True)
+    stocks = [
+        row
+        for row in rows
+        if not is_fund_product(row["name_kr"], prefixes, keywords)
+        and not (exclude_preferred and is_preferred_share(row["name_kr"]))
+    ]
     is_up = stocks[0]["direction"] == "up" if stocks else True
 
     qualified = [
@@ -290,30 +326,33 @@ def translate_unmapped_names(markets: list[dict[str, Any]]) -> str:
     # 同一只股票可能同时出现在两个市场榜单里，按韩文名去重后再翻译
     unique_names = list({row["name_kr"] for row in rows})
     zh_results, warning = translate_batch(unique_names, source_lang="ko")
-    zh_map = dict(zip(unique_names, zh_results))
+    # translate_batch 失败时返回空串（不会回吐韩文原名），所以这里拿到的一定是真译文
+    zh_map = {name: text for name, text in zip(unique_names, zh_results) if text}
 
-    # 中译结果没有中文字符（整串还是韩文/拉丁）或只剩一个字时，判定为直译失败
+    # 只剩一个汉字的多半是把品牌名当普通名词直译（스피어→"矛"），改取英文罗马音
     suspect = [
         name
         for name in unique_names
-        if not has_cjk(zh_map.get(name, "")) or len(zh_map.get(name, "").strip()) <= 1
+        if name not in zh_map or len(zh_map[name].strip()) <= 1
     ]
     if suspect:
         en_results, _ = translate_batch(suspect, source_lang="ko", target_lang="en")
         for name, english in zip(suspect, en_results):
-            if english and english.strip():
-                zh_map[name] = english.strip()
+            if english:
+                zh_map[name] = english
 
     for row in rows:
         candidate = (zh_map.get(row["name_kr"]) or "").strip()
-        if candidate:
+        # 再兜一道：任何仍含谚文的结果都不算翻译成功
+        if candidate and not has_hangul(candidate):
             row["name"] = candidate
             row["machine_translated"] = True
+            row["name_source"] = "machine"
     return warning
 
 
-def has_cjk(text: str) -> bool:
-    return any("一" <= char <= "鿿" for char in text)
+def has_hangul(text: str) -> bool:
+    return any("가" <= char <= "힣" for char in text)
 
 
 def looks_stale(markets: list[dict[str, Any]]) -> bool:
@@ -372,6 +411,7 @@ def build_kr_market_overview(config: dict[str, Any]) -> dict[str, Any]:
         if key and value
     }
     movers_config = config.get("movers") or {}
+    brand_map = load_brand_names()
     notes: list[str] = []
 
     indices: list[dict[str, Any]] = []
@@ -407,7 +447,9 @@ def build_kr_market_overview(config: dict[str, Any]) -> dict[str, Any]:
         block: dict[str, Any] = {"code": code, "short": str(entry.get("short") or code)}
         for direction, key in (("up", "gainers"), ("down", "losers")):
             try:
-                block[key] = select_movers(fetch_movers(session, code, direction, names_map), movers_config)
+                block[key] = select_movers(
+                    fetch_movers(session, code, direction, names_map, brand_map), movers_config
+                )
             except Exception as exc:
                 block[key] = []
                 notes.append(f"{code} {'涨幅' if direction == 'up' else '跌幅'}榜获取失败：{sanitize_error(exc)}")
@@ -497,22 +539,37 @@ def build_notice(
     if not data_available:
         return "韩国行情接口本次未返回有效数据，请以韩国交易所或行情软件为准。"
     threshold = format_eok(float(movers_config.get("min_turnover_krw") or 0))
-    machine = sum(
-        1
+    all_rows = [
+        row
         for market in markets or []
         for key in ("gainers", "losers")
         for row in market.get(key) or []
-        if row.get("machine_translated")
-    )
+    ]
+    machine = sum(1 for row in all_rows if row.get("name_source") == "machine")
+    brand = sum(1 for row in all_rows if row.get("name_source") == "brand")
+    # 翻译接口全挂时会退回韩文原名，这种情况必须如实说明，不能仍称"已翻译"
+    untranslated = sum(1 for row in all_rows if has_hangul(str(row.get("name") or "")))
     text = (
         f"数据为韩国交易所 {as_of} {session_label}，来自公开行情接口；"
         f"涨跌幅榜已剔除 ETF/ETN 等基金类产品，以及成交额低于 {threshold} 的低流动性标的；"
         "金额单位为亿韩元。"
     )
+    if brand:
+        text += (
+            f"其中 {brand} 只个股不在人工中文名对照表内，显示的是韩国交易所名录登记的"
+            "官网品牌名（拉丁字母，非中文）。"
+        )
     if machine:
         text += (
-            f"其中 {machine} 只个股不在人工中文名对照表内，公司名为机器翻译"
-            "（品牌名可能音译或直译失真），请以每行后面的 6 位韩股代码为准。"
+            f"另有 {machine} 只个股既无中文名也无品牌名，公司名为机器翻译"
+            "（可能音译或直译失真）。"
+        )
+    if brand or machine:
+        text += "以上均请以每行后面的 6 位韩股代码为准。"
+    if untranslated:
+        text += (
+            f"另有 {untranslated} 只个股因翻译接口不可用仍显示韩文原名，"
+            "请以 6 位韩股代码核对。"
         )
     if notes:
         text += f"（{len(notes)} 项子数据未取到）"

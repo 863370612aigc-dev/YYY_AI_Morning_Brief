@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
     <title>{{ report.title }} {{ report.report_date }}</title>
+    <style>
+      /* 韩股涨跌榜是左右双栏，在手机上会把整封邮件撑到 640px 以上、
+         导致客户端整体缩小或横向裁切。窄屏下改为上下堆叠。
+         不支持 style 标签的客户端只是保持双栏，不会排版错乱。 */
+      @media only screen and (max-width:520px) {
+        td.kr-col { display:block !important; width:100% !important;
+                    padding-left:0 !important; padding-right:0 !important; }
+        td.kr-col + td.kr-col { padding-top:14px !important; }
+      }
+    </style>
   </head>
   <body style="margin:0;padding:0;background:#edf0f5;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
     <!-- 收件箱预览文字 -->
@@ -249,7 +259,7 @@
                       <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                         <tr>
                           {% for column in [('gainers', '涨幅前十', '#d5382e', '#fbeae8'), ('losers', '跌幅前十', '#1d9d61', '#e7f4ee')] %}
-                          <td width="50%" valign="top" style="{% if loop.last %}padding-left:10px;{% else %}padding-right:10px;{% endif %}">
+                          <td class="kr-col" width="50%" valign="top" style="{% if loop.last %}padding-left:10px;{% else %}padding-right:10px;{% endif %}">
                             <div style="font-size:12px;font-weight:800;color:{{ column[2] }};padding-bottom:6px;">{{ market.short }} {{ column[1] }}</div>
                             {# 逐格行内样式在 40 行榜单上会迅速撑爆 Gmail 的 102KB 截断阈值。
                                padding 交给 cellpadding，字号/颜色挂父表继承，单元格只留必要的差异色。 #}
@@ -281,7 +291,8 @@
                   {% if report.kr_news and report.kr_news.data_available %}
                   <tr>
                     <td style="padding-top:18px;border-top:1px solid #f0f3f8;">
-                      <div style="font-size:13.5px;font-weight:800;color:#16233c;">韩国市场要闻<span style="font-size:11px;font-weight:400;color:#98a4b8;padding-left:8px;">已译为中文 · 附韩文原文链接</span></div>
+                      {# 翻译接口挂掉时不能仍标"已译为中文"——标错比不标更糟 #}
+                      <div style="font-size:13.5px;font-weight:800;color:#16233c;">韩国市场要闻<span style="font-size:11px;font-weight:400;color:#98a4b8;padding-left:8px;">{% if report.kr_news.all_translated %}已译为中文 · 附韩文原文链接{% elif report.kr_news.any_translated %}部分已译为中文 · 其余为韩文原文{% else %}翻译接口不可用 · 暂为韩文原文{% endif %}</span></div>
                     </td>
                   </tr>
                   {% for item in report.kr_news['items'][:report.limits.kr_news] %}
@@ -639,7 +650,10 @@
                     <td style="border-left:4px solid #c8a45c;padding-left:12px;">
                       <span style="font-size:12px;font-weight:800;color:#c8a45c;">08</span>
                       <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">海外AI要闻</span>
-                      <span style="font-size:11px;color:#98a4b8;padding-left:8px;">已译为中文 · 附原文链接</span>
+                      {# 同韩股要闻：翻译失败时如实标注，不能一律写"已译为中文" #}
+                      {% set ov_total = report.sections.overseas | length %}
+                      {% set ov_done = report.sections.overseas | selectattr('translated') | list | length %}
+                      <span style="font-size:11px;color:#98a4b8;padding-left:8px;">{% if not ov_total %}附原文链接{% elif ov_done == ov_total %}已译为中文 · 附原文链接{% elif ov_done %}部分已译为中文 · 其余为英文原文{% else %}翻译接口不可用 · 暂为英文原文{% endif %}</span>
                     </td>
                   </tr>
                   {% if report.sections.overseas %}

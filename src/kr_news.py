@@ -76,11 +76,16 @@ def build_kr_news(config: dict[str, Any], now: datetime) -> dict[str, Any]:
     warnings = translate_entries(ranked)
     notes.extend(warnings)
 
+    translated_count = sum(1 for item in ranked if item.get("title_translated"))
     return {
         "data_available": bool(ranked),
         "items": ranked,
+        # 模板据此决定要不要写"已译为中文"——翻译没成功就不能这么标
+        "all_translated": bool(ranked) and translated_count == len(ranked),
+        "any_translated": translated_count > 0,
+        "translated_count": translated_count,
         "notes": notes,
-        "notice": build_notice(ranked, notes),
+        "notice": build_notice(ranked, notes, translated_count),
     }
 
 
@@ -209,24 +214,38 @@ def translate_entries(items: list[dict[str, Any]]) -> list[str]:
                 texts.append(value)
 
     translated, warning = translate_batch(texts, source_lang="ko")
+    # translate_batch 失败位置返回空串，不会回吐韩文，所以非空即为真译文
     for (item, field), result in zip(pending, translated):
         result = clean_text(result, 150)
         if result:
             item[field] = result
 
-    untranslated = sum(1 for item in items if item["title"] == item["title_kr"])
+    for item in items:
+        item["title_translated"] = item["title"] != item["title_kr"]
+
+    untranslated = sum(1 for item in items if not item["title_translated"])
     warnings = [warning] if warning else []
     if untranslated:
         warnings.append(f"{untranslated} 条韩文标题未能翻译，已保留原文。")
     return warnings
 
 
-def build_notice(items: list[dict[str, Any]], notes: list[str]) -> str:
+def build_notice(items: list[dict[str, Any]], notes: list[str], translated_count: int = 0) -> str:
     """不写条数：实际展示条数由邮件体积预算在渲染时决定，写死会对不上。"""
     if not items:
         return "本次未取到符合条件的韩国股市要闻，请以韩国媒体原文为准。"
     sources = sorted({item["source"] for item in items})
-    text = f"来源：{'、'.join(sources)}；标题与摘要由机器翻译自韩文原文，点击标题可查看原文核验。"
+    text = f"来源：{'、'.join(sources)}。"
+    failed = len(items) - translated_count
+    if translated_count and not failed:
+        text += "标题与摘要由机器翻译自韩文原文，点击标题可查看原文核验。"
+    elif failed:
+        # 如实说明：谎称已翻译比不翻译更糟
+        text += (
+            f"本次翻译接口不可用，{failed} 条保留韩文原文"
+            f"{f'（{translated_count} 条已译出）' if translated_count else ''}，"
+            "点击标题可查看原文。"
+        )
     if notes:
         text += f"（{len(notes)} 项来源或翻译告警）"
     return text
