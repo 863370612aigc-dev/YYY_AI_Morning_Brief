@@ -74,9 +74,10 @@ LLM_MODEL=gpt-4.1-mini
 
 `.github/workflows/daily-ai-news.yml`：
 
-- **五个班次**：UTC `20:44 / 21:17 / 22:03 / 23:38 / 02:26`（北京 04:44 / 05:17 / 06:03 / 07:38 / 10:26）。GitHub 实测排队延迟 50~80 分钟，主班次实际落在北京时间 05:40~06:05
+- **五个班次**：UTC `20:44 / 21:17 / 22:03 / 23:38 / 02:26`（北京 04:44 / 05:17 / 06:03 / 07:38 / 10:26）。GitHub 的排队延迟波动很大：08-23~08-26 稳定在 10~20 分钟（主班次落在北京 05:00 前后），07 月那次事故则是 50~80 分钟
 - 当天已成功发送时，后续班次由 `monitor.sent_on` 幂等守卫直接跳过（空跑约 15 秒），**不会重复发送**
 - 支持手动 `Run workflow`，`force_refresh=true` 可忽略去重记录重发当天邮件
+- **外部调度器入口**：`repository_dispatch`（事件类型 `send-brief`）。这条通道不走 GitHub 的 schedule 队列，触发后几秒内启动，见下方「防漏发设计 → 第 5 层」
 - 需要在仓库 `Settings -> Secrets and variables -> Actions` 配置：`SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、`SMTP_PASSWORD`、`RECIPIENT_EMAIL`，以及可选的 `SENDER_EMAIL`、`GMAIL_APP_PASSWORD`、`LLM_API_BASE`、`LLM_API_KEY`、`LLM_MODEL`
 - 运行后自动把 `data/seen_items.json`、`data/run_logs.json` 提交回仓库用于跨天去重；push 被拒时会 rebase 重试最多 5 次（丢掉这次提交就等于丢掉"今天已发送"的记录，下一班次会重复发送）
 
@@ -87,10 +88,16 @@ LLM_MODEL=gpt-4.1-mini
 > 排查时（北京 08:53）`gh run list` 里一条 run 记录都没有，看起来就像被丢弃。
 > GitHub 的 `schedule` 本就是"尽力而为"，高峰期延迟数小时甚至整场丢弃都是已知行为。
 >
+> **2026-08-27 / 08-28 复发，且更严重**：27 日北京 04:44 / 05:17 / 06:03 三个班次全部没有 run 记录，
+> 靠第 4 班次拖到 08:06 才送达（触发了迟到告警）；28 日凌晨四个班次**一个都没派发**，
+> 到北京 10:00 仍未发出，只能手动 `workflow_dispatch` 补发——该 dispatch **3 秒内**就启动了。
+> 同期第 4 层本机兜底并未生效（运行记录里那两天没有任何 `workflow_dispatch` 事件），
+> 于是四层防护里实际起作用的全都挂在同一个 GitHub 调度器上。这是新增第 5 层的直接原因。
+>
 > **判断方法**：`gh run list` 看有没有 run 记录——**有 run 但失败** = 代码或数据源问题；
 > **根本没有 run** = 调度器还没派发（可能只是晚，也可能永远不来），重试逻辑不会被触发。
 
-四层防护，每层的失效模式互相独立：
+五层防护，每层的失效模式互相独立：
 
 | 层 | 机制 | 挡住什么 |
 |---|---|---|
@@ -98,6 +105,7 @@ LLM_MODEL=gpt-4.1-mini
 | 2 | 运行失败时 `--alert` 发告警邮件 | 代码/数据源/SMTP 异常 |
 | 3 | `delivery-health-check.yml` 每天北京 12:09 独立巡检 | 当天没送达**或送达超过 07:30**（迟到同样告警——09:01 才收到的盘前情报已经失去意义）。告警走两条独立通道：发邮件 **+** 让 workflow 标红触发 GitHub 自带失败通知 |
 | 4 | `scripts/backup_trigger.ps1` 本机计划任务，每天 07:10 | **调度器延迟或整体不可用**——本次事故的形态。`workflow_dispatch` 手动触发不走 schedule 队列，基本立即执行，能把 09:01 这种延迟压回 07:15 前。这是唯一不依赖 GitHub 调度器的通道，也是对付"延迟"最有效的一层 |
+| 5 | 外部调度器定时打 `repository_dispatch`（事件类型 `send-brief`） | **调度器整批丢弃事件**——08-27/28 的形态。与第 4 层同理但不依赖本机开机：外部 cron 在云上跑，只要能发出一个 HTTPS 请求就能把当天的晨报催出来 |
 
 第 4 层需要本机装好 [GitHub CLI](https://cli.github.com/) 并 `gh auth login`，然后：
 
@@ -107,6 +115,23 @@ powershell -ExecutionPolicy Bypass -File scripts\backup_trigger.ps1 -Register
 
 脚本会先查远端 `run_logs.json`，当天已发就不触发；只有确实没发才调 `gh workflow run`。
 （PC 关机时这层自然失效，所以它是补充而非替代。）
+
+第 5 层需要一个仓库外的定时器。任何能定时发 HTTPS 请求的服务都行（cron-job.org、Cloudflare Worker
+Cron Triggers、云函数定时触发器），请求内容是同一个：
+
+```bash
+curl -X POST \
+  -H "Accept: application/vnd.github+json" \
+  -H "Authorization: Bearer <PAT>" \
+  https://api.github.com/repos/863370612aigc-dev/YYY_AI_Morning_Brief/dispatches \
+  -d '{"event_type":"send-brief"}'
+```
+
+- **PAT 权限**：fine-grained token 只需对本仓库开 `Contents: Read and write`（`repository_dispatch` 走的是 contents 权限）；classic token 用 `repo` scope。**不要**用能改 workflow 的权限，够用即可
+- **建议时点**：北京 05:30 与 07:00 各一次（UTC `21:30` 与 `23:00`）。第一次赶在主班次预计送达之后、`07:30` 迟到线之前；第二次是这条通道自己的兜底
+- **不会重复发送**：`monitor.sent_on` 幂等守卫在 schedule 班次已经发过时直接跳过，空跑约 15 秒
+- 需要强制重发时带上 payload：`-d '{"event_type":"send-brief","client_payload":{"force_refresh":true}}'`
+- **验证**：手动执行一次上面的 curl，`gh run list --workflow daily-ai-news.yml` 应在几秒内出现一条 `repository_dispatch` 事件的 run
 
 排查投递状态：
 

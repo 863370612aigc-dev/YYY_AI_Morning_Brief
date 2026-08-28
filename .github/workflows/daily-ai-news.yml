@@ -9,15 +9,28 @@ on:
     # 2026-08-07 就是这么漏发的——当天两个班次全部没有被派发，Actions 页面上看不出异常。
     # 因此这里排 5 个班次，并刻意避开 :00/:15/:30/:45 这些最拥挤的整点分钟。
     #
-    # 实测排队延迟 50-80 分钟，下面的"预计送达"已计入该延迟。
-    - cron: "44 20 * * *"   # 北京 04:44 → 预计送达 05:40-06:05（主班次）
-    - cron: "17 21 * * *"   # 北京 05:17 → 预计送达 06:10-06:40
-    - cron: "03 22 * * *"   # 北京 06:03 → 预计送达 07:00-07:25
-    - cron: "38 23 * * *"   # 北京 07:38 → 预计送达 08:30-09:00
+    # 排队延迟本身波动很大：08-23~08-26 稳定在 10-20 分钟（主班次 05:00 前后送达），
+    # 而 07 月那次事故是 50-80 分钟。所以"预计送达"给的是区间，不是承诺。
+    - cron: "44 20 * * *"   # 北京 04:44 → 预计送达 05:00-06:05（主班次）
+    - cron: "17 21 * * *"   # 北京 05:17 → 预计送达 05:40-06:40
+    - cron: "03 22 * * *"   # 北京 06:03 → 预计送达 06:35-07:25
+    - cron: "38 23 * * *"   # 北京 07:38 → 预计送达 07:55-09:00
     - cron: "26 02 * * *"   # 北京 10:26 → 兜底补发，晚发也好过不发
     #
     # 当天已成功发过时，代码内的幂等守卫（monitor.sent_on）会直接跳过，
     # 空跑一次约 15 秒，不会重复发送、也几乎不消耗额度。
+
+  # 外部调度器入口：不依赖 GitHub 自己的 schedule 队列。
+  # 2026-08-27/28 连续两天，凌晨那几个班次的 schedule 事件被整批丢弃——
+  # 不是失败，是 Actions 页面上根本没有 run 记录。27 号靠第 4 班次拖到 08:06 才送达，
+  # 28 号到北京 10:00 一封都没发出去。
+  # repository_dispatch 与 workflow_dispatch 走的是 API 调用而不是调度队列，
+  # 实测触发后 3 秒内启动，所以外部 cron（cron-job.org / Cloudflare Worker 等）
+  # 打这个入口，是唯一一条不受 GitHub 调度器状态影响的通道。
+  # 幂等守卫（monitor.sent_on）照旧生效：当天已发过就空跑退出，不会重复发送。
+  repository_dispatch:
+    types: [send-brief]
+
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -83,8 +96,11 @@ jobs:
           # 上一步没拉到工作台仓库时这个目录不存在，导出会记一条 error 后继续，
           # 不影响发信 —— 邮件才是这个任务的本职
           WORKBENCH_DOCS_DIR: ${{ steps.wb.outcome == 'success' && 'workbench/docs' || '' }}
+          # 手动运行走 inputs，外部调度器走 client_payload；在表达式里比出 true/false
+          # 再落到环境变量，外部传进来的字符串不会直接进 shell
+          FORCE_REFRESH: ${{ (github.event.inputs.force_refresh == 'true' || github.event.client_payload.force_refresh == 'true') && 'true' || 'false' }}
         run: |
-          if [ "${{ github.event.inputs.force_refresh }}" = "true" ]; then
+          if [ "$FORCE_REFRESH" = "true" ]; then
             python -m src.main --force-refresh
           else
             python -m src.main
