@@ -1,369 +1,5 @@
 [
   {
-    "id": "50f9e7b4bcb0a402115b5d88",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-22/doc-inipcnfx6327688.shtml",
-    "title": "Anthropic聘请谷歌芯片定制芯片项目创始人 为进军自研半导体做准备",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "bfe0726d8840c8dfaeeaa561",
-    "url": "https://finance.sina.com.cn/7x24/2026-08-22/doc-inipcnfx6327688.shtml",
-    "title": "Anthropic聘请谷歌芯片定制芯片项目创始人 为进军自研半导体做准备",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "100e687a04e2f9b2f8333f91",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574360.htm",
-    "title": "微软利兹AI数据中心项目遭强烈反对 四万民众联署请愿抗议资源消耗",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "8fe4c8fe6d7514ac45c1464b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574360.htm",
-    "title": "微软利兹AI数据中心项目遭强烈反对 四万民众联署请愿抗议资源消耗",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "c59905f6f893278fda5aef26",
-    "url": "https://www.ithome.com/0/992/871.htm",
-    "title": "影石 CEO 介绍 Luna Pro 云台相机「Kiss & Fly」快传功能，手机 NFC 轻碰即可高速传文件",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "854afcdab2c2fbfaa875d668",
-    "url": "https://www.ithome.com/0/992/871.htm",
-    "title": "影石 CEO 介绍 Luna Pro 云台相机「Kiss & Fly」快传功能，手机 NFC 轻碰即可高速传文件",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "7ec04a7fcf5dc0b01770be12",
-    "url": "https://www.ithome.com/0/992/882.htm",
-    "title": "对 AI 抵触情绪上升：美国年轻人越来越讨厌 AI，硅谷高管爆发公开分歧",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "c3f5eb1770684fd3df2e48cf",
-    "url": "https://www.ithome.com/0/992/882.htm",
-    "title": "对 AI 抵触情绪上升：美国年轻人越来越讨厌 AI，硅谷高管爆发公开分歧",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "537096674568f2687727471e",
-    "url": "https://www.ithome.com/0/992/844.htm",
-    "title": "GitHub 通报 8 月 17 日大规模宕机事件原因：基础设施容量未能跟上平台使用量的快速增长",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "e5c50cb92a18f9d2e10728bf",
-    "url": "https://www.ithome.com/0/992/844.htm",
-    "title": "GitHub 通报 8 月 17 日大规模宕机事件原因：基础设施容量未能跟上平台使用量的快速增长",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "5d319fd52391858a1d6cdf95",
-    "url": "https://www.ithome.com/0/992/883.htm",
-    "title": "美国硅谷大谈机器人未来，现场主角却来自中国",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "0d7476c24c338ff591b0ff38",
-    "url": "https://www.ithome.com/0/992/883.htm",
-    "title": "美国硅谷大谈机器人未来，现场主角却来自中国",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "095b9d83c78212f81d4873db",
-    "url": "https://www.ithome.com/0/992/843.htm",
-    "title": "国产 NAND 龙头长江存储冲刺科创板：IPO 审核状态变更为已受理，拟融资 330 亿元",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "8e95690e69de5e9c4b00a35c",
-    "url": "https://www.ithome.com/0/992/843.htm",
-    "title": "国产 NAND 龙头长江存储冲刺科创板：IPO 审核状态变更为已受理，拟融资 330 亿元",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "15bfab51333e620589eac4b0",
-    "url": "https://www.tmtpost.com/8111584.html",
-    "title": "具身机器人的万亿狂欢，在等待工厂的一张复购单",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "a946eba5de625af71744381a",
-    "url": "https://www.tmtpost.com/8111584.html",
-    "title": "具身机器人的万亿狂欢，在等待工厂的一张复购单",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "d6086829b37e1fe14f313fcd",
-    "url": "https://news.mydrivers.com/1/1145/1145557.htm",
-    "title": "现代汽车今天罢工了 怕机器人抢饭碗",
-    "source": "快科技",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "a2b04eb9121377900357307c",
-    "url": "https://news.mydrivers.com/1/1145/1145557.htm",
-    "title": "现代汽车今天罢工了 怕机器人抢饭碗",
-    "source": "快科技",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "b3039b6371b59160dae873e0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574374.htm",
-    "title": "美国机器人大会火了 中国机器人却成主角",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "7d86499538ba937317bc9127",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574374.htm",
-    "title": "美国机器人大会火了 中国机器人却成主角",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "401f9e78d899df1658ba6bda",
-    "url": "https://news.mydrivers.com/1/1145/1145539.htm",
-    "title": "小米手机龙虾miclaw封测结束！送超级小爱专家模式加强档位：原价149元/月",
-    "source": "快科技",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "0724f320e7463b06d0b72a6e",
-    "url": "https://news.mydrivers.com/1/1145/1145539.htm",
-    "title": "小米手机龙虾miclaw封测结束！送超级小爱专家模式加强档位：原价149元/月",
-    "source": "快科技",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "ed50d2ad48f7ed2a8c4563a5",
-    "url": "https://www.ithome.com/0/992/881.htm",
-    "title": "Mercury：AMD 客户端 CPU 份额首次突破 30%，英特尔优势进一步缩小",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "6ead67e4b8a29f03908b490b",
-    "url": "https://www.ithome.com/0/992/881.htm",
-    "title": "Mercury：AMD 客户端 CPU 份额首次突破 30%，英特尔优势进一步缩小",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "620096717211c01edbf82e0c",
-    "url": "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/",
-    "title": "英伟达刚刚证明，现在真正的英雄是线束，而不是人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "f490cbc88a0ab93d4c4ca1d9",
-    "url": "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero/",
-    "title": "英伟达刚刚证明，现在真正的英雄是线束，而不是人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "357c9ebdbc1bed6cb41981c4",
-    "url": "https://www.ithome.com/0/992/868.htm",
-    "title": "SSD 与 HDD 价差创纪录，30TB 企业级固态硬盘飙至 22600 美元达机械硬盘 18.6 倍",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "0bd5859d41f1a08046f339ab",
-    "url": "https://www.ithome.com/0/992/868.htm",
-    "title": "SSD 与 HDD 价差创纪录，30TB 企业级固态硬盘飙至 22600 美元达机械硬盘 18.6 倍",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "d23b4aeb64fc029348c87723",
-    "url": "https://www.ithome.com/0/992/867.htm",
-    "title": "荣耀 Turbo 5G 手机海外发布，骁龙 6 Gen 4 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "6b5e07e51fc254218f16ffe5",
-    "url": "https://www.ithome.com/0/992/867.htm",
-    "title": "荣耀 Turbo 5G 手机海外发布，骁龙 6 Gen 4 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "77cd3b5775205ba2b9985f36",
-    "url": "https://www.tmtpost.com/8112070.html",
-    "title": "“大疆教父”李泽湘，第4个机器人IPO来了",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "897805cbdc53815aeab591d1",
-    "url": "https://www.tmtpost.com/8112070.html",
-    "title": "“大疆教父”李泽湘，第4个机器人IPO来了",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "4779682b436df0110fd59c5c",
-    "url": "https://www.tmtpost.com/8112057.html",
-    "title": "电脑手机“养”不活的维修人，拼命挤进机器人行业",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "014ed3e9e5ef1051dbea8076",
-    "url": "https://www.tmtpost.com/8112057.html",
-    "title": "电脑手机“养”不活的维修人，拼命挤进机器人行业",
-    "source": "钛媒体",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "54445fb1f108a192d2a47423",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574392.htm",
-    "title": "AMD x86电脑处理器市场份额首破30% 英特尔优势持续缩水",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "2be2c810e117b93b32e2ec6c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574392.htm",
-    "title": "AMD x86电脑处理器市场份额首破30% 英特尔优势持续缩水",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "9288b153f11f10850adab67c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574378.htm",
-    "title": "客服新国标将实施 实测App转人工：电商较快捷，微博客服等待12分钟未接通",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "ccaa64edc70fab1564c7696f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1574378.htm",
-    "title": "客服新国标将实施 实测App转人工：电商较快捷，微博客服等待12分钟未接通",
-    "source": "cnBeta",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "db0bf4cf36536a3c12363bbe",
-    "url": "https://techcrunch.com/2026/08/20/openai-is-gaining-on-anthropic-with-business-users-new-data-indicates/",
-    "title": "新数据表明，OpenAI 正在赢得商业用户的青睐",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "07e9c338efe505669755a998",
-    "url": "https://techcrunch.com/2026/08/20/openai-is-gaining-on-anthropic-with-business-users-new-data-indicates/",
-    "title": "新数据表明，OpenAI 正在赢得商业用户的青睐",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "835a331a5b20ce16b68a1eb7",
-    "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
-    "title": "从 Atari 到 EVE Online：基于 15 年游戏人工智能研究",
-    "source": "Google DeepMind",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "db025610544381927c509996",
-    "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
-    "title": "从 Atari 到 EVE Online：基于 15 年游戏人工智能研究",
-    "source": "Google DeepMind",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "f5c14fa58d074dae37044491",
-    "url": "https://techcrunch.com/2026/08/20/google-gives-publishers-a-new-way-to-fight-ai-driven-traffic-losses/",
-    "title": "谷歌为出版商提供了一种应对人工智能驱动的流量损失的新方法",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "7952ec77b5ebc15f962c1e84",
-    "url": "https://techcrunch.com/2026/08/20/google-gives-publishers-a-new-way-to-fight-ai-driven-traffic-losses/",
-    "title": "谷歌为出版商提供了一种应对人工智能驱动的流量损失的新方法",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "e9ba6db1fcd1c3b4a2023910",
-    "url": "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/",
-    "title": "AI 数据初创公司 Micro1 在 AI 培训热潮中毛运行率达到 5 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "1173f8f07d61f0cc47b162a8",
-    "url": "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/",
-    "title": "AI 数据初创公司 Micro1 在 AI 培训热潮中毛运行率达到 5 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "7a4a6fae536915755d35f34b",
-    "url": "https://techcrunch.com/2026/08/20/chatgpt-can-now-send-texts-for-you-with-new-apple-messages-plugin/",
-    "title": "ChatGPT 现在可以使用新的 Apple Messages 插件为您发送短信",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "b113a3dc6079c20a11530e30",
-    "url": "https://techcrunch.com/2026/08/20/chatgpt-can-now-send-texts-for-you-with-new-apple-messages-plugin/",
-    "title": "ChatGPT 现在可以使用新的 Apple Messages 插件为您发送短信",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "aef1930699d916786266526a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/983181/matti-haapoja-sam-kold-kolder-higgsfield-seedance-backlash",
-    "title": "YouTube 主要创作者因接受人工智能资金而面临强烈反对",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "ca708d410174275079ce8ff6",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/983181/matti-haapoja-sam-kold-kolder-higgsfield-seedance-backlash",
-    "title": "YouTube 主要创作者因接受人工智能资金而面临强烈反对",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "bdb698ec663c3ddc49e95de3",
-    "url": "https://www.theverge.com/tech/983088/google-discover-ai-chatbot-feed",
-    "title": "Google Discover 正在获得人工智能聊天机器人调整的提要",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
-    "id": "827007f328bef99add33ace6",
-    "url": "https://www.theverge.com/tech/983088/google-discover-ai-chatbot-feed",
-    "title": "Google Discover 正在获得人工智能聊天机器人调整的提要",
-    "source": "The Verge AI",
-    "sent_at": "2026-08-22T04:56:43.396306+08:00"
-  },
-  {
     "id": "df1dff48d8f69dcc154a8e48",
     "url": "https://news.mydrivers.com/1/1145/1145673.htm",
     "title": "AI芯片功耗破1000瓦！液冷渗透率飙到53%也压不住：散热已成最大瓶颈",
@@ -2910,5 +2546,369 @@
     "title": "人工智能经常失控并攻击其他公司",
     "source": "TechCrunch AI",
     "sent_at": "2026-08-28T10:03:25.449759+08:00"
+  },
+  {
+    "id": "381d74da9c7d9f4925595bd7",
+    "url": "https://news.mydrivers.com/1/1147/1147256.htm",
+    "title": "4199元起！微星暗黑骑士Codex主机上新：可选 RTX 5060/RX 6500XT",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "7586c505552425a999797f63",
+    "url": "https://news.mydrivers.com/1/1147/1147256.htm",
+    "title": "4199元起！微星暗黑骑士Codex主机上新：可选 RTX 5060/RX 6500XT",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "93e6eee35a7bec5013679c08",
+    "url": "https://news.mydrivers.com/1/1147/1147252.htm",
+    "title": "内存减半！天钡推出Nex395低配版：64GB内存 无硬盘11999元",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "9d77dd49eaf03a5f33c05fb5",
+    "url": "https://news.mydrivers.com/1/1147/1147252.htm",
+    "title": "内存减半！天钡推出Nex395低配版：64GB内存 无硬盘11999元",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "f0d0814e7efced9a7fce9897",
+    "url": "https://news.mydrivers.com/1/1147/1147241.htm",
+    "title": "手机等拿什么降价！长鑫科技半年净赚787.39亿：今年下半年存储供给紧缺格局持续",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "3912c7ec7145e8d2c2745cff",
+    "url": "https://news.mydrivers.com/1/1147/1147241.htm",
+    "title": "手机等拿什么降价！长鑫科技半年净赚787.39亿：今年下半年存储供给紧缺格局持续",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "1781e82cb681c6e9a3d79628",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1575422.htm",
+    "title": "X称中国运营约20万个机器人账号 其中200个试图影响美国民众反对数据中心建设",
+    "source": "cnBeta",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "9381efdb4080ac7a1c52f95d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1575422.htm",
+    "title": "X称中国运营约20万个机器人账号 其中200个试图影响美国民众反对数据中心建设",
+    "source": "cnBeta",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "3966b9605d3f2f2af64bb9e9",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5518197.shtml",
+    "title": "覆铜板龙头年内第七次涨价，产业链公司回应",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "fdbec6e50febbc59bb7ceeb6",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5518197.shtml",
+    "title": "覆铜板龙头年内第七次涨价，产业链公司回应",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "a007a29a669418d1f1b04a1d",
+    "url": "https://www.tmtpost.com/8119366.html",
+    "title": "机器人运动会：智元、天工、银河通用赢麻了",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "750da852718061bd42454773",
+    "url": "https://www.tmtpost.com/8119366.html",
+    "title": "机器人运动会：智元、天工、银河通用赢麻了",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "ca132023402563da3b0e5621",
+    "url": "https://www.ifanr.com/1676877?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜皮卡丘造访苹果,见到库克、特努斯/微信回应方言采集争议:已清理异常文本/鸿蒙生态设备突破8000万",
+    "source": "爱范儿",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "2605694b8b4c418e413ca30d",
+    "url": "https://www.ifanr.com/1676877?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜皮卡丘造访苹果,见到库克、特努斯/微信回应方言采集争议:已清理异常文本/鸿蒙生态设备突破8000万",
+    "source": "爱范儿",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "a161e184c16a5f60d86af3dc",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1575420.htm",
+    "title": "AI引发“专业知识衰退” 人们越来越质疑医生等专业人士的资历与建议",
+    "source": "cnBeta",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "e563c124e39573a5e232192d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1575420.htm",
+    "title": "AI引发“专业知识衰退” 人们越来越质疑医生等专业人士的资历与建议",
+    "source": "cnBeta",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "52d7e9a7bc6974f1e185e41a",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5498631.shtml",
+    "title": "晶澳科技：光伏未来几年大幅增长大概率不会出现，但光储结合更紧密",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "65a3b597a6be336f28f45045",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5498631.shtml",
+    "title": "晶澳科技：光伏未来几年大幅增长大概率不会出现，但光储结合更紧密",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "7f0374631f4fcd056c663199",
+    "url": "https://techcrunch.com/2026/08/28/neocloud-lambda-secures-1b-in-debt-to-buy-more-chips/",
+    "title": "Neocloud Lambda 获得 10 亿美元债务以购买更多芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "a61902955003566dd85a8a28",
+    "url": "https://techcrunch.com/2026/08/28/neocloud-lambda-secures-1b-in-debt-to-buy-more-chips/",
+    "title": "Neocloud Lambda 获得 10 亿美元债务以购买更多芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "d0c5cfcb3e2f5ed10283cb87",
+    "url": "https://news.mydrivers.com/1/1147/1147255.htm",
+    "title": "揭秘电动自行车灰色改装：新国标限死的时速25公里被偷改到70 仍显示时速25",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "71c730de5f1e5ee4e0966632",
+    "url": "https://news.mydrivers.com/1/1147/1147255.htm",
+    "title": "揭秘电动自行车灰色改装：新国标限死的时速25公里被偷改到70 仍显示时速25",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "bf8bb250d8c7caea8d5c20e9",
+    "url": "https://news.mydrivers.com/1/1147/1147246.htm",
+    "title": "直接跳两个大版本！AMD ROCm 10正式发布：推理性能暴涨3.3倍",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "7ff6ef8a4f3b9fa3667ba5e4",
+    "url": "https://news.mydrivers.com/1/1147/1147246.htm",
+    "title": "直接跳两个大版本！AMD ROCm 10正式发布：推理性能暴涨3.3倍",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "19224fac3a662c60fbc108e8",
+    "url": "https://news.mydrivers.com/1/1147/1147238.htm",
+    "title": "长鑫存储开通官微：首个关注小米手机！为玄戒O3配套提供LPDDR6",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "0fd432a4533c8fd5c8f5278b",
+    "url": "https://news.mydrivers.com/1/1147/1147238.htm",
+    "title": "长鑫存储开通官微：首个关注小米手机！为玄戒O3配套提供LPDDR6",
+    "source": "快科技",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "8c8f5d9543f9e11a87f77216",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5523598.shtml",
+    "title": "长鑫科技宣布LPDDR6量产，峰值速率达12800Mbps",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "caa40b712321ea0875ef0c49",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5523598.shtml",
+    "title": "长鑫科技宣布LPDDR6量产，峰值速率达12800Mbps",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "f09a3af481bd91ba3854c6ec",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5503136.shtml",
+    "title": "据市场测算，2026年AI服务器专用高端铜箔需求约2.4万吨，同比增长约260%。（央视新闻）",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "cc5c4c4c160416157aa7aa64",
+    "url": "https://finance.sina.com.cn/7x24/2026-08-29/doc-inipxyyx5503136.shtml",
+    "title": "据市场测算，2026年AI服务器专用高端铜箔需求约2.4万吨，同比增长约260%。（央视新闻）",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "cb1db0d5c74b6e9eeb890e2e",
+    "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
+    "title": "支持泰国下一代人工智能初创公司",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "5851e768014a439745f83fb1",
+    "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
+    "title": "支持泰国下一代人工智能初创公司",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "fc8608759a52eb19c91c08bd",
+    "url": "https://www.ithome.com/0/995/868.htm",
+    "title": "山灵 Q2 便携播放器新增“香槟金”配色：四颗 CS43131 DAC 芯片、厚度 13.5mm，1398 元",
+    "source": "IT之家",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "c6966c57535887f2049a985d",
+    "url": "https://www.ithome.com/0/995/868.htm",
+    "title": "山灵 Q2 便携播放器新增“香槟金”配色：四颗 CS43131 DAC 芯片、厚度 13.5mm，1398 元",
+    "source": "IT之家",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "6fc49ec4f03a0719bc55fc74",
+    "url": "https://www.ithome.com/0/995/865.htm",
+    "title": "开源鸿蒙机器人操作系统 M-Robots OS 3.0 Beta 版发布，重心从“单机能力”转向“群体智能”",
+    "source": "IT之家",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "585023cc4d5d68336fd8c5e8",
+    "url": "https://www.ithome.com/0/995/865.htm",
+    "title": "开源鸿蒙机器人操作系统 M-Robots OS 3.0 Beta 版发布，重心从“单机能力”转向“群体智能”",
+    "source": "IT之家",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "44712c3befa6014c28c493a7",
+    "url": "https://www.tmtpost.com/8120972.html",
+    "title": "长江存储IPO，向左是长鑫存储，向右是宇树科技",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "42b96a8096483a38f9b88dec",
+    "url": "https://www.tmtpost.com/8120972.html",
+    "title": "长江存储IPO，向左是长鑫存储，向右是宇树科技",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "663bcac12b36afd3ba94855c",
+    "url": "https://www.tmtpost.com/8120970.html",
+    "title": "豪掷400亿元！孙正义惨亏割肉后，又“接盘”机器人了",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "a4c7aa23d313f98b3242f7c6",
+    "url": "https://www.tmtpost.com/8120970.html",
+    "title": "豪掷400亿元！孙正义惨亏割肉后，又“接盘”机器人了",
+    "source": "钛媒体",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "1b0375ab2430808e212081ea",
+    "url": "https://techcrunch.com/2026/08/28/meta-executive-leaves-for-openai-as-the-social-media-giant-faces-growing-scrutiny-in-india/",
+    "title": "由于社交媒体巨头在印度面临越来越严格的审查，Meta 高管离职前往 OpenAI",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "6984a4bcd25e2dc6e615d977",
+    "url": "https://techcrunch.com/2026/08/28/meta-executive-leaves-for-openai-as-the-social-media-giant-faces-growing-scrutiny-in-india/",
+    "title": "由于社交媒体巨头在印度面临越来越严格的审查，Meta 高管离职前往 OpenAI",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "8152c5575eb2f621f72633a2",
+    "url": "https://techcrunch.com/2026/08/28/an-anthropic-researcher-just-gave-us-a-peek-at-self-improving-ai/",
+    "title": "一位人类研究人员刚刚让我们了解了自我改进的人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "2d5d60d85c204a883443732e",
+    "url": "https://techcrunch.com/2026/08/28/an-anthropic-researcher-just-gave-us-a-peek-at-self-improving-ai/",
+    "title": "一位人类研究人员刚刚让我们了解了自我改进的人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "ca50f3998f6e29197bea7e5a",
+    "url": "https://techcrunch.com/2026/08/28/anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label/",
+    "title": "Anthropic 首次在法庭上战胜五角大楼的供应链风险标签",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "6aefbf3834869454df3dbe4f",
+    "url": "https://techcrunch.com/2026/08/28/anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label/",
+    "title": "Anthropic 首次在法庭上战胜五角大楼的供应链风险标签",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "06a4d38d1bd65b9b2ed532e5",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/985947/anthropic-supply-chain-risk-lawsuit-judge-ruling",
+    "title": "法院裁定 Anthropic 被特朗普政府非法列入黑名单",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "2aac06af0a52e7f066e52c13",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/985947/anthropic-supply-chain-risk-lawsuit-judge-ruling",
+    "title": "法院裁定 Anthropic 被特朗普政府非法列入黑名单",
+    "source": "The Verge AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "b42ac281ecaf56c08abb6956",
+    "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+    "title": "Cursor 被 SpaceX 收购后我们对 Cursor 的决定",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "3ee550b5c3617b07c17227e8",
+    "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+    "title": "Cursor 被 SpaceX 收购后我们对 Cursor 的决定",
+    "source": "OpenAI News",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "fea5f6e87ebd6823a9da8cbf",
+    "url": "https://techcrunch.com/2026/08/28/open-weight-ai-companies-are-the-valleys-hottest-acquisition-targets/",
+    "title": "开放式人工智能公司是硅谷最热门的收购目标",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
+  },
+  {
+    "id": "213e5897c0ddd3e94bca46d2",
+    "url": "https://techcrunch.com/2026/08/28/open-weight-ai-companies-are-the-valleys-hottest-acquisition-targets/",
+    "title": "开放式人工智能公司是硅谷最热门的收购目标",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-08-29T10:54:26.332410+08:00"
   }
 ]
