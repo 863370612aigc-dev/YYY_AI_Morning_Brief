@@ -1,22 +1,6 @@
 [
   {
     "run_date": "2026-08-16",
-    "started_at": "2026-08-16T04:55:58.875920+08:00",
-    "finished_at": "2026-08-16T05:00:54.410594+08:00",
-    "collected_count": 162,
-    "deduped_count": 48,
-    "selected_count": 26,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "上海证券报: HTTPSConnectionPool(host='www.cnstock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError( , 'Connection to www.cnstock.com timed out. (connect timeout=15)'))",
-      "Deduplicated 2 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-08-16",
     "started_at": "2026-08-16T05:38:52.672186+08:00",
     "finished_at": "2026-08-16T05:38:52.672601+08:00",
     "collected_count": 0,
@@ -1605,6 +1589,19 @@
     "run_date": "2026-09-08",
     "started_at": "2026-09-08T07:33:45.868097+08:00",
     "finished_at": "2026-09-08T07:33:45.868686+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
+  },
+  {
+    "run_date": "2026-09-08",
+    "started_at": "2026-09-08T08:12:56.128707+08:00",
+    "finished_at": "2026-09-08T08:12:56.129224+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
