@@ -2546,5 +2546,369 @@
     "title": "总书记的人民情怀 | “推动未来产业同新兴产业、传统产业相得益彰”",
     "source": "工业和信息化部",
     "sent_at": "2026-09-09T06:57:27.955981+08:00"
+  },
+  {
+    "id": "c3cd678caade5fc6511242ac",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577208.htm",
+    "title": "苹果正式发布iPhone 18 Pro系列 强化系统级端侧AI 售价小幅调高",
+    "source": "cnBeta",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "11e27877ea14873765d9b3bc",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577208.htm",
+    "title": "苹果正式发布iPhone 18 Pro系列 强化系统级端侧AI 售价小幅调高",
+    "source": "cnBeta",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "7717d339d501865536ec5011",
+    "url": "https://newsroom.amd.com/news/leap-2026-advancing-ai-across-the-middle-east/",
+    "title": "从 LEAP 2026 到下一步：在整个中东推进人工智能",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "faf6d9f196881c6a8e288bb0",
+    "url": "https://newsroom.amd.com/news/leap-2026-advancing-ai-across-the-middle-east/",
+    "title": "从 LEAP 2026 到下一步：在整个中东推进人工智能",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "472af06253aee2182bd3fe2a",
+    "url": "https://news.mydrivers.com/1/1149/1149991.htm",
+    "title": "存储芯片大涨苹果也扛不住了！iPhone 17涨价800元 起售价6799元",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "15659a73745ea93c8af88b07",
+    "url": "https://news.mydrivers.com/1/1149/1149991.htm",
+    "title": "存储芯片大涨苹果也扛不住了！iPhone 17涨价800元 起售价6799元",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "54ff6fc904d82936857d9e0c",
+    "url": "https://www.tmtpost.com/8133803.html",
+    "title": "A股人形机器人中报：估值打到哪一年了？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "65b452adb26ab6a6a1e4b98d",
+    "url": "https://www.tmtpost.com/8133803.html",
+    "title": "A股人形机器人中报：估值打到哪一年了？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "a2beb67a1a27c81f4c94608d",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-10/doc-inirhrra8682486.shtml",
+    "title": "谷歌黑石投资的CruxAI 数据中心项目延期",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "73c1011dc34a212a2a25a951",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-10/doc-inirhrra8682486.shtml",
+    "title": "谷歌黑石投资的CruxAI 数据中心项目延期",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "8f488f64d1a8582dcf7c24e9",
+    "url": "https://www.ithome.com/1/000/535.htm",
+    "title": "苹果 iPhone 18 Pro 系列发布：新增可变光圈技术、首发 2 纳米制程工艺 A20 Pro 芯片，9999 元起",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "dd68412e2d99f3eaf76641f3",
+    "url": "https://www.ithome.com/1/000/535.htm",
+    "title": "苹果 iPhone 18 Pro 系列发布：新增可变光圈技术、首发 2 纳米制程工艺 A20 Pro 芯片，9999 元起",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "487dd2a52c57d117eafa5b51",
+    "url": "https://www.ithome.com/1/000/524.htm",
+    "title": "苹果官网下架 iPhone 17 Pro 系列手机，16、17e、17、Air 同步涨价最高 2300 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "f1a49100e8f54e2449a23b37",
+    "url": "https://www.ithome.com/1/000/524.htm",
+    "title": "苹果官网下架 iPhone 17 Pro 系列手机，16、17e、17、Air 同步涨价最高 2300 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "ec4d96d813578461a41462a4",
+    "url": "https://www.ithome.com/1/000/520.htm",
+    "title": "苹果 iPhone 17 涨价 800 元，现起售价 6799 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "2aafe7274c65a158d1da7490",
+    "url": "https://www.ithome.com/1/000/520.htm",
+    "title": "苹果 iPhone 17 涨价 800 元，现起售价 6799 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "e0827163bd826d6312cfc5f7",
+    "url": "https://news.mydrivers.com/1/1149/1149992.htm",
+    "title": "iPhone 18 Pro/17 Pro系列价格对比：国行涨价1000元起！",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "3f32aeb1c4321e7148d1aad8",
+    "url": "https://news.mydrivers.com/1/1149/1149992.htm",
+    "title": "iPhone 18 Pro/17 Pro系列价格对比：国行涨价1000元起！",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "7c92b0d9401b1d470caf8f57",
+    "url": "https://news.mydrivers.com/1/1149/1149980.htm",
+    "title": "手机史上最快CPU！苹果A20 Pro亮相：2nm工艺+6核心设计 iPhone 18 Pro首发",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "a10a8b290c079fc2b7b6863b",
+    "url": "https://news.mydrivers.com/1/1149/1149980.htm",
+    "title": "手机史上最快CPU！苹果A20 Pro亮相：2nm工艺+6核心设计 iPhone 18 Pro首发",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "9151c87f0441d443eeea2e2b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577204.htm",
+    "title": "微软与美国教师工会达成学校AI隐私协议 禁止用师生数据训练模型",
+    "source": "cnBeta",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "cc1cc416fac85a7d6d4ea351",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577204.htm",
+    "title": "微软与美国教师工会达成学校AI隐私协议 禁止用师生数据训练模型",
+    "source": "cnBeta",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "fcdf0c5aa3d47e90b6d62971",
+    "url": "https://www.ithome.com/1/000/544.htm",
+    "title": "证明照片不是 AI：苹果 iPhone 18 Pro 支持像素级标注真实图像数据，但又和国内无关",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "9d0739f19d56725c5ddad25d",
+    "url": "https://www.ithome.com/1/000/544.htm",
+    "title": "证明照片不是 AI：苹果 iPhone 18 Pro 支持像素级标注真实图像数据，但又和国内无关",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "43ef5713c33cec32e54c9c12",
+    "url": "https://www.ithome.com/1/000/543.htm",
+    "title": "苹果 watchOS 27 升级健康体验：评估训练负荷、计算健康年龄等",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "2d216a46d6f2a582033fb1f0",
+    "url": "https://www.ithome.com/1/000/543.htm",
+    "title": "苹果 watchOS 27 升级健康体验：评估训练负荷、计算健康年龄等",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "7e22819c140905c1ef860d8f",
+    "url": "https://www.ithome.com/1/000/527.htm",
+    "title": "苹果 macOS 27.0 RC 发布",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "6014dd805df19a6a70affa94",
+    "url": "https://www.ithome.com/1/000/527.htm",
+    "title": "苹果 macOS 27.0 RC 发布",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "e8bf00bc2ee88d83dab3cdd5",
+    "url": "https://www.ithome.com/1/000/521.htm",
+    "title": "苹果上调国行 iPhone Air 售价：8799 元起，最高涨幅约 19%",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "e3cb46b846230b3cc3bb0741",
+    "url": "https://www.ithome.com/1/000/521.htm",
+    "title": "苹果上调国行 iPhone Air 售价：8799 元起，最高涨幅约 19%",
+    "source": "IT之家",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "5c044a4ce3ee7f963a7f8c8b",
+    "url": "https://www.tmtpost.com/8133805.html",
+    "title": "150亿，无锡收获一个机器人IPO",
+    "source": "钛媒体",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "82b645a699662c1bd27efcbd",
+    "url": "https://www.tmtpost.com/8133805.html",
+    "title": "150亿，无锡收获一个机器人IPO",
+    "source": "钛媒体",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "8c252e32295ce3a3a629b369",
+    "url": "https://news.mydrivers.com/1/1149/1149989.htm",
+    "title": "6499元起！Apple Watch Ultra 4发布：全新健康检测、续航50小时",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "bd3e05a7431ccf59fef13f67",
+    "url": "https://news.mydrivers.com/1/1149/1149989.htm",
+    "title": "6499元起！Apple Watch Ultra 4发布：全新健康检测、续航50小时",
+    "source": "快科技",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "35f3d5ec0662c6210cce64a7",
+    "url": "https://blogs.nvidia.com/blog/ibc-news-2026/",
+    "title": "NVIDIA 将实时 AI 引入 IBC 的广播、体育和全球流媒体",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "709ea73d6bc700566d6714a4",
+    "url": "https://blogs.nvidia.com/blog/ibc-news-2026/",
+    "title": "NVIDIA 将实时 AI 引入 IBC 的广播、体育和全球流媒体",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "572e5af71f2af069a4e10d15",
+    "url": "https://newsroom.amd.com/news/advanced-insights-future-ai-powered-storytelling-video/",
+    "title": "“高级见解”：人工智能驱动的讲故事的未来（视频）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "b78d44c2c3da721864ef525c",
+    "url": "https://newsroom.amd.com/news/advanced-insights-future-ai-powered-storytelling-video/",
+    "title": "“高级见解”：人工智能驱动的讲故事的未来（视频）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "be07e88e346dd80a8bd1dab5",
+    "url": "https://www.theverge.com/policy/992359/microsoft-aft-schools-ai-privacy",
+    "title": "微软为学校制定新的人工智能隐私规则",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "e6e8a503c22c8d6116efe218",
+    "url": "https://www.theverge.com/policy/992359/microsoft-aft-schools-ai-privacy",
+    "title": "微软为学校制定新的人工智能隐私规则",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "2a9fa3a0339a526343115807",
+    "url": "https://www.theverge.com/tech/991809/amazon-prime-video-ai-lip-sync-dubbing",
+    "title": "Amazon Prime Video 的全新 AI 技术可将嘴唇与配音音频相匹配",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "c5e1782c3b1f9a7ed915b924",
+    "url": "https://www.theverge.com/tech/991809/amazon-prime-video-ai-lip-sync-dubbing",
+    "title": "Amazon Prime Video 的全新 AI 技术可将嘴唇与配音音频相匹配",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "3eb3e9557eb7038ef8ad3df0",
+    "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+    "title": "Paul Christiano 加入 OpenAI 基金会董事会",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "4a1a5128bd657aad5fd76952",
+    "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+    "title": "Paul Christiano 加入 OpenAI 基金会董事会",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "b6092dd06175561cb7479f94",
+    "url": "https://techcrunch.com/2026/09/09/openai-adds-a-prominent-ai-doomer-to-its-board-of-directors/",
+    "title": "OpenAI 董事会增加了一位杰出的 AI 毁灭者",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "f52afa48ae873d28890455a6",
+    "url": "https://techcrunch.com/2026/09/09/openai-adds-a-prominent-ai-doomer-to-its-board-of-directors/",
+    "title": "OpenAI 董事会增加了一位杰出的 AI 毁灭者",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "ed4c714c44aa756416c3a485",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
+    "title": "OpenAI 巧妙的数学突破让学术界不寒而栗",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "8103a3605a4eacf87e197879",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
+    "title": "OpenAI 巧妙的数学突破让学术界不寒而栗",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "a97299207117c9ae4c83c948",
+    "url": "https://techcrunch.com/video/superintelligence-is-coming-should-we-let-it/",
+    "title": "超级智能即将来临。我们应该放手吗？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "ef9ef867de25ced4c8ee9af5",
+    "url": "https://techcrunch.com/video/superintelligence-is-coming-should-we-let-it/",
+    "title": "超级智能即将来临。我们应该放手吗？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "09e28ebb54c0835e03bd5730",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260909_1407499.html",
+    "title": "国家发展改革委召开“六张网”重大项目协调推进会 研究加强要素保障工作",
+    "source": "国家发展改革委",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
+  },
+  {
+    "id": "3637724b765551f78bb6d996",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260909_1407499.html",
+    "title": "国家发展改革委召开“六张网”重大项目协调推进会 研究加强要素保障工作",
+    "source": "国家发展改革委",
+    "sent_at": "2026-09-10T06:43:59.134624+08:00"
   }
 ]
