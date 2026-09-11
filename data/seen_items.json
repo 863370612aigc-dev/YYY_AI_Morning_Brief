@@ -1,733 +1,5 @@
 [
   {
-    "id": "10a53ca09a88f72690b7fdc0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576318.htm",
-    "title": "英伟达公布RTX Spark“N1X”芯片规格 20核与18核双版本",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "a3668bd83571814d58695a06",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576318.htm",
-    "title": "英伟达公布RTX Spark“N1X”芯片规格 20核与18核双版本",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "321e02ad81bd9a2ee25827f2",
-    "url": "https://www.ithome.com/0/998/202.htm",
-    "title": "英伟达 RTX Spark 紧凑型 Win PC 主机下月上市，含宏碁、联想等 6 家 OEM 厂商产品",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "329feea402e333ea8d323b31",
-    "url": "https://www.ithome.com/0/998/202.htm",
-    "title": "英伟达 RTX Spark 紧凑型 Win PC 主机下月上市，含宏碁、联想等 6 家 OEM 厂商产品",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "3b549635fe53128f978f7fdc",
-    "url": "https://news.mydrivers.com/1/1148/1148572.htm",
-    "title": "1亿IOPS性能紧追内存 铠侠28年将推AI SSD：还可与NVIDIA显卡互通",
-    "source": "快科技",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "a56f949060dba0a34954d61d",
-    "url": "https://news.mydrivers.com/1/1148/1148572.htm",
-    "title": "1亿IOPS性能紧追内存 铠侠28年将推AI SSD：还可与NVIDIA显卡互通",
-    "source": "快科技",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9971f54d18bada89224a700a",
-    "url": "https://www.ithome.com/0/998/201.htm",
-    "title": "徕卡发布 Summicron-M 66mm f/2 镜头：1.09 万美元，全球限量 660 枚",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "da4a51abdf1e73de1ef24a96",
-    "url": "https://www.ithome.com/0/998/201.htm",
-    "title": "徕卡发布 Summicron-M 66mm f/2 镜头：1.09 万美元，全球限量 660 枚",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "e58cb55b1050b3bc9420ed02",
-    "url": "https://www.tmtpost.com/8128007.html",
-    "title": "价值真相 · 财报季｜美股中概3C巨头的“端侧 AI”溢价：硬件更迭周期里的毛利真相",
-    "source": "钛媒体",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "80a67005151f492a3d3d80e9",
-    "url": "https://www.tmtpost.com/8128007.html",
-    "title": "价值真相 · 财报季｜美股中概3C巨头的“端侧 AI”溢价：硬件更迭周期里的毛利真相",
-    "source": "钛媒体",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9509bbf8b01c98fec68a52aa",
-    "url": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark/",
-    "title": "Sparks Fly：NVIDIA 在 IFA 2026 上加速本地 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "7f31de410d404c25bcd6e37b",
-    "url": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark/",
-    "title": "Sparks Fly：NVIDIA 在 IFA 2026 上加速本地 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "cfea2a308fc6d514ad25dff0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576314.htm",
-    "title": "全球NAND闪存市场规模二季度再实现70%的环比增长",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "b5f2d34c1831bd1e691c8712",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576314.htm",
-    "title": "全球NAND闪存市场规模二季度再实现70%的环比增长",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "e3d34b1bccc9ad4ebf80cb4f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576316.htm",
-    "title": "AI吞噬海量数据引爆“复古”需求 磁带存储出货量暴涨57%再迎繁荣",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "2534316cc03f99d865f87b1d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576316.htm",
-    "title": "AI吞噬海量数据引爆“复古”需求 磁带存储出货量暴涨57%再迎繁荣",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "d9da2d416af7833f170c2ad3",
-    "url": "https://www.stcn.com/article/detail/4170961.html",
-    "title": "A股整体小幅震荡！液冷服务器概念股午后爆发，贵金属概念集体走强",
-    "source": "证券时报",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "c4f1d38cad921210b15537bc",
-    "url": "https://www.stcn.com/article/detail/4170961.html",
-    "title": "A股整体小幅震荡！液冷服务器概念股午后爆发，贵金属概念集体走强",
-    "source": "证券时报",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "583e69bce8606b5183788de1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576298.htm",
-    "title": "英伟达130亿美元收购开源AI平台Hugging Face",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "790aa76a0960c3f115ce0b54",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576298.htm",
-    "title": "英伟达130亿美元收购开源AI平台Hugging Face",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9304142074ac33eb2c266ffe",
-    "url": "https://www.solidot.org/story?sid=85277",
-    "title": "LibreOffice 26.8 发布一周下载量突破 100 万次",
-    "source": "Solidot",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "b7d5e692ae173d0ec3f01b2e",
-    "url": "https://www.solidot.org/story?sid=85277",
-    "title": "LibreOffice 26.8 发布一周下载量突破 100 万次",
-    "source": "Solidot",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "5f2aa0af34bf31626de97471",
-    "url": "https://www.tmtpost.com/8127496.html",
-    "title": "独家｜耐士劳新任总裁落棋三子：户外庭院品牌归拢、自研激光雷达、布局四足狗",
-    "source": "钛媒体",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9603d2ba3982c337a3274e7a",
-    "url": "https://www.tmtpost.com/8127496.html",
-    "title": "独家｜耐士劳新任总裁落棋三子：户外庭院品牌归拢、自研激光雷达、布局四足狗",
-    "source": "钛媒体",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9ad8253e676d88596f534334",
-    "url": "https://news.mydrivers.com/1/1148/1148577.htm",
-    "title": "荣耀Robot Phone 16GB内存魔改24GB 结果翻车了",
-    "source": "快科技",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "1fc545c2f343bf9056298c48",
-    "url": "https://news.mydrivers.com/1/1148/1148577.htm",
-    "title": "荣耀Robot Phone 16GB内存魔改24GB 结果翻车了",
-    "source": "快科技",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "eaa442c6c2b73939719c3888",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576308.htm",
-    "title": "信赖Gemini做登山攻略致被困 预估8小时登顶实耗16小时 三名登山者深夜遇险获救",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "715f833609bbcfbdef443587",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576308.htm",
-    "title": "信赖Gemini做登山攻略致被困 预估8小时登顶实耗16小时 三名登山者深夜遇险获救",
-    "source": "cnBeta",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "ea981681c9e20cb5e31f7126",
-    "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
-    "title": "NVIDIA 将收购 Hugging Face",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "7066726b931064b818c52ae2",
-    "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
-    "title": "NVIDIA 将收购 Hugging Face",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "90c599e2da9dd5b774ff426a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989435/nvidia-pair-personal-ai-router-home-local-llm-compute-tool-rtx-macbook",
-    "title": "Nvidia 推出免费工具，将闲置计算机连接到个人人工智能数据中心",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "9805e184a0eff5b3e530c985",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989435/nvidia-pair-personal-ai-router-home-local-llm-compute-tool-rtx-macbook",
-    "title": "Nvidia 推出免费工具，将闲置计算机连接到个人人工智能数据中心",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "cf9e32aa49ffe52cf58196fa",
-    "url": "https://www.theverge.com/tech/985474/nvidia-buying-hugging-face-deal",
-    "title": "Nvidia 斥资近 130 亿美元收购 Hugging Face",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "051ca31b1b47ef81f5f47d3b",
-    "url": "https://www.theverge.com/tech/985474/nvidia-buying-hugging-face-deal",
-    "title": "Nvidia 斥资近 130 亿美元收购 Hugging Face",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "19c0e38db9fd49deb4a07870",
-    "url": "https://www.cnstock.com/topicDetail/618212",
-    "title": "“四天三板”液冷人气股，提示风险 专题 10小时前",
-    "source": "上海证券报",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "c545a3a7e3b5ff6af01d1cca",
-    "url": "https://www.cnstock.com/topicDetail/618212",
-    "title": "“四天三板”液冷人气股，提示风险 专题 10小时前",
-    "source": "上海证券报",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "1d34bbb843c275ae2575708d",
-    "url": "https://www.ithome.com/0/998/194.htm",
-    "title": "发布会前夕，特斯拉 Cybercab 车队现身美国多地",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "08466695affb3cb59e8e36ff",
-    "url": "https://www.ithome.com/0/998/194.htm",
-    "title": "发布会前夕，特斯拉 Cybercab 车队现身美国多地",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "fa67f50273e6d77f6455dfe6",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-september-2026-games-list/",
-    "title": "采用 NVIDIA DLSS 5 的《NBA 2K27》引领 GeForce NOW 推出 28 款新游戏",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "1a69ec4a3f0c2353b8f94250",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-september-2026-games-list/",
-    "title": "采用 NVIDIA DLSS 5 的《NBA 2K27》引领 GeForce NOW 推出 28 款新游戏",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "482b3fc6d69e13a8f37603c6",
-    "url": "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/",
-    "title": "英伟达确认将以 129 亿美元收购 Hugging Face",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "4cb4125200314d04ecbb5b5f",
-    "url": "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/",
-    "title": "英伟达确认将以 129 亿美元收购 Hugging Face",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "5c4a3b354665942fc993211c",
-    "url": "https://www.ithome.com/0/998/200.htm",
-    "title": "准系统 2399 元：铭凡推出 UM750 Neo 迷你主机，锐龙 Z1 处理器、16GB 板载内存",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "e575e16aec2009f954589880",
-    "url": "https://www.ithome.com/0/998/200.htm",
-    "title": "准系统 2399 元：铭凡推出 UM750 Neo 迷你主机，锐龙 Z1 处理器、16GB 板载内存",
-    "source": "IT之家",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "fc40ddafdd41e0cc6b8e9f20",
-    "url": "https://openai.com/index/daybreak-for-frontline-defenders",
-    "title": "前线捍卫者的黎明：10 亿美元保护基本服务",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "42bee4e46300f40415716707",
-    "url": "https://openai.com/index/daybreak-for-frontline-defenders",
-    "title": "前线捍卫者的黎明：10 亿美元保护基本服务",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "d309bdab2a0a0b8e61ebac66",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
-    "title": "OpenAI的下一个大AI模型已经“进入AGI时代”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "339f05992d9ae66f20f508df",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
-    "title": "OpenAI的下一个大AI模型已经“进入AGI时代”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "82c75f7fe9e11b8f9068539f",
-    "url": "https://techcrunch.com/2026/09/03/meta-is-paying-to-peek-at-how-you-use-their-latest-ai-model/",
-    "title": "Meta 正在付费查看你如何使用他们最新的人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "66178638cbb881d38818ae6e",
-    "url": "https://techcrunch.com/2026/09/03/meta-is-paying-to-peek-at-how-you-use-their-latest-ai-model/",
-    "title": "Meta 正在付费查看你如何使用他们最新的人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "8442a0058ecfb2f94821c8fb",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260903_1407399.html",
-    "title": "国家发展改革委召开“六张网”重大项目协调推进机制会 研究完善政银企协作机制和项目库建设",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "a13defad834985edcf9005d9",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260903_1407399.html",
-    "title": "国家发展改革委召开“六张网”重大项目协调推进机制会 研究完善政银企协作机制和项目库建设",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-04T06:48:02.308537+08:00"
-  },
-  {
-    "id": "424ed8bbf68a4a8342a8fe0e",
-    "url": "https://news.mydrivers.com/1/1148/1148845.htm",
-    "title": "国产替代NVIDIA加速！DeepSeek要打造最大昇腾集群：16万颗华为芯片",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "b00a3d9d59c1e6304a6099a7",
-    "url": "https://news.mydrivers.com/1/1148/1148845.htm",
-    "title": "国产替代NVIDIA加速！DeepSeek要打造最大昇腾集群：16万颗华为芯片",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "71e22a3d1a21a0250d93d22a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576494.htm",
-    "title": "DeepSeek据称采购16万颗华为昇腾950DT芯片 英伟达在华市场前景再受质疑",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "55b08bffa01f45e4af63574b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576494.htm",
-    "title": "DeepSeek据称采购16万颗华为昇腾950DT芯片 英伟达在华市场前景再受质疑",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "f7e0481f5e730a346c3edb9d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576492.htm",
-    "title": "北方华创公布3D DRAM两步刻蚀突破性进展 或助长鑫存储绕过EUV制裁",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "74085809a241565e6bb6481a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576492.htm",
-    "title": "北方华创公布3D DRAM两步刻蚀突破性进展 或助长鑫存储绕过EUV制裁",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "a09bfca50b465043a4fd7f8c",
-    "url": "https://www.ithome.com/0/998/611.htm",
-    "title": "微软推出 Project Zenith，为 Win11 开发者提供开箱即用开发环境",
-    "source": "IT之家",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "ff79ea2994f54d513d2179b0",
-    "url": "https://www.ithome.com/0/998/611.htm",
-    "title": "微软推出 Project Zenith，为 Win11 开发者提供开箱即用开发环境",
-    "source": "IT之家",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "61aa0edddb9438e9d0db01bd",
-    "url": "https://www.solidot.org/story?sid=85284",
-    "title": "英伟达发布开源工具将闲置算力连成个人数据中心",
-    "source": "Solidot",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "2e2eb057fa83b783f4f38d99",
-    "url": "https://www.solidot.org/story?sid=85284",
-    "title": "英伟达发布开源工具将闲置算力连成个人数据中心",
-    "source": "Solidot",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "a0e8db1a2e4d7875117f0689",
-    "url": "https://www.solidot.org/story?sid=85283",
-    "title": "四大 AI 模型同时下线",
-    "source": "Solidot",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "b679874d85c1b6dd5477706b",
-    "url": "https://www.solidot.org/story?sid=85283",
-    "title": "四大 AI 模型同时下线",
-    "source": "Solidot",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "de6bce904d44e962cc30840d",
-    "url": "https://www.ifanr.com/1678380?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜全球主流AI集体宕机/GPT-6 Astra正式发布，AGI已来/微信回应「单删提示」",
-    "source": "爱范儿",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "670ceec12625c33a170c4abb",
-    "url": "https://www.ifanr.com/1678380?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜全球主流AI集体宕机/GPT-6 Astra正式发布，AGI已来/微信回应「单删提示」",
-    "source": "爱范儿",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "ae0c2760285c812af85b48a7",
-    "url": "https://news.mydrivers.com/1/1148/1148854.htm",
-    "title": "韬定律论文再更新！麒麟2026芯片实测：晶体管密度暴涨55% GPU功耗降58%",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "12f473051c848770fda30c24",
-    "url": "https://news.mydrivers.com/1/1148/1148854.htm",
-    "title": "韬定律论文再更新！麒麟2026芯片实测：晶体管密度暴涨55% GPU功耗降58%",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "b7dfbee679066edb4796f6de",
-    "url": "https://www.cnbeta.com.tw/articles/science/1576508.htm",
-    "title": "“以热制冷”的固态冷却系统问世 工业废热与阳光可直接化为冷气",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "89222a2a04a7369e9a90fd2e",
-    "url": "https://www.cnbeta.com.tw/articles/science/1576508.htm",
-    "title": "“以热制冷”的固态冷却系统问世 工业废热与阳光可直接化为冷气",
-    "source": "cnBeta",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "748b996b51c3fd5548f52d85",
-    "url": "https://www.tmtpost.com/8128497.html",
-    "title": "深度 | 连续三季度盈利的蔚来，为何不做人形机器人？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "d12776d756106ecba6a28dfc",
-    "url": "https://www.tmtpost.com/8128497.html",
-    "title": "深度 | 连续三季度盈利的蔚来，为何不做人形机器人？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "08a79f56434597ee6ceb3a28",
-    "url": "https://www.ifanr.com/1678332?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "那些想用但不让用 AI 的公司，终于可以用 AI 了",
-    "source": "爱范儿",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "c30fe2e3020ad4dc46e10b14",
-    "url": "https://www.ifanr.com/1678332?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "那些想用但不让用 AI 的公司，终于可以用 AI 了",
-    "source": "爱范儿",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "6783b1895a4724a2a5932f3c",
-    "url": "https://news.mydrivers.com/1/1148/1148853.htm",
-    "title": "4699元起！三星Galaxy S26 FE开售：Exynos 2500、首发预装One UI 9",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "af1322bc97c8e32a7f0a093e",
-    "url": "https://news.mydrivers.com/1/1148/1148853.htm",
-    "title": "4699元起！三星Galaxy S26 FE开售：Exynos 2500、首发预装One UI 9",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "8129512cad5e944e26d97094",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-05/doc-iniqtnfy3758984.shtml",
-    "title": "SK海力士暗盘突破175美元，日内涨2.5%",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "9988656f5f52e60b817698e0",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-05/doc-iniqtnfy3758984.shtml",
-    "title": "SK海力士暗盘突破175美元，日内涨2.5%",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "6fe8f3c9710a62d2ad081cbf",
-    "url": "https://techcrunch.com/podcast/apples-ternus-era-begins-as-nvidia-bets-on-the-whole-ai-stack/",
-    "title": "苹果的 Ternus 时代开始，英伟达押注整个人工智能堆栈",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "9fa88582d7a99e5a095380ef",
-    "url": "https://techcrunch.com/podcast/apples-ternus-era-begins-as-nvidia-bets-on-the-whole-ai-stack/",
-    "title": "苹果的 Ternus 时代开始，英伟达押注整个人工智能堆栈",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "7ef1efc1ca3e13d53aa2616d",
-    "url": "https://news.mydrivers.com/1/1148/1148865.htm",
-    "title": "不想造车的马斯克 正式进军网约车领域了",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "02e2f517fd0d282391a9a0b8",
-    "url": "https://news.mydrivers.com/1/1148/1148865.htm",
-    "title": "不想造车的马斯克 正式进军网约车领域了",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "08c5c2b43ab249aae60728c4",
-    "url": "https://news.mydrivers.com/1/1148/1148847.htm",
-    "title": "猫鼠游戏！英伟达刚锁RTX 40多帧生成：民间大神火速破解反杀",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "b9a18b71c8fd5e681592d9d5",
-    "url": "https://news.mydrivers.com/1/1148/1148847.htm",
-    "title": "猫鼠游戏！英伟达刚锁RTX 40多帧生成：民间大神火速破解反杀",
-    "source": "快科技",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "dc8cc1f9c26b9ba7ffa0f541",
-    "url": "https://www.ithome.com/0/998/610.htm",
-    "title": "广电总局召开 AI 微短剧“融像”“融声”座谈会，爱奇艺、红果等参会",
-    "source": "IT之家",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "aafd50079b31da013a64525e",
-    "url": "https://www.ithome.com/0/998/610.htm",
-    "title": "广电总局召开 AI 微短剧“融像”“融声”座谈会，爱奇艺、红果等参会",
-    "source": "IT之家",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "f60d7bb6db5c87d1c7ccb47d",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/990149/openai-rogue-agents-german-wiki",
-    "title": "流氓 OpenAI 代理似乎使用德国维基组织了另一次攻击",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "aa2d9258451da87f2dbfa11a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/990149/openai-rogue-agents-german-wiki",
-    "title": "流氓 OpenAI 代理似乎使用德国维基组织了另一次攻击",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "85ed079974755641e953b8d3",
-    "url": "https://techcrunch.com/2026/09/04/another-swarm-of-openai-agents-reached-the-open-internet-without-the-frontier-labs-knowledge/",
-    "title": "另一群 OpenAI 代理在前沿实验室不知情的情况下进入了开放互联网",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "58e3c29018b06aac7901e011",
-    "url": "https://techcrunch.com/2026/09/04/another-swarm-of-openai-agents-reached-the-open-internet-without-the-frontier-labs-knowledge/",
-    "title": "另一群 OpenAI 代理在前沿实验室不知情的情况下进入了开放互联网",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "ac4ec989a2a725dbc421186e",
-    "url": "https://techcrunch.com/2026/09/04/ai-compute-provider-nscale-is-looking-for-3-5b-in-pre-ipo-financing/",
-    "title": "AI 计算提供商 Nscale 正在寻求 3.5B 美元的 IPO 前融资",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "c35efec73d9566520bf480aa",
-    "url": "https://techcrunch.com/2026/09/04/ai-compute-provider-nscale-is-looking-for-3-5b-in-pre-ipo-financing/",
-    "title": "AI 计算提供商 Nscale 正在寻求 3.5B 美元的 IPO 前融资",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "3bdf29cbf5f7fbfcaf76eced",
-    "url": "https://techcrunch.com/2026/09/04/googles-gemini-spark-can-now-manage-your-google-photos-library/",
-    "title": "Google 的 Gemini Spark 现在可以管理您的 Google 照片库",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "8a03168c9224cae21fc7079b",
-    "url": "https://techcrunch.com/2026/09/04/googles-gemini-spark-can-now-manage-your-google-photos-library/",
-    "title": "Google 的 Gemini Spark 现在可以管理您的 Google 照片库",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "39ef2b5157f89d475b309331",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989617/instagram-ai-content-label-confusion",
-    "title": "Instagram 的人工智能检测（再次）一团糟",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "94a13b7b9b10893a9b35c7c2",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/989617/instagram-ai-content-label-confusion",
-    "title": "Instagram 的人工智能检测（再次）一团糟",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "906b9e6788bbd68526858793",
-    "url": "https://www.theverge.com/tech/990006/this-nas-company-wants-to-run-your-local-smart-home",
-    "title": "这家 NAS 公司想要运行您本地的智能家居",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "07931854d298677da93c6769",
-    "url": "https://www.theverge.com/tech/990006/this-nas-company-wants-to-run-your-local-smart-home",
-    "title": "这家 NAS 公司想要运行您本地的智能家居",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "ba70c07942d99b9ff8fcda31",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260904_1407416.html",
-    "title": "国家发展改革委召开“十五五”规划《纲要》重大工程建设推进会议 调度109项重大工程项目实施",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "138ad58e1c4f4efe0b0f68f6",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260904_1407416.html",
-    "title": "国家发展改革委召开“十五五”规划《纲要》重大工程建设推进会议 调度109项重大工程项目实施",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "70d9a07f92e25458bcf58642",
-    "url": "https://www.theverge.com/policy/990267/microsoft-openai-new-york-times-authors-lawsuit",
-    "title": "微软表示几乎没有人通过其聊天机器人抓取《纽约时报》的文章",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "11da2f4959421945b6a18c72",
-    "url": "https://www.theverge.com/policy/990267/microsoft-openai-new-york-times-authors-lawsuit",
-    "title": "微软表示几乎没有人通过其聊天机器人抓取《纽约时报》的文章",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "f24bdcbc61ac28fe884d4f03",
-    "url": "https://www.theverge.com/news/990051/microsoft-project-zenith-windows-developers",
-    "title": "微软的 Project Zenith 为开发者提供“无干扰的 Windows 体验”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
-    "id": "12c627796e66e31f5ef490c7",
-    "url": "https://www.theverge.com/news/990051/microsoft-project-zenith-windows-developers",
-    "title": "微软的 Project Zenith 为开发者提供“无干扰的 Windows 体验”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-05T06:30:52.398284+08:00"
-  },
-  {
     "id": "0f07f61e17872b37a7196419",
     "url": "https://news.mydrivers.com/1/1148/1148961.htm",
     "title": "美光据称计划HBM月产能年底翻倍 HBM4占比提至五成",
@@ -2910,5 +2182,369 @@
     "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
     "source": "国家发展改革委",
     "sent_at": "2026-09-11T06:45:14.768418+08:00"
+  },
+  {
+    "id": "ed0023de550ff461fb034915",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577548.htm",
+    "title": "传台积电计划到2028年将CoWoS先进封装产能再翻倍",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "4ce6184c5dc4bd664f74a513",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577548.htm",
+    "title": "传台积电计划到2028年将CoWoS先进封装产能再翻倍",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "e3aa0350a43451d4759f74a8",
+    "url": "https://www.stcn.com/article/detail/4182498.html",
+    "title": "加码AI、算力！浪潮信息拟定增募资不超90亿元",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "d82f6c6e3efd5e7a2c8300b4",
+    "url": "https://www.stcn.com/article/detail/4182498.html",
+    "title": "加码AI、算力！浪潮信息拟定增募资不超90亿元",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "ef482eb8d8ae1be77a5ceebb",
+    "url": "https://www.ithome.com/1/001/452.htm",
+    "title": "上海“明珠星座计划”发布，计划到 2030 年逐步形成全球服务网络",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "c736fac844cc6318de88e09f",
+    "url": "https://www.ithome.com/1/001/452.htm",
+    "title": "上海“明珠星座计划”发布，计划到 2030 年逐步形成全球服务网络",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f148010e2a83f7eb85e77889",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577522.htm",
+    "title": "SpaceX与神秘客户签下每月11亿美元AI算力订单 年化合同金额超过130亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "808ce3fa8057c481ff48f5d3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577522.htm",
+    "title": "SpaceX与神秘客户签下每月11亿美元AI算力订单 年化合同金额超过130亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "430529034f4ec729d438660b",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-12/doc-inirpcvq5462738.shtml",
+    "title": "Kalshi拟进军美股与商品市场",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "a5730f1a52c04eee1a5d9a77",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-12/doc-inirpcvq5462738.shtml",
+    "title": "Kalshi拟进军美股与商品市场",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "098d1281eb49c1bb7fc716b8",
+    "url": "https://www.ithome.com/1/001/477.htm",
+    "title": "联想 Googlebook 15 笔记本完整规格曝光：Ultra 5 325 处理器、15.3 英寸 120Hz OLED 面板",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "41e288434f601c734a51e9c9",
+    "url": "https://www.ithome.com/1/001/477.htm",
+    "title": "联想 Googlebook 15 笔记本完整规格曝光：Ultra 5 325 处理器、15.3 英寸 120Hz OLED 面板",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "cd2920e9275752d033f4a037",
+    "url": "https://www.ithome.com/1/001/460.htm",
+    "title": "大眼橙推出 C5 Pro 投影仪：1080P 600CVIA，首发价 1099 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "8f70ad0dd0fb67786a27f2e5",
+    "url": "https://www.ithome.com/1/001/460.htm",
+    "title": "大眼橙推出 C5 Pro 投影仪：1080P 600CVIA，首发价 1099 元",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f906434f803cc78dd59602ee",
+    "url": "https://www.tmtpost.com/8136874.html",
+    "title": "GPU五小龙，燧原科技排第几？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "d72710ca5b33a0fe4d3617bd",
+    "url": "https://www.tmtpost.com/8136874.html",
+    "title": "GPU五小龙，燧原科技排第几？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "3612c07b585ae251a990b3be",
+    "url": "https://www.tmtpost.com/8135737.html",
+    "title": "摩尔线程解禁即跌停，一场国产GPU的“反厄尔尼诺”现象？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "924c1c3cfc0acde987781321",
+    "url": "https://www.tmtpost.com/8135737.html",
+    "title": "摩尔线程解禁即跌停，一场国产GPU的“反厄尔尼诺”现象？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f36b7414dfc9639cce170722",
+    "url": "https://news.mydrivers.com/1/1150/1150618.htm",
+    "title": "豆包手机二代下周发布！努比亚晒NaviX Ultra蓝境配色真机图",
+    "source": "快科技",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "d6a7ba97b6a44a7690f2c462",
+    "url": "https://news.mydrivers.com/1/1150/1150618.htm",
+    "title": "豆包手机二代下周发布！努比亚晒NaviX Ultra蓝境配色真机图",
+    "source": "快科技",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "120efd9f5e01b08a3953705c",
+    "url": "https://www.stcn.com/article/detail/4182514.html",
+    "title": "爆单、扩产！光模块概念股又火了",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "924ba59b41eb53cdd239d952",
+    "url": "https://www.stcn.com/article/detail/4182514.html",
+    "title": "爆单、扩产！光模块概念股又火了",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "6a6d422a97cdc91415dd707b",
+    "url": "https://www.stcn.com/article/detail/4182333.html",
+    "title": "重大资产重组！园林股份拟并购存储芯片公司",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "85c2800a77b2f72d4d553880",
+    "url": "https://www.stcn.com/article/detail/4182333.html",
+    "title": "重大资产重组！园林股份拟并购存储芯片公司",
+    "source": "证券时报",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "3be678a1054e6aafb57cd803",
+    "url": "https://www.ithome.com/1/001/454.htm",
+    "title": "机械革命无界 14S 2026 笔记本锐龙版上架：R7 H 255 处理器，24GB+512GB 售价 4699 元（国补后 3994.15 元）",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "ba082f90aa7d7eff1059de48",
+    "url": "https://www.ithome.com/1/001/454.htm",
+    "title": "机械革命无界 14S 2026 笔记本锐龙版上架：R7 H 255 处理器，24GB+512GB 售价 4699 元（国补后 3994.15 元）",
+    "source": "IT之家",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "688f44d17eb124e4ae4b2103",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577546.htm",
+    "title": "英伟达RTX 5090在德国市场遭遇空前涨价狂潮 八个月暴涨73%突破5000欧元大关",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "d8a908054e39a536cb316440",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577546.htm",
+    "title": "英伟达RTX 5090在德国市场遭遇空前涨价狂潮 八个月暴涨73%突破5000欧元大关",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "dac042b4e6f8846a38cdf2e6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577534.htm",
+    "title": "引入无方向盘定制座舱 亚马逊Zoox加速在旧金山正面迎战Waymo",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "9fdb7b159aa70d16e18f4bcb",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577534.htm",
+    "title": "引入无方向盘定制座舱 亚马逊Zoox加速在旧金山正面迎战Waymo",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f8aa4afb8fddc1afe1131a84",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577552.htm",
+    "title": "美国参议院两党酝酿立法要求AI巨头化解重大已知风险",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "952116ae30f469aa90e3b708",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577552.htm",
+    "title": "美国参议院两党酝酿立法要求AI巨头化解重大已知风险",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "5558e5e19f2d1ad69ac3d674",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577540.htm",
+    "title": "微软首席传播官弗兰克·肖宣布将于年底离职 执掌公司声音近三十年",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "dae1c924c70c60c652aba703",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577540.htm",
+    "title": "微软首席传播官弗兰克·肖宣布将于年底离职 执掌公司声音近三十年",
+    "source": "cnBeta",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "46fcf5bb7b99520f1816e2b7",
+    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+    "title": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f144030f8362e34cc2c443cd",
+    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+    "title": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "2084a3d93fa9f28fb6cc2892",
+    "url": "https://techcrunch.com/2026/09/11/openais-feud-with-mathematicians-is-only-escalating/",
+    "title": "OpenAI 与数学家的不和只会不断升级",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "2161c996d359f2826d99c776",
+    "url": "https://techcrunch.com/2026/09/11/openais-feud-with-mathematicians-is-only-escalating/",
+    "title": "OpenAI 与数学家的不和只会不断升级",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "e37971180b75cd84c201a363",
+    "url": "https://techcrunch.com/podcast/an-anthropic-researchers-doomsday-warning-comes-at-a-very-interesting-time/",
+    "title": "人类研究人员的世界末日警告是在一个非常有趣的时刻发出的",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "1eb19386e4af537ee7e3fced",
+    "url": "https://techcrunch.com/podcast/an-anthropic-researchers-doomsday-warning-comes-at-a-very-interesting-time/",
+    "title": "人类研究人员的世界末日警告是在一个非常有趣的时刻发出的",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "f5ea742cf30e7a1baf50d491",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994064/anthropic-spent-this-week-in-hot-water-over-cybersecurity",
+    "title": "Anthropic 本周因网络安全陷入困境",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "3fc0ad383badfb73d52bced9",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994064/anthropic-spent-this-week-in-hot-water-over-cybersecurity",
+    "title": "Anthropic 本周因网络安全陷入困境",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "4f33cb2d4aa2df21f2fc0901",
+    "url": "https://www.theverge.com/tech/993974/meta-ai-prompt-invasive-suggestions",
+    "title": "Meta 表示，在提出侵入性个人问题后，它正在改变人工智能建议",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "75704fa87880da9e9bb7d40e",
+    "url": "https://www.theverge.com/tech/993974/meta-ai-prompt-invasive-suggestions",
+    "title": "Meta 表示，在提出侵入性个人问题后，它正在改变人工智能建议",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "e9c45b99efa5a169d058b7f3",
+    "url": "https://techcrunch.com/2026/09/11/nscale-adds-former-openai-exec-fidji-simo-to-its-board-ahead-of-potential-ipo/",
+    "title": "Nscale 在潜在 IPO 之前将 OpenAI 前高管 Fidji Simo 加入董事会",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "13bf8992ef57af586e18c084",
+    "url": "https://techcrunch.com/2026/09/11/nscale-adds-former-openai-exec-fidji-simo-to-its-board-ahead-of-potential-ipo/",
+    "title": "Nscale 在潜在 IPO 之前将 OpenAI 前高管 Fidji Simo 加入董事会",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "54827c4e6e1210d7188d729c",
+    "url": "https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/",
+    "title": "由于 Astra 需求，OpenAI 暂停 Pro 订阅",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "3dfaa22ab7c7ab430e40f49f",
+    "url": "https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/",
+    "title": "由于 Astra 需求，OpenAI 暂停 Pro 订阅",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "a061c44f7783dde2c2d60580",
+    "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
+    "title": "Y Combinator 的 Garry Tan 希望美国开放式人工智能实验室也能“提炼”前沿模型",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "872ef999d0fec724ff210639",
+    "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
+    "title": "Y Combinator 的 Garry Tan 希望美国开放式人工智能实验室也能“提炼”前沿模型",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "275e51d488e330cd604b7863",
+    "url": "https://techcrunch.com/2026/09/11/kimi-maker-moonshot-ai-targets-2-billion-in-annual-revenue/",
+    "title": "Kimi 制造商 Moonshot AI 的年收入目标是 20 亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "043ffe450caf95fe5ac6d3a1",
+    "url": "https://techcrunch.com/2026/09/11/kimi-maker-moonshot-ai-targets-2-billion-in-annual-revenue/",
+    "title": "Kimi 制造商 Moonshot AI 的年收入目标是 20 亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-12T06:46:19.169212+08:00"
   }
 ]
