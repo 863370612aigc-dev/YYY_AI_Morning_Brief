@@ -1,369 +1,5 @@
 [
   {
-    "id": "0f07f61e17872b37a7196419",
-    "url": "https://news.mydrivers.com/1/1148/1148961.htm",
-    "title": "美光据称计划HBM月产能年底翻倍 HBM4占比提至五成",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "589f953135f2494adb4fdeab",
-    "url": "https://news.mydrivers.com/1/1148/1148961.htm",
-    "title": "美光据称计划HBM月产能年底翻倍 HBM4占比提至五成",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "f96e1ed3f0e21daf7f980b49",
-    "url": "https://news.mydrivers.com/1/1148/1148983.htm",
-    "title": "1.28kg塞进12核Zen 5！积核X16 Pro AMD版亮相：32GB LPDDR5X",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "ccc51b0f79b310378bdac3f2",
-    "url": "https://news.mydrivers.com/1/1148/1148983.htm",
-    "title": "1.28kg塞进12核Zen 5！积核X16 Pro AMD版亮相：32GB LPDDR5X",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "eb7dfaa5ba8896f53b4d766e",
-    "url": "https://news.mydrivers.com/1/1148/1148979.htm",
-    "title": "OpenAI Astra用了10万张NVIDIA显卡：需100亿美元费用 国产大模型太难追了",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "23a288d8678e19e955c93488",
-    "url": "https://news.mydrivers.com/1/1148/1148979.htm",
-    "title": "OpenAI Astra用了10万张NVIDIA显卡：需100亿美元费用 国产大模型太难追了",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "d9f4807c594d16d84c699c37",
-    "url": "https://news.mydrivers.com/1/1148/1148974.htm",
-    "title": "AMD组建精英团队！将Rust深入GPU堆栈：涵盖编译器、固件、驱动全链路",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "4faaa4e85b2081abf004253d",
-    "url": "https://news.mydrivers.com/1/1148/1148974.htm",
-    "title": "AMD组建精英团队！将Rust深入GPU堆栈：涵盖编译器、固件、驱动全链路",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "93568ca9928a66fdc02a49d7",
-    "url": "https://www.ithome.com/0/998/810.htm",
-    "title": "塔塔咨询将在印度海得拉巴建设 1GW AI 数据中心，预计投资 7000 亿卢比",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "cb99d4a1ee99c1f14af73a1f",
-    "url": "https://www.ithome.com/0/998/810.htm",
-    "title": "塔塔咨询将在印度海得拉巴建设 1GW AI 数据中心，预计投资 7000 亿卢比",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "5b4a98ca0a27e25ed5b49fd3",
-    "url": "https://news.mydrivers.com/1/1148/1148972.htm",
-    "title": "内存容量密度已经涨不动了：5年前服务器最高8TB 现在都没变",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "6d442837ac79fc3499cf9511",
-    "url": "https://news.mydrivers.com/1/1148/1148972.htm",
-    "title": "内存容量密度已经涨不动了：5年前服务器最高8TB 现在都没变",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "20697b046b73884231ff739e",
-    "url": "https://news.mydrivers.com/1/1148/1148966.htm",
-    "title": "新机疯涨、二手卖到爆！买旧不买新悄悄成了新潮流",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "7a997a2a3b5984c9ef6dd9bc",
-    "url": "https://news.mydrivers.com/1/1148/1148966.htm",
-    "title": "新机疯涨、二手卖到爆！买旧不买新悄悄成了新潮流",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "fd4c2f510a7458a77a3eba81",
-    "url": "https://news.mydrivers.com/1/1148/1148956.htm",
-    "title": "国产半导体设备重大突破！北方华创宣布3D DRAM刻蚀突破：没有EUV也能造先进存储",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "b926a34e4aa94766ab2c7fd6",
-    "url": "https://news.mydrivers.com/1/1148/1148956.htm",
-    "title": "国产半导体设备重大突破！北方华创宣布3D DRAM刻蚀突破：没有EUV也能造先进存储",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "481ddd7db86e208a3696c4c7",
-    "url": "https://news.mydrivers.com/1/1148/1148958.htm",
-    "title": "开源N卡驱动雄起！Nouveau修复Blackwell显示问题：HDMI 2.1稳了",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "b21d5c8ae1cf21ef4d47d89b",
-    "url": "https://news.mydrivers.com/1/1148/1148958.htm",
-    "title": "开源N卡驱动雄起！Nouveau修复Blackwell显示问题：HDMI 2.1稳了",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "c33e70f1dd0a5dd169e9ea41",
-    "url": "https://www.ifanr.com/1677342?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果将迎来史上最大产品发布潮/微信小微内测Agent间沟通/何庭波发布「韬定律」新论文",
-    "source": "爱范儿",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "b41b622d3dba820898241228",
-    "url": "https://www.ifanr.com/1677342?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果将迎来史上最大产品发布潮/微信小微内测Agent间沟通/何庭波发布「韬定律」新论文",
-    "source": "爱范儿",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "c1b37ac89b3a1b58ab065928",
-    "url": "https://news.mydrivers.com/1/1148/1148976.htm",
-    "title": "1884万大单！江苏银行采购国产数据库服务器：海光/鲲鹏CPU成标配",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "386b3aecc038537f7ac5b3fc",
-    "url": "https://news.mydrivers.com/1/1148/1148976.htm",
-    "title": "1884万大单！江苏银行采购国产数据库服务器：海光/鲲鹏CPU成标配",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "e6332fcedf04739a93289967",
-    "url": "https://www.ithome.com/0/998/808.htm",
-    "title": "长安汽车：“天枢领航”海外高速 NCA 方案计划 2027 年落地",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "50bafa78411a52a693dfe201",
-    "url": "https://www.ithome.com/0/998/808.htm",
-    "title": "长安汽车：“天枢领航”海外高速 NCA 方案计划 2027 年落地",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "b22cc7dfd2bf9871b1b180ff",
-    "url": "https://news.mydrivers.com/1/1148/1148968.htm",
-    "title": "革命性设计！宏碁Vero 16笔记本免工具换电池换SSD、CPU也能升级",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "688c742d204519834c0e1817",
-    "url": "https://news.mydrivers.com/1/1148/1148968.htm",
-    "title": "革命性设计！宏碁Vero 16笔记本免工具换电池换SSD、CPU也能升级",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "276439070c1e274ef120ab8a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576580.htm",
-    "title": "特朗普力挺AI数据中心 加剧共和党中期选举落败风险",
-    "source": "cnBeta",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "08b042354ed2888442ff2503",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576580.htm",
-    "title": "特朗普力挺AI数据中心 加剧共和党中期选举落败风险",
-    "source": "cnBeta",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "24ab6bfbc1747171c0ad7aef",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576558.htm",
-    "title": "Q2独显销量仍创四年新高",
-    "source": "cnBeta",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "24ccadad119e104a2ab4c9b4",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1576558.htm",
-    "title": "Q2独显销量仍创四年新高",
-    "source": "cnBeta",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "e8af9f2c1abbaa34f724e2c8",
-    "url": "https://www.ithome.com/0/998/823.htm",
-    "title": "全球首例：我国完成人工智能超声机器人引导下先天性心脏病封堵术",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "cdfddec44647226bf2d7e37b",
-    "url": "https://www.ithome.com/0/998/823.htm",
-    "title": "全球首例：我国完成人工智能超声机器人引导下先天性心脏病封堵术",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "ae3b9c444ad88be3f3ca5592",
-    "url": "https://www.stcn.com/article/detail/4173580.html",
-    "title": "美存储、光通信板块大涨！黄金、白银下挫，美联储加息预期突变",
-    "source": "证券时报",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "f1aa108e9daee392f550f1cb",
-    "url": "https://www.stcn.com/article/detail/4173580.html",
-    "title": "美存储、光通信板块大涨！黄金、白银下挫，美联储加息预期突变",
-    "source": "证券时报",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "ba5e02ae92dc24c1a606e381",
-    "url": "https://www.ithome.com/0/998/840.htm",
-    "title": "极摩客展出 EVO-X5 Pro 迷你主机：锐龙 AI Max+ PRO 495 处理器，192GB 内存",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "2f2255b3ff9cf6e212015399",
-    "url": "https://www.ithome.com/0/998/840.htm",
-    "title": "极摩客展出 EVO-X5 Pro 迷你主机：锐龙 AI Max+ PRO 495 处理器，192GB 内存",
-    "source": "IT之家",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "cf08a1c2e7aa8fdbf25eb496",
-    "url": "https://news.mydrivers.com/1/1148/1148965.htm",
-    "title": "华为Pura 90系列未加入涨价潮：价格最稳的华为影像旗舰",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "dc33a531b5cc95d9afad0e7d",
-    "url": "https://news.mydrivers.com/1/1148/1148965.htm",
-    "title": "华为Pura 90系列未加入涨价潮：价格最稳的华为影像旗舰",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "8435597d2693dd8f70034802",
-    "url": "https://news.mydrivers.com/1/1148/1148960.htm",
-    "title": "Cybercab在美出师不利 特斯拉一夜蒸发6000亿 还遭遇监管风波",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "ab2aa78262a11807c0a1c252",
-    "url": "https://news.mydrivers.com/1/1148/1148960.htm",
-    "title": "Cybercab在美出师不利 特斯拉一夜蒸发6000亿 还遭遇监管风波",
-    "source": "快科技",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "185013a2dcfe5f61e3be5ce5",
-    "url": "https://www.tmtpost.com/8129844.html",
-    "title": "再造百万销量机器人，科沃斯把爆款做成了“流水线”",
-    "source": "钛媒体",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "8fb0dc8196bbe712952afbb6",
-    "url": "https://www.tmtpost.com/8129844.html",
-    "title": "再造百万销量机器人，科沃斯把爆款做成了“流水线”",
-    "source": "钛媒体",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "478cd5723aef74f5de0d282c",
-    "url": "https://www.tmtpost.com/8129186.html",
-    "title": "具身智能的冰与火之歌：热在展台，冷在产线",
-    "source": "钛媒体",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "58d7723475c402cc49307f5c",
-    "url": "https://www.tmtpost.com/8129186.html",
-    "title": "具身智能的冰与火之歌：热在展台，冷在产线",
-    "source": "钛媒体",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "b86b5015c5da7a4038c913c4",
-    "url": "https://techcrunch.com/2026/09/05/openai-confirms-wiki-incident-says-its-working-on-a-framework-for-more-disclosure/",
-    "title": "OpenAI 确认“维基事件”，并表示正在“开发一个框架”以进行更多披露",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "fdcdc9cd65c6538b2a28f662",
-    "url": "https://techcrunch.com/2026/09/05/openai-confirms-wiki-incident-says-its-working-on-a-framework-for-more-disclosure/",
-    "title": "OpenAI 确认“维基事件”，并表示正在“开发一个框架”以进行更多披露",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "c7bac135042a53c6c50eff5c",
-    "url": "https://techcrunch.com/2026/09/04/openais-rogue-agents-keep-escaping-with-no-formal-process-to-investigate-them/",
-    "title": "OpenAI 的流氓特工不断逃跑，却没有正式的程序来调查他们",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "97d6cfa29e1ee3b03f44e6e6",
-    "url": "https://techcrunch.com/2026/09/04/openais-rogue-agents-keep-escaping-with-no-formal-process-to-investigate-them/",
-    "title": "OpenAI 的流氓特工不断逃跑，却没有正式的程序来调查他们",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "5b130878106891015181396e",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/990773/openai-german-wiki-incident",
-    "title": "OpenAI 承认德国维基“事件”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "05a8e245899e9346876d3a2c",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/990773/openai-german-wiki-incident",
-    "title": "OpenAI 承认德国维基“事件”",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "6ef2aef9012f0dd0bb934552",
-    "url": "https://techcrunch.com/2026/09/05/hikers-rescued-after-using-google-gemini-for-planning/",
-    "title": "使用 Google Gemini 进行规划后徒步旅行者获救",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
-    "id": "f0a7d39666861115bf8bea3c",
-    "url": "https://techcrunch.com/2026/09/05/hikers-rescued-after-using-google-gemini-for-planning/",
-    "title": "使用 Google Gemini 进行规划后徒步旅行者获救",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-06T06:15:33.419767+08:00"
-  },
-  {
     "id": "1d19deb8bc5c32caa021d987",
     "url": "https://news.mydrivers.com/1/1149/1149059.htm",
     "title": "2大关键处仍被卡：国产AI芯片还在追赶3年前的NVIDIA显卡",
@@ -2546,5 +2182,369 @@
     "title": "Kimi 制造商 Moonshot AI 的年收入目标是 20 亿美元",
     "source": "TechCrunch AI",
     "sent_at": "2026-09-12T06:46:19.169212+08:00"
+  },
+  {
+    "id": "b6ad166e4d0bad9f7d5bd802",
+    "url": "https://www.ifanr.com/1679729?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜苹果CEO特努斯回应折叠屏迟到：不做半成品/长鑫存储利润率超三星海力士/36.9万，特斯拉Model Y高性能版上市",
+    "source": "爱范儿",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "45fc77eee677596b5e098422",
+    "url": "https://www.ifanr.com/1679729?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜苹果CEO特努斯回应折叠屏迟到：不做半成品/长鑫存储利润率超三星海力士/36.9万，特斯拉Model Y高性能版上市",
+    "source": "爱范儿",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "0003692df791cb0ae46261bc",
+    "url": "https://www.ithome.com/1/001/656.htm",
+    "title": "算力词元贷加速全国推广，支持机房建设、GPU 服务器集群采购",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "3bbb8501b76b6dc1fe5a1e72",
+    "url": "https://www.ithome.com/1/001/656.htm",
+    "title": "算力词元贷加速全国推广，支持机房建设、GPU 服务器集群采购",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "e923173e02e7b9ee0413e4b5",
+    "url": "https://news.mydrivers.com/1/1150/1150715.htm",
+    "title": "显卡也会“低头”！万丽发布RTX 5060系列显卡：内置传感器、下垂就报警",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "7714eb408d252e04abba207d",
+    "url": "https://news.mydrivers.com/1/1150/1150715.htm",
+    "title": "显卡也会“低头”！万丽发布RTX 5060系列显卡：内置传感器、下垂就报警",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "fbb6c8a0d4ce04bbd7d25477",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577618.htm",
+    "title": "中国厂商改造RTX 5090：显存扩至96GB 售价3888美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "bf05afe8a64a7ef9e58042ed",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577618.htm",
+    "title": "中国厂商改造RTX 5090：显存扩至96GB 售价3888美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "08c04bcea1d27a6e69b91eb4",
+    "url": "https://www.ithome.com/1/001/650.htm",
+    "title": "中国移动发布 AI 可信计算：提供多形态机密算力和机密 Token",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "5ecf679598342c1b938cc754",
+    "url": "https://www.ithome.com/1/001/650.htm",
+    "title": "中国移动发布 AI 可信计算：提供多形态机密算力和机密 Token",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "1e38d1ebb694db0aa10fda3e",
+    "url": "https://www.ithome.com/1/001/635.htm",
+    "title": "全球首个适配万台级产能，柳州优必选万台级工业人形机器人超级智慧工厂投产",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "bf1b6c394648eab454638c56",
+    "url": "https://www.ithome.com/1/001/635.htm",
+    "title": "全球首个适配万台级产能，柳州优必选万台级工业人形机器人超级智慧工厂投产",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "966491f8f8ade2f3fb2e6d41",
+    "url": "https://news.mydrivers.com/1/1150/1150712.htm",
+    "title": "新买的NAS别急着联网！安全专家警告：可能变成黑客的“提款机”",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "b367847d20cc230854e6c9d2",
+    "url": "https://news.mydrivers.com/1/1150/1150712.htm",
+    "title": "新买的NAS别急着联网！安全专家警告：可能变成黑客的“提款机”",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "7ce62a109cd7959d296a3a82",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577630.htm",
+    "title": "苹果详解Apple Watch S11芯片 衍生自2纳米A20 Pro架构",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "7c256fdd8b53b2549f4502e6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577630.htm",
+    "title": "苹果详解Apple Watch S11芯片 衍生自2纳米A20 Pro架构",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "87b674ca29000eec75da8b69",
+    "url": "https://www.ithome.com/1/001/641.htm",
+    "title": "英伟达发起《NBA 2K27》DLSS 5 截图挑战，将送出 4 张 RTX 5090 显卡",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "181976c7c9e71b8dbb0789ff",
+    "url": "https://www.ithome.com/1/001/641.htm",
+    "title": "英伟达发起《NBA 2K27》DLSS 5 截图挑战，将送出 4 张 RTX 5090 显卡",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "0996e2ab8f18b96f908ba2d5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577632.htm",
+    "title": "苹果iPhone 18 Pro与Pro Max今日正式开启全球预购",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "edf689c359de2c61290fed8f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577632.htm",
+    "title": "苹果iPhone 18 Pro与Pro Max今日正式开启全球预购",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "9397eef68e02049dbd43d8da",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577624.htm",
+    "title": "英伟达考虑向Anthropic IPO投资100亿美元 超级IPO估值或达2万亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "9089a3be090c25931e1e51a6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1577624.htm",
+    "title": "英伟达考虑向Anthropic IPO投资100亿美元 超级IPO估值或达2万亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "9d024a7281f941fff779a0d4",
+    "url": "https://www.ithome.com/1/001/658.htm",
+    "title": "惠普星 Desk Mini 迷你主机上架：Ultra 5 325/7 356H，9599 元起",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "26e50dfac74688d7553ca5d0",
+    "url": "https://www.ithome.com/1/001/658.htm",
+    "title": "惠普星 Desk Mini 迷你主机上架：Ultra 5 325/7 356H，9599 元起",
+    "source": "IT之家",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "dbe026d9db90f7bd0066bf8e",
+    "url": "https://news.mydrivers.com/1/1150/1150707.htm",
+    "title": "5499元买两根内存条！海盗船SHUGO艺术联名开卖：RGB灯从艺术画里透出来",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "c82db8634b7ac8bd3f3ff0c4",
+    "url": "https://news.mydrivers.com/1/1150/1150707.htm",
+    "title": "5499元买两根内存条！海盗船SHUGO艺术联名开卖：RGB灯从艺术画里透出来",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "03e9567e4e6e3ec39b6812cb",
+    "url": "https://news.mydrivers.com/1/1150/1150706.htm",
+    "title": "360元保平安！酷冷至尊GPU Shield上市：12V-2×6接口终于有“保险丝”了",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "7f56c271b9dc5fbfd142d1a5",
+    "url": "https://news.mydrivers.com/1/1150/1150706.htm",
+    "title": "360元保平安！酷冷至尊GPU Shield上市：12V-2×6接口终于有“保险丝”了",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "c9e7e2f0c1eae85f170d6e8f",
+    "url": "https://news.mydrivers.com/1/1150/1150696.htm",
+    "title": "全平台兼容！英特尔NPU驱动1.38正式发布：官方支持Ubuntu 26.04 LTS",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "58b155870bf53837143eb008",
+    "url": "https://news.mydrivers.com/1/1150/1150696.htm",
+    "title": "全平台兼容！英特尔NPU驱动1.38正式发布：官方支持Ubuntu 26.04 LTS",
+    "source": "快科技",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "9cf155627732740c73feb8ef",
+    "url": "https://www.stcn.com/article/detail/4182555.html",
+    "title": "国常会研究部署多项重点工作，专项研究算力网建设",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "6e1c40f30ddcf910bbeebda5",
+    "url": "https://www.stcn.com/article/detail/4182555.html",
+    "title": "国常会研究部署多项重点工作，专项研究算力网建设",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "c15ff756bf7702cec0fcd0b7",
+    "url": "https://www.stcn.com/article/detail/4182926.html",
+    "title": "直击中国算力大会：全国算力“一张网” 成型",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "78889663fb27cb534dc11aaa",
+    "url": "https://www.stcn.com/article/detail/4182926.html",
+    "title": "直击中国算力大会：全国算力“一张网” 成型",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "e3baeb4f714ea48bc361f079",
+    "url": "https://www.stcn.com/article/detail/4182896.html",
+    "title": "下周解禁市值476.93亿元，GPU龙头巨量解禁",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "64f9aa5bcc4f42c0ef73336f",
+    "url": "https://www.stcn.com/article/detail/4182896.html",
+    "title": "下周解禁市值476.93亿元，GPU龙头巨量解禁",
+    "source": "证券时报",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "593440c97619d82bd9db9e85",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
+    "title": "OpenAI 的流氓人工智能在 5 月份试图攻击另一家公司",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "08745ae39c19332f84dcd8fa",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
+    "title": "OpenAI 的流氓人工智能在 5 月份试图攻击另一家公司",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "b10d7fa5e19ae5db423dae2c",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994384/sam-altman-no-openai-ipo-ill-advised",
+    "title": "Sam Altman 表示 OpenAI 在 2026 年上市将是“不明智的”",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "9bdd27299ecb22b8924fd556",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994384/sam-altman-no-openai-ipo-ill-advised",
+    "title": "Sam Altman 表示 OpenAI 在 2026 年上市将是“不明智的”",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "b7b4c6f0444c06e529c6f6ef",
+    "url": "https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/",
+    "title": "Anthropic首席执行官概述了减缓人工智能发展的计划",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "b0bd4261ac15f8dbf78d6a4a",
+    "url": "https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/",
+    "title": "Anthropic首席执行官概述了减缓人工智能发展的计划",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "4bb7ed73f911dcda7120a484",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994337/anthropic-ceo-slow-down-ai-development",
+    "title": "Anthropic首席执行官表示，是时候给人工智能踩刹车了",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "c31174b5c04bcfcfbff98978",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994337/anthropic-ceo-slow-down-ai-development",
+    "title": "Anthropic首席执行官表示，是时候给人工智能踩刹车了",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "adaebe0c9002dee8b9eb64f3",
+    "url": "https://techcrunch.com/2026/09/12/openais-sam-altman-says-it-would-be-ill-advised-to-go-public-in-2026/",
+    "title": "OpenAI 的 Sam Altman 表示，在 2026 年上市是“不明智的”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "a36ce7db615a1a7fcac7c08f",
+    "url": "https://techcrunch.com/2026/09/12/openais-sam-altman-says-it-would-be-ill-advised-to-go-public-in-2026/",
+    "title": "OpenAI 的 Sam Altman 表示，在 2026 年上市是“不明智的”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "eeedd70bf03dfb90e2a91dbe",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994255/openai-millennium-prize-problem-tristan-buckmaster-competition",
+    "title": "OpenAI只想赢",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "5cfecd501d0127d3613bc4b6",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994255/openai-millennium-prize-problem-tristan-buckmaster-competition",
+    "title": "OpenAI只想赢",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "7f452d3805d7ed7a6eed76c2",
+    "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
+    "title": "由于机器人训练数据的热潮，Mecka AI 在红杉主导的交易中估值接近 5 亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "16f46e82022fc7b3f2164fe9",
+    "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
+    "title": "由于机器人训练数据的热潮，Mecka AI 在红杉主导的交易中估值接近 5 亿美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "664b7c30cd349bfc8b85e4f9",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994112/ai-data-center-pollution-health-epa",
+    "title": "特朗普给数据中心污染通行证",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
+  },
+  {
+    "id": "ac64bade78cb494796d0c034",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/994112/ai-data-center-pollution-health-epa",
+    "title": "特朗普给数据中心污染通行证",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-13T06:31:25.407329+08:00"
   }
 ]
