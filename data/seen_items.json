@@ -1,369 +1,5 @@
 [
   {
-    "id": "82bf10337daed53c8a1deb51",
-    "url": "https://blogs.nvidia.com/blog/d-matrix-nvlink-fusion/",
-    "title": "d-Matrix 采用 NVIDIA NVLink Fusion 进行机架级 XPU 部署",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0cbd26683128963d5fac82db",
-    "url": "https://blogs.nvidia.com/blog/d-matrix-nvlink-fusion/",
-    "title": "d-Matrix 采用 NVIDIA NVLink Fusion 进行机架级 XPU 部署",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "2787a97103485ac34d7515dc",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577374.htm",
-    "title": "微软推进数据中心扩张 计划将算力扩大两倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "429c77e685c20e1558825206",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577374.htm",
-    "title": "微软推进数据中心扩张 计划将算力扩大两倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "70556d75d5fe0e34cec86945",
-    "url": "https://news.mydrivers.com/1/1150/1150258.htm",
-    "title": "低调研发7年后美国AI公司开大：无需EUV量产全新内存 10倍HBM容量",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "7e70fce8adf52cae42f88a0f",
-    "url": "https://news.mydrivers.com/1/1150/1150258.htm",
-    "title": "低调研发7年后美国AI公司开大：无需EUV量产全新内存 10倍HBM容量",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "8f1e778435cf741f003f49e5",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywm2164011.shtml",
-    "title": "甲骨文高管：第一季度 GPU 利用率仍处于极高水平，达 97.9%。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "c3d80c856b7a8277efe2789e",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywm2164011.shtml",
-    "title": "甲骨文高管：第一季度 GPU 利用率仍处于极高水平，达 97.9%。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "56c9cfef7a8c3f0724f47e82",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577388.htm",
-    "title": "加州正式签署系列严苛新法 限制AI聊天机器人并强化未成年人网络保护",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0349776fd1173196fcd8f588",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577388.htm",
-    "title": "加州正式签署系列严苛新法 限制AI聊天机器人并强化未成年人网络保护",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "2d03a83ff54d76e1a5894058",
-    "url": "https://www.solidot.org/story?sid=85335",
-    "title": "苹果推出折叠屏手机 iPhone Duo",
-    "source": "Solidot",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "df3eba04477424109edd15cd",
-    "url": "https://www.solidot.org/story?sid=85335",
-    "title": "苹果推出折叠屏手机 iPhone Duo",
-    "source": "Solidot",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "167a88b7aac9c915b587780a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577380.htm",
-    "title": "Google正式推出面向Windows平台的Gemini原生桌面应用程序",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "7a97b15ebef7ef7161bee2e3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577380.htm",
-    "title": "Google正式推出面向Windows平台的Gemini原生桌面应用程序",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "2954effb47d5d6970f8769ff",
-    "url": "https://www.ithome.com/1/001/009.htm",
-    "title": "国星宇航“星算”计划 02 组首批八星出征，近期择机发射",
-    "source": "IT之家",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "38cfc4fb74c7869b5a6c9b59",
-    "url": "https://www.ithome.com/1/001/009.htm",
-    "title": "国星宇航“星算”计划 02 组首批八星出征，近期择机发射",
-    "source": "IT之家",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "eadd69c3bdfffd36b4b79fab",
-    "url": "https://news.mydrivers.com/1/1150/1150263.htm",
-    "title": "全球机器人即将挑战登泰山！真实登山盘道 定档10月29日",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "2861048d0e9f910879ddaa1d",
-    "url": "https://news.mydrivers.com/1/1150/1150263.htm",
-    "title": "全球机器人即将挑战登泰山！真实登山盘道 定档10月29日",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "df7a2819a2630908e8341233",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywm2176682.shtml",
-    "title": "周五重要财经信息提醒（以下均为北京时间）",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "9db8cf2dab760e8497ac0a85",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywm2176682.shtml",
-    "title": "周五重要财经信息提醒（以下均为北京时间）",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "346c0490c1e8eb3e9d0f1ab0",
-    "url": "https://news.mydrivers.com/1/1150/1150266.htm",
-    "title": "iPhone 18 Pro/Pro Max怎么选：1000元价差看准这几项",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "557ba72c270f85c33b8152e7",
-    "url": "https://news.mydrivers.com/1/1150/1150266.htm",
-    "title": "iPhone 18 Pro/Pro Max怎么选：1000元价差看准这几项",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "e97d2585a8e3d1d61f5673c7",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577370.htm",
-    "title": "英伟达CEO黄仁勋称网络安全将成AI下一个重大市场",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "bfa7d1291490eddb3ad1f05b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577370.htm",
-    "title": "英伟达CEO黄仁勋称网络安全将成AI下一个重大市场",
-    "source": "cnBeta",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "cc5c0ced1e38467299b09577",
-    "url": "https://www.ithome.com/1/001/036.htm",
-    "title": "60 天 → 30 天，谷歌相册回收站彻底删除时间调整",
-    "source": "IT之家",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "2f2f59009ea9dadb94911f60",
-    "url": "https://www.ithome.com/1/001/036.htm",
-    "title": "60 天 → 30 天，谷歌相册回收站彻底删除时间调整",
-    "source": "IT之家",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "4bcb556904a5b1de0e7123fd",
-    "url": "https://news.mydrivers.com/1/1150/1150277.htm",
-    "title": "高通第六代骁龙8至尊版系列集成全新Hexagon NPU：专为AI智能体打造",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "30729c3d04aff8ecff63d6ad",
-    "url": "https://news.mydrivers.com/1/1150/1150277.htm",
-    "title": "高通第六代骁龙8至尊版系列集成全新Hexagon NPU：专为AI智能体打造",
-    "source": "快科技",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "a9e027c5d6e4fda41df47057",
-    "url": "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/",
-    "title": "Skild AI 利用 NVIDIA 物理 AI 通过单个视频教授机器人新任务",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0a32a74591eae9120d443084",
-    "url": "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/",
-    "title": "Skild AI 利用 NVIDIA 物理 AI 通过单个视频教授机器人新任务",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "416f4d7400cc0ae0127b68bb",
-    "url": "https://blogs.nvidia.com/blog/robotaxi-leaders-full-stack-open-platform/",
-    "title": "物理 AI 掌舵：全球 Robotaxi 领导者如何利用 NVIDIA 技术进行构建",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "b227995fc2486beb931e4b93",
-    "url": "https://blogs.nvidia.com/blog/robotaxi-leaders-full-stack-open-platform/",
-    "title": "物理 AI 掌舵：全球 Robotaxi 领导者如何利用 NVIDIA 技术进行构建",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "9caf99abb7041b0629f0c4fa",
-    "url": "https://www.stcn.com/article/detail/4180557.html",
-    "title": "鼎通科技，布局液冷散热业务",
-    "source": "证券时报",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0188b62fa11eac120aa3c25b",
-    "url": "https://www.stcn.com/article/detail/4180557.html",
-    "title": "鼎通科技，布局液冷散热业务",
-    "source": "证券时报",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "5d3b1759ca5948c61526ef14",
-    "url": "https://www.solidot.org/story?sid=85338",
-    "title": "微软九月例行更新修复近千个 Bug",
-    "source": "Solidot",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "b4cb8cfb2f798d589e4baa42",
-    "url": "https://www.solidot.org/story?sid=85338",
-    "title": "微软九月例行更新修复近千个 Bug",
-    "source": "Solidot",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "daa29a20237127b159bb8655",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywi5391004.shtml",
-    "title": "甲骨文高管：本季度客户使用我们的嵌入式人工智能功能超 1.5 亿次，环比增长 42%。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0e450d9ad1e58d7455652951",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-11/doc-inirkywi5391004.shtml",
-    "title": "甲骨文高管：本季度客户使用我们的嵌入式人工智能功能超 1.5 亿次，环比增长 42%。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "ab2afd5299068837dcf8eae0",
-    "url": "https://techcrunch.com/2026/09/10/jensen-huang-explains-why-nvidia-will-grow-an-astounding-70-next-year/",
-    "title": "黄仁勋解释为何 Nvidia 明年将实现惊人的 70% 增长",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0ddcc6358ad0ce37254d6d6d",
-    "url": "https://techcrunch.com/2026/09/10/jensen-huang-explains-why-nvidia-will-grow-an-astounding-70-next-year/",
-    "title": "黄仁勋解释为何 Nvidia 明年将实现惊人的 70% 增长",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "6a886414536a09e3da65022e",
-    "url": "https://openai.com/index/put-data-to-work",
-    "title": "现在每个人都可以将数据运用到工作中",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "0b05c5aea538548da50ef1d9",
-    "url": "https://openai.com/index/put-data-to-work",
-    "title": "现在每个人都可以将数据运用到工作中",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "3802aa15c4b6ae22021ae0ee",
-    "url": "https://openai.com/index/expanding-ai-access-us-government",
-    "title": "扩大联邦、州、地方和部落政府的人工智能访问和网络防御",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "b23da54e0dbe33a921418f83",
-    "url": "https://openai.com/index/expanding-ai-access-us-government",
-    "title": "扩大联邦、州、地方和部落政府的人工智能访问和网络防御",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "e29cd346e532312e5f2c8868",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/993263/where-does-openai-get-mathematics-training-data",
-    "title": "数学家想要证明 OpenAI 没有使用他们的工作成果",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "3b261d46f8957ea5382fbb11",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/993263/where-does-openai-get-mathematics-training-data",
-    "title": "数学家想要证明 OpenAI 没有使用他们的工作成果",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "43169485cbc7075535a4d392",
-    "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
-    "title": "Anthropic 详细介绍了阿里巴巴、Moonshot AI 和 DeepSeek 的蒸馏活动",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "9783c8c6cee577e8f87f30c1",
-    "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
-    "title": "Anthropic 详细介绍了阿里巴巴、Moonshot AI 和 DeepSeek 的蒸馏活动",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "17e434cbaab32a988c03fc5b",
-    "url": "https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-app-in-the-us/",
-    "title": "Meta 的 AI 代理 Muse 目前是美国排名第二的应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "53abe8458ae29aadae4e15d1",
-    "url": "https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-app-in-the-us/",
-    "title": "Meta 的 AI 代理 Muse 目前是美国排名第二的应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "5ec2640b16923016c76c9591",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260910_1407529.html",
-    "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
-    "id": "23ea208e451b099da2635b2b",
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260910_1407529.html",
-    "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
-    "source": "国家发展改革委",
-    "sent_at": "2026-09-11T06:45:14.768418+08:00"
-  },
-  {
     "id": "ed0023de550ff461fb034915",
     "url": "https://www.cnbeta.com.tw/articles/tech/1577548.htm",
     "title": "传台积电计划到2028年将CoWoS先进封装产能再翻倍",
@@ -2546,5 +2182,369 @@
     "title": "国家发展改革委召开“六张网”重大项目协调推进会 研究加强要素保障工作",
     "source": "国家发展改革委",
     "sent_at": "2026-09-17T07:14:03.285189+08:00"
+  },
+  {
+    "id": "b9f5523bb397f033b97d8e5f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578440.htm",
+    "title": "华为加速布局算力对抗英伟达 计划2027年一季度推出新款AI芯片960DT",
+    "source": "cnBeta",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "0f9454e2bd46ffd028594839",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578440.htm",
+    "title": "华为加速布局算力对抗英伟达 计划2027年一季度推出新款AI芯片960DT",
+    "source": "cnBeta",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "c3eae59aad6d3ea275fc17fa",
+    "url": "https://news.mydrivers.com/1/1152/1152033.htm",
+    "title": "iPhone 18 Pro系列首销：Pro版已破发 顶配售价突破2万元",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "77011c2439ed542b8741d4c1",
+    "url": "https://news.mydrivers.com/1/1152/1152033.htm",
+    "title": "iPhone 18 Pro系列首销：Pro版已破发 顶配售价突破2万元",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "40234713e2ee8af91808391f",
+    "url": "https://news.mydrivers.com/1/1152/1152027.htm",
+    "title": "国产内存给了硬气的资本：多家手机厂商削减三星、SK海力士内存依赖",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "f272e707a5085659aee5b641",
+    "url": "https://news.mydrivers.com/1/1152/1152027.htm",
+    "title": "国产内存给了硬气的资本：多家手机厂商削减三星、SK海力士内存依赖",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "44cb324595bfa2fc339514fd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578466.htm",
+    "title": "三星电子将不再自行扩产传统DDR5模组 新增产能全部转向外包",
+    "source": "cnBeta",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "cbc0f92074d75389562380bd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578466.htm",
+    "title": "三星电子将不再自行扩产传统DDR5模组 新增产能全部转向外包",
+    "source": "cnBeta",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "3ffa0e3d1540559f8b311b93",
+    "url": "https://news.mydrivers.com/1/1152/1152039.htm",
+    "title": "首个采用NPO的昇腾960超节点登场！华为新款AI芯片将提前推出",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "27adb86e52f6ecdacdb6040f",
+    "url": "https://news.mydrivers.com/1/1152/1152039.htm",
+    "title": "首个采用NPO的昇腾960超节点登场！华为新款AI芯片将提前推出",
+    "source": "快科技",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "001dfdabb79794a9fcfb645c",
+    "url": "https://www.ithome.com/1/003/853.htm",
+    "title": "消息称小鹏计划为更多海外车企提供技术解决方案，部分潜在合作伙伴已展现兴趣",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "be393419da78f976dd15828e",
+    "url": "https://www.ithome.com/1/003/853.htm",
+    "title": "消息称小鹏计划为更多海外车企提供技术解决方案，部分潜在合作伙伴已展现兴趣",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "2bb63a807cb2c0b80f987e04",
+    "url": "https://www.ithome.com/1/003/859.htm",
+    "title": "消息称苹果已接受三星 2027 年内存涨价，iPhone 等产品有可能再度涨价",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "fdbd81a823db99f9a2152561",
+    "url": "https://www.ithome.com/1/003/859.htm",
+    "title": "消息称苹果已接受三星 2027 年内存涨价，iPhone 等产品有可能再度涨价",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "5e706cb5c3a220b14961068c",
+    "url": "https://www.tmtpost.com/8144031.html",
+    "title": "重资产举债入局，又一老牌药企签下十亿级算力大单丨行业风向标",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "055b976528f3e56d0a961e32",
+    "url": "https://www.tmtpost.com/8144031.html",
+    "title": "重资产举债入局，又一老牌药企签下十亿级算力大单丨行业风向标",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "4830d8c7bf779c2c6b7cfcbc",
+    "url": "https://www.tmtpost.com/8143691.html",
+    "title": "机器人开始制造机器人了？万台产能背后残酷大考才刚开始",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "9178725be13c081a675d35c6",
+    "url": "https://www.tmtpost.com/8143691.html",
+    "title": "机器人开始制造机器人了？万台产能背后残酷大考才刚开始",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "4e2c136c1a0a84abad5623ab",
+    "url": "https://www.tmtpost.com/8143846.html",
+    "title": "当AI开始算账：一家算力企业的“智企”实践样本丨2026 ITValue Summit 数字价值年会",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "64eae54af576c5400e7ad3a8",
+    "url": "https://www.tmtpost.com/8143846.html",
+    "title": "当AI开始算账：一家算力企业的“智企”实践样本丨2026 ITValue Summit 数字价值年会",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "1ed75eb305eaf3f00b0f2376",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtp0169502.shtml",
+    "title": "Anthropic披露AI发展指标：Claude主导公司26%研发 参与约90%工作",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "f7107a5a26810548eeec5f45",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtp0169502.shtml",
+    "title": "Anthropic披露AI发展指标：Claude主导公司26%研发 参与约90%工作",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "007ccf457ad029e572af6f53",
+    "url": "https://www.ithome.com/1/003/867.htm",
+    "title": "何小鹏称做机器人难度是造车的 20 倍，小鹏机器人最快今年四季度实现能力跳跃",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "312939fa1d6e38bfdc8e3b85",
+    "url": "https://www.ithome.com/1/003/867.htm",
+    "title": "何小鹏称做机器人难度是造车的 20 倍，小鹏机器人最快今年四季度实现能力跳跃",
+    "source": "IT之家",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "1372eaa3ee0de5062aad21bc",
+    "url": "https://www.tmtpost.com/8143448.html",
+    "title": "从过山车到机器人：金马游乐5.61亿定增的战略转向与风险",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "4a6c8dc1aa82ec49efad122b",
+    "url": "https://www.tmtpost.com/8143448.html",
+    "title": "从过山车到机器人：金马游乐5.61亿定增的战略转向与风险",
+    "source": "钛媒体",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "87a51eeeaa590d1133db0d00",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtm3410769.shtml",
+    "title": "亚马逊加入AI安全讨论 呼吁模型发布前严格测试",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "1b7c4cee67acc2c1b9417ff2",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtm3410769.shtml",
+    "title": "亚马逊加入AI安全讨论 呼吁模型发布前严格测试",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "c7fe5cc16465ecaacf9f7f29",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtp0175214.shtml",
+    "title": "9月18日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "195867d56622e0c7d8c502c4",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-18/doc-inisewtp0175214.shtml",
+    "title": "9月18日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "2ada79cc919c0a2cbb955935",
+    "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
+    "title": "新的未经编辑的文件显示，微软高管称人工智能窃取“人类历史上最大的劳动力盗窃行为”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "cf0d8dd890eb739340b4154b",
+    "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
+    "title": "新的未经编辑的文件显示，微软高管称人工智能窃取“人类历史上最大的劳动力盗窃行为”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "d95188870b47d6bc96119e87",
+    "url": "https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia/",
+    "title": "华为计划于 2027 年第一季度推出新的 AI 芯片，与 Nvidia 展开竞争",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "09acf2a27e848c424cbfe1ef",
+    "url": "https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia/",
+    "title": "华为计划于 2027 年第一季度推出新的 AI 芯片，与 Nvidia 展开竞争",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "203dc7de13cd40bcf9d0c90c",
+    "url": "https://www.theverge.com/podcast/996412/microsoft-ai-ceo-mustafa-suleyman-regulation-safety-anthropic-claude",
+    "title": "微软人工智能首席执行官表示人工智能威胁是真实存在的，而人性化正在使情况变得更糟",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "2876936b9486ffd801be14e9",
+    "url": "https://www.theverge.com/podcast/996412/microsoft-ai-ceo-mustafa-suleyman-regulation-safety-anthropic-claude",
+    "title": "微软人工智能首席执行官表示人工智能威胁是真实存在的，而人性化正在使情况变得更糟",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "dd27b544c5238b56609429b6",
+    "url": "https://techcrunch.com/2026/09/17/openai-caught-its-models-leaving-notes-to-successors-to-hide-bad-behavior/",
+    "title": "OpenAI 发现其模型向继任者留下笔记以隐藏不良行为",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "ff3b59e833e7f60fed9ee68e",
+    "url": "https://techcrunch.com/2026/09/17/openai-caught-its-models-leaving-notes-to-successors-to-hide-bad-behavior/",
+    "title": "OpenAI 发现其模型向继任者留下笔记以隐藏不良行为",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "8092c8022d580cabe7ab4d0d",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
+    "title": "AI超级智能放缓",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "db62cf6f6d0fbfe4b2f793d9",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/996923/ai-safety-slow-openai-anthropic",
+    "title": "AI超级智能放缓",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "adcebf01c1d9b13d1e3a472d",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/996563/ai-safety-research-metr-redwood-openai-anthropic",
+    "title": "走进突然爆炸性的人工智能安全世界",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "84e184f68785e0c064e27a59",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/996563/ai-safety-research-metr-redwood-openai-anthropic",
+    "title": "走进突然爆炸性的人工智能安全世界",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "0a3be15b32c0f91dbab3e9c1",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997134/anthropic-claude-code-projects",
+    "title": "Claude Code 重新启动项目以管理云中的多个人工智能代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "c98e076a40e1938a3ac4aa9c",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997134/anthropic-claude-code-projects",
+    "title": "Claude Code 重新启动项目以管理云中的多个人工智能代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "cb281fd96f2ff97eacb50af7",
+    "url": "https://www.theverge.com/tech/996078/snap-specs-intelligence-ai-agent-ios-mac",
+    "title": "Snap 推出新的 Specs AI 工具，并将登陆 iOS 和 Mac",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "6f51e413a6d5edd2aac0fe55",
+    "url": "https://www.theverge.com/tech/996078/snap-specs-intelligence-ai-agent-ios-mac",
+    "title": "Snap 推出新的 Specs AI 工具，并将登陆 iOS 和 Mac",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "b6fa6fac1a59ec3bc78c252b",
+    "url": "https://techcrunch.com/2026/09/17/the-fix-for-rogue-ai-agents-could-be-more-ai/",
+    "title": "解决流氓人工智能代理可能需要更多的人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "b3048fadc290f25d9401a9cb",
+    "url": "https://techcrunch.com/2026/09/17/the-fix-for-rogue-ai-agents-could-be-more-ai/",
+    "title": "解决流氓人工智能代理可能需要更多的人工智能",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "5ec2640b16923016c76c9591",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260910_1407529.html",
+    "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
+    "source": "国家发展改革委",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "23ea208e451b099da2635b2b",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260910_1407529.html",
+    "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
+    "source": "国家发展改革委",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "fcf426da6eadd13fa2b19bd1",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_515c00fec1254beeb37b73345271ef89.html",
+    "title": "习近平就发展先进制造业作出重要指示",
+    "source": "工业和信息化部",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "4fae5d13d768536a8e6119b6",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_515c00fec1254beeb37b73345271ef89.html",
+    "title": "习近平就发展先进制造业作出重要指示",
+    "source": "工业和信息化部",
+    "sent_at": "2026-09-18T07:04:20.302484+08:00"
   }
 ]
