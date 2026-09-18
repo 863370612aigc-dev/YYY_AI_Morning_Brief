@@ -1,369 +1,5 @@
 [
   {
-    "id": "ed0023de550ff461fb034915",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577548.htm",
-    "title": "传台积电计划到2028年将CoWoS先进封装产能再翻倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "4ce6184c5dc4bd664f74a513",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577548.htm",
-    "title": "传台积电计划到2028年将CoWoS先进封装产能再翻倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "e3aa0350a43451d4759f74a8",
-    "url": "https://www.stcn.com/article/detail/4182498.html",
-    "title": "加码AI、算力！浪潮信息拟定增募资不超90亿元",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "d82f6c6e3efd5e7a2c8300b4",
-    "url": "https://www.stcn.com/article/detail/4182498.html",
-    "title": "加码AI、算力！浪潮信息拟定增募资不超90亿元",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "ef482eb8d8ae1be77a5ceebb",
-    "url": "https://www.ithome.com/1/001/452.htm",
-    "title": "上海“明珠星座计划”发布，计划到 2030 年逐步形成全球服务网络",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "c736fac844cc6318de88e09f",
-    "url": "https://www.ithome.com/1/001/452.htm",
-    "title": "上海“明珠星座计划”发布，计划到 2030 年逐步形成全球服务网络",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f148010e2a83f7eb85e77889",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577522.htm",
-    "title": "SpaceX与神秘客户签下每月11亿美元AI算力订单 年化合同金额超过130亿美元",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "808ce3fa8057c481ff48f5d3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577522.htm",
-    "title": "SpaceX与神秘客户签下每月11亿美元AI算力订单 年化合同金额超过130亿美元",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "430529034f4ec729d438660b",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-12/doc-inirpcvq5462738.shtml",
-    "title": "Kalshi拟进军美股与商品市场",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "a5730f1a52c04eee1a5d9a77",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-12/doc-inirpcvq5462738.shtml",
-    "title": "Kalshi拟进军美股与商品市场",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "098d1281eb49c1bb7fc716b8",
-    "url": "https://www.ithome.com/1/001/477.htm",
-    "title": "联想 Googlebook 15 笔记本完整规格曝光：Ultra 5 325 处理器、15.3 英寸 120Hz OLED 面板",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "41e288434f601c734a51e9c9",
-    "url": "https://www.ithome.com/1/001/477.htm",
-    "title": "联想 Googlebook 15 笔记本完整规格曝光：Ultra 5 325 处理器、15.3 英寸 120Hz OLED 面板",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "cd2920e9275752d033f4a037",
-    "url": "https://www.ithome.com/1/001/460.htm",
-    "title": "大眼橙推出 C5 Pro 投影仪：1080P 600CVIA，首发价 1099 元",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "8f70ad0dd0fb67786a27f2e5",
-    "url": "https://www.ithome.com/1/001/460.htm",
-    "title": "大眼橙推出 C5 Pro 投影仪：1080P 600CVIA，首发价 1099 元",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f906434f803cc78dd59602ee",
-    "url": "https://www.tmtpost.com/8136874.html",
-    "title": "GPU五小龙，燧原科技排第几？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "d72710ca5b33a0fe4d3617bd",
-    "url": "https://www.tmtpost.com/8136874.html",
-    "title": "GPU五小龙，燧原科技排第几？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "3612c07b585ae251a990b3be",
-    "url": "https://www.tmtpost.com/8135737.html",
-    "title": "摩尔线程解禁即跌停，一场国产GPU的“反厄尔尼诺”现象？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "924c1c3cfc0acde987781321",
-    "url": "https://www.tmtpost.com/8135737.html",
-    "title": "摩尔线程解禁即跌停，一场国产GPU的“反厄尔尼诺”现象？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f36b7414dfc9639cce170722",
-    "url": "https://news.mydrivers.com/1/1150/1150618.htm",
-    "title": "豆包手机二代下周发布！努比亚晒NaviX Ultra蓝境配色真机图",
-    "source": "快科技",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "d6a7ba97b6a44a7690f2c462",
-    "url": "https://news.mydrivers.com/1/1150/1150618.htm",
-    "title": "豆包手机二代下周发布！努比亚晒NaviX Ultra蓝境配色真机图",
-    "source": "快科技",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "120efd9f5e01b08a3953705c",
-    "url": "https://www.stcn.com/article/detail/4182514.html",
-    "title": "爆单、扩产！光模块概念股又火了",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "924ba59b41eb53cdd239d952",
-    "url": "https://www.stcn.com/article/detail/4182514.html",
-    "title": "爆单、扩产！光模块概念股又火了",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "6a6d422a97cdc91415dd707b",
-    "url": "https://www.stcn.com/article/detail/4182333.html",
-    "title": "重大资产重组！园林股份拟并购存储芯片公司",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "85c2800a77b2f72d4d553880",
-    "url": "https://www.stcn.com/article/detail/4182333.html",
-    "title": "重大资产重组！园林股份拟并购存储芯片公司",
-    "source": "证券时报",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "3be678a1054e6aafb57cd803",
-    "url": "https://www.ithome.com/1/001/454.htm",
-    "title": "机械革命无界 14S 2026 笔记本锐龙版上架：R7 H 255 处理器，24GB+512GB 售价 4699 元（国补后 3994.15 元）",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "ba082f90aa7d7eff1059de48",
-    "url": "https://www.ithome.com/1/001/454.htm",
-    "title": "机械革命无界 14S 2026 笔记本锐龙版上架：R7 H 255 处理器，24GB+512GB 售价 4699 元（国补后 3994.15 元）",
-    "source": "IT之家",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "688f44d17eb124e4ae4b2103",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577546.htm",
-    "title": "英伟达RTX 5090在德国市场遭遇空前涨价狂潮 八个月暴涨73%突破5000欧元大关",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "d8a908054e39a536cb316440",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577546.htm",
-    "title": "英伟达RTX 5090在德国市场遭遇空前涨价狂潮 八个月暴涨73%突破5000欧元大关",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "dac042b4e6f8846a38cdf2e6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577534.htm",
-    "title": "引入无方向盘定制座舱 亚马逊Zoox加速在旧金山正面迎战Waymo",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "9fdb7b159aa70d16e18f4bcb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577534.htm",
-    "title": "引入无方向盘定制座舱 亚马逊Zoox加速在旧金山正面迎战Waymo",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f8aa4afb8fddc1afe1131a84",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577552.htm",
-    "title": "美国参议院两党酝酿立法要求AI巨头化解重大已知风险",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "952116ae30f469aa90e3b708",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577552.htm",
-    "title": "美国参议院两党酝酿立法要求AI巨头化解重大已知风险",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "5558e5e19f2d1ad69ac3d674",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577540.htm",
-    "title": "微软首席传播官弗兰克·肖宣布将于年底离职 执掌公司声音近三十年",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "dae1c924c70c60c652aba703",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1577540.htm",
-    "title": "微软首席传播官弗兰克·肖宣布将于年底离职 执掌公司声音近三十年",
-    "source": "cnBeta",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "46fcf5bb7b99520f1816e2b7",
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-    "title": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f144030f8362e34cc2c443cd",
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-    "title": "快速扩展在线存储以服务超过 10 亿 ChatGPT 用户",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "2084a3d93fa9f28fb6cc2892",
-    "url": "https://techcrunch.com/2026/09/11/openais-feud-with-mathematicians-is-only-escalating/",
-    "title": "OpenAI 与数学家的不和只会不断升级",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "2161c996d359f2826d99c776",
-    "url": "https://techcrunch.com/2026/09/11/openais-feud-with-mathematicians-is-only-escalating/",
-    "title": "OpenAI 与数学家的不和只会不断升级",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "e37971180b75cd84c201a363",
-    "url": "https://techcrunch.com/podcast/an-anthropic-researchers-doomsday-warning-comes-at-a-very-interesting-time/",
-    "title": "人类研究人员的世界末日警告是在一个非常有趣的时刻发出的",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "1eb19386e4af537ee7e3fced",
-    "url": "https://techcrunch.com/podcast/an-anthropic-researchers-doomsday-warning-comes-at-a-very-interesting-time/",
-    "title": "人类研究人员的世界末日警告是在一个非常有趣的时刻发出的",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "f5ea742cf30e7a1baf50d491",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/994064/anthropic-spent-this-week-in-hot-water-over-cybersecurity",
-    "title": "Anthropic 本周因网络安全陷入困境",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "3fc0ad383badfb73d52bced9",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/994064/anthropic-spent-this-week-in-hot-water-over-cybersecurity",
-    "title": "Anthropic 本周因网络安全陷入困境",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "4f33cb2d4aa2df21f2fc0901",
-    "url": "https://www.theverge.com/tech/993974/meta-ai-prompt-invasive-suggestions",
-    "title": "Meta 表示，在提出侵入性个人问题后，它正在改变人工智能建议",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "75704fa87880da9e9bb7d40e",
-    "url": "https://www.theverge.com/tech/993974/meta-ai-prompt-invasive-suggestions",
-    "title": "Meta 表示，在提出侵入性个人问题后，它正在改变人工智能建议",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "e9c45b99efa5a169d058b7f3",
-    "url": "https://techcrunch.com/2026/09/11/nscale-adds-former-openai-exec-fidji-simo-to-its-board-ahead-of-potential-ipo/",
-    "title": "Nscale 在潜在 IPO 之前将 OpenAI 前高管 Fidji Simo 加入董事会",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "13bf8992ef57af586e18c084",
-    "url": "https://techcrunch.com/2026/09/11/nscale-adds-former-openai-exec-fidji-simo-to-its-board-ahead-of-potential-ipo/",
-    "title": "Nscale 在潜在 IPO 之前将 OpenAI 前高管 Fidji Simo 加入董事会",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "54827c4e6e1210d7188d729c",
-    "url": "https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/",
-    "title": "由于 Astra 需求，OpenAI 暂停 Pro 订阅",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "3dfaa22ab7c7ab430e40f49f",
-    "url": "https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand/",
-    "title": "由于 Astra 需求，OpenAI 暂停 Pro 订阅",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "a061c44f7783dde2c2d60580",
-    "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
-    "title": "Y Combinator 的 Garry Tan 希望美国开放式人工智能实验室也能“提炼”前沿模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "872ef999d0fec724ff210639",
-    "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
-    "title": "Y Combinator 的 Garry Tan 希望美国开放式人工智能实验室也能“提炼”前沿模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "275e51d488e330cd604b7863",
-    "url": "https://techcrunch.com/2026/09/11/kimi-maker-moonshot-ai-targets-2-billion-in-annual-revenue/",
-    "title": "Kimi 制造商 Moonshot AI 的年收入目标是 20 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
-    "id": "043ffe450caf95fe5ac6d3a1",
-    "url": "https://techcrunch.com/2026/09/11/kimi-maker-moonshot-ai-targets-2-billion-in-annual-revenue/",
-    "title": "Kimi 制造商 Moonshot AI 的年收入目标是 20 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-12T06:46:19.169212+08:00"
-  },
-  {
     "id": "b6ad166e4d0bad9f7d5bd802",
     "url": "https://www.ifanr.com/1679729?utm_source=rss&utm_medium=rss&utm_campaign=",
     "title": "早报｜苹果CEO特努斯回应折叠屏迟到：不做半成品/长鑫存储利润率超三星海力士/36.9万，特斯拉Model Y高性能版上市",
@@ -2546,5 +2182,369 @@
     "title": "习近平就发展先进制造业作出重要指示",
     "source": "工业和信息化部",
     "sent_at": "2026-09-18T07:04:20.302484+08:00"
+  },
+  {
+    "id": "71230b55cf21cd25eaf1a2f8",
+    "url": "https://www.ithome.com/1/004/343.htm",
+    "title": "消息称特斯拉针对 Optimus 机器人业务启动量产审厂，多家供应链企业回应",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "7f0b69982ca5668f2e4b1380",
+    "url": "https://www.ithome.com/1/004/343.htm",
+    "title": "消息称特斯拉针对 Optimus 机器人业务启动量产审厂，多家供应链企业回应",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "f0201a0694053667cbbd6bd7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578660.htm",
+    "title": "格芯与美满电子深化合作 加速硅光子技术在大规模数据中心落地",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "196cc9cfe20b6dcbf3bb1177",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578660.htm",
+    "title": "格芯与美满电子深化合作 加速硅光子技术在大规模数据中心落地",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "5aaadf2bb60be05d30ea4547",
+    "url": "https://news.mydrivers.com/1/1152/1152307.htm",
+    "title": "2nm芯片设计费需5亿元 越来越贵的原因找到了：5%的团队才能一次成功",
+    "source": "快科技",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "e471bd761ad8ad9fabaaca9b",
+    "url": "https://news.mydrivers.com/1/1152/1152307.htm",
+    "title": "2nm芯片设计费需5亿元 越来越贵的原因找到了：5%的团队才能一次成功",
+    "source": "快科技",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "fedd93b278a6311b406652d5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578626.htm",
+    "title": "科技巨头集体评估英特尔14A制程 揭示芯片代工竞争新格局",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "6e24f657286847f79b03f22c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578626.htm",
+    "title": "科技巨头集体评估英特尔14A制程 揭示芯片代工竞争新格局",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "c8184101a59e99720f0a1eec",
+    "url": "https://www.ithome.com/1/004/322.htm",
+    "title": "全面追赶 OpenAI，消息称 Anthropic 计划在今年年底前拥有约 5 吉瓦可用算力、明年年底翻倍",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "bab38cadc6f5ca6d4e9f1d7a",
+    "url": "https://www.ithome.com/1/004/322.htm",
+    "title": "全面追赶 OpenAI，消息称 Anthropic 计划在今年年底前拥有约 5 吉瓦可用算力、明年年底翻倍",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "444bba1fbcda14544e46924b",
+    "url": "https://www.ithome.com/1/004/318.htm",
+    "title": "北京发布“词元经济十条”：高标准建设词元工厂，推动关键核心技术攻关",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "2161b517b539221a565399ed",
+    "url": "https://www.ithome.com/1/004/318.htm",
+    "title": "北京发布“词元经济十条”：高标准建设词元工厂，推动关键核心技术攻关",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "959703a6b18db02d566dd2a3",
+    "url": "https://news.mydrivers.com/1/1152/1152328.htm",
+    "title": "苹果iPhone 18 Pro需求超预期：用户尤其偏爱高端大存储版本",
+    "source": "快科技",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "4dc7a8b8677416e9ee7d25a3",
+    "url": "https://news.mydrivers.com/1/1152/1152328.htm",
+    "title": "苹果iPhone 18 Pro需求超预期：用户尤其偏爱高端大存储版本",
+    "source": "快科技",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "b3b369a3df4b5c9158cd7734",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578640.htm",
+    "title": "创业公司Crusoe融资39亿美元打造“Spark”模块化数据中心",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "c88852177d4ad248169c6a24",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578640.htm",
+    "title": "创业公司Crusoe融资39亿美元打造“Spark”模块化数据中心",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "c700740b6570e8aa1c29c01a",
+    "url": "https://www.ithome.com/1/004/327.htm",
+    "title": "千寻智能联合创始人高阳：人形机器人最快明年就能“听懂人话”，真正“帮人做事”仍需时日",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "7ed15818823834e9c6d74049",
+    "url": "https://www.ithome.com/1/004/327.htm",
+    "title": "千寻智能联合创始人高阳：人形机器人最快明年就能“听懂人话”，真正“帮人做事”仍需时日",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "3100c37131569c5fe48023ba",
+    "url": "https://www.tmtpost.com/8144641.html",
+    "title": "零样本干活！Figure 机器人走进 30 个陌生家庭，整理客厅、折毛巾、铺床",
+    "source": "钛媒体",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "441660f1d0caea0bac5ae746",
+    "url": "https://www.tmtpost.com/8144641.html",
+    "title": "零样本干活！Figure 机器人走进 30 个陌生家庭，整理客厅、折毛巾、铺床",
+    "source": "钛媒体",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "7ca410995bb64da2c5115d8a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578654.htm",
+    "title": "Anthropic设立实体生物实验室 推动Claude参与机器人实验",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "8c9b0b79f82fa23a1d6e5e0d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578654.htm",
+    "title": "Anthropic设立实体生物实验室 推动Claude参与机器人实验",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "8aa13b6da06808ac1439e4b5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578624.htm",
+    "title": "微软高管内部文件曝光 称AI训练或是“人类历史上最大规模劳动窃取”",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "b37296984bc9b9284e575735",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1578624.htm",
+    "title": "微软高管内部文件曝光 称AI训练或是“人类历史上最大规模劳动窃取”",
+    "source": "cnBeta",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "ca10bcf7e46e15f9f82755fc",
+    "url": "https://www.cs.com.cn/ssgs/cj2020/2026/09/18/detail_2026091810040229.html",
+    "title": "量子算力助力大模型推理 QART混合架构完成实机测试",
+    "source": "中国证券报",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "07a8bfd86580c7ed846a3602",
+    "url": "https://www.cs.com.cn/ssgs/cj2020/2026/09/18/detail_2026091810040229.html",
+    "title": "量子算力助力大模型推理 QART混合架构完成实机测试",
+    "source": "中国证券报",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "2580576806c9774c35d6688b",
+    "url": "https://newsroom.amd.com/news/amd-epyc-cpus-deliver-every-layer-agentic-ai-stack/",
+    "title": "AMD EPYC CPU 满足 Agentic AI 堆栈的每一层",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "29b3e748964aefa1eacf4190",
+    "url": "https://newsroom.amd.com/news/amd-epyc-cpus-deliver-every-layer-agentic-ai-stack/",
+    "title": "AMD EPYC CPU 满足 Agentic AI 堆栈的每一层",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "5d6febd71c22ef2d339ce5af",
+    "url": "https://www.ithome.com/1/004/337.htm",
+    "title": "长安汽车首席专家谭欢：未来要用机器人造车、卖车，让机器人上车、造机器人",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "ed798fd9f687fe9659a41503",
+    "url": "https://www.ithome.com/1/004/337.htm",
+    "title": "长安汽车首席专家谭欢：未来要用机器人造车、卖车，让机器人上车、造机器人",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "cba138b4e895f6083835ca3c",
+    "url": "https://www.ithome.com/1/004/334.htm",
+    "title": "美国 AI 巨头提议开发减速，欧洲同行和政界并不认同",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "9f7f55633f8b7d9a19c659bd",
+    "url": "https://www.ithome.com/1/004/334.htm",
+    "title": "美国 AI 巨头提议开发减速，欧洲同行和政界并不认同",
+    "source": "IT之家",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "230cecf3bc6f8608af280c94",
+    "url": "https://www.ifanr.com/1680884?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "Figure 让机器人第一次「空手」进陌生人家：不遥操，也不提前预习，进了家门就干活",
+    "source": "爱范儿",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "4dbba84d97144f5ca554875a",
+    "url": "https://www.ifanr.com/1680884?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "Figure 让机器人第一次「空手」进陌生人家：不遥操，也不提前预习，进了家门就干活",
+    "source": "爱范儿",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "82f9ebd94448956c83664325",
+    "url": "https://techcrunch.com/2026/09/18/open-or-closed-ai-nvidias-nader-khalil-and-sydney-sykes-take-on-one-of-the-decisions-shaping-next-gen-startups-at-techcrunch-disrupt-2026/",
+    "title": "开放式人工智能还是封闭式人工智能？ Nvidia 的 Nader Khalil 和 Sydney Sykes 在 TechCrunch Disrupt 2026 上做出了塑造下一代初创公司的决策之一",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "c60194cfb2642b2c3f440f75",
+    "url": "https://techcrunch.com/2026/09/18/open-or-closed-ai-nvidias-nader-khalil-and-sydney-sykes-take-on-one-of-the-decisions-shaping-next-gen-startups-at-techcrunch-disrupt-2026/",
+    "title": "开放式人工智能还是封闭式人工智能？ Nvidia 的 Nader Khalil 和 Sydney Sykes 在 TechCrunch Disrupt 2026 上做出了塑造下一代初创公司的决策之一",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "1bc0911d200ab4e31f1774da",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997633/openai-microsoft-chatgpt-ai-new-york-times-doom-loop-theft-google-zero",
+    "title": "OpenAI 和微软知道他们正在为网络开启“末日循环”",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "d12e9815994a6085a545389d",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997633/openai-microsoft-chatgpt-ai-new-york-times-doom-loop-theft-google-zero",
+    "title": "OpenAI 和微软知道他们正在为网络开启“末日循环”",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "a5c8c93d0bf688638c60476e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997358/what-hollywood-thinks-about-existential-ai-warnings",
+    "title": "好莱坞对存在主义人工智能警告的看法",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "25a872ff01308601f47f0f56",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997358/what-hollywood-thinks-about-existential-ai-warnings",
+    "title": "好莱坞对存在主义人工智能警告的看法",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "deaa594637f7b306c9d27356",
+    "url": "https://techcrunch.com/2026/09/18/researchers-used-anthropics-claude-to-hack-into-openai/",
+    "title": "研究人员利用 Anthropic 的 Claude 入侵 OpenAI",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "6e94244c419bbc6b26f688ff",
+    "url": "https://techcrunch.com/2026/09/18/researchers-used-anthropics-claude-to-hack-into-openai/",
+    "title": "研究人员利用 Anthropic 的 Claude 入侵 OpenAI",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "88391dbee63d21574ddacffd",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997444/openai-hack-claude-heif-heist",
+    "title": "安全研究人员利用 Claude 帮助他们侵入 OpenAI",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "85e0bca95fa48309a732a2ba",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/997444/openai-hack-claude-heif-heist",
+    "title": "安全研究人员利用 Claude 帮助他们侵入 OpenAI",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "81575cd0e9ff37b80a707e8c",
+    "url": "https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/",
+    "title": "ChatGPT 发明者的一种新型 AI 模型令开发人员兴奋不已",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "44173829aa1855fd165e8773",
+    "url": "https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/",
+    "title": "ChatGPT 发明者的一种新型 AI 模型令开发人员兴奋不已",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "985026d999b6173598c7d7a2",
+    "url": "https://techcrunch.com/2026/09/18/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households/",
+    "title": "谷歌新推出的“CC”是一款帮助家庭管理家务的人工智能代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "ee0f0d90ec71829b288571f3",
+    "url": "https://techcrunch.com/2026/09/18/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households/",
+    "title": "谷歌新推出的“CC”是一款帮助家庭管理家务的人工智能代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "5f80044a2b6b73c24c6ce57d",
+    "url": "https://techcrunch.com/video/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow/",
+    "title": "达里奥·阿莫迪 (Dario Amodei) 和其他人工智能领导者希望“开拓前沿”，但是……如何做？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "a195e6700adf0b4b7c03fb99",
+    "url": "https://techcrunch.com/video/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow/",
+    "title": "达里奥·阿莫迪 (Dario Amodei) 和其他人工智能领导者希望“开拓前沿”，但是……如何做？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "d2d8862df6231a2da44aa29f",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_c6aff1cc2d094936aaca2f131389d3f8.html",
+    "title": "工业和信息化部召开党组会议和干部大会 学习贯彻习近平总书记重要指示和全国先进制造业大会精神",
+    "source": "工业和信息化部",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
+  },
+  {
+    "id": "f898ff39bf3af768968d3a9c",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_c6aff1cc2d094936aaca2f131389d3f8.html",
+    "title": "工业和信息化部召开党组会议和干部大会 学习贯彻习近平总书记重要指示和全国先进制造业大会精神",
+    "source": "工业和信息化部",
+    "sent_at": "2026-09-19T06:48:00.139891+08:00"
   }
 ]
