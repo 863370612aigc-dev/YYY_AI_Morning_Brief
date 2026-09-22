@@ -1,369 +1,5 @@
 [
   {
-    "id": "923a3e1f5887797eb3688ddb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578148.htm",
-    "title": "美光推出全球首款512GB DDR5内存条 单台服务器内存容量可突破12TB",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "a3d585ec4e119565426f6ac4",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578148.htm",
-    "title": "美光推出全球首款512GB DDR5内存条 单台服务器内存容量可突破12TB",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "0ae5c278b478f56745a12174",
-    "url": "https://news.mydrivers.com/1/1151/1151443.htm",
-    "title": "华为发布全球首个3D数据中心：四层架构 交付周期缩短至3个月",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "cd86fcf46b312a866ee2d2a9",
-    "url": "https://news.mydrivers.com/1/1151/1151443.htm",
-    "title": "华为发布全球首个3D数据中心：四层架构 交付周期缩短至3个月",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "1776a9ccf4c7a4fa64acd31b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578128.htm",
-    "title": "中国存储芯片技术加速追赶全球领先水平 韩国产业协会称部分领域差距已缩小至1至3年",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "fae128632bfe6ba1a33bef7c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578128.htm",
-    "title": "中国存储芯片技术加速追赶全球领先水平 韩国产业协会称部分领域差距已缩小至1至3年",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "b9591c685ca44f362574bdbb",
-    "url": "https://www.solidot.org/story?sid=85379",
-    "title": "NVIDIA中国开发者日定档10月苏州，现场设认证考试与黑客松决赛",
-    "source": "Solidot",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "d0b56a1c251bb8f3d21b2952",
-    "url": "https://www.solidot.org/story?sid=85379",
-    "title": "NVIDIA中国开发者日定档10月苏州，现场设认证考试与黑客松决赛",
-    "source": "Solidot",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "d11de93abcc8d498f354ed01",
-    "url": "https://www.ithome.com/1/002/832.htm",
-    "title": "英伟达黄仁勋受邀出席，微软官宣 10 月 7 日举办 Windows 和 Surface 发布会",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "2a46ab351c54de2bca461d7a",
-    "url": "https://www.ithome.com/1/002/832.htm",
-    "title": "英伟达黄仁勋受邀出席，微软官宣 10 月 7 日举办 Windows 和 Surface 发布会",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "0f410b45a5b7da28fa6af0a6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578156.htm",
-    "title": "传三星计划上调DRAM与NAND闪存报价",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "33244da76e510cb8feaf34e7",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578156.htm",
-    "title": "传三星计划上调DRAM与NAND闪存报价",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "0bf49824c91353e659d76239",
-    "url": "https://www.ithome.com/1/002/828.htm",
-    "title": "谷歌 TPU AI 基建规模迈入 100 万级，核心瓶颈从“缺芯”转向“缺电”",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "da04e08d8df1bcb8b7865066",
-    "url": "https://www.ithome.com/1/002/828.htm",
-    "title": "谷歌 TPU AI 基建规模迈入 100 万级，核心瓶颈从“缺芯”转向“缺电”",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "27c540fac285474d878c4bcd",
-    "url": "https://news.mydrivers.com/1/1151/1151423.htm",
-    "title": "DDR5内存条又涨价了！资源价格攀升至历史峰值",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "fa80a8dd54a13a4f0d121a46",
-    "url": "https://news.mydrivers.com/1/1151/1151423.htm",
-    "title": "DDR5内存条又涨价了！资源价格攀升至历史峰值",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "0d8c73ff93f97abc73a1029c",
-    "url": "https://news.mydrivers.com/1/1151/1151422.htm",
-    "title": "北京算力Token贷落地：首批授信近20亿元",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "b1603209eae8532ca0b45083",
-    "url": "https://news.mydrivers.com/1/1151/1151422.htm",
-    "title": "北京算力Token贷落地：首批授信近20亿元",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "93e4772f94a2eba78980f099",
-    "url": "https://www.tmtpost.com/8141095.html",
-    "title": "香山股份8亿跨界收购武珞智慧，主业承压下的算力豪赌 | 并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "414439d64431e9fd0a7a643e",
-    "url": "https://www.tmtpost.com/8141095.html",
-    "title": "香山股份8亿跨界收购武珞智慧，主业承压下的算力豪赌 | 并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "10d8901db2d0dbde49596eb0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578142.htm",
-    "title": "美国数据中心天然气消耗量或将在2035年超过德国和日本总和",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "60cff547b881b9f7d5c1360b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578142.htm",
-    "title": "美国数据中心天然气消耗量或将在2035年超过德国和日本总和",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "5a1d65dc94c514bfa151134b",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-16/doc-inirykpe6573128.shtml",
-    "title": "我国算力基础设施取得应用新进展",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "3cfe7e462fd3ac0f65312aaa",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-16/doc-inirykpe6573128.shtml",
-    "title": "我国算力基础设施取得应用新进展",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "cd1cdca85630206ad4f891da",
-    "url": "https://www.ithome.com/1/002/810.htm",
-    "title": "华为监事会主席郭平：虚心向苹果学习供应链，在 ICT 及计算领域的目标是成为英伟达",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "e8caa978e637906dbfc3032d",
-    "url": "https://www.ithome.com/1/002/810.htm",
-    "title": "华为监事会主席郭平：虚心向苹果学习供应链，在 ICT 及计算领域的目标是成为英伟达",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "f5cbebf12b83bd5a63abaad4",
-    "url": "https://news.mydrivers.com/1/1151/1151419.htm",
-    "title": "三大央企卖了365万台车 养得起自研智驾吗？",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "92018d264ca13390e8f098dd",
-    "url": "https://news.mydrivers.com/1/1151/1151419.htm",
-    "title": "三大央企卖了365万台车 养得起自研智驾吗？",
-    "source": "快科技",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "65cad1171ffa29d4d71fbb37",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-16/doc-inirykpe6568862.shtml",
-    "title": "Meta将推出无摄像头智能眼镜，应对日益加剧的隐私顾虑",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "9c2bbf68a5886e49eb9ce59d",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-16/doc-inirykpe6568862.shtml",
-    "title": "Meta将推出无摄像头智能眼镜，应对日益加剧的隐私顾虑",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "df0495c8e72d3289e2308471",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578158.htm",
-    "title": "微软定于10月7日举行特别发布会 Surface新品与Windows AI生态或迎重要更新",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "b0e2f8317d10fb21ec30cd6a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578158.htm",
-    "title": "微软定于10月7日举行特别发布会 Surface新品与Windows AI生态或迎重要更新",
-    "source": "cnBeta",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "15b435003223753547810013",
-    "url": "https://techcrunch.com/2026/09/15/meta-now-lets-ai-agents-handle-the-boring-parts-of-whatsapp-business-setup/",
-    "title": "Meta 现在让 AI 代理处理 WhatsApp Business 设置中的无聊部分",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "040b278310e4aca8cd045749",
-    "url": "https://techcrunch.com/2026/09/15/meta-now-lets-ai-agents-handle-the-boring-parts-of-whatsapp-business-setup/",
-    "title": "Meta 现在让 AI 代理处理 WhatsApp Business 设置中的无聊部分",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "48dfa908916c4f5b040732f5",
-    "url": "https://www.ithome.com/1/002/835.htm",
-    "title": "影石 Mic Pro 腾讯会议版 AI 录音领夹麦发布，698 元",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "51a1a341a5c8c8b51555292e",
-    "url": "https://www.ithome.com/1/002/835.htm",
-    "title": "影石 Mic Pro 腾讯会议版 AI 录音领夹麦发布，698 元",
-    "source": "IT之家",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "a8abc3d9008b168de46244e4",
-    "url": "https://blogs.nvidia.com/blog/from-megawatts-to-tokens-how-nvidia-maximizes-ai-factory-production/",
-    "title": "从兆瓦到代币：NVIDIA 如何最大化 AI 工厂生产",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "710c0255b5569a547abbcd5e",
-    "url": "https://blogs.nvidia.com/blog/from-megawatts-to-tokens-how-nvidia-maximizes-ai-factory-production/",
-    "title": "从兆瓦到代币：NVIDIA 如何最大化 AI 工厂生产",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "d502648cf393c7a0401bd983",
-    "url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
-    "title": "AI 基础设施峰会：NVIDIA Vera Rubin 和 DSX 平台的进步展示了优化 AI 工厂每瓦代币的能源效率",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "13e91a43196dae9311404072",
-    "url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
-    "title": "AI 基础设施峰会：NVIDIA Vera Rubin 和 DSX 平台的进步展示了优化 AI 工厂每瓦代币的能源效率",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "eccedc9ab942cbed56e8ab49",
-    "url": "https://blogs.nvidia.com/blog/childrens-hospital-open-source-ai-cardiac-care/",
-    "title": "问题核心：大型儿童医院如何使用开源 NVIDIA AI 进行心脏护理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "229f9013f364fe75fe11590c",
-    "url": "https://blogs.nvidia.com/blog/childrens-hospital-open-source-ai-cardiac-care/",
-    "title": "问题核心：大型儿童医院如何使用开源 NVIDIA AI 进行心脏护理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "ed34d148788e5d6f51faf5b5",
-    "url": "https://blogs.nvidia.com/blog/jensen-huang-dreamforce/",
-    "title": "黄仁勋在 Dreamforce 表示：“现在我们可以知道一切、做任何事”",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "eca6eb5844100569782320bc",
-    "url": "https://blogs.nvidia.com/blog/jensen-huang-dreamforce/",
-    "title": "黄仁勋在 Dreamforce 表示：“现在我们可以知道一切、做任何事”",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "cb56e164a4da143bfcb731b5",
-    "url": "https://techcrunch.com/2026/09/15/openai-anthropic-google-have-been-in-talks-on-ai-safety-for-weeks/",
-    "title": "OpenAI、Anthropic、谷歌已经就人工智能安全问题进行了数周的谈判",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "2832fe8a73cdfa9332c70626",
-    "url": "https://techcrunch.com/2026/09/15/openai-anthropic-google-have-been-in-talks-on-ai-safety-for-weeks/",
-    "title": "OpenAI、Anthropic、谷歌已经就人工智能安全问题进行了数周的谈判",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "2b82b6d196ef5d3f250e3fdc",
-    "url": "https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-have-found-a-way-to-rein-in-rogue-ai-agents/",
-    "title": "早期 Anthropic 聘用的前 METR 首席运营官找到了一种控制流氓人工智能代理的方法",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "a7bcba3986a44b0db9d4d049",
-    "url": "https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-have-found-a-way-to-rein-in-rogue-ai-agents/",
-    "title": "早期 Anthropic 聘用的前 METR 首席运营官找到了一种控制流氓人工智能代理的方法",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "539f7b66fb8e6d782feda374",
-    "url": "https://techcrunch.com/2026/09/15/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "title": "人工智能墓地：未成功的项目和初创公司的清单",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "91e904ac944138f10a34835b",
-    "url": "https://techcrunch.com/2026/09/15/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "title": "人工智能墓地：未成功的项目和初创公司的清单",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "59972d1f0a66e781c0fe7a9e",
-    "url": "https://techcrunch.com/2026/09/15/ai-agents-now-have-a-place-to-snitch/",
-    "title": "人工智能特工现在有了举报的地方",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
-    "id": "183f0fbefefdda3d625317da",
-    "url": "https://techcrunch.com/2026/09/15/ai-agents-now-have-a-place-to-snitch/",
-    "title": "人工智能特工现在有了举报的地方",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-16T07:09:36.188266+08:00"
-  },
-  {
     "id": "dd92bc84720cf3ffe0722dcf",
     "url": "https://www.ithome.com/1/003/325.htm",
     "title": "华邦电子拟以 11.2 亿美元收购英飞凌 NOR 与 F-RAM 业务，飞索半导体有望回归",
@@ -2546,5 +2182,369 @@
     "title": "V7 如何为人工智能代理提供机构记忆",
     "source": "OpenAI News",
     "sent_at": "2026-09-22T07:34:16.370929+08:00"
+  },
+  {
+    "id": "30da7bae143d7c4b875a28b8",
+    "url": "https://www.solidot.org/story?sid=85448",
+    "title": "AMD 加入万亿美元市值俱乐部",
+    "source": "Solidot",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "53fb45ab26794f5fb98bf0b9",
+    "url": "https://www.solidot.org/story?sid=85448",
+    "title": "AMD 加入万亿美元市值俱乐部",
+    "source": "Solidot",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "589c3e07cf9336284b68ea3f",
+    "url": "https://www.ithome.com/1/006/008.htm",
+    "title": "预填充吞吐超 330 Token/s：高通携手阶跃等为第六代骁龙 8 超级至尊版端侧适配 300 亿参数 AI 模型",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "7610097ac62c0aa9493bfe47",
+    "url": "https://www.ithome.com/1/006/008.htm",
+    "title": "预填充吞吐超 330 Token/s：高通携手阶跃等为第六代骁龙 8 超级至尊版端侧适配 300 亿参数 AI 模型",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "f1b3f1fe0fb31469fc78d8d2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579236.htm",
+    "title": "Starcloud计划利用轨道太阳能在太空挖比特币",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "51ae79731cfbd9a6349d980e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579236.htm",
+    "title": "Starcloud计划利用轨道太阳能在太空挖比特币",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "266a46a6bec25e702dd592e8",
+    "url": "https://news.mydrivers.com/1/1153/1153215.htm",
+    "title": "高通首款2nm旗舰SoC！第六代骁龙8超级至尊版发布：5GHz全球最快移动CPU、Offset PoP封装",
+    "source": "快科技",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "e5b1e1748fbda2e3db210b5c",
+    "url": "https://news.mydrivers.com/1/1153/1153215.htm",
+    "title": "高通首款2nm旗舰SoC！第六代骁龙8超级至尊版发布：5GHz全球最快移动CPU、Offset PoP封装",
+    "source": "快科技",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "b8c778dae64917239d7b48c2",
+    "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/",
+    "title": "NVIDIA Isaac ROS 5.0 推进代理开源机器人开发",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "7ad8e0c91eec3883310c841b",
+    "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/",
+    "title": "NVIDIA Isaac ROS 5.0 推进代理开源机器人开发",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "4bf60a47e996519b3bdd1830",
+    "url": "https://www.ithome.com/1/006/011.htm",
+    "title": "高通第六代骁龙 8 超级至尊版升级封装方案：峰值性能输出更持久",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "88e6120c110c5c4a7349ca65",
+    "url": "https://www.ithome.com/1/006/011.htm",
+    "title": "高通第六代骁龙 8 超级至尊版升级封装方案：峰值性能输出更持久",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "622d5c6d89eba039d7daca7b",
+    "url": "https://www.ithome.com/1/006/003.htm",
+    "title": "高通骁龙芯片将整合 HBC 架构：手机本地运行 AI 更快、更省电",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "7efcedaa23d05bfc0eb8c00b",
+    "url": "https://www.ithome.com/1/006/003.htm",
+    "title": "高通骁龙芯片将整合 HBC 架构：手机本地运行 AI 更快、更省电",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "5ff9a4553902f6966f3361db",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579220.htm",
+    "title": "为何AMD万亿市值来得合情合理",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "5a550ab1e1b7a865ad704023",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579220.htm",
+    "title": "为何AMD万亿市值来得合情合理",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "0c623a8be44336c4fdcc3c9f",
+    "url": "https://techcrunch.com/2026/09/22/five-ai-safety-sessions-every-founder-should-have-on-their-techcrunch-disrupt-2026-agenda/",
+    "title": "每个创始人都应该在 TechCrunch Disrupt 2026 议程上参加五场人工智能安全会议",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "d82c05164ea25e33e2cc9ee0",
+    "url": "https://techcrunch.com/2026/09/22/five-ai-safety-sessions-every-founder-should-have-on-their-techcrunch-disrupt-2026-agenda/",
+    "title": "每个创始人都应该在 TechCrunch Disrupt 2026 议程上参加五场人工智能安全会议",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "84617f519767e5fa9c7da498",
+    "url": "https://www.tmtpost.com/8147846.html",
+    "title": "企业爆买AI Box",
+    "source": "钛媒体",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "40dbdd93b7d596b1283e4a3b",
+    "url": "https://www.tmtpost.com/8147846.html",
+    "title": "企业爆买AI Box",
+    "source": "钛媒体",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "5b5bb6bb9fc6fc9270dea739",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579232.htm",
+    "title": "美国AI数据中心扩张遭遇强烈反弹 680亿美元项目被叫停或延期",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "4c68e985c01077e99adf992a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579232.htm",
+    "title": "美国AI数据中心扩张遭遇强烈反弹 680亿美元项目被叫停或延期",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "2da9f37fbe97af083d0849aa",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-23/doc-inisuhkp5336265.shtml",
+    "title": "科技主题基金密集“上新”",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "7ab84a4f725ccd39a8659caf",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-23/doc-inisuhkp5336265.shtml",
+    "title": "科技主题基金密集“上新”",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "88141b2fff666dd6948d5f7b",
+    "url": "https://www.ithome.com/1/006/012.htm",
+    "title": "手游画质将迎新突破，高通第六代骁龙 8 超级至尊版强化支持虚幻引擎 5",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "a987f6a1d573afcf5877d269",
+    "url": "https://www.ithome.com/1/006/012.htm",
+    "title": "手游画质将迎新突破，高通第六代骁龙 8 超级至尊版强化支持虚幻引擎 5",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "3b0b6616f468c239ba8e9dcb",
+    "url": "https://www.ithome.com/1/006/000.htm",
+    "title": "高通宣布全球 Snapdragon Insider 项目成员数量突破 2300 万",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "73cc3fede65d28cd75515632",
+    "url": "https://www.ithome.com/1/006/000.htm",
+    "title": "高通宣布全球 Snapdragon Insider 项目成员数量突破 2300 万",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "b764d2ad8902084d6f978851",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/998813/andreessen-horowitz-ai-academy",
+    "title": "安德森·霍洛维茨 (Andreessen Horowitz) 正在推出一所“学院”，无需做任何功课，并与 Palantir、谷歌和 Meta 建立合作伙伴关系",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "a16d734884a8e27a1a0d2d16",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/998813/andreessen-horowitz-ai-academy",
+    "title": "安德森·霍洛维茨 (Andreessen Horowitz) 正在推出一所“学院”，无需做任何功课，并与 Palantir、谷歌和 Meta 建立合作伙伴关系",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "06ddfe603e2c997c769d60c8",
+    "url": "https://www.ithome.com/1/006/014.htm",
+    "title": "全球最快移动 CPU：高通官宣小米、vivo、红魔、REDMI 等率先适配第六代骁龙 8 超级至尊版",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "6285ee444b73c0c6f7055657",
+    "url": "https://www.ithome.com/1/006/014.htm",
+    "title": "全球最快移动 CPU：高通官宣小米、vivo、红魔、REDMI 等率先适配第六代骁龙 8 超级至尊版",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "bf83e688d5f9252894d3fe44",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579242.htm",
+    "title": "长鑫存储和长江存储正在加速进入彼此的核心业务领域",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "365bd0b359bab2606a48840a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579242.htm",
+    "title": "长鑫存储和长江存储正在加速进入彼此的核心业务领域",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "8569969dd49d97bc5ddc021f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579224.htm",
+    "title": "Mac Studio内部SSD仍可更换 2026款Mac mini却被焊死",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "71f082880eb50d6d6702bb7a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579224.htm",
+    "title": "Mac Studio内部SSD仍可更换 2026款Mac mini却被焊死",
+    "source": "cnBeta",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "1db4d52e35fa906ee3293ddd",
+    "url": "https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/",
+    "title": "Nscale的IPO将再次考验华尔街对集中人工智能押注的胃口",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "24bfffad9077f48a06c1ccb0",
+    "url": "https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/",
+    "title": "Nscale的IPO将再次考验华尔街对集中人工智能押注的胃口",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "d5b917c52fdad65837f662d0",
+    "url": "https://www.ithome.com/1/006/004.htm",
+    "title": "全球最快移动 CPU：高通发布第六代骁龙 8 超级至尊版芯片，CPU 行业首超 5GHz、GPU 性能提升 44%",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "637fda53878ab604a52002a7",
+    "url": "https://www.ithome.com/1/006/004.htm",
+    "title": "全球最快移动 CPU：高通发布第六代骁龙 8 超级至尊版芯片，CPU 行业首超 5GHz、GPU 性能提升 44%",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "903e5505faeeabb546f6fee1",
+    "url": "https://www.ithome.com/1/005/999.htm",
+    "title": "美国纳斯达克综合指数周二盘中再创历史新高：科技股回暖 / 油价回落等因素驱动",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "1c96cae396a5be65450f4824",
+    "url": "https://www.ithome.com/1/005/999.htm",
+    "title": "美国纳斯达克综合指数周二盘中再创历史新高：科技股回暖 / 油价回落等因素驱动",
+    "source": "IT之家",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "60efaf744a4d6c2c20e9e8f1",
+    "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+    "title": "有效第三方评估的优先事项和原则",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "2aef4268d2504553746345c6",
+    "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+    "title": "有效第三方评估的优先事项和原则",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "321c1f0bfff39700f0c6d459",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/998868/anthropic-claude-opus-5-5-cybersecurity",
+    "title": "Anthropic 推出 Claude Opus 5.5，网络安全保障更严格",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "9389bc712a78f9ffd9862f70",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/998868/anthropic-claude-opus-5-5-cybersecurity",
+    "title": "Anthropic 推出 Claude Opus 5.5，网络安全保障更严格",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "52b311a05fba7debd5f222ab",
+    "url": "https://www.theverge.com/tech/998679/meta-muse-patch-zero-day-exploit-ai-agent",
+    "title": "元补丁 Muse 漏洞让攻击者控制 AI 代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "659de868e8006606cd3fc3c7",
+    "url": "https://www.theverge.com/tech/998679/meta-muse-patch-zero-day-exploit-ai-agent",
+    "title": "元补丁 Muse 漏洞让攻击者控制 AI 代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "9b5f327201feff42f9700cc1",
+    "url": "https://techcrunch.com/2026/09/22/meta-admits-muses-likeness-to-openclaw-isnt-a-coincidence/",
+    "title": "Meta 承认 Muse 与 OpenClaw 的相似并非巧合",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "81773f315f5182743fc89b3b",
+    "url": "https://techcrunch.com/2026/09/22/meta-admits-muses-likeness-to-openclaw-isnt-a-coincidence/",
+    "title": "Meta 承认 Muse 与 OpenClaw 的相似并非巧合",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "b55c6cd1054ed866620f7669",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+    "title": "Rabbit 的新 AI 代理不需要 R1 即可运行",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
+  },
+  {
+    "id": "24fd3187908017a2fd617a4a",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+    "title": "Rabbit 的新 AI 代理不需要 R1 即可运行",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-23T07:14:50.479560+08:00"
   }
 ]
