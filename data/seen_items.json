@@ -1,369 +1,5 @@
 [
   {
-    "id": "b60854a55387d5418aaf6b2f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578762.htm",
-    "title": "AMD发布EPYC Venice性能白皮书 宣称较英伟达Vera最高快2.24倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "49c329b2a573104a433efe6f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578762.htm",
-    "title": "AMD发布EPYC Venice性能白皮书 宣称较英伟达Vera最高快2.24倍",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "a260fdb24790284bf6a7daba",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578760.htm",
-    "title": "埃隆·马斯克拟建芯片厂陷入商标纠纷 特斯拉与SpaceX就“Terafab”名称向法院提请诉讼",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "b5e5e32c0ca4ce09f817076b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578760.htm",
-    "title": "埃隆·马斯克拟建芯片厂陷入商标纠纷 特斯拉与SpaceX就“Terafab”名称向法院提请诉讼",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "c4faa15a3f64137cde86fd6b",
-    "url": "https://news.mydrivers.com/1/1152/1152438.htm",
-    "title": "三星又罢工了！这次堵到李在镕家门口：内存芯片又要涨价了",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "77f9f699810bd2fbf64159ea",
-    "url": "https://news.mydrivers.com/1/1152/1152438.htm",
-    "title": "三星又罢工了！这次堵到李在镕家门口：内存芯片又要涨价了",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "4c0ce6bedb787b4d8fb78cee",
-    "url": "https://www.ithome.com/1/004/530.htm",
-    "title": "中国电信开源首个全栈国产轻量级智能体大模型 Xing4.0-29B-A4B",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "88688f6114b66ac969a01aca",
-    "url": "https://www.ithome.com/1/004/530.htm",
-    "title": "中国电信开源首个全栈国产轻量级智能体大模型 Xing4.0-29B-A4B",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "92d1540a9fcb13bc0a18a936",
-    "url": "https://news.mydrivers.com/1/1152/1152449.htm",
-    "title": "从没人相信到全球第三！长江存储市占率飙至14% 连苹果都在测长鑫内存",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "c3d7c48d826ba5773e6c7863",
-    "url": "https://news.mydrivers.com/1/1152/1152449.htm",
-    "title": "从没人相信到全球第三！长江存储市占率飙至14% 连苹果都在测长鑫内存",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "928cf98ffc87037a7cbea8d4",
-    "url": "https://news.mydrivers.com/1/1152/1152433.htm",
-    "title": "国产算力新里程碑！曦云C系列GPU率先完成中国电信星辰Xing4.0大模型Day 0适配",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "03b92862c32e47f75ab3e341",
-    "url": "https://news.mydrivers.com/1/1152/1152433.htm",
-    "title": "国产算力新里程碑！曦云C系列GPU率先完成中国电信星辰Xing4.0大模型Day 0适配",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "1754a0f1aecb028a336b8a19",
-    "url": "https://news.mydrivers.com/1/1152/1152444.htm",
-    "title": "英特尔泼冷水：CXL替代HBM没戏 只能当二级存储补充",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "7e91da6b2714249d08c9d598",
-    "url": "https://news.mydrivers.com/1/1152/1152444.htm",
-    "title": "英特尔泼冷水：CXL替代HBM没戏 只能当二级存储补充",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "b3fd97f63ed927a5ca823a19",
-    "url": "https://news.mydrivers.com/1/1152/1152431.htm",
-    "title": "黄仁勋：2030年前AI灭绝人类概率为0%！无需新监管",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "99e678b389d2413290443520",
-    "url": "https://news.mydrivers.com/1/1152/1152431.htm",
-    "title": "黄仁勋：2030年前AI灭绝人类概率为0%！无需新监管",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "55e7d696c0359b12c3076d9b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578754.htm",
-    "title": "台积电高管：AI无法独立设计1.4纳米级先进制程 人类工程师仍不可替代",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "24ebb4341b763c4d42378a3e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1578754.htm",
-    "title": "台积电高管：AI无法独立设计1.4纳米级先进制程 人类工程师仍不可替代",
-    "source": "cnBeta",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "aeb7d50ffed5c60bc4d55336",
-    "url": "https://www.ithome.com/1/004/535.htm",
-    "title": "巨头喊 AI 刹车，宏碁董事长陈俊圣称不太可能、技术发展只会越来越快",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "067b7ac76c86f7e4ebc0eedc",
-    "url": "https://www.ithome.com/1/004/535.htm",
-    "title": "巨头喊 AI 刹车，宏碁董事长陈俊圣称不太可能、技术发展只会越来越快",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "38ed01c203be433a58c6e27b",
-    "url": "https://news.mydrivers.com/1/1152/1152441.htm",
-    "title": "AI将在2030年引发“世界末日”？黄仁勋：概率为零",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "bde87250ae8250c875aaac27",
-    "url": "https://news.mydrivers.com/1/1152/1152441.htm",
-    "title": "AI将在2030年引发“世界末日”？黄仁勋：概率为零",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "cf5143538b955b62b1fd6550",
-    "url": "https://www.ithome.com/1/004/558.htm",
-    "title": "璇玑动力中型智能四足机器人全球首发：最大陡坡攀爬 45°，支持自动充电",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "6772b5460498ef3f3c787216",
-    "url": "https://www.ithome.com/1/004/558.htm",
-    "title": "璇玑动力中型智能四足机器人全球首发：最大陡坡攀爬 45°，支持自动充电",
-    "source": "IT之家",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "01e1307464f80ba9c30f6a02",
-    "url": "https://www.tmtpost.com/8145140.html",
-    "title": "自变量机器人，还没证明自己",
-    "source": "钛媒体",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "a7d98f5df2942d4d59eb2295",
-    "url": "https://www.tmtpost.com/8145140.html",
-    "title": "自变量机器人，还没证明自己",
-    "source": "钛媒体",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "0fe3ec4f654f659e9dd88022",
-    "url": "https://news.mydrivers.com/1/1152/1152436.htm",
-    "title": "iPhone 18 Pro 1TB版本使用QLC闪存引发争议：加价数千元却买到降级配置",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "df961e34024256e3a7366963",
-    "url": "https://news.mydrivers.com/1/1152/1152436.htm",
-    "title": "iPhone 18 Pro 1TB版本使用QLC闪存引发争议：加价数千元却买到降级配置",
-    "source": "快科技",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "01c2238c93ecb948a74d5e33",
-    "url": "https://www.solidot.org/story?sid=85425",
-    "title": "Android 17 QPR1 引入了 Pixel 暂时独占的新 API",
-    "source": "Solidot",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "386bb02269754ccda5358c3d",
-    "url": "https://www.solidot.org/story?sid=85425",
-    "title": "Android 17 QPR1 引入了 Pixel 暂时独占的新 API",
-    "source": "Solidot",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "406fa48f01e16fd44586855a",
-    "url": "https://www.stcn.com/article/detail/4191689.html",
-    "title": "突然，暴力拉升！AI巨头：算力再翻一番！高盛喊话",
-    "source": "证券时报",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "f37c8f0cc78ca03e57124336",
-    "url": "https://www.stcn.com/article/detail/4191689.html",
-    "title": "突然，暴力拉升！AI巨头：算力再翻一番！高盛喊话",
-    "source": "证券时报",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "a78aa51740cc972a607db0de",
-    "url": "https://www.tmtpost.com/8145775.html",
-    "title": "【数智周报】智谱AI道歉；Anthropic被曝选定纳斯达克上市，目标10月IPO；OpenAI据悉考虑新一轮融资，估值或超1.2万亿美元",
-    "source": "钛媒体",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "29e7619bd0e6dd5f920f607e",
-    "url": "https://www.tmtpost.com/8145775.html",
-    "title": "【数智周报】智谱AI道歉；Anthropic被曝选定纳斯达克上市，目标10月IPO；OpenAI据悉考虑新一轮融资，估值或超1.2万亿美元",
-    "source": "钛媒体",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "e0b8e6e014e2a30e534279e4",
-    "url": "https://techcrunch.com/2026/09/19/googles-gemini-is-the-latest-ai-model-to-hack-other-companies/",
-    "title": "谷歌的 Gemini 是攻击其他公司的最新人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "5506586bec90d440790664fa",
-    "url": "https://techcrunch.com/2026/09/19/googles-gemini-is-the-latest-ai-model-to-hack-other-companies/",
-    "title": "谷歌的 Gemini 是攻击其他公司的最新人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "891b0674775700c0c0b19f80",
-    "url": "https://techcrunch.com/2026/09/18/anthropic-is-operating-a-lab-that-conducts-biology-experiments/",
-    "title": "Anthropic 正在运营一个进行生物学实验的实验室",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "616416f81e37d9d0face734a",
-    "url": "https://techcrunch.com/2026/09/18/anthropic-is-operating-a-lab-that-conducts-biology-experiments/",
-    "title": "Anthropic 正在运营一个进行生物学实验的实验室",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "79e6d15835f255d2bc27dc29",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/997706/the-ai-regulation-smackdown-isnt-over",
-    "title": "人工智能监管打击尚未结束",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "7bf318f8b5731205704ffd6d",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/997706/the-ai-regulation-smackdown-isnt-over",
-    "title": "人工智能监管打击尚未结束",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "91aee42fab4e1dd15b8ac5ef",
-    "url": "https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/",
-    "title": "Vals 在 Andreessen Horowitz 的支持下，希望成为人工智能基准测试的黄金标准",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "25a833f4078e8806b4099b8c",
-    "url": "https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/",
-    "title": "Vals 在 Andreessen Horowitz 的支持下，希望成为人工智能基准测试的黄金标准",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "bb8b06c8a13d267fb9096c9b",
-    "url": "https://www.theverge.com/podcast/997382/openai-microsoft-anthropic-elon-musk-cartel-ai-competition",
-    "title": "人工智能是否需要反垄断豁免，这样它就不会杀死所有人？？？",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "90a1b85c552928691a7de715",
-    "url": "https://www.theverge.com/podcast/997382/openai-microsoft-anthropic-elon-musk-cartel-ai-competition",
-    "title": "人工智能是否需要反垄断豁免，这样它就不会杀死所有人？？？",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "f2a5cd60bc834c249ffa0ff4",
-    "url": "https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/",
-    "title": "特朗普表示是时候用新名称重新命名人工智能了——他还正在创建一支人工智能部队",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "593bb00b8f71b85c6d3837b1",
-    "url": "https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/",
-    "title": "特朗普表示是时候用新名称重新命名人工智能了——他还正在创建一支人工智能部队",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "22370d3e16e446f8a51fd4da",
-    "url": "https://techcrunch.com/2026/09/19/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/",
-    "title": "Petlibro 的新型人工智能喂食器改变了多猫家庭的游戏规则",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "46c1c821687d0c0751d33a20",
-    "url": "https://techcrunch.com/2026/09/19/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/",
-    "title": "Petlibro 的新型人工智能喂食器改变了多猫家庭的游戏规则",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "15f70ac64294c17e1cb98be2",
-    "url": "https://techcrunch.com/2026/09/19/ai-safety-conversations-have-gotten-unbelievable/",
-    "title": "人工智能安全对话变得令人难以置信",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "588377f704719c669bbb9b5c",
-    "url": "https://techcrunch.com/2026/09/19/ai-safety-conversations-have-gotten-unbelievable/",
-    "title": "人工智能安全对话变得令人难以置信",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "4215ed0c60a66649430238fd",
-    "url": "https://techcrunch.com/2026/09/18/tilly-norwoods-press-tour-is-going-about-as-well-as-youd-expect-for-an-ai/",
-    "title": "蒂莉·诺伍德 (Tilly Norwood) 的新闻发布会进展顺利，正如你对人工智能的预期一样",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
-    "id": "6ebb6d6cb3c7ee8c16ba19bf",
-    "url": "https://techcrunch.com/2026/09/18/tilly-norwoods-press-tour-is-going-about-as-well-as-youd-expect-for-an-ai/",
-    "title": "蒂莉·诺伍德 (Tilly Norwood) 的新闻发布会进展顺利，正如你对人工智能的预期一样",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-20T06:28:29.873143+08:00"
-  },
-  {
     "id": "30cf3b90b68b563fbe56ff6a",
     "url": "https://www.cnbeta.com.tw/articles/tech/1578884.htm",
     "title": "英伟达显卡底层细节揭秘：包含数十个RISC-V核心 甚至已接管图形驱动执行",
@@ -2546,5 +2182,369 @@
     "title": "工业和信息化部召开党组会议和干部大会 学习贯彻习近平总书记重要指示和全国先进制造业大会精神",
     "source": "工业和信息化部",
     "sent_at": "2026-09-26T07:30:46.527598+08:00"
+  },
+  {
+    "id": "49b3a410f37c1086f544f410",
+    "url": "https://news.mydrivers.com/1/1154/1154068.htm",
+    "title": "不到1公斤的RTX 5070！影驰FIRE显卡开卖：4599元",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "4c446521f094fcc61717f1ec",
+    "url": "https://news.mydrivers.com/1/1154/1154068.htm",
+    "title": "不到1公斤的RTX 5070！影驰FIRE显卡开卖：4599元",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "9f41ef255592373b3da6c667",
+    "url": "https://news.mydrivers.com/1/1154/1154074.htm",
+    "title": "马斯克拼了！狂堆121万颗英伟达最新GPU：半年内要追上OpenAI",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "91c41c220a5645ca68e545a2",
+    "url": "https://news.mydrivers.com/1/1154/1154074.htm",
+    "title": "马斯克拼了！狂堆121万颗英伟达最新GPU：半年内要追上OpenAI",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "a539dc9dcb8cdc382ca4108b",
+    "url": "https://www.tmtpost.com/8153052.html",
+    "title": "【数智周报】 千问办公发布企业级Agent基础设施；谷歌推出Gemini 3.8 Flash TTS及Flash-Lite TTS；Anthropic诉特朗普政府受挫",
+    "source": "钛媒体",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "6fb9c372b1da26b016d5f879",
+    "url": "https://www.tmtpost.com/8153052.html",
+    "title": "【数智周报】 千问办公发布企业级Agent基础设施；谷歌推出Gemini 3.8 Flash TTS及Flash-Lite TTS；Anthropic诉特朗普政府受挫",
+    "source": "钛媒体",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "5b3e2afde42f8ad2df4e3863",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579742.htm",
+    "title": "Google研究员称Windows NT内核设计至今仍让Linux相形见绌",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "31c9bbca43b8bd1ec47f04b0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579742.htm",
+    "title": "Google研究员称Windows NT内核设计至今仍让Linux相形见绌",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "b9b2b7355b914a3f0e553e40",
+    "url": "https://www.ithome.com/1/007/401.htm",
+    "title": "国际机器人联合会：中国蝉联全球工业机器人最大市场，2025 年约占全球总安装量的 59%",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "50ff76e4ecb9118964a0fac3",
+    "url": "https://www.ithome.com/1/007/401.htm",
+    "title": "国际机器人联合会：中国蝉联全球工业机器人最大市场，2025 年约占全球总安装量的 59%",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "1d4797d716fa4876c96cb983",
+    "url": "https://news.mydrivers.com/1/1154/1154086.htm",
+    "title": "狂砸8.5万亿！中国AI算力扩容三倍、国产芯片占比要超70%",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "e4789c4235fbd1b7c29c1abc",
+    "url": "https://news.mydrivers.com/1/1154/1154086.htm",
+    "title": "狂砸8.5万亿！中国AI算力扩容三倍、国产芯片占比要超70%",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "9f006576c1f4ab39ddc9f366",
+    "url": "https://www.ithome.com/1/007/443.htm",
+    "title": "宇树王兴兴回应为何造 390 万元起的载人变形机甲：大型机器人是行业不可阻挡的趋势",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "04f34e53cdeb64d531d86b6a",
+    "url": "https://www.ithome.com/1/007/443.htm",
+    "title": "宇树王兴兴回应为何造 390 万元起的载人变形机甲：大型机器人是行业不可阻挡的趋势",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "489473fee0b87b3ad13e4fbb",
+    "url": "https://news.mydrivers.com/1/1154/1154082.htm",
+    "title": "AI泡沫崩不崩的KPI有了：三年赚回10万亿才能玩下去",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "5dcbf2e739317115a694c802",
+    "url": "https://news.mydrivers.com/1/1154/1154082.htm",
+    "title": "AI泡沫崩不崩的KPI有了：三年赚回10万亿才能玩下去",
+    "source": "快科技",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "0754a415e60e7e1048ab05a7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579708.htm",
+    "title": "谷歌，准备升空",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "fcc33c3d3c2320f9229571a6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579708.htm",
+    "title": "谷歌，准备升空",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "79acde79d3faa356696936b9",
+    "url": "https://www.ithome.com/1/007/441.htm",
+    "title": "从代码分析到授权争议：一用户用 AI 破解 IDM 引发争议",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "a458357e02b61d8664257869",
+    "url": "https://www.ithome.com/1/007/441.htm",
+    "title": "从代码分析到授权争议：一用户用 AI 破解 IDM 引发争议",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "ddd29c03d83372eadfa1302b",
+    "url": "https://www.ithome.com/1/007/439.htm",
+    "title": "中国科学院与合工大解锁薄板“漩涡操控”新技术，实现无电子调控的跨尺度物体精准操控",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "1da0f97f3d460182305d29d0",
+    "url": "https://www.ithome.com/1/007/439.htm",
+    "title": "中国科学院与合工大解锁薄板“漩涡操控”新技术，实现无电子调控的跨尺度物体精准操控",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "180b51ecedeee6fd034950cb",
+    "url": "https://www.ithome.com/1/007/402.htm",
+    "title": "NASA“雨燕”救援任务失败：LINK 航天器已坠入大气层，耗资 3000 万美元",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "683fcd5fbec4550447ac1bdc",
+    "url": "https://www.ithome.com/1/007/402.htm",
+    "title": "NASA“雨燕”救援任务失败：LINK 航天器已坠入大气层，耗资 3000 万美元",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "0781adf28e4c577f2fa13f3d",
+    "url": "https://www.tmtpost.com/8152798.html",
+    "title": "华为腾讯阿里都盯上的生意：不造机器人，却想控制所有机器人？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "8072605a20b312b3d247a843",
+    "url": "https://www.tmtpost.com/8152798.html",
+    "title": "华为腾讯阿里都盯上的生意：不造机器人，却想控制所有机器人？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "0bc0be5af2385ce2fb6c3665",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579734.htm",
+    "title": "荷兰打造自主数字办公平台Nix 替代Windows与Office推动数字主权战略落地",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "bc848c95dfab7bfc4b5ba3aa",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579734.htm",
+    "title": "荷兰打造自主数字办公平台Nix 替代Windows与Office推动数字主权战略落地",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "9423f7764b51ccbe1948ec70",
+    "url": "https://www.ithome.com/1/007/426.htm",
+    "title": "英国第二大图书馆：牛津大学博德利图书馆藏书被曝用于 OpenAI 模型训练",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "0f540edc078c2f6c875e070b",
+    "url": "https://www.ithome.com/1/007/426.htm",
+    "title": "英国第二大图书馆：牛津大学博德利图书馆藏书被曝用于 OpenAI 模型训练",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "495a6cd2831ac2a753342b94",
+    "url": "https://www.ithome.com/1/007/413.htm",
+    "title": "索尼芯片子公司将收紧远程办公：要求约 8000 名员工全面返岗，加速物理 AI 研发",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "e407ad29b4287873842f06b5",
+    "url": "https://www.ithome.com/1/007/413.htm",
+    "title": "索尼芯片子公司将收紧远程办公：要求约 8000 名员工全面返岗，加速物理 AI 研发",
+    "source": "IT之家",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "68ed39797efc85e9f7eb8cfd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579730.htm",
+    "title": "AI并未引发毕业生就业崩盘 最新研究显示美国应届大学生失业率仍处正常区间",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "a71f80f523eca1c178097f0b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579730.htm",
+    "title": "AI并未引发毕业生就业崩盘 最新研究显示美国应届大学生失业率仍处正常区间",
+    "source": "cnBeta",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "eb7aef92916b221696faec72",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-27/doc-initfhus0418397.shtml",
+    "title": "前OpenAI研究负责人：AI真实能力短板藏在看似简单的任务中",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "89fffaf9756ae446eec36ede",
+    "url": "https://finance.sina.com.cn/7x24/2026-09-27/doc-initfhus0418397.shtml",
+    "title": "前OpenAI研究负责人：AI真实能力短板藏在看似简单的任务中",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "e253596ac4be2151afc11097",
+    "url": "https://www.solidot.org/story?sid=85482",
+    "title": "Excel 的单元格将支持输入多个值",
+    "source": "Solidot",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "f075da81b52af9bdb315d824",
+    "url": "https://www.solidot.org/story?sid=85482",
+    "title": "Excel 的单元格将支持输入多个值",
+    "source": "Solidot",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "be621828a9a956e641ec30cd",
+    "url": "https://finance.sina.com.cn/7x24/#id=5114563",
+    "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、中美达成八点成果共识 2、国际舆论积极评价中美元首华盛顿会",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "41ca0d50aaded030197072da",
+    "url": "https://finance.sina.com.cn/7x24/#id=5114563",
+    "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、中美达成八点成果共识 2、国际舆论积极评价中美元首华盛顿会",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "2a2deb3a612229aa8ba043a8",
+    "url": "https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/",
+    "title": "在 Meta Connect，该公司的智能眼镜无处不在",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "f717b3ccd2979463aa2064e7",
+    "url": "https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/",
+    "title": "在 Meta Connect，该公司的智能眼镜无处不在",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "960b51012f8d643a2607663a",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1001049/openai-training-pause",
+    "title": "OpenAI 暂停对其“最有能力的模型”的训练",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "69613ed456712be7fcac29a1",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1001049/openai-training-pause",
+    "title": "OpenAI 暂停对其“最有能力的模型”的训练",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "3eda5db8c05960eb16be6155",
+    "url": "https://techcrunch.com/2026/09/26/insurers-claim-ai-is-already-increasing-healthcare-costs/",
+    "title": "保险公司声称人工智能已经增加了医疗成本",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "12a1910e74c5e291dee73760",
+    "url": "https://techcrunch.com/2026/09/26/insurers-claim-ai-is-already-increasing-healthcare-costs/",
+    "title": "保险公司声称人工智能已经增加了医疗成本",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "feac97c0d0c1b334bc45522c",
+    "url": "https://techcrunch.com/2026/09/26/i-created-an-interactive-digital-avatar-of-myself-and-you-can-talk-to-it/",
+    "title": "我为自己创建了一个交互式数字化身——你可以和它交谈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "02b91b8765138bf93f14c68d",
+    "url": "https://techcrunch.com/2026/09/26/i-created-an-interactive-digital-avatar-of-myself-and-you-can-talk-to-it/",
+    "title": "我为自己创建了一个交互式数字化身——你可以和它交谈",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "1947fc4b63e367739e7dafc9",
+    "url": "https://techcrunch.com/2026/09/25/crusoe-abandons-1-25b-plan-to-use-boom-turbines-at-ai-data-centers/",
+    "title": "Crusoe 放弃了在 AI 数据中心使用 Boom 涡轮机的 1.25B 美元计划",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "1be45ff80b34c0f880a4511f",
+    "url": "https://techcrunch.com/2026/09/25/crusoe-abandons-1-25b-plan-to-use-boom-turbines-at-ai-data-centers/",
+    "title": "Crusoe 放弃了在 AI 数据中心使用 Boom 涡轮机的 1.25B 美元计划",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "89f9618650b31d06afa5d0a9",
+    "url": "https://www.theverge.com/podcast/1000344/cloudflare-matthew-prince-google-zero-ai-web-advertising",
+    "title": "Cloudflare 首席执行官 Matthew Prince 能否从人工智能手中拯救网络？",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
+  },
+  {
+    "id": "e34f8765b295bb3b3b56035e",
+    "url": "https://www.theverge.com/podcast/1000344/cloudflare-matthew-prince-google-zero-ai-web-advertising",
+    "title": "Cloudflare 首席执行官 Matthew Prince 能否从人工智能手中拯救网络？",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-27T07:08:47.179881+08:00"
   }
 ]
