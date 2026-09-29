@@ -1,369 +1,5 @@
 [
   {
-    "id": "c8956dd1b4deaec893a7f869",
-    "url": "https://news.mydrivers.com/1/1152/1152941.htm",
-    "title": "AMD总市值首次突破1万亿美元 持续加码AI算力",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "88f1ae5d6e2a3d44855255f8",
-    "url": "https://news.mydrivers.com/1/1152/1152941.htm",
-    "title": "AMD总市值首次突破1万亿美元 持续加码AI算力",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "c19fef4894e8d56eb7110fde",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcp8964660.shtml",
-    "title": "浪潮信息发布元脑SD200 Ultra超节点AI服务器",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "3bdaf8c714a9e40c06602c16",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcp8964660.shtml",
-    "title": "浪潮信息发布元脑SD200 Ultra超节点AI服务器",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "9d552a651ead7d3a495ef4a4",
-    "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
-    "title": "NVIDIA 推出 DSX Ready 来验证 AI 工厂的电源和冷却产品",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "76e6111e82d0240596f30f92",
-    "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
-    "title": "NVIDIA 推出 DSX Ready 来验证 AI 工厂的电源和冷却产品",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d46c27a5ec7ceb05bbc6f234",
-    "url": "https://www.ithome.com/1/005/453.htm",
-    "title": "AMD 盘中市值历史首次突破 1 万亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "297472cab806311c305f4bf1",
-    "url": "https://www.ithome.com/1/005/453.htm",
-    "title": "AMD 盘中市值历史首次突破 1 万亿美元",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "8ca5e7d9ef8d5c0fcfbbf981",
-    "url": "https://www.tmtpost.com/8147817.html",
-    "title": "对话芯展速李蓁：内存墙下，存储不再是算力的附属品",
-    "source": "钛媒体",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d2c2876496a7561c408ec032",
-    "url": "https://www.tmtpost.com/8147817.html",
-    "title": "对话芯展速李蓁：内存墙下，存储不再是算力的附属品",
-    "source": "钛媒体",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d8618a69cffb79c09a3c5045",
-    "url": "https://news.mydrivers.com/1/1152/1152935.htm",
-    "title": "小米MiMo-V2.6大模型发布：性能已超K3开源最强、新一代性价比斩杀线",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "92e788fda37141eb4c66d47c",
-    "url": "https://news.mydrivers.com/1/1152/1152935.htm",
-    "title": "小米MiMo-V2.6大模型发布：性能已超K3开源最强、新一代性价比斩杀线",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "732bfd313d6ca9d196be2b04",
-    "url": "https://www.ithome.com/1/005/496.htm",
-    "title": "小米 MiMo-V2.6 发布：Pro 与 Flash 双版本价格不变，超越 Kimi K3、GLM-5.3 成为当前 AA 指数排名最高的开源模型",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "ce834deac29125c3e3903ed9",
-    "url": "https://www.ithome.com/1/005/496.htm",
-    "title": "小米 MiMo-V2.6 发布：Pro 与 Flash 双版本价格不变，超越 Kimi K3、GLM-5.3 成为当前 AA 指数排名最高的开源模型",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "2dde0412911523b28303fd6e",
-    "url": "https://www.tmtpost.com/8148014.html",
-    "title": "【钛晨报】中国央行召开外资金融机构座谈会，潘功胜最新发声；沈鼓集团大幅波动，上交所再次通报；AUDI遭德国总部拒绝？奥迪中国、上汽奥迪接连发声",
-    "source": "钛媒体",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "324e92d06215964233162ab2",
-    "url": "https://www.tmtpost.com/8148014.html",
-    "title": "【钛晨报】中国央行召开外资金融机构座谈会，潘功胜最新发声；沈鼓集团大幅波动，上交所再次通报；AUDI遭德国总部拒绝？奥迪中国、上汽奥迪接连发声",
-    "source": "钛媒体",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "65411048dc64f856d1d44f8c",
-    "url": "https://www.ifanr.com/1681049?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜特努斯：iPhone Duo是乔布斯理念体现/小米18 Pro确认涨价/西贝否认倒闭传闻",
-    "source": "爱范儿",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "3e0a6dfe7a30f8c750b1f061",
-    "url": "https://www.ifanr.com/1681049?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜特努斯：iPhone Duo是乔布斯理念体现/小米18 Pro确认涨价/西贝否认倒闭传闻",
-    "source": "爱范儿",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "695a0c02d4bb6d043e3bc7b4",
-    "url": "https://news.mydrivers.com/1/1152/1152939.htm",
-    "title": "雷军澄清打新宇树赚100多亿：是顺为投资的 并且是早期天使投资",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "5745a9ce9519f384278d8c2a",
-    "url": "https://news.mydrivers.com/1/1152/1152939.htm",
-    "title": "雷军澄清打新宇树赚100多亿：是顺为投资的 并且是早期天使投资",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "89ea6ebf41b938d343770cb6",
-    "url": "https://news.mydrivers.com/1/1152/1152926.htm",
-    "title": "众擎T800机器人美国参与格斗赛 一脚踢翻人类拳击手",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "71911173a104bc77f46fb5f5",
-    "url": "https://news.mydrivers.com/1/1152/1152926.htm",
-    "title": "众擎T800机器人美国参与格斗赛 一脚踢翻人类拳击手",
-    "source": "快科技",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "ba27a23d130808a315d98e0b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579086.htm",
-    "title": "日本拟最早2027年在国际空间站举办AI机器人竞赛",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "f76134b03be5d2c4c0614dea",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579086.htm",
-    "title": "日本拟最早2027年在国际空间站举办AI机器人竞赛",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "a1a330b1016fb34d0c9b7e58",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579078.htm",
-    "title": "欧盟拟推行数据中心能效与水效强制披露制度",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "c44752148f4bbb24e86f8795",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579078.htm",
-    "title": "欧盟拟推行数据中心能效与水效强制披露制度",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "82f7bed73515f375c3fff64a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579070.htm",
-    "title": "OpenAI敦促美国牵头为人工智能制定全球标准",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "dc7c22463dd9fbd97fc9d626",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579070.htm",
-    "title": "OpenAI敦促美国牵头为人工智能制定全球标准",
-    "source": "cnBeta",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "096406ca0076422ec544637d",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcr5736856.shtml",
-    "title": "中信建投：半导体设备零部件国产化斜率最高方向",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "0957a5d88b60d847daac39c9",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcr5736856.shtml",
-    "title": "中信建投：半导体设备零部件国产化斜率最高方向",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "79d06edec3224eddaed8a851",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcr5730509.shtml",
-    "title": "A股修复行情延续 关注高景气板块布局机遇",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d3afc508de49ee4009a20338",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-22/doc-inisrxcr5730509.shtml",
-    "title": "A股修复行情延续 关注高景气板块布局机遇",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "f1f5e0b0fc4e45ed6942b629",
-    "url": "https://www.ithome.com/1/005/497.htm",
-    "title": "英国消费者权益机构 Citizens Advice：基本服务供应商应停止在客服工作中依赖 AI 聊天机器人",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "65c61227bf59427aae00fc66",
-    "url": "https://www.ithome.com/1/005/497.htm",
-    "title": "英国消费者权益机构 Citizens Advice：基本服务供应商应停止在客服工作中依赖 AI 聊天机器人",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "f0241de8258c275796213c65",
-    "url": "https://www.ithome.com/1/005/478.htm",
-    "title": "苹果 2026 款 Mac Studio 发售：M5 Max / Ultra 芯片，19999 元起",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d72c56b474e4f6cd52ca60bc",
-    "url": "https://www.ithome.com/1/005/478.htm",
-    "title": "苹果 2026 款 Mac Studio 发售：M5 Max / Ultra 芯片，19999 元起",
-    "source": "IT之家",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "a4ae64181a9872478003d2f9",
-    "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/",
-    "title": "5 家公司将 NVIDIA AI 用于清洁能源",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "259887647963c4a477c3e873",
-    "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/",
-    "title": "5 家公司将 NVIDIA AI 用于清洁能源",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "f991ab1760f93e7c1bd84823",
-    "url": "https://newsroom.amd.com/news/media-alert-amd-roscon-2026/",
-    "title": "媒体提醒：AMD 将在 ROSCon 2026 上展示物理人工智能和机器人创新",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "66cf7e062681b782068d63c4",
-    "url": "https://newsroom.amd.com/news/media-alert-amd-roscon-2026/",
-    "title": "媒体提醒：AMD 将在 ROSCon 2026 上展示物理人工智能和机器人创新",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "ccac89f4eb5bfe6c77fbe5cb",
-    "url": "https://techcrunch.com/2026/09/21/metas-ai-agent-has-been-blocked-from-using-amazon-com/",
-    "title": "Meta 的 AI 代理已被禁止使用 Amazon.com",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "0bbb85c4ace9b565854383df",
-    "url": "https://techcrunch.com/2026/09/21/metas-ai-agent-has-been-blocked-from-using-amazon-com/",
-    "title": "Meta 的 AI 代理已被禁止使用 Amazon.com",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "7cd5365733ad83d6206febbd",
-    "url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
-    "title": "亚马逊屏蔽 Meta 的 Muse AI 代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "f2217d7cd9f8da2a63e5e649",
-    "url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
-    "title": "亚马逊屏蔽 Meta 的 Muse AI 代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "08ffdb24bebd9aa2ffda2f84",
-    "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-    "title": "数学与人工智能顾问小组",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "0c730147c12ffcc60f7389f5",
-    "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-    "title": "数学与人工智能顾问小组",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "10538c022345675d1abd4a83",
-    "url": "https://openai.com/index/building-standards-next-phase-ai",
-    "title": "为人工智能下一阶段制定标准",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "24924e192dc8cde9d9900bb0",
-    "url": "https://openai.com/index/building-standards-next-phase-ai",
-    "title": "为人工智能下一阶段制定标准",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "2f8d9b98fc157bb338d3eee2",
-    "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-    "title": "通过新的学习路径扩展 OpenAI Academy",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "cd99feee1f9b4126fed2ddfc",
-    "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-    "title": "通过新的学习路径扩展 OpenAI Academy",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "d2871d486c61275aa1831622",
-    "url": "https://openai.com/index/v7",
-    "title": "V7 如何为人工智能代理提供机构记忆",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
-    "id": "9a2515d143742fabbf1c67bf",
-    "url": "https://openai.com/index/v7",
-    "title": "V7 如何为人工智能代理提供机构记忆",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-22T07:34:16.370929+08:00"
-  },
-  {
     "id": "30da7bae143d7c4b875a28b8",
     "url": "https://www.solidot.org/story?sid=85448",
     "title": "AMD 加入万亿美元市值俱乐部",
@@ -2546,5 +2182,369 @@
     "title": "Engram 是一个采样器，可以将破碎的人工智能幻觉变成音乐",
     "source": "The Verge AI",
     "sent_at": "2026-09-28T07:23:00.413767+08:00"
+  },
+  {
+    "id": "9f3104dd73e55039841b4ba8",
+    "url": "https://www.ithome.com/1/008/076.htm",
+    "title": "AMD 斥资 82 亿美元收购 World Labs，“AI 教母”李飞飞出任执行副总裁兼首席科学家",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "f42cbfdc5d7c026ccaf92839",
+    "url": "https://www.ithome.com/1/008/076.htm",
+    "title": "AMD 斥资 82 亿美元收购 World Labs，“AI 教母”李飞飞出任执行副总裁兼首席科学家",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "281c8398c516fb67285dff19",
+    "url": "https://www.cnbeta.com.tw/articles/funny/1579916.htm",
+    "title": "盯上英伟达标识的卡车却偷到20吨沙子 窃贼空手而归",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "d5832ec8a0b01623b0b1dfd8",
+    "url": "https://www.cnbeta.com.tw/articles/funny/1579916.htm",
+    "title": "盯上英伟达标识的卡车却偷到20吨沙子 窃贼空手而归",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "242f2fe66c72f27b78b505ad",
+    "url": "https://newsroom.amd.com/news/amd-acquire-world-labs/",
+    "title": "AMD 将收购 World Labs 以推进人工智能计算的未来",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "1930afc38e32c35a709a8a14",
+    "url": "https://newsroom.amd.com/news/amd-acquire-world-labs/",
+    "title": "AMD 将收购 World Labs 以推进人工智能计算的未来",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "7757d6f5ec663fd466ea8ea7",
+    "url": "https://news.mydrivers.com/1/1154/1154527.htm",
+    "title": "入门级手机市场大幅萎缩40%！200美元以下手机出货量将减少2.3亿部",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "ffac461f7d6151db33ed7ab4",
+    "url": "https://news.mydrivers.com/1/1154/1154527.htm",
+    "title": "入门级手机市场大幅萎缩40%！200美元以下手机出货量将减少2.3亿部",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "db759c38c51aa118ac9a0eeb",
+    "url": "https://news.mydrivers.com/1/1154/1154522.htm",
+    "title": "拟合计斥资349亿元！长鑫科技官宣新研发及扩产项目投资",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "d7b9296c6aa37c4b5dbb6783",
+    "url": "https://news.mydrivers.com/1/1154/1154522.htm",
+    "title": "拟合计斥资349亿元！长鑫科技官宣新研发及扩产项目投资",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "79f78ee3054eb9408e8c2c72",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579938.htm",
+    "title": "AMD拟收购李飞飞创办的AI初创公司 交易金额82亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "8bb1b444d224bfa23983a76d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579938.htm",
+    "title": "AMD拟收购李飞飞创办的AI初创公司 交易金额82亿美元",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "a93a80bf4f6fbd6f8e005b4c",
+    "url": "https://www.ithome.com/1/008/082.htm",
+    "title": "Anthropic IPO 招股书曝光，巨额算力投入与安全隐忧并存",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "16315d1ef9f743e4b0cbce25",
+    "url": "https://www.ithome.com/1/008/082.htm",
+    "title": "Anthropic IPO 招股书曝光，巨额算力投入与安全隐忧并存",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "3d4d59f1aa15108031b2246b",
+    "url": "https://www.solidot.org/story?sid=85492",
+    "title": "小偷想要偷英伟达芯片结果偷了 20 吨沙子",
+    "source": "Solidot",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "a539e9bae459e5d18406dfbb",
+    "url": "https://www.solidot.org/story?sid=85492",
+    "title": "小偷想要偷英伟达芯片结果偷了 20 吨沙子",
+    "source": "Solidot",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "7fd2e069c655372b5d4ca663",
+    "url": "https://www.tmtpost.com/8154611.html",
+    "title": "【钛晨报】商务部公布中美贸易理事会和“300亿对300亿”对等降税框架有关情况；英伟达将股票回购授权增加1500亿美元，使回购计划总额达到2350亿美元吃；SpaceX“星舰”首次成功进入地球轨道",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "2734c8f972b90536b398436a",
+    "url": "https://www.tmtpost.com/8154611.html",
+    "title": "【钛晨报】商务部公布中美贸易理事会和“300亿对300亿”对等降税框架有关情况；英伟达将股票回购授权增加1500亿美元，使回购计划总额达到2350亿美元吃；SpaceX“星舰”首次成功进入地球轨道",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "0c1a82f30fbd46093c33e5d5",
+    "url": "https://www.tmtpost.com/8153647.html",
+    "title": "一个AI应用爆火，会带动多少硬件生意？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "15a7a27f43e9c44cbbbb5c90",
+    "url": "https://www.tmtpost.com/8153647.html",
+    "title": "一个AI应用爆火，会带动多少硬件生意？",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "47f0ddef4bcd52602446d986",
+    "url": "https://www.tmtpost.com/8153646.html",
+    "title": "赌具身智能没有未来的人，是没有未来的 | 对谈伯克利Allen Yang博士",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "f4c3d9aa61d8df7e3ff75a2f",
+    "url": "https://www.tmtpost.com/8153646.html",
+    "title": "赌具身智能没有未来的人，是没有未来的 | 对谈伯克利Allen Yang博士",
+    "source": "钛媒体",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "266d0833777967a6c34727a8",
+    "url": "https://news.mydrivers.com/1/1154/1154534.htm",
+    "title": "造车12年只交不到20辆 “下周回国”贾老板的机器人公司又要在美股上市了",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "9d8bd605063fd7bddb9e5727",
+    "url": "https://news.mydrivers.com/1/1154/1154534.htm",
+    "title": "造车12年只交不到20辆 “下周回国”贾老板的机器人公司又要在美股上市了",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "b983a6b83e6e1f740e9fae02",
+    "url": "https://news.mydrivers.com/1/1154/1154531.htm",
+    "title": "网友吐槽全球首创有公摊网盘！123云盘道歉：优化空间归属规则、支持退款",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "01b74949f546a8f10869f7fb",
+    "url": "https://news.mydrivers.com/1/1154/1154531.htm",
+    "title": "网友吐槽全球首创有公摊网盘！123云盘道歉：优化空间归属规则、支持退款",
+    "source": "快科技",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "60e195b06c19c87bef00b844",
+    "url": "https://techcrunch.com/2026/09/28/source-inference-provider-modal-labs-closing-in-on-750m-round-at-15-75b-valuation/",
+    "title": "资料来源：推理提供商 Modal Labs 完成 7.5 亿美元融资，估值为 15.75B 美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "b181b59b70bf03f727c9b846",
+    "url": "https://techcrunch.com/2026/09/28/source-inference-provider-modal-labs-closing-in-on-750m-round-at-15-75b-valuation/",
+    "title": "资料来源：推理提供商 Modal Labs 完成 7.5 亿美元融资，估值为 15.75B 美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "5a99ebb20294d429f368f9a4",
+    "url": "https://techcrunch.com/2026/09/28/nvidia-launches-new-platform-for-reining-in-rogue-ai-agents/",
+    "title": "Nvidia推出新平台来控制流氓人工智能代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "1a86cd087dd042c4720dda65",
+    "url": "https://techcrunch.com/2026/09/28/nvidia-launches-new-platform-for-reining-in-rogue-ai-agents/",
+    "title": "Nvidia推出新平台来控制流氓人工智能代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "64fdf8a89fbdaa8925dc81a1",
+    "url": "https://www.theverge.com/tech/1001287/nvidia-ai-safety-platform-rogue-agents",
+    "title": "英伟达表示，其新的人工智能安全平台可以在“几毫秒”内遏制流氓代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "e05bb7887ec5ea8efe974406",
+    "url": "https://www.theverge.com/tech/1001287/nvidia-ai-safety-platform-rogue-agents",
+    "title": "英伟达表示，其新的人工智能安全平台可以在“几毫秒”内遏制流氓代理",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "8a1169a1092cb03d6e05a7e5",
+    "url": "https://www.stcn.com/article/detail/4201678.html",
+    "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+    "source": "证券时报",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "461b34c836de44d32b52ecf7",
+    "url": "https://www.stcn.com/article/detail/4201678.html",
+    "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+    "source": "证券时报",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "32a8fe094016bcbc54b87c21",
+    "url": "https://www.stcn.com/article/detail/4201751.html",
+    "title": "美股三大指数集体收跌 半导体、光通信板块走低",
+    "source": "证券时报",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "f48a74f150da2a7180c3ad8c",
+    "url": "https://www.stcn.com/article/detail/4201751.html",
+    "title": "美股三大指数集体收跌 半导体、光通信板块走低",
+    "source": "证券时报",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "721d3fef7b9b02d699abdb5c",
+    "url": "https://www.theverge.com/tech/1001749/amd-world-labs-ai-acquisition-deal",
+    "title": "AMD 正在收购人工智能公司 World Labs，交易价值超过 80 亿美元",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "237b04f92639525a29bc485b",
+    "url": "https://www.theverge.com/tech/1001749/amd-world-labs-ai-acquisition-deal",
+    "title": "AMD 正在收购人工智能公司 World Labs，交易价值超过 80 亿美元",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "cbca4b26554ac546aa087dbf",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579944.htm",
+    "title": "扎克伯格、阿莫代伊等科技高管将于周二会见特朗普",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "72ddc53f87fbb98e7d93c72c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579944.htm",
+    "title": "扎克伯格、阿莫代伊等科技高管将于周二会见特朗普",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "95581f1f87d3def8cacac8c7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579912.htm",
+    "title": "英伟达推AI安全系统可防止智能体失控",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "e50a1b11433b0303ddf76338",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1579912.htm",
+    "title": "英伟达推AI安全系统可防止智能体失控",
+    "source": "cnBeta",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "ca8c5c9ec9838f0ba53038bb",
+    "url": "https://www.ithome.com/1/008/087.htm",
+    "title": "佛罗里达州起诉 OpenAI，请求法院禁止其在无外部监督下开发新 AI 模型",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "249222faa7f1d2d01d902b5c",
+    "url": "https://www.ithome.com/1/008/087.htm",
+    "title": "佛罗里达州起诉 OpenAI，请求法院禁止其在无外部监督下开发新 AI 模型",
+    "source": "IT之家",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "45042b45406ba84e7bf1217c",
+    "url": "https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/",
+    "title": "AMD将以82亿美元收购李飞飞世界实验室",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "0a5bda5a20062d4bcc36fcd1",
+    "url": "https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/",
+    "title": "AMD将以82亿美元收购李飞飞世界实验室",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "b86603e367f75d38523957a9",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1001590/openai-devday-2026-aeon-ai-agent",
+    "title": "OpenAI 的人工智能代理需要迎头赶上",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "5cd83770389a6a960d423615",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1001590/openai-devday-2026-aeon-ai-agent",
+    "title": "OpenAI 的人工智能代理需要迎头赶上",
+    "source": "The Verge AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "0adf5bb2a473897d12526e4b",
+    "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+    "title": "Lenfest 研究所通过扩大 OpenAI 支持发展具有里程碑意义的项目",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "63b163c130667ab419d2326d",
+    "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+    "title": "Lenfest 研究所通过扩大 OpenAI 支持发展具有里程碑意义的项目",
+    "source": "OpenAI News",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "5e6a557ab2681a8e228d4453",
+    "url": "https://techcrunch.com/2026/09/28/openai-reportedly-ditches-model-over-safety-concerns/",
+    "title": "据报道 OpenAI 出于安全考虑放弃了模型",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
+  },
+  {
+    "id": "c0d008453be4b1a0539647d8",
+    "url": "https://techcrunch.com/2026/09/28/openai-reportedly-ditches-model-over-safety-concerns/",
+    "title": "据报道 OpenAI 出于安全考虑放弃了模型",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-09-29T08:31:09.998349+08:00"
   }
 ]
