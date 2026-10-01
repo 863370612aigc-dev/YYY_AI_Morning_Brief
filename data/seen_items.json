@@ -1,369 +1,5 @@
 [
   {
-    "id": "4295be7f906155a447a64c62",
-    "url": "https://www.ithome.com/1/006/477.htm",
-    "title": "Supermicro 启动英伟达 Vera Rubin NVL72 机架出货",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "862b2d029de14f0c3a72fd0c",
-    "url": "https://www.ithome.com/1/006/477.htm",
-    "title": "Supermicro 启动英伟达 Vera Rubin NVL72 机架出货",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "2f294f87e7b576d9970ce995",
-    "url": "https://www.ithome.com/1/006/485.htm",
-    "title": "爆料称 AMD 为微软 XBOX Helix 和索尼 PS6 主机设计的芯片已流片，前者浮点算力纸面领先四成",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "d5efca5182e16fd94f2b0e07",
-    "url": "https://www.ithome.com/1/006/485.htm",
-    "title": "爆料称 AMD 为微软 XBOX Helix 和索尼 PS6 主机设计的芯片已流片，前者浮点算力纸面领先四成",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "10e9e58bfa9a6e483ab9a4d1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579368.htm",
-    "title": "Anthropic已限制华为AI芯片使用Claude Opus 5.5开发前沿模型",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "e3b704b89826dcafc2bb922c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579368.htm",
-    "title": "Anthropic已限制华为AI芯片使用Claude Opus 5.5开发前沿模型",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "d9d7b55b1d581c6742675a65",
-    "url": "https://news.mydrivers.com/1/1153/1153528.htm",
-    "title": "索尼PS6、微软下代Xbox主机明年就发！算力差距可达40%",
-    "source": "快科技",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "b2e906e3f931de202712f94c",
-    "url": "https://news.mydrivers.com/1/1153/1153528.htm",
-    "title": "索尼PS6、微软下代Xbox主机明年就发！算力差距可达40%",
-    "source": "快科技",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "591bb916f4bb760e0714fce3",
-    "url": "https://www.ithome.com/1/006/500.htm",
-    "title": "卢伟冰：在内存成本剧烈上涨的周期下，创新产品才能满足用户购机 / 换机需求",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "168084fa4f283eebee13e0c7",
-    "url": "https://www.ithome.com/1/006/500.htm",
-    "title": "卢伟冰：在内存成本剧烈上涨的周期下，创新产品才能满足用户购机 / 换机需求",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "45b08a41257a5b6373688790",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579376.htm",
-    "title": "机构预测硅晶圆价格将在2027年再涨40%",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "0b172f3f4684b54bbc7f11b1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579376.htm",
-    "title": "机构预测硅晶圆价格将在2027年再涨40%",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "0b3366f9bdf0887071256dd2",
-    "url": "https://www.tmtpost.com/8149187.html",
-    "title": "为什么源网荷储是AIDC必备条件，华为给出答案",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "56a0b1e7493d093fd67f1a76",
-    "url": "https://www.tmtpost.com/8149187.html",
-    "title": "为什么源网荷储是AIDC必备条件，华为给出答案",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "15dd14838be501ec7918a780",
-    "url": "https://www.solidot.org/story?sid=85461",
-    "title": "丰田命令员工训练人形机器人，否认会替代人类员工",
-    "source": "Solidot",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "cf60e930d0ae42dc284c606b",
-    "url": "https://www.solidot.org/story?sid=85461",
-    "title": "丰田命令员工训练人形机器人，否认会替代人类员工",
-    "source": "Solidot",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "cf8fb0bb79162af60b51f5d1",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-24/doc-iniswmim8265670.shtml",
-    "title": "纽约AI底层算力初创公司Modal Labs正洽谈新一轮融资，估值约150亿美元。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "c50fcc5a40f0b90dea55aa08",
-    "url": "https://finance.sina.com.cn/7x24/2026-09-24/doc-iniswmim8265670.shtml",
-    "title": "纽约AI底层算力初创公司Modal Labs正洽谈新一轮融资，估值约150亿美元。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "00fc3f6e19ae5f62142fe3cf",
-    "url": "https://www.ithome.com/1/006/475.htm",
-    "title": "SpaceXAI 智能体 Grok Bot 上线首月，周用户数突破 40 万",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "62ccc3bb151792157b182a83",
-    "url": "https://www.ithome.com/1/006/475.htm",
-    "title": "SpaceXAI 智能体 Grok Bot 上线首月，周用户数突破 40 万",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "9a9f78c6fe22f3c8fefa2249",
-    "url": "https://news.mydrivers.com/1/1153/1153541.htm",
-    "title": "蓝厂首款2nm旗舰！vivo X500 Pro Max首销：6999元起",
-    "source": "快科技",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "df924a471fd689850efe4b36",
-    "url": "https://news.mydrivers.com/1/1153/1153541.htm",
-    "title": "蓝厂首款2nm旗舰！vivo X500 Pro Max首销：6999元起",
-    "source": "快科技",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "8e888a0dbaaa3bfa75982856",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579358.htm",
-    "title": "三星已在高通骁龙8 Elite Extreme Gen6完成16GB LPDDR6内存验证",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "738d0c765176da9c610c6586",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579358.htm",
-    "title": "三星已在高通骁龙8 Elite Extreme Gen6完成16GB LPDDR6内存验证",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "68ead6b6af2b71441cd0f5e7",
-    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-    "title": "通过安全的服务器端内存推进私有人工智能计算",
-    "source": "Google DeepMind",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "eecc17c5167f1d1e276c5592",
-    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-    "title": "通过安全的服务器端内存推进私有人工智能计算",
-    "source": "Google DeepMind",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "73214df639464ed97d1bac92",
-    "url": "https://www.solidot.org/story?sid=85457",
-    "title": "黑客声称入侵了 FBI 窃取雇员信息",
-    "source": "Solidot",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "a725d8c0a2fe2f680347e7dc",
-    "url": "https://www.solidot.org/story?sid=85457",
-    "title": "黑客声称入侵了 FBI 窃取雇员信息",
-    "source": "Solidot",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "54b4dc1c80b420f754f8dffc",
-    "url": "https://newsroom.amd.com/news/advanced-insights-zen-architecture-agentic-ai-era/",
-    "title": "“高级见解”：“Zen”架构如何演变为智能人工智能时代（视频）",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "2749abf9f06769576be2261e",
-    "url": "https://newsroom.amd.com/news/advanced-insights-zen-architecture-agentic-ai-era/",
-    "title": "“高级见解”：“Zen”架构如何演变为智能人工智能时代（视频）",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "bd1a2e3cc8007265dd155472",
-    "url": "https://www.ithome.com/1/006/514.htm",
-    "title": "黄仁勋对 AI 公司放话：要求监管就不应获得反垄断豁免",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "9fde2af74d1e96730bf17fa9",
-    "url": "https://www.ithome.com/1/006/514.htm",
-    "title": "黄仁勋对 AI 公司放话：要求监管就不应获得反垄断豁免",
-    "source": "IT之家",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "9a390cf5b44e9966d5dbe106",
-    "url": "https://www.tmtpost.com/8149233.html",
-    "title": "具身智能的转机和出清，哪个先来？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "1bac7d2914598ab4b4e8691e",
-    "url": "https://www.tmtpost.com/8149233.html",
-    "title": "具身智能的转机和出清，哪个先来？",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "bddb97b21242041c4cde7670",
-    "url": "https://www.tmtpost.com/8150766.html",
-    "title": "交付缩水八成，优必选给具身智能泼了一盆冷水",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "c14270296e47ff9067eb1ac0",
-    "url": "https://www.tmtpost.com/8150766.html",
-    "title": "交付缩水八成，优必选给具身智能泼了一盆冷水",
-    "source": "钛媒体",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "8adbfc6aa0bd150c41afab9f",
-    "url": "https://blogs.nvidia.com/blog/ai-day-singapore/",
-    "title": "在新加坡 AI Day 上，NVIDIA 及其合作伙伴展示了整个东南亚的 AI 进步",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "310f468b1baab1bc4ac4783c",
-    "url": "https://blogs.nvidia.com/blog/ai-day-singapore/",
-    "title": "在新加坡 AI Day 上，NVIDIA 及其合作伙伴展示了整个东南亚的 AI 进步",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "aa66f64376b32b67da16385c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579390.htm",
-    "title": "黄仁勋再对AI公司放话：要求监管就不应获得反垄断豁免",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "f648179016eae82390451e9c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1579390.htm",
-    "title": "黄仁勋再对AI公司放话：要求监管就不应获得反垄断豁免",
-    "source": "cnBeta",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "4ab32af44318036a6678d60b",
-    "url": "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
-    "title": "Sakeena Fiza 帮助 NVIDIA 硬件取得大规模成功",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "22fbfb75460f7e3b23c6e262",
-    "url": "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
-    "title": "Sakeena Fiza 帮助 NVIDIA 硬件取得大规模成功",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "117b225a273045971ac7461a",
-    "url": "https://techcrunch.com/2026/09/23/ema-raises-77m-as-ai-starts-eating-into-enterprise-software-and-services/",
-    "title": "随着人工智能开始侵蚀企业软件和服务，Ema 筹集了 7700 万美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "ca91600c2213737cd416c00a",
-    "url": "https://techcrunch.com/2026/09/23/ema-raises-77m-as-ai-starts-eating-into-enterprise-software-and-services/",
-    "title": "随着人工智能开始侵蚀企业软件和服务，Ema 筹集了 7700 万美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "4e56c7312349a760a0edf744",
-    "url": "https://openai.com/index/ringg",
-    "title": "Ringg 的 AI 代理通过 OpenAI 解决了高达 65% 的客户呼叫",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "6e390ee7d38a5568f616944a",
-    "url": "https://openai.com/index/ringg",
-    "title": "Ringg 的 AI 代理通过 OpenAI 解决了高达 65% 的客户呼叫",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "52e46e8371e1f69996c0f8fd",
-    "url": "https://openai.com/index/two-years-of-openai-academy",
-    "title": "OpenAI 学院两年",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "4ff71d268fc01f4ddd4ac77a",
-    "url": "https://openai.com/index/two-years-of-openai-academy",
-    "title": "OpenAI 学院两年",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "347b65ce144a221e189c1995",
-    "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
-    "title": "萨姆·奥尔特曼在联合国安理会的讲话",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "07eab604fb304d3df53a4fa0",
-    "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
-    "title": "萨姆·奥尔特曼在联合国安理会的讲话",
-    "source": "OpenAI News",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "87fc3267da767e2479450fff",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/999526/meta-muse-ai-agent-hands-on-shopping",
-    "title": "Meta 的 AI 代理是个可爱的小家伙，很会花我的钱",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
-    "id": "5b1b29a1e3b0524013ed2fc2",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/999526/meta-muse-ai-agent-hands-on-shopping",
-    "title": "Meta 的 AI 代理是个可爱的小家伙，很会花我的钱",
-    "source": "The Verge AI",
-    "sent_at": "2026-09-24T07:07:07.105289+08:00"
-  },
-  {
     "id": "130b9c69229714ec2590fb0d",
     "url": "https://news.mydrivers.com/1/1153/1153887.htm",
     "title": "DeepSeek选华为对美国是个可怕的结果？现在我信黄仁勋了",
@@ -2546,5 +2182,369 @@
     "title": "DevDay 2026 回顾",
     "source": "OpenAI News",
     "sent_at": "2026-09-30T07:56:35.128056+08:00"
+  },
+  {
+    "id": "524c231ab7e0a4cfc9017e0a",
+    "url": "https://www.ithome.com/1/008/936.htm",
+    "title": "OpenAI Dot 虚拟机配置曝光：AMD 霄龙 9V74 处理器 + 9.73GB 内存，Geekbench 7 多核 9435 分",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "6734d1ef2d5135fc0d9b4d1c",
+    "url": "https://www.ithome.com/1/008/936.htm",
+    "title": "OpenAI Dot 虚拟机配置曝光：AMD 霄龙 9V74 处理器 + 9.73GB 内存，Geekbench 7 多核 9435 分",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "c5b83b240f7a3642f02ce868",
+    "url": "https://www.ithome.com/1/008/935.htm",
+    "title": "GEEKOM 推出 GeekBook M14 笔记本，可选酷睿 Ultra 5 125U / 锐龙 5 220 处理器",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "bdfee3a7ec3b59ca49745014",
+    "url": "https://www.ithome.com/1/008/935.htm",
+    "title": "GEEKOM 推出 GeekBook M14 笔记本，可选酷睿 Ultra 5 125U / 锐龙 5 220 处理器",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "6c15a347860863e5bacfd52a",
+    "url": "https://www.ithome.com/1/008/934.htm",
+    "title": "TrendForce 预测：DRAM 内存、NAND 闪存合约价 2026Q4 还将上涨 15~20%",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "6ac1da97fbc1f4b7ba1113c3",
+    "url": "https://www.ithome.com/1/008/934.htm",
+    "title": "TrendForce 预测：DRAM 内存、NAND 闪存合约价 2026Q4 还将上涨 15~20%",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "bf2b4db3b70db0c5ff2ca619",
+    "url": "https://news.mydrivers.com/1/1154/1154988.htm",
+    "title": "国内首条3D先进封装量产线正式通线！",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "aac801592d61853b349e7401",
+    "url": "https://news.mydrivers.com/1/1154/1154988.htm",
+    "title": "国内首条3D先进封装量产线正式通线！",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "ebe15bade8d4d714b5016b54",
+    "url": "https://www.ithome.com/1/008/950.htm",
+    "title": "乐扩公布 B650 扩展卡 PB65MX4，支持模块化按需拓展",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "b5f372c31ae5f5c7d7d0eb67",
+    "url": "https://www.ithome.com/1/008/950.htm",
+    "title": "乐扩公布 B650 扩展卡 PB65MX4，支持模块化按需拓展",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "2e3dc42a3de03bc3fe392ad0",
+    "url": "https://news.mydrivers.com/1/1154/1154987.htm",
+    "title": "史上最大升级！iPad mini 8本月发布：首次OLED屏、A20 Pro+12GB内存",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "fa3504a2479f735811549c4e",
+    "url": "https://news.mydrivers.com/1/1154/1154987.htm",
+    "title": "史上最大升级！iPad mini 8本月发布：首次OLED屏、A20 Pro+12GB内存",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "f03c52f6277fcbb6e3263e3b",
+    "url": "https://www.solidot.org/story?sid=85515",
+    "title": "Windows 11 原生支持 Linux 容器",
+    "source": "Solidot",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "af4301c330201e5e551051db",
+    "url": "https://www.solidot.org/story?sid=85515",
+    "title": "Windows 11 原生支持 Linux 容器",
+    "source": "Solidot",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "ea3e7633007d726eeb7a27a7",
+    "url": "https://www.ithome.com/1/008/958.htm",
+    "title": "苹果 iPad Mini 8 前瞻：首次支持 IP 防水，A20 Pro 芯片、OLED 屏、12GB 内存",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "7559a35ce76a2207f1d2e84f",
+    "url": "https://www.ithome.com/1/008/958.htm",
+    "title": "苹果 iPad Mini 8 前瞻：首次支持 IP 防水，A20 Pro 芯片、OLED 屏、12GB 内存",
+    "source": "IT之家",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "e6e1400dcdfa83128df4d563",
+    "url": "https://news.mydrivers.com/1/1154/1154994.htm",
+    "title": "中国大模型首次！Kimi K3进入OpenAI企业付费结算体系",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "9adef11b51ebd267c5fc5908",
+    "url": "https://news.mydrivers.com/1/1154/1154994.htm",
+    "title": "中国大模型首次！Kimi K3进入OpenAI企业付费结算体系",
+    "source": "快科技",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "0e44a38166cd8b64ee26addf",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1580246.htm",
+    "title": "美国批准建设首座BWRX-300小型核反应堆 300MW核电或为AI数据中心提供稳定电力",
+    "source": "cnBeta",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "705e0de94b1b8059bf32ca73",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1580246.htm",
+    "title": "美国批准建设首座BWRX-300小型核反应堆 300MW核电或为AI数据中心提供稳定电力",
+    "source": "cnBeta",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "c96588102c703e9787a2d8f5",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042713.html",
+    "title": "逐际动力发布搭载国产电子架构的人形机器人",
+    "source": "中国证券报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "b179d9d97fc7ef4c261212a4",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042713.html",
+    "title": "逐际动力发布搭载国产电子架构的人形机器人",
+    "source": "中国证券报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "82aad38ddd2bc16d498c5d03",
+    "url": "https://www.tmtpost.com/8157219.html",
+    "title": "Sharpa最新发布的三大新品，把机器人进场景的门槛打了下来",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "4d6efa135e1ef194a2a08e3e",
+    "url": "https://www.tmtpost.com/8157219.html",
+    "title": "Sharpa最新发布的三大新品，把机器人进场景的门槛打了下来",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "532f254b17e03693cf5407bf",
+    "url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/",
+    "title": "从训练到生产，NVIDIA 和 CoreWeave 关闭了 Agentic AI 的循环",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "ec9841209819549ed4ad383c",
+    "url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/",
+    "title": "从训练到生产，NVIDIA 和 CoreWeave 关闭了 Agentic AI 的循环",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "4efddbe523669547117e3793",
+    "url": "https://www.tmtpost.com/8157194.html",
+    "title": "先陪伴还是先干活？家庭机器人的商业分岔路口 ｜出海参考",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "0fb4101c414a112f4952c9da",
+    "url": "https://www.tmtpost.com/8157194.html",
+    "title": "先陪伴还是先干活？家庭机器人的商业分岔路口 ｜出海参考",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "8fe38af891cd06ef60f62d79",
+    "url": "https://www.tmtpost.com/8156764.html",
+    "title": "半年赚776亿，长鑫又拿出349亿押注下一代DRAM",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "cf0065504cfe887aa2a51ee4",
+    "url": "https://www.tmtpost.com/8156764.html",
+    "title": "半年赚776亿，长鑫又拿出349亿押注下一代DRAM",
+    "source": "钛媒体",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "9b1ae6f4c7c1d1ce52a865c3",
+    "url": "https://www.stcn.com/article/detail/4205430.html",
+    "title": "美三大股指收盘涨跌不一，中概股上涨！存储巨头业绩大增",
+    "source": "证券时报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "b59fc125d514c39270548c13",
+    "url": "https://www.stcn.com/article/detail/4205430.html",
+    "title": "美三大股指收盘涨跌不一，中概股上涨！存储巨头业绩大增",
+    "source": "证券时报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "f1ee10b5ad9cf32ae65fb299",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042690.html",
+    "title": "搭载禾赛核心硬件 Sharpa多款具身智能机器人新品亮相IROS2026大会",
+    "source": "中国证券报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "a8285c682c8847061ca0ebec",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042690.html",
+    "title": "搭载禾赛核心硬件 Sharpa多款具身智能机器人新品亮相IROS2026大会",
+    "source": "中国证券报",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "903e3937d79edc7cf2ebf8b2",
+    "url": "https://newsroom.amd.com/news/amd-ross-agentic-ai-embedded-design-development/",
+    "title": "AMD 将代理 AI 的力量引入嵌入式设计和开发周期",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "278df085274eec408f5e15a7",
+    "url": "https://newsroom.amd.com/news/amd-ross-agentic-ai-embedded-design-development/",
+    "title": "AMD 将代理 AI 的力量引入嵌入式设计和开发周期",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "0b5e363622340260d6f653ea",
+    "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026/",
+    "title": "NVIDIA 开放 2027-2028 年研究生奖学金申请，奖金高达 60,000 美元",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "55158af895e55715842d4e16",
+    "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026/",
+    "title": "NVIDIA 开放 2027-2028 年研究生奖学金申请，奖金高达 60,000 美元",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "800a14b5a3834ebcae8dd6f3",
+    "url": "https://www.ifanr.com/1682554?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜曝苹果新CEO想更快发产品/华为Mate 90真机进店/GPT‑6.1 Sol推出，价格仅Astra的五分之一",
+    "source": "爱范儿",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "0aa0d9f517be16190064e83e",
+    "url": "https://www.ifanr.com/1682554?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜曝苹果新CEO想更快发产品/华为Mate 90真机进店/GPT‑6.1 Sol推出，价格仅Astra的五分之一",
+    "source": "爱范儿",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "e1f60c1c2506179f52db2d02",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002779/openai-dots-meta-muse-ai-agents-hardware-devices",
+    "title": "AI电子宠物来了",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "770a8dffb99bf9834e64d5d0",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002779/openai-dots-meta-muse-ai-agents-hardware-devices",
+    "title": "AI电子宠物来了",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "061338e668ed697490e5190c",
+    "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+    "title": "帮助小型企业将人工智能发挥作用",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "fd339175d5188076b09ba020",
+    "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+    "title": "帮助小型企业将人工智能发挥作用",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "348f0c13d3c0b9bc2610ee72",
+    "url": "https://techcrunch.com/2026/09/30/openais-jev-clone-could-help-the-frontier-lab-stop-its-swarming-agents/",
+    "title": "OpenAI 的 Jev 克隆可以帮助前沿实验室阻止其蜂拥而至的代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "2825a194236b0593e094509e",
+    "url": "https://techcrunch.com/2026/09/30/openais-jev-clone-could-help-the-frontier-lab-stop-its-swarming-agents/",
+    "title": "OpenAI 的 Jev 克隆可以帮助前沿实验室阻止其蜂拥而至的代理",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "d6b003b6ebfae6b242c374fc",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002505/sam-altman-openai-ipo-devday-ai-safety",
+    "title": "Sam Altman 表示 OpenAI 在其模型安全之前不会上市",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "4e36a04f1da66cb2750dca1f",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002505/sam-altman-openai-ipo-devday-ai-safety",
+    "title": "Sam Altman 表示 OpenAI 在其模型安全之前不会上市",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "7d7ef74b607ee91eaeb35165",
+    "url": "https://techcrunch.com/2026/09/30/meta-disputes-claim-that-muse-read-a-users-private-messages-without-permission/",
+    "title": "Meta 争议声称 Muse 未经许可读取用户的私人消息",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "cdbe89b000c38f2830950db5",
+    "url": "https://techcrunch.com/2026/09/30/meta-disputes-claim-that-muse-read-a-users-private-messages-without-permission/",
+    "title": "Meta 争议声称 Muse 未经许可读取用户的私人消息",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "af4c8dc5b4944fab3692d356",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002671/meta-muse-ai",
+    "title": "关于 Meta 可爱又令人毛骨悚然的 Muse AI 代理的所有最新消息",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
+  },
+  {
+    "id": "5e6b7c39024d3707b000ed55",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1002671/meta-muse-ai",
+    "title": "关于 Meta 可爱又令人毛骨悚然的 Muse AI 代理的所有最新消息",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-01T08:09:30.649931+08:00"
   }
 ]
