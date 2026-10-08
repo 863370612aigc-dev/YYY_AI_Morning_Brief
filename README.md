@@ -90,23 +90,25 @@ LLM_MODEL=gpt-4.1-mini
 > **判断方法**：`gh run list` 看有没有 run 记录——**有 run 但失败** = 代码或数据源问题；
 > **根本没有 run** = 调度器还没派发（可能只是晚，也可能永远不来），重试逻辑不会被触发。
 
-四层防护，每层的失效模式互相独立：
+四层防护，覆盖不同的失败情况：
 
 | 层 | 机制 | 挡住什么 |
 |---|---|---|
 | 1 | 五个班次，刻意避开 `:00/:15/:30/:45` 等拥挤分钟 | 单个 schedule 事件被丢弃 |
 | 2 | 运行失败时 `--alert` 发告警邮件 | 代码/数据源/SMTP 异常 |
-| 3 | `delivery-health-check.yml` 每天北京 12:09 独立巡检 | 当天没送达**或送达超过 07:30**（迟到同样告警——09:01 才收到的盘前情报已经失去意义）。告警走两条独立通道：发邮件 **+** 让 workflow 标红触发 GitHub 自带失败通知 |
-| 4 | `scripts/backup_trigger.ps1` 本机计划任务，每天 07:10 | **调度器延迟或整体不可用**——本次事故的形态。`workflow_dispatch` 手动触发不走 schedule 队列，基本立即执行，能把 09:01 这种延迟压回 07:15 前。这是唯一不依赖 GitHub 调度器的通道，也是对付"延迟"最有效的一层 |
+| 3 | `delivery-health-check.yml` 每天北京 12:09 独立巡检 | 当天没有成功发信记录，或发信流程完成时间超过 07:30。告警会区分未发出和已发出但迟到；日志时间不是收件箱到达回执 |
+| 4 | `scripts/backup_trigger.ps1` 本机计划任务，每天 07:10 | 使用手动触发减少 schedule 派发延迟；仍依赖网络和 Actions 执行资源，不保证具体收件时间 |
 
-第 4 层需要本机装好 [GitHub CLI](https://cli.github.com/) 并 `gh auth login`，然后：
+第 4 层需要本机装好 [GitHub CLI](https://cli.github.com/) 并具备仓库访问权限。脚本优先使用有效的 `gh` 登录；登录失效时，可临时复用 Git Credential Manager 中同账户的现有凭据，不写入明文令牌。然后：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\backup_trigger.ps1 -Register
+powershell -ExecutionPolicy Bypass -File scripts\backup_trigger.ps1 -CheckOnly
 ```
 
-脚本会先查远端 `run_logs.json`，当天已发就不触发；只有确实没发才调 `gh workflow run`。
-（PC 关机时这层自然失效，所以它是补充而非替代。）
+脚本会先查远端 `run_logs.json`，当天已发就不触发；读取失败会停止。未发时会检查是否已有排队或执行中的发信任务，避免重复触发。`-CheckOnly` 只读检查，不发起任务。
+发信工作流也通过互斥配置串行运行，且不会取消已经开始的发信任务。
+本机需要在 07:10 开机、用户已登录且网络可用；错过时间会在条件恢复后补跑。
 
 排查投递状态：
 
