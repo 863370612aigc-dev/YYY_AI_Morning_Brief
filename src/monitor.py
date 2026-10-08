@@ -45,7 +45,7 @@ def successful_entry(
 
 
 def delivery_time(entry: dict[str, Any]) -> str:
-    """从日志条目取送达时刻 HH:MM（北京时间），取不到返回空串。"""
+    """从日志取发信流程完成时刻 HH:MM；该时间不是收件箱到达回执。"""
     raw = str(entry.get("finished_at") or entry.get("started_at") or "")
     return raw[11:16] if len(raw) >= 16 else ""
 
@@ -89,8 +89,8 @@ def send_alert(subject: str, lines: list[str]) -> None:
         '<div style="font-size:17px;font-weight:800;color:#b4231a;">⚠ 盘前情报投递告警</div>'
         f'<div style="padding-top:14px;">{body_lines}</div>'
         '<div style="padding-top:18px;font-size:12px;color:#98a4b8;">'
-        "本邮件由投递巡检自动发出。收到它说明当天的盘前情报没有正常送达，请检查 "
-        "GitHub Actions 运行记录。</div></div></body></html>"
+        "本邮件由投递巡检自动发出，用于提示日报未成功发出或发信完成较晚。"
+        "请结合当日运行记录和收件时间核查。</div></div></body></html>"
     )
     text = "盘前情报投递告警\n\n" + "\n".join(f"- {line}" for line in lines)
     send_email(subject, html, text)
@@ -112,9 +112,10 @@ def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, l
         if sent_at and sent_at > ON_TIME_DEADLINE:
             healthy = False
             notes.append(
-                f"今天的日报延迟送达：{sent_at}（目标 06:00 前后，超过 {ON_TIME_DEADLINE} 即视为迟到）。"
-                "邮件已发出，但盘前时效已受影响——通常是 GitHub 定时任务排队延迟，"
-                "本机兜底触发（scripts/backup_trigger.ps1）可以把这种情况压回 07:15 前。"
+                f"今天的日报延迟送达（按发信流程完成时间判断）：{sent_at}"
+                f"（目标 06:00 前后，超过 {ON_TIME_DEADLINE} 即视为迟到）。"
+                "邮件已成功发出，请核查自动任务的启动时间。"
+                "备用定时触发可减少排队影响，实际收件时间仍以邮箱记录为准。"
             )
         elif sent_at:
             notes.append(f"今天的日报已于 {sent_at} 正常送达。")

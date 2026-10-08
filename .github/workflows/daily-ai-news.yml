@@ -3,6 +3,12 @@ name: Daily AI Newsletter
 permissions:
   contents: write
 
+# 定时班次和本机备用触发共用一把锁；下一次运行拿到锁后再 checkout 最新发送记录。
+# 已开始的发信任务不能取消，否则可能发出邮件却来不及保存成功记录。
+concurrency:
+  group: daily-ai-news-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   schedule:
     # GitHub 的 schedule 是"尽力而为"：高峰期会整场丢弃，且不会留下任何 run 记录。
@@ -37,6 +43,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # 等待互斥锁期间，前一个任务可能已经提交了当天成功记录。
+          # 显式读取当前分支，避免 checkout 触发事件中较旧的 SHA 而重复发信。
+          ref: ${{ github.ref }}
 
       # 投研工作台（YYY-Candle）是另一个仓库。拉下来是为了把当日晨报导出成
       # 它的 docs/brief.json —— 那个页面是纯静态的，只能读同源文件。
