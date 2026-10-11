@@ -1,369 +1,5 @@
 [
   {
-    "id": "8e0b7c041f4659b6d3103fa7",
-    "url": "https://news.mydrivers.com/1/1155/1155289.htm",
-    "title": "华硕2026无畏16锐龙版首发5999元：锐龙7 H 260、16G+512G组合",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "1ab811d807ab2734659a0520",
-    "url": "https://news.mydrivers.com/1/1155/1155289.htm",
-    "title": "华硕2026无畏16锐龙版首发5999元：锐龙7 H 260、16G+512G组合",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "98a2fb63ddd6e20600bf00c0",
-    "url": "https://news.mydrivers.com/1/1155/1155277.htm",
-    "title": "AMD公布EPYC 9006系列服务器处理器规格：最高256核心 价格高达14904美元",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "09e60f48729ca5b067fa27e0",
-    "url": "https://news.mydrivers.com/1/1155/1155277.htm",
-    "title": "AMD公布EPYC 9006系列服务器处理器规格：最高256核心 价格高达14904美元",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "5d01a9298cc2ae42612938dd",
-    "url": "https://news.mydrivers.com/1/1155/1155276.htm",
-    "title": "DRAM价格疯涨！特斯拉下一代AI芯片不再盲目堆内存",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "22efc226dd7de944bfe81ac0",
-    "url": "https://news.mydrivers.com/1/1155/1155276.htm",
-    "title": "DRAM价格疯涨！特斯拉下一代AI芯片不再盲目堆内存",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "eafc29b6f3dec66a4602cb74",
-    "url": "https://news.mydrivers.com/1/1155/1155275.htm",
-    "title": "台积电被指参与马斯克的TeraFab芯片厂：难以理解 何故给他人做嫁衣",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "115797703c42b086c2160ca8",
-    "url": "https://news.mydrivers.com/1/1155/1155275.htm",
-    "title": "台积电被指参与马斯克的TeraFab芯片厂：难以理解 何故给他人做嫁衣",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "19530a8bbb283035b915c685",
-    "url": "https://www.ithome.com/1/009/584.htm",
-    "title": "马斯克改口：特斯拉 AI5 芯片内存由 72GB 上调至 96GB",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "4c2d6bdcbe8975cd0d8c4be2",
-    "url": "https://www.ithome.com/1/009/584.htm",
-    "title": "马斯克改口：特斯拉 AI5 芯片内存由 72GB 上调至 96GB",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "4b5e680e1de207a44125d677",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580578.htm",
-    "title": "马斯克先将特斯拉AI5芯片内存砍半 随后又上调至96GB",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "3f20dbf1320776f1a204cb0c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580578.htm",
-    "title": "马斯克先将特斯拉AI5芯片内存砍半 随后又上调至96GB",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "df898a292870e9b7527900f2",
-    "url": "https://news.mydrivers.com/1/1155/1155287.htm",
-    "title": "中科曙光8000助力攻克火箭回收技术难题：国产异构计算平台再创纪录",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "77a4ee6dd8d2a4092b322a40",
-    "url": "https://news.mydrivers.com/1/1155/1155287.htm",
-    "title": "中科曙光8000助力攻克火箭回收技术难题：国产异构计算平台再创纪录",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "957ed08a56f2bd51a2305f5b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580586.htm",
-    "title": "华为：昇腾AI芯片中国份额已超过英伟达",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "aec159a26f8ccf55d771cccf",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580586.htm",
-    "title": "华为：昇腾AI芯片中国份额已超过英伟达",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "cf5107250bd8afcafe45a9db",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580590.htm",
-    "title": "技嘉发布AI TOP 100 B850桌面AI工作站：双Radeon AI PRO显卡可运行2350亿参数模型",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "9d3f0d694832ad4b991edf9c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580590.htm",
-    "title": "技嘉发布AI TOP 100 B850桌面AI工作站：双Radeon AI PRO显卡可运行2350亿参数模型",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "469d09e26a369212e82e29f0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580600.htm",
-    "title": "开发者将iPhone 17 Pro Max变成MacBook Pro的第二块GPU",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "75a902d3d664bde14698b983",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580600.htm",
-    "title": "开发者将iPhone 17 Pro Max变成MacBook Pro的第二块GPU",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "a727fc362e40b65e5582ba6b",
-    "url": "https://news.mydrivers.com/1/1155/1155290.htm",
-    "title": "英伟达7年前老电视盒子突然涨价：涨100美元仍处于缺货状态",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "993750a84d3ac6a7c4a5f856",
-    "url": "https://news.mydrivers.com/1/1155/1155290.htm",
-    "title": "英伟达7年前老电视盒子突然涨价：涨100美元仍处于缺货状态",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "c8fd892110b4a7829f1c7df4",
-    "url": "https://www.ithome.com/1/009/576.htm",
-    "title": "海马云推出 haimacloud GEAR 端云混合掌机：高通骁龙 865，硬件首发价 3149 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "a6f9ae85526e989830646830",
-    "url": "https://www.ithome.com/1/009/576.htm",
-    "title": "海马云推出 haimacloud GEAR 端云混合掌机：高通骁龙 865，硬件首发价 3149 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "4354a9722177c7f3926b4447",
-    "url": "https://www.ithome.com/1/009/574.htm",
-    "title": "铭凡 MS-01 SE 迷你工作站上市，12600H + 32GB + 1TB 到手 6399 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "0032a80f39dcdc6a17bb6f7e",
-    "url": "https://www.ithome.com/1/009/574.htm",
-    "title": "铭凡 MS-01 SE 迷你工作站上市，12600H + 32GB + 1TB 到手 6399 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "bff6d520be920a93ceed1921",
-    "url": "https://www.ithome.com/1/009/541.htm",
-    "title": "联力上架刃界 EDGE Platinum V2 白金全模组电源：可选 1000/1200/1350W 版本、十年质保，979 元起",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "b2829674d7b568a0916e9728",
-    "url": "https://www.ithome.com/1/009/541.htm",
-    "title": "联力上架刃界 EDGE Platinum V2 白金全模组电源：可选 1000/1200/1350W 版本、十年质保，979 元起",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "ae8c12f85e3ab8587c76044f",
-    "url": "https://news.mydrivers.com/1/1155/1155292.htm",
-    "title": "铭凡MS-01 SE迷你工作站首发到手6399元：i5-12600H+32GB+1TB",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "365882dc3ed9aa45e19aefba",
-    "url": "https://news.mydrivers.com/1/1155/1155292.htm",
-    "title": "铭凡MS-01 SE迷你工作站首发到手6399元：i5-12600H+32GB+1TB",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "04eb0ac9d6bb1f54030ed570",
-    "url": "https://news.mydrivers.com/1/1155/1155272.htm",
-    "title": "银昕推出CS340机箱：支持四盘3.5英寸三模热插拔 可拆式主板托盘",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "6cc568fb1823d7139dde05a7",
-    "url": "https://news.mydrivers.com/1/1155/1155272.htm",
-    "title": "银昕推出CS340机箱：支持四盘3.5英寸三模热插拔 可拆式主板托盘",
-    "source": "快科技",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "44194c01704ac5489dfb1db5",
-    "url": "https://www.cnbeta.com.tw/articles/science/1580574.htm",
-    "title": "MIT研发纸薄生物混合机器人，靠活体肌肉细胞划水并响应光线转向",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "2f13c090608a786e7457ea7a",
-    "url": "https://www.cnbeta.com.tw/articles/science/1580574.htm",
-    "title": "MIT研发纸薄生物混合机器人，靠活体肌肉细胞划水并响应光线转向",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "f5f853c946b9852c7c79ffea",
-    "url": "https://www.stcn.com/article/detail/4206119.html",
-    "title": "量产大提速，商业化破晓时刻 ！智能机器人，高成长潜力股出炉",
-    "source": "证券时报",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "0725fd0afa37d2b5b469110f",
-    "url": "https://www.stcn.com/article/detail/4206119.html",
-    "title": "量产大提速，商业化破晓时刻 ！智能机器人，高成长潜力股出炉",
-    "source": "证券时报",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "333fa9fcf75f9a9611b49d71",
-    "url": "https://www.ithome.com/1/009/550.htm",
-    "title": "华硕上架 2026 款无畏 16 锐龙版笔记本：R7 H 260 + 16G + 512G 售 5999 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "3ef9bdad8c712049850c08b2",
-    "url": "https://www.ithome.com/1/009/550.htm",
-    "title": "华硕上架 2026 款无畏 16 锐龙版笔记本：R7 H 260 + 16G + 512G 售 5999 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "fcb8d6a3bb215b36c7991f9e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580594.htm",
-    "title": "台积电接洽马斯克Terafab项目 美国产业链一体化晶圆厂计划浮出水面",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "2f736cf32cf09240a269f241",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580594.htm",
-    "title": "台积电接洽马斯克Terafab项目 美国产业链一体化晶圆厂计划浮出水面",
-    "source": "cnBeta",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "7a09b2d0105640acb46a39f2",
-    "url": "https://techcrunch.com/2026/10/03/openai-safety-employee-resigns-claiming-the-companys-culture-is-broken/",
-    "title": "OpenAI 安全员工辞职，声称公司“文化被破坏”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "691bddba19cf80bbfd876222",
-    "url": "https://techcrunch.com/2026/10/03/openai-safety-employee-resigns-claiming-the-companys-culture-is-broken/",
-    "title": "OpenAI 安全员工辞职，声称公司“文化被破坏”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "3c49c40e0ec38e267dc70e67",
-    "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "title": "所有可以存在于你的短信中的人工智能代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "63250c1b5ae6a76215ce1fff",
-    "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "title": "所有可以存在于你的短信中的人工智能代理",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "46c63a0311a23e0ded31456a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1004408/openai-safety-quits-sounding-the-alarm",
-    "title": "OpenAI 安全员工辞职并敲响警钟",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "cb99d9d86542a6c3d8e8e64e",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1004408/openai-safety-quits-sounding-the-alarm",
-    "title": "OpenAI 安全员工辞职并敲响警钟",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "0b0013541ceaec0bcf7f5bbc",
-    "url": "https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/",
-    "title": "Meta 希望您的下一个小工具融入 Muse",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "8f2cdd4d180461fafed22189",
-    "url": "https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/",
-    "title": "Meta 希望您的下一个小工具融入 Muse",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "5cb80ade64def456af8eee63",
-    "url": "https://www.theverge.com/games/1004418/capcom-ai-game-development",
-    "title": "卡普空正在为“我们与人工智能一起创造游戏的未来”做准备",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "6023442d5c1182c24e3eeb0c",
-    "url": "https://www.theverge.com/games/1004418/capcom-ai-game-development",
-    "title": "卡普空正在为“我们与人工智能一起创造游戏的未来”做准备",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "12f1c0f583e5ec7e2401153d",
-    "url": "https://www.theverge.com/entertainment/1004162/splice-ceo-kakul-srivastava-ai-interview",
-    "title": "Splice 首席执行官 Kakul Srivastava 认为人工智能电子邮件正在扼杀对话",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
-    "id": "f264277e92ca1b2cd1f993d5",
-    "url": "https://www.theverge.com/entertainment/1004162/splice-ceo-kakul-srivastava-ai-interview",
-    "title": "Splice 首席执行官 Kakul Srivastava 认为人工智能电子邮件正在扼杀对话",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-04T07:19:57.944859+08:00"
-  },
-  {
     "id": "c4e4857e8d6f367543e37458",
     "url": "https://www.tmtpost.com/8158700.html",
     "title": "【数智周报】中国大模型首次进入OpenAI企业付费结算体系；AMD斥资82亿美元收购李飞飞世界模型公司；Anthropic上市文件披露对亚马逊、谷歌依赖加深，2025年营收近46亿美元……",
@@ -2910,5 +2546,369 @@
     "title": "DistroKid 已悄悄下架歌曲以回应 UMG 诉讼",
     "source": "The Verge AI",
     "sent_at": "2026-10-11T07:10:23.264475+08:00"
+  },
+  {
+    "id": "9ad014d10557cc1439ef56f5",
+    "url": "https://news.mydrivers.com/1/1156/1156601.htm",
+    "title": "GPU价格还要大涨！整机商直言拿货都困难：只能转嫁给消费者",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "980779d11fafc00a200aef7c",
+    "url": "https://news.mydrivers.com/1/1156/1156601.htm",
+    "title": "GPU价格还要大涨！整机商直言拿货都困难：只能转嫁给消费者",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "a90562b13f71c6b4f9ae411e",
+    "url": "https://news.mydrivers.com/1/1156/1156595.htm",
+    "title": "显卡涨价不再是一次性波动：高价格将长期化 厂商压力到极限了",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "be5050f30c6aa1d988a29ca9",
+    "url": "https://news.mydrivers.com/1/1156/1156595.htm",
+    "title": "显卡涨价不再是一次性波动：高价格将长期化 厂商压力到极限了",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "984dc3631a676e50989af551",
+    "url": "https://www.ithome.com/1/011/720.htm",
+    "title": "Anthropic 放弃后，消息称亚马逊洽谈收购 AI 初创公司 Decart",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "cff6c4d3a67d5212a10566bc",
+    "url": "https://www.ithome.com/1/011/720.htm",
+    "title": "Anthropic 放弃后，消息称亚马逊洽谈收购 AI 初创公司 Decart",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "40ab77e91f50c8e5948395a3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581668.htm",
+    "title": "开发者让Googlebook OS在Apple Silicon Mac虚拟机中运行 但仍不适合日常使用",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "a7196f971a7f59f36477cf07",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581668.htm",
+    "title": "开发者让Googlebook OS在Apple Silicon Mac虚拟机中运行 但仍不适合日常使用",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "769f5d6d1d386b92756b01d6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581642.htm",
+    "title": "CUDA生态优势推动RTX Spark笔记本热销 微软128GB版Surface Laptop开始缺货",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "b2e088fedcb55d455ff0b0e9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581642.htm",
+    "title": "CUDA生态优势推动RTX Spark笔记本热销 微软128GB版Surface Laptop开始缺货",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "d67c43759b66905de52c78a7",
+    "url": "https://www.ithome.com/1/011/700.htm",
+    "title": "微软为 Linux 7.4 贡献 Hyper-V 半虚拟化 IOMMU 驱动，已进入-next 分支",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "f3c1a050a2443bc7d45d72a7",
+    "url": "https://www.ithome.com/1/011/700.htm",
+    "title": "微软为 Linux 7.4 贡献 Hyper-V 半虚拟化 IOMMU 驱动，已进入-next 分支",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2b46751d4d3c7f2656a44d49",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581676.htm",
+    "title": "硅谷科技巨头纷纷响应特朗普为AI改名的倡议",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "42dc2d841b8cb929fc9535f2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581676.htm",
+    "title": "硅谷科技巨头纷纷响应特朗普为AI改名的倡议",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "6f8363f443567aedbca66bcf",
+    "url": "https://news.mydrivers.com/1/1156/1156597.htm",
+    "title": "老系统不服老！Win7实测对比Win11：游戏大幅领先",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "3974ea0ed756e40c06fb6b51",
+    "url": "https://news.mydrivers.com/1/1156/1156597.htm",
+    "title": "老系统不服老！Win7实测对比Win11：游戏大幅领先",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "8cab265590117ae69debfab5",
+    "url": "https://news.mydrivers.com/1/1156/1156593.htm",
+    "title": "高通CEO：AI厂商28年要在手机跑1000亿参数大模型 还要自己造手机",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2dd138f4b03b15cf560c599e",
+    "url": "https://news.mydrivers.com/1/1156/1156593.htm",
+    "title": "高通CEO：AI厂商28年要在手机跑1000亿参数大模型 还要自己造手机",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "234b356f4f73f8d321ed8c03",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581672.htm",
+    "title": "美国法官质疑RISC-V处理器的现实竞争力",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "511719fa425fc5c822ddfce5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581672.htm",
+    "title": "美国法官质疑RISC-V处理器的现实竞争力",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2fbdb5c9738f4904d4019743",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581644.htm",
+    "title": "高通CEO暗示到2028年或将出现能够运行1000亿参数的大型语言模型",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "0c4d79a7cd5363adcc370184",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581644.htm",
+    "title": "高通CEO暗示到2028年或将出现能够运行1000亿参数的大型语言模型",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "c9fd537b1ba8e4e4a55780a5",
+    "url": "https://www.ithome.com/1/011/713.htm",
+    "title": "消息称 OLED 屏新款 iPad mini 售价将大幅上涨，或接近 799 美元",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "292a634a79df2dcff9e89856",
+    "url": "https://www.ithome.com/1/011/713.htm",
+    "title": "消息称 OLED 屏新款 iPad mini 售价将大幅上涨，或接近 799 美元",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "281036016b1e135edeb51628",
+    "url": "https://www.ithome.com/1/011/691.htm",
+    "title": "奇瑞捷途全新旅行者 7 预告搭载骁龙 8255 座舱芯片，10 月 14 日上市",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "d808f50ba9c8400ed7c3249d",
+    "url": "https://www.ithome.com/1/011/691.htm",
+    "title": "奇瑞捷途全新旅行者 7 预告搭载骁龙 8255 座舱芯片，10 月 14 日上市",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "079f9361b4e55051b53d9a2e",
+    "url": "https://news.mydrivers.com/1/1156/1156598.htm",
+    "title": "笔记本68%成本被CPU、内存、SSD三大件吃掉！厂商面临三选一难题",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "43a2f296b53dde08d03e61c8",
+    "url": "https://news.mydrivers.com/1/1156/1156598.htm",
+    "title": "笔记本68%成本被CPU、内存、SSD三大件吃掉！厂商面临三选一难题",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "c86ca6895f0fb76e52f3db58",
+    "url": "https://www.tmtpost.com/8164407.html",
+    "title": "本末科技，还没吃上具身智能这碗饭",
+    "source": "钛媒体",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "d75d140caa94a627f4d40cc8",
+    "url": "https://www.tmtpost.com/8164407.html",
+    "title": "本末科技，还没吃上具身智能这碗饭",
+    "source": "钛媒体",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "4534cdbe59d61345a6417ef9",
+    "url": "https://www.tmtpost.com/8164424.html",
+    "title": "千元入门手机几乎“灭绝”，存储危机到底还要多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "41bcd2b8b769d897cce167ec",
+    "url": "https://www.tmtpost.com/8164424.html",
+    "title": "千元入门手机几乎“灭绝”，存储危机到底还要多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "1f42112653d01f290a9d6589",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581664.htm",
+    "title": "微软将完整Office功能带入Copilot：Word、Excel和PowerPoint可直接协作编辑",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "6517400ad3ae74e92b4b0b6b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1581664.htm",
+    "title": "微软将完整Office功能带入Copilot：Word、Excel和PowerPoint可直接协作编辑",
+    "source": "cnBeta",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "32dc8c583ab7a778da2b1413",
+    "url": "https://news.mydrivers.com/1/1156/1156603.htm",
+    "title": "微软耗时数月改了Copilot Logo！还发长文揭秘：结果根本没人发现",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "b2c281a1a4afd0aa836add92",
+    "url": "https://news.mydrivers.com/1/1156/1156603.htm",
+    "title": "微软耗时数月改了Copilot Logo！还发长文揭秘：结果根本没人发现",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "920873e52e520cad4008042a",
+    "url": "https://www.ifanr.com/1683829?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜曝苹果iPhone Duo加单30%/四部门拟禁全隐藏式车门把手/长鑫首款服务器产品或年底推出",
+    "source": "爱范儿",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "95a6380c4c4b1dcabd13ccb8",
+    "url": "https://www.ifanr.com/1683829?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜曝苹果iPhone Duo加单30%/四部门拟禁全隐藏式车门把手/长鑫首款服务器产品或年底推出",
+    "source": "爱范儿",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "f37247f6f0af0d1ddcca5d97",
+    "url": "https://www.ithome.com/1/011/704.htm",
+    "title": "上市 1 月京东直降：小米 NAS 智能存储 2699 → 2384 元 4 年质保",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "647da5a2426d877440ebbe4d",
+    "url": "https://www.ithome.com/1/011/704.htm",
+    "title": "上市 1 月京东直降：小米 NAS 智能存储 2699 → 2384 元 4 年质保",
+    "source": "IT之家",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "7249ef48f43cbbf7f238447d",
+    "url": "https://www.ifanr.com/1683790?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "AMD YES！老哥给老车插上显卡，手搓「真智驾」",
+    "source": "爱范儿",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "3794a01c50a2ea100a3f2058",
+    "url": "https://www.ifanr.com/1683790?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "AMD YES！老哥给老车插上显卡，手搓「真智驾」",
+    "source": "爱范儿",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "aee709bbee8733392f8e4fa1",
+    "url": "https://news.mydrivers.com/1/1156/1156607.htm",
+    "title": "苹果也想做智能门锁了 看来这次是真急了。。。",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2b9a2ad55b1ffdf4361e64de",
+    "url": "https://news.mydrivers.com/1/1156/1156607.htm",
+    "title": "苹果也想做智能门锁了 看来这次是真急了。。。",
+    "source": "快科技",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "27abcf7051e177f24b51149f",
+    "url": "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
+    "title": "这些高管认为语音 AI 尚未达到 ChatGPT 时刻",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2da7711ab89a534e08ebe6c6",
+    "url": "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
+    "title": "这些高管认为语音 AI 尚未达到 ChatGPT 时刻",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "2ff11c15230d666114622766",
+    "url": "https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/",
+    "title": "人工智能行业能否通过废除保密协议来说服数据中心反对者？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "ae10efe7dfbedeaee92f071c",
+    "url": "https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/",
+    "title": "人工智能行业能否通过废除保密协议来说服数据中心反对者？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "10ff9df7a5585aaf706ba8d3",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai",
+    "title": "硅谷正在与特朗普重新命名人工智能的尝试保持一致",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "80aa2b1077d83dda57aeb7bb",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai",
+    "title": "硅谷正在与特朗普重新命名人工智能的尝试保持一致",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "a439fdc2654eaaf3ce0c2970",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
+    "title": "学习使用本地人工智能是令人兴奋、不知所措和令人沮丧的",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
+  },
+  {
+    "id": "592a5f66f2206a37d7f98910",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
+    "title": "学习使用本地人工智能是令人兴奋、不知所措和令人沮丧的",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-12T07:10:27.767762+08:00"
   }
 ]
