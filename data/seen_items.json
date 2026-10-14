@@ -1,369 +1,5 @@
 [
   {
-    "id": "37045a47aa877aa2413f7088",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580966.htm",
-    "title": "英伟达RTX Spark版Surface Laptop Ultra规格曝光 20核Grace CPU搭配6144 CUDA核心",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "df0107a015caf0da0e1f3054",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580966.htm",
-    "title": "英伟达RTX Spark版Surface Laptop Ultra规格曝光 20核Grace CPU搭配6144 CUDA核心",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "ad6eb91c22217ef270f1b64a",
-    "url": "https://news.mydrivers.com/1/1155/1155604.htm",
-    "title": "微软+NV联合优化ARM版Win11：内核级支持、2大x86核心指令集已兼容",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "c002b01e7fca35bf3ae21872",
-    "url": "https://news.mydrivers.com/1/1155/1155604.htm",
-    "title": "微软+NV联合优化ARM版Win11：内核级支持、2大x86核心指令集已兼容",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "0c4647c36a8b3b537c1ba1ef",
-    "url": "https://www.ithome.com/1/010/130.htm",
-    "title": "微软 Microsoft 365 遇冷：荷兰税务部门拟在 2028 年前寻找开源协作方案",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "bd38d629a3eb3d20f19b0089",
-    "url": "https://www.ithome.com/1/010/130.htm",
-    "title": "微软 Microsoft 365 遇冷：荷兰税务部门拟在 2028 年前寻找开源协作方案",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "2616ae9abf55edd60083eed3",
-    "url": "https://news.mydrivers.com/1/1155/1155606.htm",
-    "title": "读取飙至14800 MB/s！铠侠推出CM9-R企业级固态硬盘：原生支持双端口防断连",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "de9e2a35d72247f11e607217",
-    "url": "https://news.mydrivers.com/1/1155/1155606.htm",
-    "title": "读取飙至14800 MB/s！铠侠推出CM9-R企业级固态硬盘：原生支持双端口防断连",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "c53c92801816bcf099812fcc",
-    "url": "https://www.tmtpost.com/8159557.html",
-    "title": "卖铲人不灵了：AI资本开支的4%回报比，正在重定价整个算力链",
-    "source": "钛媒体",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "8a663a21d5bc00634227509b",
-    "url": "https://www.tmtpost.com/8159557.html",
-    "title": "卖铲人不灵了：AI资本开支的4%回报比，正在重定价整个算力链",
-    "source": "钛媒体",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "91fb63e16862cdb53b155164",
-    "url": "https://www.ithome.com/1/010/114.htm",
-    "title": "AMD 股价创历史新高！CEO 苏姿丰称 AI 芯片需求非常旺盛，将持续大幅扩产",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "26843762afc294322a74c554",
-    "url": "https://www.ithome.com/1/010/114.htm",
-    "title": "AMD 股价创历史新高！CEO 苏姿丰称 AI 芯片需求非常旺盛，将持续大幅扩产",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "e0accb8f9b7335b45f7e3a1d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580942.htm",
-    "title": "荷兰税务部门放弃微软365迁移计划 将转向自建服务器与欧洲开源方案",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "8671d2640f9f374f269f3330",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580942.htm",
-    "title": "荷兰税务部门放弃微软365迁移计划 将转向自建服务器与欧洲开源方案",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "782362193d3b47252bede07b",
-    "url": "https://www.cnbeta.com.tw/articles/game/1580940.htm",
-    "title": "Xbox Elite Series 3手柄疑似现身Design Lab后台 带来磁感摇杆与高级触觉反馈",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "4f4c385a4454c700a176ca0d",
-    "url": "https://www.cnbeta.com.tw/articles/game/1580940.htm",
-    "title": "Xbox Elite Series 3手柄疑似现身Design Lab后台 带来磁感摇杆与高级触觉反馈",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "148f5d696f49c487fab0f95c",
-    "url": "https://www.ithome.com/1/010/134.htm",
-    "title": "消息称 SpaceX 计划募资 400 亿美元，用于采购英伟达 AI 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "2aba01bdf2bf56b3024dc30b",
-    "url": "https://www.ithome.com/1/010/134.htm",
-    "title": "消息称 SpaceX 计划募资 400 亿美元，用于采购英伟达 AI 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "c42ab061e42f3f02be8cc4bc",
-    "url": "https://www.ithome.com/1/010/098.htm",
-    "title": "英伟达发布 617.42 Game Ready 显卡驱动：优化《使命召唤：现代战争 4》等新作",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "b999930434362323ca4117fd",
-    "url": "https://www.ithome.com/1/010/098.htm",
-    "title": "英伟达发布 617.42 Game Ready 显卡驱动：优化《使命召唤：现代战争 4》等新作",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "b57236dfdf233be2da0d185c",
-    "url": "https://www.ithome.com/1/010/101.htm",
-    "title": "《战争机器：事变日》游戏开发团队找到提升微软 Xbox Series S 主机性能的新方法：虚拟内存",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "062504a9ee32ca13590272fa",
-    "url": "https://www.ithome.com/1/010/101.htm",
-    "title": "《战争机器：事变日》游戏开发团队找到提升微软 Xbox Series S 主机性能的新方法：虚拟内存",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "6a549300c4443cb727c63e1b",
-    "url": "https://www.ithome.com/1/010/136.htm",
-    "title": "苹果 iOS 27.2 Beta 3 用户反馈汇总：运行更流畅、改善蜂窝网络连接等",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "abf96b85d04adeb809ff0f4c",
-    "url": "https://www.ithome.com/1/010/136.htm",
-    "title": "苹果 iOS 27.2 Beta 3 用户反馈汇总：运行更流畅、改善蜂窝网络连接等",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "b4049adb77e40497f327fe03",
-    "url": "https://www.tmtpost.com/8159783.html",
-    "title": "想改造工厂的机器人，先被工厂改造了",
-    "source": "钛媒体",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "259b4d29535e5d496717bd58",
-    "url": "https://www.tmtpost.com/8159783.html",
-    "title": "想改造工厂的机器人，先被工厂改造了",
-    "source": "钛媒体",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "388d80201f49cbd0174f74c4",
-    "url": "https://news.mydrivers.com/1/1155/1155602.htm",
-    "title": "穷人救星！AMD锐龙5 5600X3D暴降至1072元：成最便宜X3D处理器",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "97739647fd3eb86b655128a3",
-    "url": "https://news.mydrivers.com/1/1155/1155602.htm",
-    "title": "穷人救星！AMD锐龙5 5600X3D暴降至1072元：成最便宜X3D处理器",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "ffaa7d5210e63e20b90a6a5e",
-    "url": "https://blogs.nvidia.com/blog/telecom-operators-open-models/",
-    "title": "为什么电信运营商在开放模型上构建人工智能战略",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "adc5245c8f5d990b36606786",
-    "url": "https://blogs.nvidia.com/blog/telecom-operators-open-models/",
-    "title": "为什么电信运营商在开放模型上构建人工智能战略",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "5f1d091309171d46c3e5d2c0",
-    "url": "https://news.mydrivers.com/1/1155/1155623.htm",
-    "title": "和安卓iOS三分天下！余承东计划将华为鸿蒙OS推向全球市场",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "dbd9f66e6ae673d6e3c913c1",
-    "url": "https://news.mydrivers.com/1/1155/1155623.htm",
-    "title": "和安卓iOS三分天下！余承东计划将华为鸿蒙OS推向全球市场",
-    "source": "快科技",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "170c70f0f66eeaa2ed208262",
-    "url": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo/",
-    "title": "人工智能计算初创公司 Lambda 将在计划 IPO 之前筹集 40 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "69017e554c792b704ebd5460",
-    "url": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo/",
-    "title": "人工智能计算初创公司 Lambda 将在计划 IPO 之前筹集 40 亿美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "525428fa618db123355d09ab",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580960.htm",
-    "title": "Anthropic扩大先进AI模型访问权限 允许特定机构开展网络安全测试",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "6bfb058db88ee54ab113a2c0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1580960.htm",
-    "title": "Anthropic扩大先进AI模型访问权限 允许特定机构开展网络安全测试",
-    "source": "cnBeta",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "4792ce5cff1811f91531068f",
-    "url": "https://www.ithome.com/1/010/123.htm",
-    "title": "《明日方舟：终末地》游戏将支持英伟达 RTX Spark 笔记本，「丹青渡」版本上线",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "22ed0efc396d6038631ac721",
-    "url": "https://www.ithome.com/1/010/123.htm",
-    "title": "《明日方舟：终末地》游戏将支持英伟达 RTX Spark 笔记本，「丹青渡」版本上线",
-    "source": "IT之家",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "32f52ab499263e884b9af4ee",
-    "url": "https://newsroom.amd.com/news/earnings-date-3q-2026/",
-    "title": "AMD 将公布 2026 年第三季度财务业绩",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "08fef71a972e32456db87f27",
-    "url": "https://newsroom.amd.com/news/earnings-date-3q-2026/",
-    "title": "AMD 将公布 2026 年第三季度财务业绩",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "ebb413cc5359756bf9234b81",
-    "url": "https://openai.com/index/jump-trading",
-    "title": "Jump Trading 如何利用 ChatGPT 扩大量化研究规模",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "abc4f80d1e43ccc5881331bc",
-    "url": "https://openai.com/index/jump-trading",
-    "title": "Jump Trading 如何利用 ChatGPT 扩大量化研究规模",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "f57eff9c23a4454b476bbb26",
-    "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-    "title": "通过 Ironclad 促进计算机的使用",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "eb28ab4d4342dee518e5e9ab",
-    "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-    "title": "通过 Ironclad 促进计算机的使用",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "00427e47df5ef3064509e152",
-    "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-    "title": "分享AI数学进展",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "533f55d6def07fc97ff32cc0",
-    "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-    "title": "分享AI数学进展",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "3e856eb3f647c05d4463374a",
-    "url": "https://techcrunch.com/2026/10/06/anthropic-gives-startups-a-free-year-of-enterprise-service-and-1000-in-token-credits/",
-    "title": "Anthropic 为初创公司提供一年免费的 Claude Team 和 1,000 美元的积分",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "5572267840a5a1626c6c7b64",
-    "url": "https://techcrunch.com/2026/10/06/anthropic-gives-startups-a-free-year-of-enterprise-service-and-1000-in-token-credits/",
-    "title": "Anthropic 为初创公司提供一年免费的 Claude Team 和 1,000 美元的积分",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "7b9024771ee4fe13140ea66a",
-    "url": "https://techcrunch.com/2026/10/06/the-next-hurdle-for-ai-agents-getting-websites-to-let-them-in/",
-    "title": "人工智能代理的下一个障碍：让网站允许他们进入",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "27f0cdeae605831e4185d2ad",
-    "url": "https://techcrunch.com/2026/10/06/the-next-hurdle-for-ai-agents-getting-websites-to-let-them-in/",
-    "title": "人工智能代理的下一个障碍：让网站允许他们进入",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "de66b423d3f35c96ba04672f",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only",
-    "title": "谷歌即将取消对 Gemini Flash 和 Pro 的免费访问",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
-    "id": "b459f15c9a98139b9447b99e",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only",
-    "title": "谷歌即将取消对 Gemini Flash 和 Pro 的免费访问",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-07T08:05:35.405460+08:00"
-  },
-  {
     "id": "7c54dd3c895bbfedb4c681c9",
     "url": "https://news.mydrivers.com/1/1155/1155735.htm",
     "title": "AMD CEO苏姿丰：AI芯片需求强劲 将持续大幅扩充产能",
@@ -2910,5 +2546,369 @@
     "title": "习近平在全国卫生与健康大会上强调 坚定不移走中国特色卫生与健康发展道路 确保“十五五”时期健康中国建设取得决定性进展",
     "source": "工业和信息化部",
     "sent_at": "2026-10-14T07:10:23.322595+08:00"
+  },
+  {
+    "id": "a605bb0d996ab9f1e820661f",
+    "url": "https://news.mydrivers.com/1/1157/1157521.htm",
+    "title": "苹果最贵iPhone降临！iPhone Duo明天预售：15999元起 抢到稳赚",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "bc2e4c9d9752dfcfec9aeb38",
+    "url": "https://news.mydrivers.com/1/1157/1157521.htm",
+    "title": "苹果最贵iPhone降临！iPhone Duo明天预售：15999元起 抢到稳赚",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "10db63ee8e6c6ae229bfa5a5",
+    "url": "https://news.mydrivers.com/1/1157/1157527.htm",
+    "title": "苹果最强小平板！全新iPad mini即将登场：A20 Pro+60Hz OLED",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "de36089659d7bbff0aa85441",
+    "url": "https://news.mydrivers.com/1/1157/1157527.htm",
+    "title": "苹果最强小平板！全新iPad mini即将登场：A20 Pro+60Hz OLED",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "4e34a0bbc5abb454d8895d71",
+    "url": "https://finance.sina.com.cn/7x24/#id=5145636",
+    "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、李强出席“广交世界70年”座谈会 2、前三季度，工业机器人",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "ac8dae01b2f2f1cc11ab0db7",
+    "url": "https://finance.sina.com.cn/7x24/#id=5145636",
+    "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、李强出席“广交世界70年”座谈会 2、前三季度，工业机器人",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "e1d8fc6886aac207f4515fa5",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-15/doc-inivhaww4422055.shtml",
+    "title": "10月15日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "e73c7428f438d2d0d86e3754",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-15/doc-inivhaww4422055.shtml",
+    "title": "10月15日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "937a5b5c0a168cf87c15d6d3",
+    "url": "https://www.tmtpost.com/8168453.html",
+    "title": "万元级人形机器人，只是“赛博玩具”？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "be1c8eaec20d9d677c7a1be8",
+    "url": "https://www.tmtpost.com/8168453.html",
+    "title": "万元级人形机器人，只是“赛博玩具”？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "c336e79000b460e393438240",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582152.htm",
+    "title": "OpenAI基础设施与算力负责人辞职 留任顾问",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "b0a81e20d354f0d50091e5a0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582152.htm",
+    "title": "OpenAI基础设施与算力负责人辞职 留任顾问",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "dbe083b942b87b0d2d50108f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582182.htm",
+    "title": "惠普推出第二代键盘电脑EliteBoard G2a 搭载AMD Ryzen AI 400系列处理器",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "95cb7bad8bf71ad94f554ca6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582182.htm",
+    "title": "惠普推出第二代键盘电脑EliteBoard G2a 搭载AMD Ryzen AI 400系列处理器",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "f4fa027271014a7220a810e9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582160.htm",
+    "title": "英伟达CEO黄仁勋：会对开发不安全AI软件的客户断供芯片",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "63cd7e5450a36107e2930c7c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582160.htm",
+    "title": "英伟达CEO黄仁勋：会对开发不安全AI软件的客户断供芯片",
+    "source": "cnBeta",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "3ff104a0e7acbae8dad97bf8",
+    "url": "https://www.solidot.org/story?sid=85605",
+    "title": "OpenAI 工程师因在高管会议室放置监听设备被捕",
+    "source": "Solidot",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "b2d4bdbf33d1e3056d346c9c",
+    "url": "https://www.solidot.org/story?sid=85605",
+    "title": "OpenAI 工程师因在高管会议室放置监听设备被捕",
+    "source": "Solidot",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "c2750cd247bd8b2c488cdde3",
+    "url": "https://finance.sina.com.cn/7x24/#id=5145638",
+    "title": "前三季度我国外贸增势强劲 “新三样”产品出口增长43.6%",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "969f887e1be42f7adaf8f255",
+    "url": "https://finance.sina.com.cn/7x24/#id=5145638",
+    "title": "前三季度我国外贸增势强劲 “新三样”产品出口增长43.6%",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "17bbcf2a78e8493f55b4e73f",
+    "url": "https://www.tmtpost.com/8168230.html",
+    "title": "信仰加速，估值刹车：具身智能最后一道题，王兴兴凭什么交给 GPT-7",
+    "source": "钛媒体",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "bd486237c207ff3eebe601bb",
+    "url": "https://www.tmtpost.com/8168230.html",
+    "title": "信仰加速，估值刹车：具身智能最后一道题，王兴兴凭什么交给 GPT-7",
+    "source": "钛媒体",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "93fa3e098723208f58fd8db1",
+    "url": "https://news.mydrivers.com/1/1157/1157539.htm",
+    "title": "1TB手机断崖式下跌 512GB坐稳手机第一大存储容量",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "65366faeeca4033f862b5bbf",
+    "url": "https://news.mydrivers.com/1/1157/1157539.htm",
+    "title": "1TB手机断崖式下跌 512GB坐稳手机第一大存储容量",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "8323b3b7fc78f153da00b636",
+    "url": "https://blogs.nvidia.com/blog/european-cities-agents-urban-operations/",
+    "title": "欧洲城市部署 NVIDIA 支持的 AI 代理以实现更智能的城市运营",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "998939470cb6ff07f3b7e09f",
+    "url": "https://blogs.nvidia.com/blog/european-cities-agents-urban-operations/",
+    "title": "欧洲城市部署 NVIDIA 支持的 AI 代理以实现更智能的城市运营",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "3637bbcfe84e180685338bc9",
+    "url": "https://news.mydrivers.com/1/1157/1157536.htm",
+    "title": "小米汽车北方八省冬季专属关怀上线：六大免费守护",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "fe590db3d642bb248c1e37a8",
+    "url": "https://news.mydrivers.com/1/1157/1157536.htm",
+    "title": "小米汽车北方八省冬季专属关怀上线：六大免费守护",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "6bd22070be3e2e579bcb6412",
+    "url": "https://news.mydrivers.com/1/1157/1157522.htm",
+    "title": "大疆Osmo Pocket 4固件更新：新增华为Harmony OS无感传片",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "68d13046dff64a7148a2b539",
+    "url": "https://news.mydrivers.com/1/1157/1157522.htm",
+    "title": "大疆Osmo Pocket 4固件更新：新增华为Harmony OS无感传片",
+    "source": "快科技",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "1dc744ff453ae1747a81769c",
+    "url": "https://www.solidot.org/story?sid=85608",
+    "title": "NetBSD 成为反 AI 开发者青睐的开源操作系统",
+    "source": "Solidot",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "89b5d4f17a54021317a61e7a",
+    "url": "https://www.solidot.org/story?sid=85608",
+    "title": "NetBSD 成为反 AI 开发者青睐的开源操作系统",
+    "source": "Solidot",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "9f09e889f50da58d2997e860",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-15/doc-inivhaww4423400.shtml",
+    "title": "俄称扩大在哈尔科夫的控制区 乌称在顿涅茨克发动大规模进攻",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "f07fec831c3fb8a574587eb1",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-15/doc-inivhaww4423400.shtml",
+    "title": "俄称扩大在哈尔科夫的控制区 乌称在顿涅茨克发动大规模进攻",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "0375d2c2cb1af1e2eb5967c2",
+    "url": "https://www.cs.com.cn/xwzx/01/2026/10/14/detail_2026101410044633.html",
+    "title": "内蒙古引导险资精准投向算力新基建",
+    "source": "中国证券报",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "b1987715c6349fac0393a1f0",
+    "url": "https://www.cs.com.cn/xwzx/01/2026/10/14/detail_2026101410044633.html",
+    "title": "内蒙古引导险资精准投向算力新基建",
+    "source": "中国证券报",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "eee6cc87fc10c58396747d73",
+    "url": "https://blogs.nvidia.com/blog/uk-ecosystem-deployment/",
+    "title": "NVIDIA 宣布对英国初创企业生态系统进行新投资",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "ef643ceeff7c9295b70e6217",
+    "url": "https://blogs.nvidia.com/blog/uk-ecosystem-deployment/",
+    "title": "NVIDIA 宣布对英国初创企业生态系统进行新投资",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "0ffd9a974781584f9f58d0c0",
+    "url": "https://www.theverge.com/science/1011127/ai-weather-forecast-microsoft",
+    "title": "微软推出新的机器学习工具来改善天气预报",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "f9e1f56a0afd851a90e6d76c",
+    "url": "https://www.theverge.com/science/1011127/ai-weather-forecast-microsoft",
+    "title": "微软推出新的机器学习工具来改善天气预报",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "57c3309db5bedcdec4e0532a",
+    "url": "https://openai.com/index/amp-beyond-coding",
+    "title": "Amp 让 AI 代理能够通过 OpenAI 模型超越代码进行工作",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "a2f76c55d1c89f5b91ccbfe2",
+    "url": "https://openai.com/index/amp-beyond-coding",
+    "title": "Amp 让 AI 代理能够通过 OpenAI 模型超越代码进行工作",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "a8b8c31de898145e14c82e5a",
+    "url": "https://openai.com/index/third-moment-research",
+    "title": "Third Moment Research 如何运行 10,000 个代理长达 36 个小时以上",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "b93cd925a786b1412cb76339",
+    "url": "https://openai.com/index/third-moment-research",
+    "title": "Third Moment Research 如何运行 10,000 个代理长达 36 个小时以上",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "94ee28b93f9d2d830319b5f7",
+    "url": "https://openai.com/index/block-ai-powered-security",
+    "title": "Block 如何利用 OpenAI 技术构建人工智能驱动的安全",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "ae76bed6e79d9f25af2298e5",
+    "url": "https://openai.com/index/block-ai-powered-security",
+    "title": "Block 如何利用 OpenAI 技术构建人工智能驱动的安全",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "200a5d3dd39c6bfb7a201928",
+    "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+    "title": "欧盟人工智能的下一章是代理",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "e737d8d010c30585d3c51bab",
+    "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+    "title": "欧盟人工智能的下一章是代理",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "9194e801adbca278e9a4cefb",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1011500/openai-state-lawsuits-chatgpt-safety",
+    "title": "八个州起诉 OpenAI，称 ChatGPT 对儿童不安全",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "ec81d6b180368411fda79edc",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1011500/openai-state-lawsuits-chatgpt-safety",
+    "title": "八个州起诉 OpenAI，称 ChatGPT 对儿童不安全",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "0a3035ce11f254c377e23e94",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1011311/the-ai-race-is-back-on",
+    "title": "人工智能竞赛重新开始",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "48c76899040691a104e92eb6",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1011311/the-ai-race-is-back-on",
+    "title": "人工智能竞赛重新开始",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-15T07:10:19.038360+08:00"
   }
 ]
