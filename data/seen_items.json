@@ -1,369 +1,5 @@
 [
   {
-    "id": "7c54dd3c895bbfedb4c681c9",
-    "url": "https://news.mydrivers.com/1/1155/1155735.htm",
-    "title": "AMD CEO苏姿丰：AI芯片需求强劲 将持续大幅扩充产能",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "351d96da178446720ef5ade5",
-    "url": "https://news.mydrivers.com/1/1155/1155735.htm",
-    "title": "AMD CEO苏姿丰：AI芯片需求强劲 将持续大幅扩充产能",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "fb42a8721679831544dd970e",
-    "url": "https://www.ithome.com/1/010/328.htm",
-    "title": "戴尔推出 XPS 16 Creator Edition 笔记本：16 英寸触控屏、18 核 RTX Spark",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "60a993b7c10fac80613ea259",
-    "url": "https://www.ithome.com/1/010/328.htm",
-    "title": "戴尔推出 XPS 16 Creator Edition 笔记本：16 英寸触控屏、18 核 RTX Spark",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "648ee0fc1571081f6262e0d4",
-    "url": "https://www.ithome.com/1/010/334.htm",
-    "title": "华硕推出 ProArt P14/P16 笔记本：搭载英伟达 RTX Spark 超级芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "03eee76f0a4cef29847d1397",
-    "url": "https://www.ithome.com/1/010/334.htm",
-    "title": "华硕推出 ProArt P14/P16 笔记本：搭载英伟达 RTX Spark 超级芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "c6d3845da0725931e214a29e",
-    "url": "https://www.tmtpost.com/8160058.html",
-    "title": "【钛晨报】推动体育赛事发展，国务院办公厅最新部署；SpaceX拟募资400亿美元采购英伟达芯片；中国央行连续第23个月增持黄金",
-    "source": "钛媒体",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "5b5d4bc3ff04738b8bc88ff0",
-    "url": "https://www.tmtpost.com/8160058.html",
-    "title": "【钛晨报】推动体育赛事发展，国务院办公厅最新部署；SpaceX拟募资400亿美元采购英伟达芯片；中国央行连续第23个月增持黄金",
-    "source": "钛媒体",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "4e6a0f9924b332e3f72bfa0f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581070.htm",
-    "title": "传Anthropic拟与三星、Broadcom打造2纳米AI芯片 关键规格尚未获确认",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "f318d19ad13d3c5ba8bf940c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581070.htm",
-    "title": "传Anthropic拟与三星、Broadcom打造2纳米AI芯片 关键规格尚未获确认",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "426b5fac240019c5155c0193",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581082.htm",
-    "title": "韩媒称三星12层HBM4E通过英伟达等客户验证 但尚无供货合同披露",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "65b0c492848f3bf79e67a031",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581082.htm",
-    "title": "韩媒称三星12层HBM4E通过英伟达等客户验证 但尚无供货合同披露",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "ad5227ca3259c6175465fb15",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581068.htm",
-    "title": "SK海力士HBM混合键合技术开发遇阻 三星或在下一代高带宽内存竞争中暂时领先",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "810b36fec64d38108c43f372",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581068.htm",
-    "title": "SK海力士HBM混合键合技术开发遇阻 三星或在下一代高带宽内存竞争中暂时领先",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "e85b9e2ad448ed75ecf99831",
-    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/",
-    "title": "NVIDIA、微软利用 RTX Spark 和 AI Agent 开启 Windows PC 的新篇章",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "239d259cb87f11462c9b6bc3",
-    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/",
-    "title": "NVIDIA、微软利用 RTX Spark 和 AI Agent 开启 Windows PC 的新篇章",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "739bf6f42413aef2ef845939",
-    "url": "https://news.mydrivers.com/1/1155/1155737.htm",
-    "title": "Surface与Macbook正面交锋",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "36d60ce8c7f31277f8cfa1a3",
-    "url": "https://news.mydrivers.com/1/1155/1155737.htm",
-    "title": "Surface与Macbook正面交锋",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "983454a74c1d98e9c4a8dcbf",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-08/doc-iniunmim4354579.shtml",
-    "title": "国盛证券：全球化工行业资产开支见顶 地缘冲突加速周期复苏",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "6b44cf3926144b042d872202",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-08/doc-iniunmim4354579.shtml",
-    "title": "国盛证券：全球化工行业资产开支见顶 地缘冲突加速周期复苏",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "ef6b0082d97d169cc2801e68",
-    "url": "https://news.mydrivers.com/1/1155/1155738.htm",
-    "title": "同比翻8倍 1个季度利润超800亿美元！三星发财报：还会对内存涨价 手机PC等遭殃",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "7423793f39bc785536d062d1",
-    "url": "https://news.mydrivers.com/1/1155/1155738.htm",
-    "title": "同比翻8倍 1个季度利润超800亿美元！三星发财报：还会对内存涨价 手机PC等遭殃",
-    "source": "快科技",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "4dbe5a128c1c7311efc73f5b",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-08/doc-iniunezm7707995.shtml",
-    "title": "国盛证券：AI算力催生电力缺口 燃机景气周期下国内产业链迎发展良机",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "d2d97eab6862067e1c199981",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-08/doc-iniunezm7707995.shtml",
-    "title": "国盛证券：AI算力催生电力缺口 燃机景气周期下国内产业链迎发展良机",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "2290bdfeed5df62af8d7ee76",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581084.htm",
-    "title": "OpenAI称青少年平均每天使用ChatGPT不足15分钟 但安全风险担忧仍在升温",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "7f965508d6dc0511d7bf26cb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581084.htm",
-    "title": "OpenAI称青少年平均每天使用ChatGPT不足15分钟 但安全风险担忧仍在升温",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "f213b8d3eadf23cd6b0caaf2",
-    "url": "https://www.theverge.com/tech/1007147/microsoft-surface-laptop-ultra-windows-event-everything-announced",
-    "title": "微软 Surface Laptop Ultra 活动中宣布的所有内容",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "ebfb6d89561601f5f7ff56ef",
-    "url": "https://www.theverge.com/tech/1007147/microsoft-surface-laptop-ultra-windows-event-everything-announced",
-    "title": "微软 Surface Laptop Ultra 活动中宣布的所有内容",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "21dc1b92a61f105a1b64a9a9",
-    "url": "https://www.theverge.com/tech/1006915/microsoft-surface-rtx-spark-dev-box-preorder",
-    "title": "Surface RTX Spark Dev Box 现已开放预订，价格为 5,999 美元",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "e5269cd5576db382ff24a8fb",
-    "url": "https://www.theverge.com/tech/1006915/microsoft-surface-rtx-spark-dev-box-preorder",
-    "title": "Surface RTX Spark Dev Box 现已开放预订，价格为 5,999 美元",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "425bca3a0113246aaa2b9511",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581086.htm",
-    "title": "微软Surface Laptop Ultra开启预售：搭载RTX Spark 本地可运行1200亿参数AI模型",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "94b764373b72bad1bd360717",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581086.htm",
-    "title": "微软Surface Laptop Ultra开启预售：搭载RTX Spark 本地可运行1200亿参数AI模型",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "6faf85aa953110ac036f7de6",
-    "url": "https://www.ithome.com/1/010/329.htm",
-    "title": "10 年内预估仅 5%：诺奖经济学家背书，AI 不会大规模抢走你的饭碗",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "b3e6f21a16d8c8fa3cecf903",
-    "url": "https://www.ithome.com/1/010/329.htm",
-    "title": "10 年内预估仅 5%：诺奖经济学家背书，AI 不会大规模抢走你的饭碗",
-    "source": "IT之家",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "5de24d2d123c16a7c6170115",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581094.htm",
-    "title": "微软发布Surface RTX Spark Dev Box 面向AI开发者的小型工作站",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "49486ab6a2b3963230fa08b3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581094.htm",
-    "title": "微软发布Surface RTX Spark Dev Box 面向AI开发者的小型工作站",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "873f832a3c9053e30d9be43c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581074.htm",
-    "title": "微软AI负责人称未来十年仅约5%人类工作将被取代 岗位消失担忧被指被夸大",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "a5aa81ae37fed819f952e87f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581074.htm",
-    "title": "微软AI负责人称未来十年仅约5%人类工作将被取代 岗位消失担忧被指被夸大",
-    "source": "cnBeta",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "c96588102c703e9787a2d8f5",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042713.html",
-    "title": "逐际动力发布搭载国产电子架构的人形机器人",
-    "source": "中国证券报",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "b179d9d97fc7ef4c261212a4",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/09/30/detail_2026093010042713.html",
-    "title": "逐际动力发布搭载国产电子架构的人形机器人",
-    "source": "中国证券报",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "0fa3321a42ce9d9585745686",
-    "url": "https://techcrunch.com/2026/10/07/microsoft-releases-new-nvidia-chip-ai-pcs-with-revamped-windows-11/",
-    "title": "微软发布新的 Nvidia 芯片 AI PC，搭载改进的 Windows 11",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "eb62d3369554191b691756ab",
-    "url": "https://techcrunch.com/2026/10/07/microsoft-releases-new-nvidia-chip-ai-pcs-with-revamped-windows-11/",
-    "title": "微软发布新的 Nvidia 芯片 AI PC，搭载改进的 Windows 11",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "c153ead68f31a7bb8087e175",
-    "url": "https://techcrunch.com/2026/10/07/get-hands-on-the-full-lineup-of-interactive-roundtables-at-techcrunch-disrupt-2026/",
-    "title": "亲身实践：TechCrunch Disrupt 2026 上的完整互动圆桌会议阵容",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "14e7e8fa9a00b3443b79236a",
-    "url": "https://techcrunch.com/2026/10/07/get-hands-on-the-full-lineup-of-interactive-roundtables-at-techcrunch-disrupt-2026/",
-    "title": "亲身实践：TechCrunch Disrupt 2026 上的完整互动圆桌会议阵容",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "3c6644f5f3111c40418a3d4c",
-    "url": "https://www.theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence",
-    "title": "微软正在为 Copilot 提供对 Windows 和文件的更多控制权",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "67a22da8523e8ac4d250c514",
-    "url": "https://www.theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence",
-    "title": "微软正在为 Copilot 提供对 Windows 和文件的更多控制权",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "661f64ddb5f472a2675ed75a",
-    "url": "https://openai.com/index/teens-learn-and-plan",
-    "title": "帮助青少年学习、规划和塑造人工智能的未来",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "7aa8a0256b0cf395604eb02c",
-    "url": "https://openai.com/index/teens-learn-and-plan",
-    "title": "帮助青少年学习、规划和塑造人工智能的未来",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "4e324623ab7ca6fee0e14241",
-    "url": "https://openai.com/index/radisson",
-    "title": "丽笙酒店集团将酒店发现带入 ChatGPT",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "fd1a9d15af2b0354ac0597e0",
-    "url": "https://openai.com/index/radisson",
-    "title": "丽笙酒店集团将酒店发现带入 ChatGPT",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "5ff7eb3ed8e16f02c67e25e7",
-    "url": "https://techcrunch.com/2026/10/07/openais-alexander-embiricos-is-coming-to-techcrunch-disrupt-2026-days-after-the-launch-of-dots/",
-    "title": "OpenAI 的 Alexander Embiricos 将出席 TechCrunch Disrupt 2026——Dots 推出几天后",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
-    "id": "76a70ce4fd0b1fba8575dfcd",
-    "url": "https://techcrunch.com/2026/10/07/openais-alexander-embiricos-is-coming-to-techcrunch-disrupt-2026-days-after-the-launch-of-dots/",
-    "title": "OpenAI 的 Alexander Embiricos 将出席 TechCrunch Disrupt 2026——Dots 推出几天后",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-08T08:23:21.912943+08:00"
-  },
-  {
     "id": "415d1d451f4841a7e70a34ff",
     "url": "https://www.ithome.com/1/010/716.htm",
     "title": "格芯与台积电签署 20 亿美元协议，在美国建立首个硅中介层生产基地",
@@ -2910,5 +2546,369 @@
     "title": "人工智能竞赛重新开始",
     "source": "The Verge AI",
     "sent_at": "2026-10-15T07:10:19.038360+08:00"
+  },
+  {
+    "id": "812ddbcb22ed7e3a067b78c5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582416.htm",
+    "title": "英伟达与思科推出新一代高速光模块USFP 单通道速率达400Gbps",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "5a1715eedc8d6966bf4869ba",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582416.htm",
+    "title": "英伟达与思科推出新一代高速光模块USFP 单通道速率达400Gbps",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "42bb20f22df0da20af48125b",
+    "url": "https://www.ifanr.com/1684374?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜iPhone Duo完成大模型备案，有望12月上线/企业微信与WorkBuddy打通/OPPO与Manus官宣合作",
+    "source": "爱范儿",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "d69cf862f9b98b99ad5aea51",
+    "url": "https://www.ifanr.com/1684374?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜iPhone Duo完成大模型备案，有望12月上线/企业微信与WorkBuddy打通/OPPO与Manus官宣合作",
+    "source": "爱范儿",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "b66c31af974929fccbb1c3ff",
+    "url": "https://www.ithome.com/1/013/679.htm",
+    "title": "英伟达发布 1200 亿参数大模型 Nemotron 3.5 Super VL：单 GPU 智能体任务吞吐量最高提升 5 倍，74B 版本压缩至 24GB",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "d94215fd204eff9d67e03a0b",
+    "url": "https://www.ithome.com/1/013/679.htm",
+    "title": "英伟达发布 1200 亿参数大模型 Nemotron 3.5 Super VL：单 GPU 智能体任务吞吐量最高提升 5 倍，74B 版本压缩至 24GB",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "8392bc7411ee81f720283874",
+    "url": "https://www.ithome.com/1/013/669.htm",
+    "title": "SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "c97dbef3a6b19b99ca83bf18",
+    "url": "https://www.ithome.com/1/013/669.htm",
+    "title": "SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "f859d8a146a9e58ab9cd2f1b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582392.htm",
+    "title": "英伟达发布Nemotron 3.5系列模型 1200亿参数旗舰与轻量级边缘AI同步亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "0c6c09d5c62d15565de3483f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582392.htm",
+    "title": "英伟达发布Nemotron 3.5系列模型 1200亿参数旗舰与轻量级边缘AI同步亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "476a31b9e1342fcc203e589b",
+    "url": "https://news.mydrivers.com/1/1157/1157853.htm",
+    "title": "英伟达做了个芯片 把CPU和GPU的活都干了？",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "fd7dac992362d5ad889d2f9e",
+    "url": "https://news.mydrivers.com/1/1157/1157853.htm",
+    "title": "英伟达做了个芯片 把CPU和GPU的活都干了？",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "727996d5b47bbb2aae717c3a",
+    "url": "https://news.mydrivers.com/1/1157/1157855.htm",
+    "title": "国内一半AI算力被指在造爽剧！真正用于研发的只有15%",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "5817634d8451814d002a3b6d",
+    "url": "https://news.mydrivers.com/1/1157/1157855.htm",
+    "title": "国内一半AI算力被指在造爽剧！真正用于研发的只有15%",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "ae8722ba0ca8dfbc70fbe7ef",
+    "url": "https://news.mydrivers.com/1/1157/1157840.htm",
+    "title": "Q3全球智能手机出货量同比暴跌22% 创历史最大降幅",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "1fdf584fa2841c25714fefe0",
+    "url": "https://news.mydrivers.com/1/1157/1157840.htm",
+    "title": "Q3全球智能手机出货量同比暴跌22% 创历史最大降幅",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "6d90532bddfcab85fd3c76dd",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-16/doc-inivkfvy1502642.shtml",
+    "title": "电子布价格涨势延续，高端产能有望释放",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "683a2f74f7e8f1c02509a087",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-16/doc-inivkfvy1502642.shtml",
+    "title": "电子布价格涨势延续，高端产能有望释放",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "b7e6e91e4028317e604e2503",
+    "url": "https://www.theverge.com/tech/1011996/microsoft-windows-rtx-spark-platform-changes-notepad",
+    "title": "如何针对 Nvidia 的 RTX Spark 笔记本电脑优化 Windows",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "a7fbb6d3c577120307f6d0c2",
+    "url": "https://www.theverge.com/tech/1011996/microsoft-windows-rtx-spark-platform-changes-notepad",
+    "title": "如何针对 Nvidia 的 RTX Spark 笔记本电脑优化 Windows",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "db39ea03b2c2a476d87c965d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582398.htm",
+    "title": "​传闻称英特尔GPU D系列将推出512GB超大显存版本 面向AI推理市场竞争升级",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "ed6a434c7a9ecbc3fd6f84d3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582398.htm",
+    "title": "​传闻称英特尔GPU D系列将推出512GB超大显存版本 面向AI推理市场竞争升级",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "a69ac69d1cabd28901dd72fd",
+    "url": "https://www.tmtpost.com/8170161.html",
+    "title": "Agent热潮带火端侧AI，“奇点时刻”还有多远？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "e060580410d3d1a1c3c190d4",
+    "url": "https://www.tmtpost.com/8170161.html",
+    "title": "Agent热潮带火端侧AI，“奇点时刻”还有多远？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "fe22aa9aabe470fa5812bcbc",
+    "url": "https://www.tmtpost.com/8168901.html",
+    "title": "由盈转亏，云深处IPO依旧全靠机器狗",
+    "source": "钛媒体",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "b8300b922d98b49c7fa8b7c2",
+    "url": "https://www.tmtpost.com/8168901.html",
+    "title": "由盈转亏，云深处IPO依旧全靠机器狗",
+    "source": "钛媒体",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "1ba83135e9c2e3f090427539",
+    "url": "https://news.mydrivers.com/1/1157/1157845.htm",
+    "title": "人形机器人最尴尬的事：长了一双腿 却只能定住干活",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "1a4ef9647f9c9e64b58ca4a0",
+    "url": "https://news.mydrivers.com/1/1157/1157845.htm",
+    "title": "人形机器人最尴尬的事：长了一双腿 却只能定住干活",
+    "source": "快科技",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "1e3de642c4b4575115945da9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582396.htm",
+    "title": "传英特尔代工业务获多家科技公司订单 客户名单与金额尚未获官方证实",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "60d2c358fc40010bc9b04ffb",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582396.htm",
+    "title": "传英特尔代工业务获多家科技公司订单 客户名单与金额尚未获官方证实",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "d05b65a19b41aa58c0235fd8",
+    "url": "https://www.solidot.org/story?sid=85616",
+    "title": "美国八个州起诉 OpenAI 称 ChatGPT 伤害年轻用户",
+    "source": "Solidot",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "d172f670865209731968efb5",
+    "url": "https://www.solidot.org/story?sid=85616",
+    "title": "美国八个州起诉 OpenAI 称 ChatGPT 伤害年轻用户",
+    "source": "Solidot",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "0c8b4090ebe39cc80c14337c",
+    "url": "https://www.ithome.com/1/013/661.htm",
+    "title": "黄仁勋：英伟达在 AI 安全领域必须与中国企业合作",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "1c5649b84034959fcda7af13",
+    "url": "https://www.ithome.com/1/013/661.htm",
+    "title": "黄仁勋：英伟达在 AI 安全领域必须与中国企业合作",
+    "source": "IT之家",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "536a227aa1df76cbed10e38c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582422.htm",
+    "title": "RTX 5090从NVIDIA官方商城下架 引发停产与新品接替猜测",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "94698824cb310c139f47ae86",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582422.htm",
+    "title": "RTX 5090从NVIDIA官方商城下架 引发停产与新品接替猜测",
+    "source": "cnBeta",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "46e7cecee360222aa2134f6b",
+    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/",
+    "title": "从头开始：庆祝 NVIDIA RTX Spark 的发布",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "2c7ed26272bd5f0d33f9273c",
+    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/",
+    "title": "从头开始：庆祝 NVIDIA RTX Spark 的发布",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "b655aadac97a31177c2f3953",
+    "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+    "title": "从数据中心到桌面的开放：NVIDIA 以最高效率的 Super VL 和 Bolt 型号扩展了 Nemotron 系列",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "8a2bf1e61e916997033f03cb",
+    "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+    "title": "从数据中心到桌面的开放：NVIDIA 以最高效率的 Super VL 和 Bolt 型号扩展了 Nemotron 系列",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "a46b27b5ab6e070de1884594",
+    "url": "https://newsroom.amd.com/news/ee-times-interview-mark-papermaster-future-a-video/",
+    "title": "EE Times 采访：Mark Papermaster 谈人工智能和半导体创新的未来（视频）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "4403c782844696c78c50f57f",
+    "url": "https://newsroom.amd.com/news/ee-times-interview-mark-papermaster-future-a-video/",
+    "title": "EE Times 采访：Mark Papermaster 谈人工智能和半导体创新的未来（视频）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "efd79f8f5d3d6f6bc420504a",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/",
+    "title": "拨号云端：NVIDIA DLSS 4.5 控件现已登陆 GeForce",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "4f5c73591deb26836aeb02d6",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/",
+    "title": "拨号云端：NVIDIA DLSS 4.5 控件现已登陆 GeForce",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "fb231790bb312d5b8f0e8281",
+    "url": "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/",
+    "title": "NVIDIA 通过开放学习资源、协作和计算扩大欧洲科学界对先进技术的获取",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "567cc0b67f2e69b65e372560",
+    "url": "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/",
+    "title": "NVIDIA 通过开放学习资源、协作和计算扩大欧洲科学界对先进技术的获取",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "c46dcdda349de0a51015711c",
+    "url": "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/",
+    "title": "北欧和 NVIDIA 展示了一个地区致力于先进计算的可能性",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "74562b9fb6abe20a14f7a377",
+    "url": "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/",
+    "title": "北欧和 NVIDIA 展示了一个地区致力于先进计算的可能性",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "f2f6f0e7a83f8ae6ffd92065",
+    "url": "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
+    "title": "亚马逊设备主管 Panos Panay 看到了人工智能设备取代使用应用程序的未来",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "95aaa1c7ce7ac586c7b69fc2",
+    "url": "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
+    "title": "亚马逊设备主管 Panos Panay 看到了人工智能设备取代使用应用程序的未来",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "e407e4438cc9c69dbc4659d9",
+    "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
+    "title": "亚马逊 Bee 推出两款新个人 AI 设备，起价 75 美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "2d2e6736526505d4a5fd20b6",
+    "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
+    "title": "亚马逊 Bee 推出两款新个人 AI 设备，起价 75 美元",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-16T07:10:20.203700+08:00"
   }
 ]
