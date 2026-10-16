@@ -1,369 +1,5 @@
 [
   {
-    "id": "415d1d451f4841a7e70a34ff",
-    "url": "https://www.ithome.com/1/010/716.htm",
-    "title": "格芯与台积电签署 20 亿美元协议，在美国建立首个硅中介层生产基地",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "c9010401093e6682c93f7e39",
-    "url": "https://www.ithome.com/1/010/716.htm",
-    "title": "格芯与台积电签署 20 亿美元协议，在美国建立首个硅中介层生产基地",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "d9a4cdc6dae6fb3590a1aa6e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581272.htm",
-    "title": "AMD CEO苏姿丰近日再次访问韩国 与三星电子及SK海力士高层展开会谈",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "94d5454fea4e764b5e764e4c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581272.htm",
-    "title": "AMD CEO苏姿丰近日再次访问韩国 与三星电子及SK海力士高层展开会谈",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "5bd1541ecf798825dbbd8c23",
-    "url": "https://www.solidot.org/story?sid=85551",
-    "title": "美国男子因利用 AI 生成音乐和机器人账号欺诈播放被判 18 个月",
-    "source": "Solidot",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "bd50c6636a8c5a91c1241430",
-    "url": "https://www.solidot.org/story?sid=85551",
-    "title": "美国男子因利用 AI 生成音乐和机器人账号欺诈播放被判 18 个月",
-    "source": "Solidot",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "8345326138dd5c53cc117ccc",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-09/doc-iniuqiyp4100932.shtml",
-    "title": "AI债务狂潮重创科技债，交易员急于重新定价风险",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "0748d4625324cec816b7ba36",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-09/doc-iniuqiyp4100932.shtml",
-    "title": "AI债务狂潮重创科技债，交易员急于重新定价风险",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "dfefb456726956fbd06c562b",
-    "url": "https://www.ithome.com/1/010/719.htm",
-    "title": "铠侠首款 EDSFF E1.L 外形规格固态硬盘 LD4 发布，采用 BiCS8 QLC 闪存",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "3954a97b347eb39bc6035df5",
-    "url": "https://www.ithome.com/1/010/719.htm",
-    "title": "铠侠首款 EDSFF E1.L 外形规格固态硬盘 LD4 发布，采用 BiCS8 QLC 闪存",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "4e4b1fd54280472d25622216",
-    "url": "https://www.tmtpost.com/8161196.html",
-    "title": "数据中心装不下AI的全部野心了",
-    "source": "钛媒体",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "d4c485cbef98ad8060bb9622",
-    "url": "https://www.tmtpost.com/8161196.html",
-    "title": "数据中心装不下AI的全部野心了",
-    "source": "钛媒体",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "cc2b33a9e1fb2dbe59a3cf1c",
-    "url": "https://www.ithome.com/1/010/737.htm",
-    "title": "余承东：未来肯定会有更多华为手机采用基于韬定律的逻辑折叠芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "f8f1206e31d5b064b1573cc8",
-    "url": "https://www.ithome.com/1/010/737.htm",
-    "title": "余承东：未来肯定会有更多华为手机采用基于韬定律的逻辑折叠芯片",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "7186a46adf6b4ec03737eeb5",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581256.htm",
-    "title": "Google发布Gemini Agent 从聊天助手迈向“数字员工”",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "44c30633b46132abfbdfe9dc",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581256.htm",
-    "title": "Google发布Gemini Agent 从聊天助手迈向“数字员工”",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "9f3d1ef99adc36d69910f6ab",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-09/doc-iniuqiym7330548.shtml",
-    "title": "科创板公司逐步迈入 创新成果“兑现期”",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "55f7464103b0676df2be7e02",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-09/doc-iniuqiym7330548.shtml",
-    "title": "科创板公司逐步迈入 创新成果“兑现期”",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "a673afb367464a0e383a0db2",
-    "url": "https://www.stcn.com/article/detail/4208941.html",
-    "title": "算力需求驱动技术迭代 光通信公司多路径掘金产业链上游",
-    "source": "证券时报",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "f8b98747be16bfbd4ded326d",
-    "url": "https://www.stcn.com/article/detail/4208941.html",
-    "title": "算力需求驱动技术迭代 光通信公司多路径掘金产业链上游",
-    "source": "证券时报",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "897eead1cb39ff59431e3006",
-    "url": "https://news.mydrivers.com/1/1156/1156041.htm",
-    "title": "知名分析师重出江湖：公布2027年五大首选科技股 看好“英伟达生态”",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "8fa2c7990a2b59b127923b57",
-    "url": "https://news.mydrivers.com/1/1156/1156041.htm",
-    "title": "知名分析师重出江湖：公布2027年五大首选科技股 看好“英伟达生态”",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "ed3dda42df46118b9447d346",
-    "url": "https://www.ithome.com/1/010/715.htm",
-    "title": "亚马逊发布 Alexa Tablet 平板电脑：接替 Fire Tablet，全面支持 Alexa+ AI",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "5e49840628e924e8ce2aa1a1",
-    "url": "https://www.ithome.com/1/010/715.htm",
-    "title": "亚马逊发布 Alexa Tablet 平板电脑：接替 Fire Tablet，全面支持 Alexa+ AI",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "5beef147a7815df463331e9f",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "234c6fd56330798891d52de6",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "41f0eae1d6acac4461fbb207",
-    "url": "https://techcrunch.com/2026/10/08/hear-from-ambrosia-energy-and-bloom-energy-execs-on-where-the-ai-infrastructure-boom-is-creating-opportunity-at-disrupt-2026/",
-    "title": "在 TechCrunch Disrupt 2026 上聆听 Ambrosia Energy 和 Bloom Energy 高管讲述人工智能基础设施热潮在哪些方面创造机遇",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "06b544875a88e79ef983dd83",
-    "url": "https://techcrunch.com/2026/10/08/hear-from-ambrosia-energy-and-bloom-energy-execs-on-where-the-ai-infrastructure-boom-is-creating-opportunity-at-disrupt-2026/",
-    "title": "在 TechCrunch Disrupt 2026 上聆听 Ambrosia Energy 和 Bloom Energy 高管讲述人工智能基础设施热潮在哪些方面创造机遇",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "b845c33d288cbe8f7b9ae626",
-    "url": "https://www.tmtpost.com/8160992.html",
-    "title": "比肩存储，造船超级周期还能走多远？",
-    "source": "钛媒体",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "02011675caa39325435601bd",
-    "url": "https://www.tmtpost.com/8160992.html",
-    "title": "比肩存储，造船超级周期还能走多远？",
-    "source": "钛媒体",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "f9a7aef6fe26dff8a0497b4d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581292.htm",
-    "title": "加州要求REK停止未经批准的人机格斗赛 纯机器人赛事未被明确叫停",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "5a287705beeff864512d0366",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1581292.htm",
-    "title": "加州要求REK停止未经批准的人机格斗赛 纯机器人赛事未被明确叫停",
-    "source": "cnBeta",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "78be953422f062db2b54eb40",
-    "url": "https://www.ithome.com/1/010/722.htm",
-    "title": "酷冷至尊 V8 ACE 3DHP 风冷新增银白款，价格维持 699 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "56b6247129e72102330ae9f3",
-    "url": "https://www.ithome.com/1/010/722.htm",
-    "title": "酷冷至尊 V8 ACE 3DHP 风冷新增银白款，价格维持 699 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "67cc8266a5bfae5e877cc250",
-    "url": "https://news.mydrivers.com/1/1156/1156047.htm",
-    "title": "马斯克对芯片产业再出新构想：提议台积电租赁自家Terafab晶圆厂",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "dbac0775ab785f0361f837ed",
-    "url": "https://news.mydrivers.com/1/1156/1156047.htm",
-    "title": "马斯克对芯片产业再出新构想：提议台积电租赁自家Terafab晶圆厂",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "db7b9e6fe248e3146f87743a",
-    "url": "https://openai.com/index/oracle",
-    "title": "Oracle 如何利用 ChatGPT 和 Codex 将几天的工作变成几分钟",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "f0fb141267e07aa7c4f4e7d6",
-    "url": "https://openai.com/index/oracle",
-    "title": "Oracle 如何利用 ChatGPT 和 Codex 将几天的工作变成几分钟",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "848e78ada1650233bf2bf672",
-    "url": "https://newsroom.amd.com/news/lisa-su-national-medal-science/",
-    "title": "AMD 首席执行官苏姿丰 (Lisa Su) 荣获国家科学奖章",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "3fbd3dfd3a6c84370776a0cb",
-    "url": "https://newsroom.amd.com/news/lisa-su-national-medal-science/",
-    "title": "AMD 首席执行官苏姿丰 (Lisa Su) 荣获国家科学奖章",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "98600349b380e04f02d04aa3",
-    "url": "https://news.mydrivers.com/1/1156/1156048.htm",
-    "title": "黄仁勋力挺特朗普创世纪计划！英伟达承诺五年投入10亿美元",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "15d0db90ddfd9924fba55fec",
-    "url": "https://news.mydrivers.com/1/1156/1156048.htm",
-    "title": "黄仁勋力挺特朗普创世纪计划！英伟达承诺五年投入10亿美元",
-    "source": "快科技",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "34de0981eaae0131b15c4a8a",
-    "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
-    "title": "谷歌为 Gemini 带来代理人工智能，从企业开始",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "b971ae524e87153f0d86fe25",
-    "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
-    "title": "谷歌为 Gemini 带来代理人工智能，从企业开始",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "4559be598a797f207de1f036",
-    "url": "https://www.theverge.com/podcast/1007408/meta-muse-openai-dots-ai-agent-race-privacy-free",
-    "title": "你能相信 Meta 的 Muse 或 OpenAI 的 Dots 来掌控你的生活吗？",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "b38387a5cb9b437a2e4be5fb",
-    "url": "https://www.theverge.com/podcast/1007408/meta-muse-openai-dots-ai-agent-race-privacy-free",
-    "title": "你能相信 Meta 的 Muse 或 OpenAI 的 Dots 来掌控你的生活吗？",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "855092fba1df7e8a668bec1b",
-    "url": "https://openai.com/index/pollo-ai",
-    "title": "Pollo AI 通过 OpenAI 将创意转化为活动",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "fe7821cd63b37d060ce6eafb",
-    "url": "https://openai.com/index/pollo-ai",
-    "title": "Pollo AI 通过 OpenAI 将创意转化为活动",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "d9e485b409fe8517ac6e3a5b",
-    "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
-    "title": "破坏人工智能支持的“假面”操作",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "efc60b6512286627d3c782ee",
-    "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
-    "title": "破坏人工智能支持的“假面”操作",
-    "source": "OpenAI News",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "0d8c74eec04dc0baad67974a",
-    "url": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
-    "title": "被解雇的 OpenAI 安全研究人员对不当行为指控提出异议，警告会产生寒蝉效应",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
-    "id": "34a00fe55600b5028ec55637",
-    "url": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
-    "title": "被解雇的 OpenAI 安全研究人员对不当行为指控提出异议，警告会产生寒蝉效应",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-09T07:10:21.488532+08:00"
-  },
-  {
     "id": "9d0c70f4382e48ac6b71dcdd",
     "url": "https://www.cnbeta.com.tw/articles/tech/1581424.htm",
     "title": "分析师：英伟达或将在2028年下半年采用英特尔Foveros封装技术",
@@ -2910,5 +2546,369 @@
     "title": "亚马逊 Bee 推出两款新个人 AI 设备，起价 75 美元",
     "source": "TechCrunch AI",
     "sent_at": "2026-10-16T07:10:20.203700+08:00"
+  },
+  {
+    "id": "b5afae6261a431d42773811f",
+    "url": "https://news.mydrivers.com/1/1158/1158180.htm",
+    "title": "美国报告称国产4F2内存是纸老虎：高估了影响 市场反应过度",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8084f335f8e6fa222e74c404",
+    "url": "https://news.mydrivers.com/1/1158/1158180.htm",
+    "title": "美国报告称国产4F2内存是纸老虎：高估了影响 市场反应过度",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "d8a238b3a2e10673713ff15b",
+    "url": "https://news.mydrivers.com/1/1158/1158172.htm",
+    "title": "搭载英伟达RTX Spark N1X！全球首款AI智能体PC华硕ProArt创16开售：35999元起",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "b918204eb6c8b4bbc0ee1b1c",
+    "url": "https://news.mydrivers.com/1/1158/1158172.htm",
+    "title": "搭载英伟达RTX Spark N1X！全球首款AI智能体PC华硕ProArt创16开售：35999元起",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "1429d3a5e7adbfab1038df02",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-17/doc-inivnrax8198439.shtml",
+    "title": "CoreWeave单周暴跌25% 凸显AI交易中恐惧与贪婪角力",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8b894e187fe9529ed802df69",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-17/doc-inivnrax8198439.shtml",
+    "title": "CoreWeave单周暴跌25% 凸显AI交易中恐惧与贪婪角力",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "2ed7406bd5709a7e85b2627d",
+    "url": "https://news.mydrivers.com/1/1158/1158181.htm",
+    "title": "又创历史新高！当AI科技盛宴降温 可口可乐迎来高光时刻",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "59dc58719a8a18cbac3728cd",
+    "url": "https://news.mydrivers.com/1/1158/1158181.htm",
+    "title": "又创历史新高！当AI科技盛宴降温 可口可乐迎来高光时刻",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "54ebdfe79863725a246639b5",
+    "url": "https://www.theverge.com/tech/1012748/nvidia-rtx-spark-windows-arm-laptops-asus-hp-lenovo-impressions",
+    "title": "RTX Spark 一周：我们使用 Nvidia 新款笔记本电脑学到的一切",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "19af3401bee71d5f0b5cfff6",
+    "url": "https://www.theverge.com/tech/1012748/nvidia-rtx-spark-windows-arm-laptops-asus-hp-lenovo-impressions",
+    "title": "RTX Spark 一周：我们使用 Nvidia 新款笔记本电脑学到的一切",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "768f6af7f6abb6999396ca4d",
+    "url": "https://www.tmtpost.com/8170590.html",
+    "title": "商用机器人公司值得更高估值",
+    "source": "钛媒体",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "9c2c975f5052aebf1740c3fd",
+    "url": "https://www.tmtpost.com/8170590.html",
+    "title": "商用机器人公司值得更高估值",
+    "source": "钛媒体",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8c6d30180e046a3246aaf97f",
+    "url": "https://www.ithome.com/1/014/168.htm",
+    "title": "长鑫科技 2026 年前三季度预计归母净利润 1310~1325 亿元，同比扭亏为盈",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "5970523ad1b55ed607b13f09",
+    "url": "https://www.ithome.com/1/014/168.htm",
+    "title": "长鑫科技 2026 年前三季度预计归母净利润 1310~1325 亿元，同比扭亏为盈",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "2ee487acb00f6c130a852819",
+    "url": "https://www.ithome.com/1/014/157.htm",
+    "title": "苹果首款折叠屏手机 iPhone Duo 预约火爆，官网排到明年发货",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "bc3a097816c6c34055decadf",
+    "url": "https://www.ithome.com/1/014/157.htm",
+    "title": "苹果首款折叠屏手机 iPhone Duo 预约火爆，官网排到明年发货",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "93078745cd112df43ee4cc0b",
+    "url": "https://www.ithome.com/1/014/153.htm",
+    "title": "德明利 2026 年前三季度预计归母净利润 86.5~89.5 亿元，预计同比增长 32046.52%~33154.49%",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "25885875768cb99440525fda",
+    "url": "https://www.ithome.com/1/014/153.htm",
+    "title": "德明利 2026 年前三季度预计归母净利润 86.5~89.5 亿元，预计同比增长 32046.52%~33154.49%",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "cdfa9f021be6121f1550d70b",
+    "url": "https://www.solidot.org/story?sid=85631",
+    "title": "微软声称 Windows 11 显著改进了 8GB 内存下的性能",
+    "source": "Solidot",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "eca5d96cf26c1a1c7393f2b2",
+    "url": "https://www.solidot.org/story?sid=85631",
+    "title": "微软声称 Windows 11 显著改进了 8GB 内存下的性能",
+    "source": "Solidot",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8ade302b257b7f42e5fd6ed0",
+    "url": "https://www.ithome.com/1/014/182.htm",
+    "title": "FADU 发布全球首款文件语义固态硬盘，支持加速器直接访问",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "aa4cc7867f6f5e3fa91f3fa1",
+    "url": "https://www.ithome.com/1/014/182.htm",
+    "title": "FADU 发布全球首款文件语义固态硬盘，支持加速器直接访问",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "f24349452c079a44dcc3f4b3",
+    "url": "https://www.tmtpost.com/8171361.html",
+    "title": "新旧物种交手，机器人小店“吃”掉便利店的黄金周",
+    "source": "钛媒体",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "617da24329b0d54130639b5b",
+    "url": "https://www.tmtpost.com/8171361.html",
+    "title": "新旧物种交手，机器人小店“吃”掉便利店的黄金周",
+    "source": "钛媒体",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "57617768f88c770acd821d4c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582564.htm",
+    "title": "微软推出Copilot for Legal 面向法律团队开放20多项专用AI技能",
+    "source": "cnBeta",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "cac3aaa89b028263efd18603",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1582564.htm",
+    "title": "微软推出Copilot for Legal 面向法律团队开放20多项专用AI技能",
+    "source": "cnBeta",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "16ed4900b6fcd244ed24d93a",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-17/doc-inivnraw1415325.shtml",
+    "title": "美国最大电网运营商称温和天气下的电力紧急状态正成为新常态",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8a57ef876ee096011dc3f365",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-17/doc-inivnraw1415325.shtml",
+    "title": "美国最大电网运营商称温和天气下的电力紧急状态正成为新常态",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "5a99923c87c9ee65dda11a8d",
+    "url": "https://www.cnstock.com/topicDetail/129000",
+    "title": "佛光发电：为算力时代备好“电力底座”",
+    "source": "上海证券报",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "0a4a51293b9c59471e568dc9",
+    "url": "https://www.cnstock.com/topicDetail/129000",
+    "title": "佛光发电：为算力时代备好“电力底座”",
+    "source": "上海证券报",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "68b9f741f3df646ee4cfe16c",
+    "url": "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
+    "title": "一位 Nvidia 内部人士转型为风险投资家，探讨机器人技术尚未达到 ChatGPT 时刻的原因",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "732b7a12ff02328d15261466",
+    "url": "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
+    "title": "一位 Nvidia 内部人士转型为风险投资家，探讨机器人技术尚未达到 ChatGPT 时刻的原因",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "bd2b33f50b82d969ffaa0a39",
+    "url": "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
+    "title": "这位正在投资物理人工智能的 Nvidia 资深人士表示，物理人工智能不仅仅是机器人",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "a5df0995a6d0c1b9330c00d4",
+    "url": "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
+    "title": "这位正在投资物理人工智能的 Nvidia 资深人士表示，物理人工智能不仅仅是机器人",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "418ada75e5c98ce4cfc9a87d",
+    "url": "https://news.mydrivers.com/1/1158/1158197.htm",
+    "title": "英伟达RTX Spark PC首销火爆：开启Windows PC新序章",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "1cf5d8f04a709d1395a91c35",
+    "url": "https://news.mydrivers.com/1/1158/1158197.htm",
+    "title": "英伟达RTX Spark PC首销火爆：开启Windows PC新序章",
+    "source": "快科技",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "a421bfc00bfe3c0af70d75ab",
+    "url": "https://www.stcn.com/article/detail/4223266.html",
+    "title": "覆铜板龙头，业绩翻倍！主力资金最新动向曝光",
+    "source": "证券时报",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "83f2d115633c2cb421ba847a",
+    "url": "https://www.stcn.com/article/detail/4223266.html",
+    "title": "覆铜板龙头，业绩翻倍！主力资金最新动向曝光",
+    "source": "证券时报",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "75ff750ad51e997519f8ac7c",
+    "url": "https://www.ithome.com/1/014/189.htm",
+    "title": "微软发布 Win11 多预览通道新版更新：更新 XBOX 游戏界面，Windows Hello 自动调节亮度",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "910b930469a0bb28bc098505",
+    "url": "https://www.ithome.com/1/014/189.htm",
+    "title": "微软发布 Win11 多预览通道新版更新：更新 XBOX 游戏界面，Windows Hello 自动调节亮度",
+    "source": "IT之家",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "9e63539289a31c8631b61e2d",
+    "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+    "title": "Stack Overflow for Agents 使用 ChatGPT 插件使注册人数增加了三倍",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "a30297622a8672478301117f",
+    "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+    "title": "Stack Overflow for Agents 使用 ChatGPT 插件使注册人数增加了三倍",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "e07170025272d6f16433e736",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
+    "title": "ChatGPT 现在可以查看您的 Chrome 标签页",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "77e576ea62b749943956cb2e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
+    "title": "ChatGPT 现在可以查看您的 Chrome 标签页",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "fdd4c6f578d6ab89d343a0d6",
+    "url": "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
+    "title": "Replit 首席执行官表示不再与 Anthropic 合作",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "3b08b3f1a3f0a56571d680c3",
+    "url": "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
+    "title": "Replit 首席执行官表示不再与 Anthropic 合作",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "8ffbbf24c13a812ddef930fd",
+    "url": "https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/",
+    "title": "印度成为最新一个报告流氓人工智能代理活动的国家",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "614c8e92d795bee88bf1a3fc",
+    "url": "https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/",
+    "title": "印度成为最新一个报告流氓人工智能代理活动的国家",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "660063e865d4620d3bbd096c",
+    "url": "https://techcrunch.com/2026/10/16/replits-ceo-says-the-future-of-work-is-the-self-driving-company/",
+    "title": "Replit 首席执行官表示，工作的未来是“自动驾驶公司”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "2fc0fa34d2c91bfdbc598276",
+    "url": "https://techcrunch.com/2026/10/16/replits-ceo-says-the-future-of-work-is-the-self-driving-company/",
+    "title": "Replit 首席执行官表示，工作的未来是“自动驾驶公司”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "ca580b1475b7847a1b70cd0a",
+    "url": "https://www.theverge.com/tech/1012846/meta-business-terms-scrape-news-publishers",
+    "title": "Meta 的新条款可能允许它在新闻网站上免费训练人工智能",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
+  },
+  {
+    "id": "5dbf550178827923a5140218",
+    "url": "https://www.theverge.com/tech/1012846/meta-business-terms-scrape-news-publishers",
+    "title": "Meta 的新条款可能允许它在新闻网站上免费训练人工智能",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-17T06:59:46.178388+08:00"
   }
 ]
