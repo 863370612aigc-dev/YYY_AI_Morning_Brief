@@ -1,19 +1,6 @@
 [
   {
     "run_date": "2026-09-30",
-    "started_at": "2026-09-30T08:33:02.948100+08:00",
-    "finished_at": "2026-09-30T08:33:02.948550+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": []
-  },
-  {
-    "run_date": "2026-09-30",
     "started_at": "2026-09-30T09:13:40.715653+08:00",
     "finished_at": "2026-09-30T09:13:40.716131+08:00",
     "collected_count": 0,
@@ -1603,5 +1590,21 @@
     "force_refresh": false,
     "recipient": "450623238@qq.com,863370612aigc@gmail.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-10-22",
+    "started_at": "2026-10-22T07:10:19.459780+08:00",
+    "finished_at": "2026-10-22T07:12:42.792887+08:00",
+    "collected_count": 207,
+    "deduped_count": 77,
+    "selected_count": 26,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": [
+      "Solidot: HTTPSConnectionPool(host='www.solidot.org', port=443): Max retries exceeded with url: /index.rss (Caused by NewConnectionError(\"HTTPSConnection(host='www.solidot.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "Deduplicated 4 repeated item(s)."
+    ]
   }
 ]
