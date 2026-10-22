@@ -1,369 +1,5 @@
 [
   {
-    "id": "812ddbcb22ed7e3a067b78c5",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582416.htm",
-    "title": "英伟达与思科推出新一代高速光模块USFP 单通道速率达400Gbps",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "5a1715eedc8d6966bf4869ba",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582416.htm",
-    "title": "英伟达与思科推出新一代高速光模块USFP 单通道速率达400Gbps",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "42bb20f22df0da20af48125b",
-    "url": "https://www.ifanr.com/1684374?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜iPhone Duo完成大模型备案，有望12月上线/企业微信与WorkBuddy打通/OPPO与Manus官宣合作",
-    "source": "爱范儿",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "d69cf862f9b98b99ad5aea51",
-    "url": "https://www.ifanr.com/1684374?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜iPhone Duo完成大模型备案，有望12月上线/企业微信与WorkBuddy打通/OPPO与Manus官宣合作",
-    "source": "爱范儿",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "b66c31af974929fccbb1c3ff",
-    "url": "https://www.ithome.com/1/013/679.htm",
-    "title": "英伟达发布 1200 亿参数大模型 Nemotron 3.5 Super VL：单 GPU 智能体任务吞吐量最高提升 5 倍，74B 版本压缩至 24GB",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "d94215fd204eff9d67e03a0b",
-    "url": "https://www.ithome.com/1/013/679.htm",
-    "title": "英伟达发布 1200 亿参数大模型 Nemotron 3.5 Super VL：单 GPU 智能体任务吞吐量最高提升 5 倍，74B 版本压缩至 24GB",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "8392bc7411ee81f720283874",
-    "url": "https://www.ithome.com/1/013/669.htm",
-    "title": "SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "c97dbef3a6b19b99ca83bf18",
-    "url": "https://www.ithome.com/1/013/669.htm",
-    "title": "SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "f859d8a146a9e58ab9cd2f1b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582392.htm",
-    "title": "英伟达发布Nemotron 3.5系列模型 1200亿参数旗舰与轻量级边缘AI同步亮相",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "0c6c09d5c62d15565de3483f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582392.htm",
-    "title": "英伟达发布Nemotron 3.5系列模型 1200亿参数旗舰与轻量级边缘AI同步亮相",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "476a31b9e1342fcc203e589b",
-    "url": "https://news.mydrivers.com/1/1157/1157853.htm",
-    "title": "英伟达做了个芯片 把CPU和GPU的活都干了？",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "fd7dac992362d5ad889d2f9e",
-    "url": "https://news.mydrivers.com/1/1157/1157853.htm",
-    "title": "英伟达做了个芯片 把CPU和GPU的活都干了？",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "727996d5b47bbb2aae717c3a",
-    "url": "https://news.mydrivers.com/1/1157/1157855.htm",
-    "title": "国内一半AI算力被指在造爽剧！真正用于研发的只有15%",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "5817634d8451814d002a3b6d",
-    "url": "https://news.mydrivers.com/1/1157/1157855.htm",
-    "title": "国内一半AI算力被指在造爽剧！真正用于研发的只有15%",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "ae8722ba0ca8dfbc70fbe7ef",
-    "url": "https://news.mydrivers.com/1/1157/1157840.htm",
-    "title": "Q3全球智能手机出货量同比暴跌22% 创历史最大降幅",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "1fdf584fa2841c25714fefe0",
-    "url": "https://news.mydrivers.com/1/1157/1157840.htm",
-    "title": "Q3全球智能手机出货量同比暴跌22% 创历史最大降幅",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "6d90532bddfcab85fd3c76dd",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-16/doc-inivkfvy1502642.shtml",
-    "title": "电子布价格涨势延续，高端产能有望释放",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "683a2f74f7e8f1c02509a087",
-    "url": "https://finance.sina.com.cn/7x24/2026-10-16/doc-inivkfvy1502642.shtml",
-    "title": "电子布价格涨势延续，高端产能有望释放",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "b7e6e91e4028317e604e2503",
-    "url": "https://www.theverge.com/tech/1011996/microsoft-windows-rtx-spark-platform-changes-notepad",
-    "title": "如何针对 Nvidia 的 RTX Spark 笔记本电脑优化 Windows",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "a7fbb6d3c577120307f6d0c2",
-    "url": "https://www.theverge.com/tech/1011996/microsoft-windows-rtx-spark-platform-changes-notepad",
-    "title": "如何针对 Nvidia 的 RTX Spark 笔记本电脑优化 Windows",
-    "source": "The Verge AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "db39ea03b2c2a476d87c965d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582398.htm",
-    "title": "​传闻称英特尔GPU D系列将推出512GB超大显存版本 面向AI推理市场竞争升级",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "ed6a434c7a9ecbc3fd6f84d3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582398.htm",
-    "title": "​传闻称英特尔GPU D系列将推出512GB超大显存版本 面向AI推理市场竞争升级",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "a69ac69d1cabd28901dd72fd",
-    "url": "https://www.tmtpost.com/8170161.html",
-    "title": "Agent热潮带火端侧AI，“奇点时刻”还有多远？",
-    "source": "钛媒体",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "e060580410d3d1a1c3c190d4",
-    "url": "https://www.tmtpost.com/8170161.html",
-    "title": "Agent热潮带火端侧AI，“奇点时刻”还有多远？",
-    "source": "钛媒体",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "fe22aa9aabe470fa5812bcbc",
-    "url": "https://www.tmtpost.com/8168901.html",
-    "title": "由盈转亏，云深处IPO依旧全靠机器狗",
-    "source": "钛媒体",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "b8300b922d98b49c7fa8b7c2",
-    "url": "https://www.tmtpost.com/8168901.html",
-    "title": "由盈转亏，云深处IPO依旧全靠机器狗",
-    "source": "钛媒体",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "1ba83135e9c2e3f090427539",
-    "url": "https://news.mydrivers.com/1/1157/1157845.htm",
-    "title": "人形机器人最尴尬的事：长了一双腿 却只能定住干活",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "1a4ef9647f9c9e64b58ca4a0",
-    "url": "https://news.mydrivers.com/1/1157/1157845.htm",
-    "title": "人形机器人最尴尬的事：长了一双腿 却只能定住干活",
-    "source": "快科技",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "1e3de642c4b4575115945da9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582396.htm",
-    "title": "传英特尔代工业务获多家科技公司订单 客户名单与金额尚未获官方证实",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "60d2c358fc40010bc9b04ffb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582396.htm",
-    "title": "传英特尔代工业务获多家科技公司订单 客户名单与金额尚未获官方证实",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "d05b65a19b41aa58c0235fd8",
-    "url": "https://www.solidot.org/story?sid=85616",
-    "title": "美国八个州起诉 OpenAI 称 ChatGPT 伤害年轻用户",
-    "source": "Solidot",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "d172f670865209731968efb5",
-    "url": "https://www.solidot.org/story?sid=85616",
-    "title": "美国八个州起诉 OpenAI 称 ChatGPT 伤害年轻用户",
-    "source": "Solidot",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "0c8b4090ebe39cc80c14337c",
-    "url": "https://www.ithome.com/1/013/661.htm",
-    "title": "黄仁勋：英伟达在 AI 安全领域必须与中国企业合作",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "1c5649b84034959fcda7af13",
-    "url": "https://www.ithome.com/1/013/661.htm",
-    "title": "黄仁勋：英伟达在 AI 安全领域必须与中国企业合作",
-    "source": "IT之家",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "536a227aa1df76cbed10e38c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582422.htm",
-    "title": "RTX 5090从NVIDIA官方商城下架 引发停产与新品接替猜测",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "94698824cb310c139f47ae86",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582422.htm",
-    "title": "RTX 5090从NVIDIA官方商城下架 引发停产与新品接替猜测",
-    "source": "cnBeta",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "46e7cecee360222aa2134f6b",
-    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/",
-    "title": "从头开始：庆祝 NVIDIA RTX Spark 的发布",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "2c7ed26272bd5f0d33f9273c",
-    "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/",
-    "title": "从头开始：庆祝 NVIDIA RTX Spark 的发布",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "b655aadac97a31177c2f3953",
-    "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
-    "title": "从数据中心到桌面的开放：NVIDIA 以最高效率的 Super VL 和 Bolt 型号扩展了 Nemotron 系列",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "8a2bf1e61e916997033f03cb",
-    "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
-    "title": "从数据中心到桌面的开放：NVIDIA 以最高效率的 Super VL 和 Bolt 型号扩展了 Nemotron 系列",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "a46b27b5ab6e070de1884594",
-    "url": "https://newsroom.amd.com/news/ee-times-interview-mark-papermaster-future-a-video/",
-    "title": "EE Times 采访：Mark Papermaster 谈人工智能和半导体创新的未来（视频）",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "4403c782844696c78c50f57f",
-    "url": "https://newsroom.amd.com/news/ee-times-interview-mark-papermaster-future-a-video/",
-    "title": "EE Times 采访：Mark Papermaster 谈人工智能和半导体创新的未来（视频）",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "efd79f8f5d3d6f6bc420504a",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/",
-    "title": "拨号云端：NVIDIA DLSS 4.5 控件现已登陆 GeForce",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "4f5c73591deb26836aeb02d6",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/",
-    "title": "拨号云端：NVIDIA DLSS 4.5 控件现已登陆 GeForce",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "fb231790bb312d5b8f0e8281",
-    "url": "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/",
-    "title": "NVIDIA 通过开放学习资源、协作和计算扩大欧洲科学界对先进技术的获取",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "567cc0b67f2e69b65e372560",
-    "url": "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/",
-    "title": "NVIDIA 通过开放学习资源、协作和计算扩大欧洲科学界对先进技术的获取",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "c46dcdda349de0a51015711c",
-    "url": "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/",
-    "title": "北欧和 NVIDIA 展示了一个地区致力于先进计算的可能性",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "74562b9fb6abe20a14f7a377",
-    "url": "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/",
-    "title": "北欧和 NVIDIA 展示了一个地区致力于先进计算的可能性",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "f2f6f0e7a83f8ae6ffd92065",
-    "url": "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
-    "title": "亚马逊设备主管 Panos Panay 看到了人工智能设备取代使用应用程序的未来",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "95aaa1c7ce7ac586c7b69fc2",
-    "url": "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
-    "title": "亚马逊设备主管 Panos Panay 看到了人工智能设备取代使用应用程序的未来",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "e407e4438cc9c69dbc4659d9",
-    "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
-    "title": "亚马逊 Bee 推出两款新个人 AI 设备，起价 75 美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
-    "id": "2d2e6736526505d4a5fd20b6",
-    "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
-    "title": "亚马逊 Bee 推出两款新个人 AI 设备，起价 75 美元",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-16T07:10:20.203700+08:00"
-  },
-  {
     "id": "b5afae6261a431d42773811f",
     "url": "https://news.mydrivers.com/1/1158/1158180.htm",
     "title": "美国报告称国产4F2内存是纸老虎：高估了影响 市场反应过度",
@@ -2546,5 +2182,369 @@
     "title": "Google Cloud 和 NVIDIA 宣布全面推出 NVIDIA Vera Rubin 基础设施",
     "source": "NVIDIA 官方博客",
     "sent_at": "2026-10-22T07:10:19.459780+08:00"
+  },
+  {
+    "id": "2b9d26af7da882542454fde8",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4859819.shtml",
+    "title": "A股AI叙事迎产业验证窗口",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "c372269d36b614c5a7700a11",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4859819.shtml",
+    "title": "A股AI叙事迎产业验证窗口",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "b16d73f8acaf2ad84b78bf0b",
+    "url": "https://www.ithome.com/1/016/761.htm",
+    "title": "英特尔 CTO 称前沿晶圆产量最多翻倍，AI 算力扩张遭遇供应链天花板",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "b977cbf8a600153e63dc9b50",
+    "url": "https://www.ithome.com/1/016/761.htm",
+    "title": "英特尔 CTO 称前沿晶圆产量最多翻倍，AI 算力扩张遭遇供应链天花板",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "6f92d29565569592ae8adeb2",
+    "url": "https://blogs.nvidia.com/blog/dsx-power/",
+    "title": "公司如何使用 NVIDIA DSX 打破功耗瓶颈",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "c7193bcfcd60d605c4997be8",
+    "url": "https://blogs.nvidia.com/blog/dsx-power/",
+    "title": "公司如何使用 NVIDIA DSX 打破功耗瓶颈",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "5ad7b932f41c354334ee6a27",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4870712.shtml",
+    "title": "A股跨界并购升温 科技赛道成布局重点",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "ccec7ef660c628cb85a5d8de",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4870712.shtml",
+    "title": "A股跨界并购升温 科技赛道成布局重点",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "91e65f68335a845e26bd079a",
+    "url": "https://www.ithome.com/1/016/745.htm",
+    "title": "Durabook 推出 R12 三防平板：至高酷睿 Ultra 7 366H 处理器、RTX 2000 Ada 显卡",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "683ecebe14eb653e2f353be6",
+    "url": "https://www.ithome.com/1/016/745.htm",
+    "title": "Durabook 推出 R12 三防平板：至高酷睿 Ultra 7 366H 处理器、RTX 2000 Ada 显卡",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "f74bbabe369be17534c43be1",
+    "url": "https://news.mydrivers.com/1/1159/1159813.htm",
+    "title": "DeepSeek二轮融资翻倍到1000亿！宁德时 代加码100亿、吉利也入局",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "771c89da5dfb65f608df29de",
+    "url": "https://news.mydrivers.com/1/1159/1159813.htm",
+    "title": "DeepSeek二轮融资翻倍到1000亿！宁德时 代加码100亿、吉利也入局",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "70809b2d6fa5287a013200ef",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583452.htm",
+    "title": "全球PC出货量第三季度暴跌逾两成 AI数据中心争抢内存推高电脑价格",
+    "source": "cnBeta",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "1cc634fb91ebee8ea159cdff",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583452.htm",
+    "title": "全球PC出货量第三季度暴跌逾两成 AI数据中心争抢内存推高电脑价格",
+    "source": "cnBeta",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "f2424e5372a74ee828e8aed4",
+    "url": "https://www.ithome.com/1/016/755.htm",
+    "title": "方舟引擎新突破：华为详解 HarmonyOS 7 超空间存储 + 超空间内存技术",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "c5bb4b4acdddd6b2ec2fa7ef",
+    "url": "https://www.ithome.com/1/016/755.htm",
+    "title": "方舟引擎新突破：华为详解 HarmonyOS 7 超空间存储 + 超空间内存技术",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "e065eb9ad13c26990b5799bb",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4869036.shtml",
+    "title": "SK海力士旗下闪存业务Solidigm放弃IPO计划",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "a54f0ee9ab884f6bd38edd87",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsy4869036.shtml",
+    "title": "SK海力士旗下闪存业务Solidigm放弃IPO计划",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "5b9240c4aa3e2e40f9b9725b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583432.htm",
+    "title": "微软推出AI医疗诊断系统 复杂病例准确率达83%",
+    "source": "cnBeta",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "c5c3aec17cd603261dd440b4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583432.htm",
+    "title": "微软推出AI医疗诊断系统 复杂病例准确率达83%",
+    "source": "cnBeta",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "1c3f6e8b2704e3fb6b2bf2ae",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1016879/spacex-tesla-cursed-katamari",
+    "title": "当然，让我们把 SpaceX 和特斯拉放在一起吧，谁在乎呢",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "2cfcad8d5dc4f6259f11a966",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1016879/spacex-tesla-cursed-katamari",
+    "title": "当然，让我们把 SpaceX 和特斯拉放在一起吧，谁在乎呢",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "0145e6a7d5c6d513acad49ff",
+    "url": "https://www.ithome.com/1/016/738.htm",
+    "title": "我国今年前 8 个月手术机器人出口 6.72 亿元同比增长 272.92%，广东、上海全国领跑",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "686c72b632aeb30fe5ae0f3d",
+    "url": "https://www.ithome.com/1/016/738.htm",
+    "title": "我国今年前 8 个月手术机器人出口 6.72 亿元同比增长 272.92%，广东、上海全国领跑",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "368962f3663d61f0f1b91dd9",
+    "url": "https://www.ithome.com/1/016/736.htm",
+    "title": "铭凡推出 M2 Slim 迷你主机：基于酷睿 3 处理器 304，板载 LPDDR5X 内存",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "0d6b9ee200025aa9375767f5",
+    "url": "https://www.ithome.com/1/016/736.htm",
+    "title": "铭凡推出 M2 Slim 迷你主机：基于酷睿 3 处理器 304，板载 LPDDR5X 内存",
+    "source": "IT之家",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "e4f0abb836529666f6554520",
+    "url": "https://www.tmtpost.com/8177566.html",
+    "title": "黄仁勋押注新一轮“PC革命”，Agent找到了“最佳宿主”吗？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "503f0518e5c3c35db4032ae1",
+    "url": "https://www.tmtpost.com/8177566.html",
+    "title": "黄仁勋押注新一轮“PC革命”，Agent找到了“最佳宿主”吗？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "6623b0f2cefdf0f42c80aea4",
+    "url": "https://www.ifanr.com/1685223?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜iPhone Duo限购两台/雷军：汽车没有安全其他都是0/宝马员工争相离职挤崩系统",
+    "source": "爱范儿",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "627c712e248ed174a11d9178",
+    "url": "https://www.ifanr.com/1685223?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜iPhone Duo限购两台/雷军：汽车没有安全其他都是0/宝马员工争相离职挤崩系统",
+    "source": "爱范儿",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "b907880e5f6938678be05530",
+    "url": "https://news.mydrivers.com/1/1159/1159812.htm",
+    "title": "西藏巴青7.0级地震！今年以来我国最大地震",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "ad6ffcf07c8c422d373c13c1",
+    "url": "https://news.mydrivers.com/1/1159/1159812.htm",
+    "title": "西藏巴青7.0级地震！今年以来我国最大地震",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "39e1e4131974da0f407318b2",
+    "url": "https://news.mydrivers.com/1/1159/1159806.htm",
+    "title": "439元起！影石发布全新无线麦克风：支持内存卡扩容",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "2f87fe946fd65122a46e5c42",
+    "url": "https://news.mydrivers.com/1/1159/1159806.htm",
+    "title": "439元起！影石发布全新无线麦克风：支持内存卡扩容",
+    "source": "快科技",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "30017c1b219ff48bcbbfe470",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsw8095422.shtml",
+    "title": "三星和SK海力士在NEXTRADE盘前交易中下跌至少2.9%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "a9068febe4f0a95f6374d5ef",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-23/doc-iniwecsw8095422.shtml",
+    "title": "三星和SK海力士在NEXTRADE盘前交易中下跌至少2.9%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "af6b159eb6ea2f663c90fc62",
+    "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
+    "title": "NVIDIA 推出 Minerva 为 AI 工厂带来端到端可观察性",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "a924faff5c5fdc7c55b5f836",
+    "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
+    "title": "NVIDIA 推出 Minerva 为 AI 工厂带来端到端可观察性",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "f8df91dc14194fe527efc0a8",
+    "url": "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/",
+    "title": "NVIDIA Cosmos 开放新工具来训练、评估和部署世界模型",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "54220afca1a296a8ca34a3a4",
+    "url": "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/",
+    "title": "NVIDIA Cosmos 开放新工具来训练、评估和部署世界模型",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "6af0fd42e696c932c3bba7c8",
+    "url": "https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/",
+    "title": "中国黑客在入侵 IT 巨头 ConnectWise 后监视了数千家公司",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "6ffa841bbb423747f46d19c0",
+    "url": "https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/",
+    "title": "中国黑客在入侵 IT 巨头 ConnectWise 后监视了数千家公司",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "5eee804247a435ab2dffe426",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model",
+    "title": "Canva 的第一个 AI 图像模型在生成之前规划设计",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "59927adbd0ffc612ec15ac7d",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model",
+    "title": "Canva 的第一个 AI 图像模型在生成之前规划设计",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "4ab186bcd5d93e27a7a93187",
+    "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
+    "title": "欧洲领先的金融服务组织采用开放模式来构建专有情报",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "94cf7e0fedce2af3e31a8deb",
+    "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
+    "title": "欧洲领先的金融服务组织采用开放模式来构建专有情报",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "13b603cf56b699869be463e7",
+    "url": "https://blogs.nvidia.com/blog/european-retail-open-models-robotics/",
+    "title": "NVIDIA 实现欧洲零售业转型，从数字发现到实体运营",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "8e0f114642e722784e1391fd",
+    "url": "https://blogs.nvidia.com/blog/european-retail-open-models-robotics/",
+    "title": "NVIDIA 实现欧洲零售业转型，从数字发现到实体运营",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "054347e9fabbae641e577c92",
+    "url": "https://blogs.nvidia.com/blog/europe-earth-2-open-models-weather-climate-prediction/",
+    "title": "欧洲各地的先驱者部署 NVIDIA Earth-2 开放模型来支持真实世界的天气和气候预测",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "5c07472d029c4d2148f400f8",
+    "url": "https://blogs.nvidia.com/blog/europe-earth-2-open-models-weather-climate-prediction/",
+    "title": "欧洲各地的先驱者部署 NVIDIA Earth-2 开放模型来支持真实世界的天气和气候预测",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "4393afb0708f73c70882f588",
+    "url": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_b111a48b309b49d08f9c65b7d0d7a490.html",
+    "title": "工业和信息化部等八部门关于印发《产业基础能力提升“十五五”规划》的通知",
+    "source": "工业和信息化部",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
+  },
+  {
+    "id": "581f46bd752d495e26b29c66",
+    "url": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_b111a48b309b49d08f9c65b7d0d7a490.html",
+    "title": "工业和信息化部等八部门关于印发《产业基础能力提升“十五五”规划》的通知",
+    "source": "工业和信息化部",
+    "sent_at": "2026-10-23T07:10:22.854569+08:00"
   }
 ]
