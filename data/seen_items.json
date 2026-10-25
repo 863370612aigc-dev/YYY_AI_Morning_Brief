@@ -1,369 +1,5 @@
 [
   {
-    "id": "b228b7420a56720fe8ecda75",
-    "url": "https://www.ithome.com/1/014/612.htm",
-    "title": "三星将采用台积电 3nm 工艺为英伟达生产下一代 HBM 基底裸片",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "422875c5f6da958b984506ce",
-    "url": "https://www.ithome.com/1/014/612.htm",
-    "title": "三星将采用台积电 3nm 工艺为英伟达生产下一代 HBM 基底裸片",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "a8f5e98cf65628510a3cfcad",
-    "url": "https://www.tmtpost.com/8172534.html",
-    "title": "中美AI竞争的新变量：开源、算力与产业生态",
-    "source": "钛媒体",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "7e5c13f2022b2cb476d77127",
-    "url": "https://www.tmtpost.com/8172534.html",
-    "title": "中美AI竞争的新变量：开源、算力与产业生态",
-    "source": "钛媒体",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "3e4b7751abc8c665dfd1805d",
-    "url": "https://news.mydrivers.com/1/1158/1158403.htm",
-    "title": "中国公司跃居全球第二 日本闪存芯片独苗铠侠股价暴跌2/3",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "b8b358720029710e7e935c76",
-    "url": "https://news.mydrivers.com/1/1158/1158403.htm",
-    "title": "中国公司跃居全球第二 日本闪存芯片独苗铠侠股价暴跌2/3",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "d6a694e97e407d7a27dec2f6",
-    "url": "https://news.mydrivers.com/1/1158/1158395.htm",
-    "title": "DDR5内存价格终于涨不动了：但DDR3/4和显卡价格还在猛涨",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "9346ef278c7837476a601a84",
-    "url": "https://news.mydrivers.com/1/1158/1158395.htm",
-    "title": "DDR5内存价格终于涨不动了：但DDR3/4和显卡价格还在猛涨",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "8307595b9f1104cdd7765138",
-    "url": "https://news.mydrivers.com/1/1158/1158408.htm",
-    "title": "显卡价格还要涨！RTX 5090、5080都没了：微星华硕齐喊断货",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "90db91d01f92d744c65025be",
-    "url": "https://news.mydrivers.com/1/1158/1158408.htm",
-    "title": "显卡价格还要涨！RTX 5090、5080都没了：微星华硕齐喊断货",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "3a60e6787315b239d3754766",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582770.htm",
-    "title": "英特尔将硅光子视为下一代系统“黄金之锤” 独家量产300毫米磷化铟晶圆",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "fe869d3cb0f9b2e42c6e1b73",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582770.htm",
-    "title": "英特尔将硅光子视为下一代系统“黄金之锤” 独家量产300毫米磷化铟晶圆",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "32e6161eebfe8bfb84edcae3",
-    "url": "https://news.mydrivers.com/1/1158/1158393.htm",
-    "title": "Intel首款！官方确认Razor Lake-AX 2028年登场：目标算力翻四倍",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "527c8ab9d5f313321caa1e90",
-    "url": "https://news.mydrivers.com/1/1158/1158393.htm",
-    "title": "Intel首款！官方确认Razor Lake-AX 2028年登场：目标算力翻四倍",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "1dbf17c1439e9bf0858de3db",
-    "url": "https://www.solidot.org/story?sid=85640",
-    "title": "Meta 新增条款允许其抓取客户内容并用于训练 AI",
-    "source": "Solidot",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "ccd2b8656d5e813ad9266f26",
-    "url": "https://www.solidot.org/story?sid=85640",
-    "title": "Meta 新增条款允许其抓取客户内容并用于训练 AI",
-    "source": "Solidot",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "a601548a686a3127240f71ef",
-    "url": "https://www.cnbeta.com.tw/articles/movie/1582784.htm",
-    "title": "迪士尼大举吸纳Character.AI人才团队 计划聘用多数员工",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "cce39ef5a7c65e8656dc7683",
-    "url": "https://www.cnbeta.com.tw/articles/movie/1582784.htm",
-    "title": "迪士尼大举吸纳Character.AI人才团队 计划聘用多数员工",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "3addb545018d71a46e77a0d0",
-    "url": "https://www.ithome.com/1/014/587.htm",
-    "title": "DeepSeek API 已支持网页搜索和抓取，单价为每 1000 次成功请求 5 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "d6d450dc515a8dbe1c81aff6",
-    "url": "https://www.ithome.com/1/014/587.htm",
-    "title": "DeepSeek API 已支持网页搜索和抓取，单价为每 1000 次成功请求 5 元",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "f42e6d2ca7f50eafaa582273",
-    "url": "https://news.mydrivers.com/1/1158/1158399.htm",
-    "title": "RTX 5090烧接口终于有救！手搓四个8pin替代：温度仅45°C",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "e956ff547d64113019946194",
-    "url": "https://news.mydrivers.com/1/1158/1158399.htm",
-    "title": "RTX 5090烧接口终于有救！手搓四个8pin替代：温度仅45°C",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "2a8f9740665c05412ab073cb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582792.htm",
-    "title": "费城女子因阻拦送餐机器人被捕",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "38a1fba21faec458388ea677",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1582792.htm",
-    "title": "费城女子因阻拦送餐机器人被捕",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "e1c0c96791d4f3cfb7c70c90",
-    "url": "https://www.solidot.org/story?sid=85642",
-    "title": "退休教授因阻止 Uber Eats 机器人送货被捕",
-    "source": "Solidot",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "4518f0764a6fb6e2be09932d",
-    "url": "https://www.solidot.org/story?sid=85642",
-    "title": "退休教授因阻止 Uber Eats 机器人送货被捕",
-    "source": "Solidot",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "90b1228fc61dcdd94df6ab19",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045357.html",
-    "title": "京基智农与超级智算签署战略合作协议 共建算力基础设施与AI场景生态",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "8a0532d196e13cba881ef63e",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045357.html",
-    "title": "京基智农与超级智算签署战略合作协议 共建算力基础设施与AI场景生态",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "6f9c8139c3398ca03337b237",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045352.html",
-    "title": "白云电器发布智算中心SST一体化电源及解决方案",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "ee626c042a41fa9b4ba1f0d9",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045352.html",
-    "title": "白云电器发布智算中心SST一体化电源及解决方案",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "5e58f274edfeaad7808f02dd",
-    "url": "https://news.mydrivers.com/1/1158/1158389.htm",
-    "title": "时隔五年！华硕终于重返Intel独显：上来就是32GB大显存",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "b987ca57cd2d87c39bb86a07",
-    "url": "https://news.mydrivers.com/1/1158/1158389.htm",
-    "title": "时隔五年！华硕终于重返Intel独显：上来就是32GB大显存",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "6320fea2974af264889af914",
-    "url": "https://www.cnbeta.com.tw/articles/game/1582776.htm",
-    "title": "索尼申请新专利：AI可在GPU渲染完成前预测下一帧画面以减少游戏卡顿",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "260f26a8bfdfff8e16569246",
-    "url": "https://www.cnbeta.com.tw/articles/game/1582776.htm",
-    "title": "索尼申请新专利：AI可在GPU渲染完成前预测下一帧画面以减少游戏卡顿",
-    "source": "cnBeta",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "6a6cecaf604f687fec87263a",
-    "url": "https://www.ithome.com/1/014/595.htm",
-    "title": "英伟达优化 Kimi K3 模型推理速度，提升 1.68 倍",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "d294229f754f74b79d4cd9b4",
-    "url": "https://www.ithome.com/1/014/595.htm",
-    "title": "英伟达优化 Kimi K3 模型推理速度，提升 1.68 倍",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "4bc5d19c574261fcc2999117",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045335.html",
-    "title": "梅卡曼德机器人连续第八年亮相工博会",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "943efa3da6a34a4f30cfae88",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/18/detail_2026101810045335.html",
-    "title": "梅卡曼德机器人连续第八年亮相工博会",
-    "source": "中国证券报",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "43f0a5757847de09969bc66d",
-    "url": "https://news.mydrivers.com/1/1158/1158400.htm",
-    "title": "NVIDIA护城河没了！DLSS全套移植AMD显卡：民间大神搞定四大核心技术",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "e609c21c1dcbdf48c9e982ea",
-    "url": "https://news.mydrivers.com/1/1158/1158400.htm",
-    "title": "NVIDIA护城河没了！DLSS全套移植AMD显卡：民间大神搞定四大核心技术",
-    "source": "快科技",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "5304eaf5cc9eb25d52b00b95",
-    "url": "https://www.ithome.com/1/014/589.htm",
-    "title": "研究人员让 6 款 AI 智能体尝试“追回火车票退款”，暴露模型使用激进方式执行任务风险",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "0f14a8ecb2aece1b4756ff59",
-    "url": "https://www.ithome.com/1/014/589.htm",
-    "title": "研究人员让 6 款 AI 智能体尝试“追回火车票退款”，暴露模型使用激进方式执行任务风险",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "3d3871e88cb973d7b7eaea37",
-    "url": "https://www.ithome.com/1/014/598.htm",
-    "title": "价值 250 万雷亚尔英伟达 RTX 5090 显卡货物在巴西圣保罗机场不翼而飞",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "9b76c6ae80c6454de5749b88",
-    "url": "https://www.ithome.com/1/014/598.htm",
-    "title": "价值 250 万雷亚尔英伟达 RTX 5090 显卡货物在巴西圣保罗机场不翼而飞",
-    "source": "IT之家",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "f70d5300e0afc41f21d3f805",
-    "url": "https://www.tmtpost.com/8172334.html",
-    "title": "美光崛起背后：美国内存“独苗”的生存战、资本博弈与AI重生",
-    "source": "钛媒体",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "2c36f56a6396ccc55acef10f",
-    "url": "https://www.tmtpost.com/8172334.html",
-    "title": "美光崛起背后：美国内存“独苗”的生存战、资本博弈与AI重生",
-    "source": "钛媒体",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "d2d8862df6231a2da44aa29f",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_c6aff1cc2d094936aaca2f131389d3f8.html",
-    "title": "工业和信息化部召开党组会议和干部大会 学习贯彻习近平总书记重要指示和全国先进制造业大会精神",
-    "source": "工业和信息化部",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "f898ff39bf3af768968d3a9c",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_c6aff1cc2d094936aaca2f131389d3f8.html",
-    "title": "工业和信息化部召开党组会议和干部大会 学习贯彻习近平总书记重要指示和全国先进制造业大会精神",
-    "source": "工业和信息化部",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "16eddc2105cf8883d0ab644d",
-    "url": "https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/",
-    "title": "Anthropic 表示将把 5% 的股份捐给“公益基金”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "259582c0a7e416f0a2799f41",
-    "url": "https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/",
-    "title": "Anthropic 表示将把 5% 的股份捐给“公益基金”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "35cd62faf12b8e71eb0b92fd",
-    "url": "https://techcrunch.com/2026/10/18/disney-agrees-to-hire-the-majority-of-character-ais-workforce/",
-    "title": "迪士尼同意雇用 Character.AI 的大部分员工",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
-    "id": "11cd7182c57c4b47c504d32f",
-    "url": "https://techcrunch.com/2026/10/18/disney-agrees-to-hire-the-majority-of-character-ais-workforce/",
-    "title": "迪士尼同意雇用 Character.AI 的大部分员工",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-10-19T06:34:53.875320+08:00"
-  },
-  {
     "id": "936d68a6f0aa3c6e381ba4d1",
     "url": "https://www.ifanr.com/1684815?utm_source=rss&utm_medium=rss&utm_campaign=",
     "title": "早报｜曝苹果机械臂版HomeView正在开发/蔚来三季度销量首次超BBA/英伟达否认RTX 5090停产",
@@ -2546,5 +2182,369 @@
     "title": "宾夕法尼亚州将要求在人工智能生成的广告上添加标签",
     "source": "The Verge AI",
     "sent_at": "2026-10-25T06:42:34.693783+08:00"
+  },
+  {
+    "id": "9c0a3351f023702fcb57c0fe",
+    "url": "https://www.ithome.com/1/017/690.htm",
+    "title": "力积电 2026Q3 净利润环比几乎翻倍，新产能将与客户共同投资",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "127792ed12659fdc2c47f09c",
+    "url": "https://www.ithome.com/1/017/690.htm",
+    "title": "力积电 2026Q3 净利润环比几乎翻倍，新产能将与客户共同投资",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "20b2569dd1f7ce074ed2d051",
+    "url": "https://news.mydrivers.com/1/1160/1160389.htm",
+    "title": "不靠低价抢市 长鑫目标跻身全球前三！十年做到国内自给自足",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "04bb27ec8ba41e029241fb49",
+    "url": "https://news.mydrivers.com/1/1160/1160389.htm",
+    "title": "不靠低价抢市 长鑫目标跻身全球前三！十年做到国内自给自足",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "7134bb0c7b95a32f7c5ef706",
+    "url": "https://news.mydrivers.com/1/1160/1160374.htm",
+    "title": "不走光伏、电池老路 国产内存拒绝内卷式杀价：价格不输三星",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "425164b518331e1097317908",
+    "url": "https://news.mydrivers.com/1/1160/1160374.htm",
+    "title": "不走光伏、电池老路 国产内存拒绝内卷式杀价：价格不输三星",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "987383f79bcc0089d05c384c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583796.htm",
+    "title": "三星HBM供应吃紧 数据中心客户愿为长期保障支付溢价",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "e767069e1ae146ec5cea7474",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583796.htm",
+    "title": "三星HBM供应吃紧 数据中心客户愿为长期保障支付溢价",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "4f1039d8ec751b0595135f72",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583810.htm",
+    "title": "英伟达瞄准GPU软件订阅收入 黄仁勋提出每块GPU每年约2000美元",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "5b7549c433c77580efec84ad",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583810.htm",
+    "title": "英伟达瞄准GPU软件订阅收入 黄仁勋提出每块GPU每年约2000美元",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "268a840680198a37447f2079",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583812.htm",
+    "title": "Google在芬兰为建设数据中心砍伐约1300英亩森林 当地居民发现狼群进入附近村庄觅食",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "253353172d5df0b2e1edd1b3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583812.htm",
+    "title": "Google在芬兰为建设数据中心砍伐约1300英亩森林 当地居民发现狼群进入附近村庄觅食",
+    "source": "cnBeta",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "5da69e7e715093ed95e881b4",
+    "url": "https://news.mydrivers.com/1/1160/1160375.htm",
+    "title": "国产连接标准迎重大更新！星闪3.0正式发布：AI、无源、毫米波全上",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "446acc00e290eb3a6dcd537a",
+    "url": "https://news.mydrivers.com/1/1160/1160375.htm",
+    "title": "国产连接标准迎重大更新！星闪3.0正式发布：AI、无源、毫米波全上",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "23cace4758307785efdaf668",
+    "url": "https://www.tmtpost.com/8181241.html",
+    "title": "价值判断：涨停板的投资机会和风险提示（10月23日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "1e886d038b8ef3e8874e8fd5",
+    "url": "https://www.tmtpost.com/8181241.html",
+    "title": "价值判断：涨停板的投资机会和风险提示（10月23日）｜上市公司观察",
+    "source": "钛媒体",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "78b3d0c9dab5899b37b34a56",
+    "url": "https://news.mydrivers.com/1/1160/1160387.htm",
+    "title": "价格太高了 用户回归1996年老PC！只用32MB内存",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "87632db35cdc5542d2faad69",
+    "url": "https://news.mydrivers.com/1/1160/1160387.htm",
+    "title": "价格太高了 用户回归1996年老PC！只用32MB内存",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "132f66b1120b826bef5ab7b3",
+    "url": "https://www.solidot.org/story?sid=85706",
+    "title": "在 Google 砍伐了上千英亩树后野狼来到芬兰的村庄",
+    "source": "Solidot",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "a14409ef3d0582aea48cefc2",
+    "url": "https://www.solidot.org/story?sid=85706",
+    "title": "在 Google 砍伐了上千英亩树后野狼来到芬兰的村庄",
+    "source": "Solidot",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "7fdbeb6dd3327b64786320bf",
+    "url": "https://news.mydrivers.com/1/1160/1160383.htm",
+    "title": "别急着更新！NVIDIA确认621.01驱动有Bug：画面黑屏卡死",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "74daf2bb0cc7e551fc4d11eb",
+    "url": "https://news.mydrivers.com/1/1160/1160383.htm",
+    "title": "别急着更新！NVIDIA确认621.01驱动有Bug：画面黑屏卡死",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "0708971f77760d13138d42f9",
+    "url": "https://www.ithome.com/1/017/698.htm",
+    "title": "消息称星闪大带宽 SLB 2.0 预计 2026 年底商用，星闪路由即将问世",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "7eb48cd9b8679df3bd0a5089",
+    "url": "https://www.ithome.com/1/017/698.htm",
+    "title": "消息称星闪大带宽 SLB 2.0 预计 2026 年底商用，星闪路由即将问世",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "74951c9157e138eb5cc75f05",
+    "url": "https://www.ithome.com/1/017/694.htm",
+    "title": "技嘉上线工作站主板 WRX90 AI TOP：7 条 PCIe + 2 个 MCIO，集成 BMC",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "6c1b8413b81df661e3a8cc4a",
+    "url": "https://www.ithome.com/1/017/694.htm",
+    "title": "技嘉上线工作站主板 WRX90 AI TOP：7 条 PCIe + 2 个 MCIO，集成 BMC",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "94c48aef0164d7384e46b24d",
+    "url": "https://www.tmtpost.com/8180725.html",
+    "title": "连夜蹬了K3.1 pro之后，我觉得Kimi可能真的要做具身智能了",
+    "source": "钛媒体",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "06df7cda8ef74a861d96a095",
+    "url": "https://www.tmtpost.com/8180725.html",
+    "title": "连夜蹬了K3.1 pro之后，我觉得Kimi可能真的要做具身智能了",
+    "source": "钛媒体",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "00fe1230f28b2f8420306118",
+    "url": "https://news.mydrivers.com/1/1160/1160382.htm",
+    "title": "Intel布局20年后的半导体芯片技术：CFET、3D堆叠、混合键合等都要上",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "fdf5268b02890d8b3ed71ee3",
+    "url": "https://news.mydrivers.com/1/1160/1160382.htm",
+    "title": "Intel布局20年后的半导体芯片技术：CFET、3D堆叠、混合键合等都要上",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "c63ec7d112c694d0738c7d3a",
+    "url": "https://news.mydrivers.com/1/1160/1160385.htm",
+    "title": "Windows用上32GB内存照样崩溃！答案藏在一个优化技巧里",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "21c1ecdc57461019f5e1c1cc",
+    "url": "https://news.mydrivers.com/1/1160/1160385.htm",
+    "title": "Windows用上32GB内存照样崩溃！答案藏在一个优化技巧里",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "e0ecf047e626ad6ced47f6b2",
+    "url": "https://www.ithome.com/1/017/703.htm",
+    "title": "铺路铺到苹果家：开发者成功令微软 Surface Duo 2 运行 iOS / iPadOS 26 系统",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "9403753693f132bce3d2916e",
+    "url": "https://www.ithome.com/1/017/703.htm",
+    "title": "铺路铺到苹果家：开发者成功令微软 Surface Duo 2 运行 iOS / iPadOS 26 系统",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "3e3e701db01bd5e5c952baac",
+    "url": "https://www.ithome.com/1/017/705.htm",
+    "title": "雷蛇幻影战狼 V4 系列手柄发售：电容摇杆，竞技版 799 元、专业版 1599 元",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "bee522eb1caab5f6267a2856",
+    "url": "https://www.ithome.com/1/017/705.htm",
+    "title": "雷蛇幻影战狼 V4 系列手柄发售：电容摇杆，竞技版 799 元、专业版 1599 元",
+    "source": "IT之家",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "b6fe8803848825ea758f7032",
+    "url": "https://news.mydrivers.com/1/1160/1160398.htm",
+    "title": "Windows XP发布25周年整！巅峰89%市占至今无人超越：但也开了三个坏头",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "07cebdf023e796254c98b340",
+    "url": "https://news.mydrivers.com/1/1160/1160398.htm",
+    "title": "Windows XP发布25周年整！巅峰89%市占至今无人超越：但也开了三个坏头",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "a888238d2bdbb56efb0c72a2",
+    "url": "https://news.mydrivers.com/1/1160/1160397.htm",
+    "title": "领先一个时 代的百度知道，是不是已经无人在意了？",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "968e12b7eaa3f7ccca4de0e6",
+    "url": "https://news.mydrivers.com/1/1160/1160397.htm",
+    "title": "领先一个时 代的百度知道，是不是已经无人在意了？",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "d96b2ce59da9592824722480",
+    "url": "https://news.mydrivers.com/1/1160/1160395.htm",
+    "title": "Windows键功能要变！微软想改但不敢动：肌肉记忆太强了",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "ad852027395d01d061ec619a",
+    "url": "https://news.mydrivers.com/1/1160/1160395.htm",
+    "title": "Windows键功能要变！微软想改但不敢动：肌肉记忆太强了",
+    "source": "快科技",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "08ec5c76056e031d898a328e",
+    "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
+    "title": "Grok 发布了人工智能生成的“奥德赛”的前七分钟",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "1104c353f9ee93dae16bdfac",
+    "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
+    "title": "Grok 发布了人工智能生成的“奥德赛”的前七分钟",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "9a814be9eb368823251ceec6",
+    "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
+    "title": "阿波罗经济学家表示，人工智能为大多数公司带来了“零财务回报”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "b08eb15f904ca9fcde9c8dcb",
+    "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
+    "title": "阿波罗经济学家表示，人工智能为大多数公司带来了“零财务回报”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "a18a7851efbde35c1b2abb7e",
+    "url": "https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/",
+    "title": "您应该了解的最热门的人工智能可穿戴设备和小工具",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "3160f5e625532ca46d3fff7b",
+    "url": "https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/",
+    "title": "您应该了解的最热门的人工智能可穿戴设备和小工具",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "b411fbb2487aa2da4ef9c194",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
+    "title": "r/opensource 刚刚禁止了人工智能、非英语使用者等",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "dc7c6aaf9a0e70c7c8115393",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
+    "title": "r/opensource 刚刚禁止了人工智能、非英语使用者等",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "ab1f7cff37722d46d5fd64ba",
+    "url": "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
+    "title": "谷歌的人工智能搜索变革颠覆了在线出版",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "6d180cc35c0eb50635dd0bf5",
+    "url": "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
+    "title": "谷歌的人工智能搜索变革颠覆了在线出版",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-26T06:47:29.678249+08:00"
   }
 ]
