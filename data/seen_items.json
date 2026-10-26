@@ -2546,5 +2546,369 @@
     "title": "谷歌的人工智能搜索变革颠覆了在线出版",
     "source": "The Verge AI",
     "sent_at": "2026-10-26T06:47:29.678249+08:00"
+  },
+  {
+    "id": "4874077c9952f0ccd160112b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583930.htm",
+    "title": "三星与SK海力士调整HBM4策略：8层堆叠方案或于2027年中大规模供应英伟达",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "4a16eb5a5b1c830ecbfc1ae1",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583930.htm",
+    "title": "三星与SK海力士调整HBM4策略：8层堆叠方案或于2027年中大规模供应英伟达",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "6306007f967379b94bb17937",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583950.htm",
+    "title": "台积电A14节点终结SRAM微缩八年停滞 存储单元面积首降19%",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "1889a88148a8acc230eb3144",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583950.htm",
+    "title": "台积电A14节点终结SRAM微缩八年停滞 存储单元面积首降19%",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "20801b8be366a74648dc7630",
+    "url": "https://www.ithome.com/1/018/197.htm",
+    "title": "微软向约 6 万名员工推出自愿离职买断方案，适配 AI 时代人员结构调整",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "21f721ab0258d7239dae47ad",
+    "url": "https://www.ithome.com/1/018/197.htm",
+    "title": "微软向约 6 万名员工推出自愿离职买断方案，适配 AI 时代人员结构调整",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "e8060ba1f56173ff2b6c3bc5",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreaz8956010.shtml",
+    "title": "630亿美元！Anthropic再获华尔街算力融资支持",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "1532b218e548d8b6f6aebc96",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreaz8956010.shtml",
+    "title": "630亿美元！Anthropic再获华尔街算力融资支持",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "3f45d6f7870c0124d1da4bc9",
+    "url": "https://www.tmtpost.com/8181692.html",
+    "title": "端到端推理时延降低 15%：京东广告联合鲲鹏超节点，探索生成式广告行业新路径",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "98b4098a8521f73f187a73a5",
+    "url": "https://www.tmtpost.com/8181692.html",
+    "title": "端到端推理时延降低 15%：京东广告联合鲲鹏超节点，探索生成式广告行业新路径",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "f05e0765f37c0fcf31927c3f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583946.htm",
+    "title": "微软拟向约6万名员工提供自愿离职方案 预计接受比例远低于上一轮",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "3a38369dbf95f7793e46dcf5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583946.htm",
+    "title": "微软拟向约6万名员工提供自愿离职方案 预计接受比例远低于上一轮",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "fef90eabea098be05f191053",
+    "url": "https://www.ithome.com/1/018/165.htm",
+    "title": "受内存涨价影响，曝三星计划减产 20% Galaxy A 系中低端手机",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "a4cdffc3568343555870dda9",
+    "url": "https://www.ithome.com/1/018/165.htm",
+    "title": "受内存涨价影响，曝三星计划减产 20% Galaxy A 系中低端手机",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "ee6ef34bdf6dccc28e00142b",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreay2178778.shtml",
+    "title": "韩国第三季度经济同比增长3.4% 快于预期",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "82381438917ab2562d76cde6",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreay2178778.shtml",
+    "title": "韩国第三季度经济同比增长3.4% 快于预期",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "0c13f2c6ed0203a6366cb4a9",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreaz8940504.shtml",
+    "title": "10月27日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "6973a16f4d3a6bb0030a7e57",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreaz8940504.shtml",
+    "title": "10月27日隔夜要闻一览",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "8bcd3f48595e228c3271dc09",
+    "url": "https://news.mydrivers.com/1/1160/1160783.htm",
+    "title": "苹果刀法依然精准！iPad mini 8顶配才是满血A20 Pro芯片",
+    "source": "快科技",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "b2aeb53f1c91caf0a614066c",
+    "url": "https://news.mydrivers.com/1/1160/1160783.htm",
+    "title": "苹果刀法依然精准！iPad mini 8顶配才是满血A20 Pro芯片",
+    "source": "快科技",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "756aa1a4fa6bbe6684fda1c0",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreay2173704.shtml",
+    "title": "锂矿企业三季报业绩兑现，需求多点开花打开增量空间",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "8b3f7e561a333526a7ef7e7b",
+    "url": "https://finance.sina.com.cn/7x24/2026-10-27/doc-iniwreay2173704.shtml",
+    "title": "锂矿企业三季报业绩兑现，需求多点开花打开增量空间",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "b8a6c3cfe9fd6b5cf7595f8b",
+    "url": "https://www.ithome.com/1/018/171.htm",
+    "title": "IPO 文件阐述 Anthropic 的野心：AI 有望解决过去几代人未能攻克的难题",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "398b451635c5db192bb545a2",
+    "url": "https://www.ithome.com/1/018/171.htm",
+    "title": "IPO 文件阐述 Anthropic 的野心：AI 有望解决过去几代人未能攻克的难题",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "c761abc3c02bc2229fdc17c3",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583928.htm",
+    "title": "英特尔CEO称已与苏姿丰探讨合作可能性 14A工艺即将迈入风险试产阶段",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "d407005a88ba95a72b4250e6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583928.htm",
+    "title": "英特尔CEO称已与苏姿丰探讨合作可能性 14A工艺即将迈入风险试产阶段",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "94fac840212ae35426c083b9",
+    "url": "https://www.ithome.com/1/018/198.htm",
+    "title": "Anthropic 招股书披露生态打法：打造高粘性企业客户体系",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "0c39362741906cf696299bbb",
+    "url": "https://www.ithome.com/1/018/198.htm",
+    "title": "Anthropic 招股书披露生态打法：打造高粘性企业客户体系",
+    "source": "IT之家",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "0568f613f0957fc6e135a6e7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583916.htm",
+    "title": "SK海力士拟推出新增股东回报方案 最高60万亿韩元",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "c3b93e322dbbea4ea4430670",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1583916.htm",
+    "title": "SK海力士拟推出新增股东回报方案 最高60万亿韩元",
+    "source": "cnBeta",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "944220839c480f6c93398b98",
+    "url": "https://www.tmtpost.com/8182159.html",
+    "title": "寒武纪的「英伟达平替」叙事，还能讲多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "4aad627dad28a89f73ca735d",
+    "url": "https://www.tmtpost.com/8182159.html",
+    "title": "寒武纪的「英伟达平替」叙事，还能讲多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "d6e31d9e0fa6ab5ca38f13c2",
+    "url": "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/",
+    "title": "SpaceX 与 Apollo 达成 40B 美元 GPU 融资协议",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "1acb9a8715cf7eaa8aeb197b",
+    "url": "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/",
+    "title": "SpaceX 与 Apollo 达成 40B 美元 GPU 融资协议",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "5cdfc91fb55710ea392362d9",
+    "url": "https://www.tmtpost.com/8181223.html",
+    "title": "武汉和长江存储等了二十年，A股却散席了",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "b55742f1541134a4c1bea38b",
+    "url": "https://www.tmtpost.com/8181223.html",
+    "title": "武汉和长江存储等了二十年，A股却散席了",
+    "source": "钛媒体",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "b2ed8daad1cc7e3f4155a8ff",
+    "url": "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/",
+    "title": "Anthropic 的 IPO 文件揭示了其吸引企业客户的战略",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "c44c21fc0c1ce0ccdfa5279d",
+    "url": "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/",
+    "title": "Anthropic 的 IPO 文件揭示了其吸引企业客户的战略",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "27334100e818b98514ff3198",
+    "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
+    "title": "ChatGPT 不断扩大的工作领域",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "e5bfd02a0cfad4b3ada53ca7",
+    "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
+    "title": "ChatGPT 不断扩大的工作领域",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "4d610e220c2d6684cb8cfe12",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
+    "title": "AI能否帮助解决COBOL代码危机？",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "34216ad81b3c6c76c7e0acc0",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
+    "title": "AI能否帮助解决COBOL代码危机？",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "8730dc35da783e3d8b16123f",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec",
+    "title": "Anthropic 的 IPO 文件提出了一项利用人工智能“彻底改变人类努力的各个领域”的计划",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "3dd7d9f3ff00d7aa0029250c",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec",
+    "title": "Anthropic 的 IPO 文件提出了一项利用人工智能“彻底改变人类努力的各个领域”的计划",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "b67fd02a214f91e2b5ea9e84",
+    "url": "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
+    "title": "Anthropic正式申请公开亮相",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "c8b19c82c599e8ad4f1c3e14",
+    "url": "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
+    "title": "Anthropic正式申请公开亮相",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "092e8ceea2bd79fc970f45ee",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
+    "title": "Anthropic 正在燃烧天然气来推动人工智能的繁荣",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "852957b76a65b1de45592851",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
+    "title": "Anthropic 正在燃烧天然气来推动人工智能的繁荣",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "c703d92e74636f36951afe7e",
+    "url": "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
+    "title": "The RealReal 不会让人工智能代理霸占名牌服装",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "68bb7796eb7b25d2ad7a825f",
+    "url": "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
+    "title": "The RealReal 不会让人工智能代理霸占名牌服装",
+    "source": "The Verge AI",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "8eb6001a836a6e50b8fb133e",
+    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+    "title": "与学术界合作建立科学理解",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
+  },
+  {
+    "id": "64d169e83b9985e12c2c15c4",
+    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+    "title": "与学术界合作建立科学理解",
+    "source": "OpenAI News",
+    "sent_at": "2026-10-27T07:10:21.203271+08:00"
   }
 ]
