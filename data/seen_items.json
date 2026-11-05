@@ -2546,5 +2546,369 @@
     "title": "Daybreak Red 现已在 AWS GovCloud（美国东部）推出",
     "source": "OpenAI News",
     "sent_at": "2026-11-05T07:10:22.849039+08:00"
+  },
+  {
+    "id": "4ec0f7e0e3cac4c9f81462df",
+    "url": "https://news.mydrivers.com/1/1163/1163574.htm",
+    "title": "美股AI硬件产业链全线重挫：闪迪、西数、美光等大跌",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "0fc3927adb36ea35857bb861",
+    "url": "https://news.mydrivers.com/1/1163/1163574.htm",
+    "title": "美股AI硬件产业链全线重挫：闪迪、西数、美光等大跌",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "65a608c1f1013eba9399b7e7",
+    "url": "https://www.ithome.com/1/023/029.htm",
+    "title": "AI 时代最强“芯脏”：英伟达实测 Vera CPU，较最快 x86 CPU 每瓦多跑 60% 智能体",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "8ec7f95c426ece45dd355d07",
+    "url": "https://www.ithome.com/1/023/029.htm",
+    "title": "AI 时代最强“芯脏”：英伟达实测 Vera CPU，较最快 x86 CPU 每瓦多跑 60% 智能体",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "163fa4aa28ffe53b9d7b9845",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585188.htm",
+    "title": "中国AI需求旺盛却迟迟未放开大规模进口 60万颗英伟达H200滞留香港",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "6640c8d31351ab2c86561abc",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585188.htm",
+    "title": "中国AI需求旺盛却迟迟未放开大规模进口 60万颗英伟达H200滞留香港",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "c698775e940561919d8b0e52",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585178.htm",
+    "title": "全球DRAM市场第三季度收入暴增369% AI浪潮推动存储产业进入新周期",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "87b0e4b2434fa1984f46713d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585178.htm",
+    "title": "全球DRAM市场第三季度收入暴增369% AI浪潮推动存储产业进入新周期",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "e22dbd46f83ccc4b896194ac",
+    "url": "https://www.ithome.com/1/023/017.htm",
+    "title": "英伟达庆祝首款支持 CUDA 显卡 GeForce 8800 GTX 诞生 20 周年，同步推出纪念游戏带 PC 玩家重返 2006 年",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "adef4a6ad78fb3bdfc397e4c",
+    "url": "https://www.ithome.com/1/023/017.htm",
+    "title": "英伟达庆祝首款支持 CUDA 显卡 GeForce 8800 GTX 诞生 20 周年，同步推出纪念游戏带 PC 玩家重返 2006 年",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "de8ecf537bbf8ef63837a435",
+    "url": "https://news.mydrivers.com/1/1163/1163573.htm",
+    "title": "iPad mini 8正式开卖：苹果最强芯片搭配60Hz屏 5499元起",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "5a86c66d6a6e58995f761939",
+    "url": "https://news.mydrivers.com/1/1163/1163573.htm",
+    "title": "iPad mini 8正式开卖：苹果最强芯片搭配60Hz屏 5499元起",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "86e4d87385b407899816f001",
+    "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
+    "title": "每个字节的性能更高：全栈协同设计如何解决人工智能的内存挑战",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "64f1c2c63f3c4b292a020aee",
+    "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
+    "title": "每个字节的性能更高：全栈协同设计如何解决人工智能的内存挑战",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "2edf8bfb32858da2f6620cb6",
+    "url": "https://newsroom.amd.com/news/amd-builds-classical-foundation-quantum-future/",
+    "title": "AMD 为量子未来奠定经典基础",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "5bb81767985199eeb8feef51",
+    "url": "https://newsroom.amd.com/news/amd-builds-classical-foundation-quantum-future/",
+    "title": "AMD 为量子未来奠定经典基础",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "39a8d46de69878d353712627",
+    "url": "https://www.solidot.org/story?sid=85805",
+    "title": "Bazzite 45 释出",
+    "source": "Solidot",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "861d25ef19ea590ad2a5e501",
+    "url": "https://www.solidot.org/story?sid=85805",
+    "title": "Bazzite 45 释出",
+    "source": "Solidot",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "109a880bab995975d28955a2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585182.htm",
+    "title": "Meta警告数据中心建设阻力上升 政治反弹或影响AI未来扩张计划",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "05c0fac0514b48add859e4ac",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1585182.htm",
+    "title": "Meta警告数据中心建设阻力上升 政治反弹或影响AI未来扩张计划",
+    "source": "cnBeta",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "b2d99e4cda547e8da7881037",
+    "url": "https://www.tmtpost.com/8195129.html",
+    "title": "1亿卖“闲置”预增利5500万，康惠股份用存量资产换转型时间",
+    "source": "钛媒体",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "1ddc7e151cecfc59d3e389af",
+    "url": "https://www.tmtpost.com/8195129.html",
+    "title": "1亿卖“闲置”预增利5500万，康惠股份用存量资产换转型时间",
+    "source": "钛媒体",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "ccdda2cb5ffc1beaf729948e",
+    "url": "https://www.ifanr.com/1687989?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "MacBook Pro 能触屏了，但这只是它最小的升级｜附选购指南",
+    "source": "爱范儿",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "43edb4a03f60efe039ea6727",
+    "url": "https://www.ifanr.com/1687989?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "MacBook Pro 能触屏了，但这只是它最小的升级｜附选购指南",
+    "source": "爱范儿",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "4b25f616941f396abe0436f0",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-06/doc-inixtxky8319669.shtml",
+    "title": "美国股指期货下跌行情持续，预示亚洲市场开盘将表现低迷",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "23ab8cdeeb588517c71d7969",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-06/doc-inixtxky8319669.shtml",
+    "title": "美国股指期货下跌行情持续，预示亚洲市场开盘将表现低迷",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "cbd18d9aa0c8119a68223478",
+    "url": "https://www.ithome.com/1/023/004.htm",
+    "title": "云存储服务提供商 Dropbox 计划收购 Tigris Data，拓展企业开发者 AI 存储服务",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "d7890e9b96773ac901bc23df",
+    "url": "https://www.ithome.com/1/023/004.htm",
+    "title": "云存储服务提供商 Dropbox 计划收购 Tigris Data，拓展企业开发者 AI 存储服务",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "25fa4dd18ec78a48a9233cc0",
+    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+    "title": "为负责任的人工智能基础设施设定新标准",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "8b30170e32af00f5737ec26d",
+    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+    "title": "为负责任的人工智能基础设施设定新标准",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "b1feafc8620ed538b62a3022",
+    "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+    "title": "Vera 提供两全其美：最高的吞吐量和最快的代理",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "51c5f7c0530ac9613406c68e",
+    "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+    "title": "Vera 提供两全其美：最高的吞吐量和最快的代理",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "3088120c9a3e94a01833745a",
+    "url": "https://www.tmtpost.com/8194579.html",
+    "title": "具身大脑行业迎来“终极反派”",
+    "source": "钛媒体",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "e36431a935bbeea4561ac164",
+    "url": "https://www.tmtpost.com/8194579.html",
+    "title": "具身大脑行业迎来“终极反派”",
+    "source": "钛媒体",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "c901b8aaf8806ed9f69b5533",
+    "url": "https://www.ifanr.com/1687750?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜苹果收紧员工Token预算/手机越卖越贵，全球手机出货量降19%/雷军：小米机器人在工厂「实习」8小时",
+    "source": "爱范儿",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "9df18241246589ff17fa1ec2",
+    "url": "https://www.ifanr.com/1687750?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜苹果收紧员工Token预算/手机越卖越贵，全球手机出货量降19%/雷军：小米机器人在工厂「实习」8小时",
+    "source": "爱范儿",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "d7ef06a9f4abd5fde7675d58",
+    "url": "https://news.mydrivers.com/1/1163/1163581.htm",
+    "title": "22999元起！苹果首款触屏MacBook Pro正式开售：首搭灵动岛 发光Logo回归",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "9c6498744d07dbd7ae2b370a",
+    "url": "https://news.mydrivers.com/1/1163/1163581.htm",
+    "title": "22999元起！苹果首款触屏MacBook Pro正式开售：首搭灵动岛 发光Logo回归",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "b2543b5d0aa328e6364bdc1b",
+    "url": "https://news.mydrivers.com/1/1163/1163567.htm",
+    "title": "英伟达庆祝GeForce 8800 GTX与CUDA诞生20周年：带领PC玩家重返2006年",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "b791f56267b1490338c23b13",
+    "url": "https://news.mydrivers.com/1/1163/1163567.htm",
+    "title": "英伟达庆祝GeForce 8800 GTX与CUDA诞生20周年：带领PC玩家重返2006年",
+    "source": "快科技",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "9c6e67cc65141fc07bcb20be",
+    "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
+    "title": "Dropbox 以 3.5 亿美元收购 Tigris Data，以加强其人工智能基础设施",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "0b21e4eb2244bf933c1254e4",
+    "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
+    "title": "Dropbox 以 3.5 亿美元收购 Tigris Data，以加强其人工智能基础设施",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "d408c290bf66ec62318f065d",
+    "url": "https://www.ithome.com/1/023/020.htm",
+    "title": "22999 元起：苹果首款触屏 MacBook Pro 正式开售，可选 M5 Pro/M5 Max 芯片",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "0b8ee7ef6c62c8fb9be8e5fa",
+    "url": "https://www.ithome.com/1/023/020.htm",
+    "title": "22999 元起：苹果首款触屏 MacBook Pro 正式开售，可选 M5 Pro/M5 Max 芯片",
+    "source": "IT之家",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "e944b7536cec799b63e475c1",
+    "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
+    "title": "开放权重向导：Chris Alexiuk 通过开放模型让人工智能变得简单",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "c79379b9f4cea59843ed8b23",
+    "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
+    "title": "开放权重向导：Chris Alexiuk 通过开放模型让人工智能变得简单",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "f5a829f9a8eba31c4c2583ae",
+    "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
+    "title": "Box 利用 Nvidia 的 Nemotron 开发新的代理优先内容检索系统",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "d9e7392db431273e5669d8b3",
+    "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
+    "title": "Box 利用 Nvidia 的 Nemotron 开发新的代理优先内容检索系统",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "c38349f00863334ecd6e87f2",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/",
+    "title": "《霍格沃茨遗产》在 GeForce NOW 上获得神奇的 NVIDIA DLSS 5 升级",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "aaf8b2e409576895650c367a",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/",
+    "title": "《霍格沃茨遗产》在 GeForce NOW 上获得神奇的 NVIDIA DLSS 5 升级",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "14e90e72d3401ddf817f6448",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber",
+    "title": "GPT-6 Cyber​​：推进一致的网络安全代理的前沿",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
+  },
+  {
+    "id": "00399db0b8b8b67243e13807",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber",
+    "title": "GPT-6 Cyber​​：推进一致的网络安全代理的前沿",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-06T07:10:19.693038+08:00"
   }
 ]

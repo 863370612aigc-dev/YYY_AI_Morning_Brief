@@ -1,19 +1,6 @@
 [
   {
     "run_date": "2026-10-16",
-    "started_at": "2026-10-16T07:16:47.948611+08:00",
-    "finished_at": "2026-10-16T07:16:47.949193+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": []
-  },
-  {
-    "run_date": "2026-10-16",
     "started_at": "2026-10-16T07:42:18.887158+08:00",
     "finished_at": "2026-10-16T07:42:18.887614+08:00",
     "collected_count": 0,
@@ -1618,5 +1605,22 @@
     "force_refresh": false,
     "recipient": "450623238@qq.com,863370612aigc@gmail.com",
     "errors": []
+  },
+  {
+    "run_date": "2026-11-06",
+    "started_at": "2026-11-06T07:10:19.693038+08:00",
+    "finished_at": "2026-11-06T07:13:59.495319+08:00",
+    "collected_count": 190,
+    "deduped_count": 74,
+    "selected_count": 26,
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": [
+      "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
+      "上海证券报: HTTPSConnectionPool(host='www.cnstock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError( , 'Connection to www.cnstock.com timed out. (connect timeout=15)'))",
+      "Deduplicated 4 repeated item(s)."
+    ]
   }
 ]
