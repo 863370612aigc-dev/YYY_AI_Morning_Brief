@@ -1,19 +1,6 @@
 [
   {
     "run_date": "2026-10-18",
-    "started_at": "2026-10-18T09:29:47.113241+08:00",
-    "finished_at": "2026-10-18T09:29:47.113747+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": []
-  },
-  {
-    "run_date": "2026-10-18",
     "started_at": "2026-10-18T15:17:58.336844+08:00",
     "finished_at": "2026-10-18T15:17:58.337276+08:00",
     "collected_count": 0,
@@ -1624,5 +1611,18 @@
       "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
       "Deduplicated 5 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-11-08",
+    "started_at": "2026-11-08T07:56:02.001809+08:00",
+    "finished_at": "2026-11-08T07:56:02.002164+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
   }
 ]
