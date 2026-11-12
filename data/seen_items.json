@@ -1,369 +1,5 @@
 [
   {
-    "id": "4ec0f7e0e3cac4c9f81462df",
-    "url": "https://news.mydrivers.com/1/1163/1163574.htm",
-    "title": "美股AI硬件产业链全线重挫：闪迪、西数、美光等大跌",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "0fc3927adb36ea35857bb861",
-    "url": "https://news.mydrivers.com/1/1163/1163574.htm",
-    "title": "美股AI硬件产业链全线重挫：闪迪、西数、美光等大跌",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "65a608c1f1013eba9399b7e7",
-    "url": "https://www.ithome.com/1/023/029.htm",
-    "title": "AI 时代最强“芯脏”：英伟达实测 Vera CPU，较最快 x86 CPU 每瓦多跑 60% 智能体",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "8ec7f95c426ece45dd355d07",
-    "url": "https://www.ithome.com/1/023/029.htm",
-    "title": "AI 时代最强“芯脏”：英伟达实测 Vera CPU，较最快 x86 CPU 每瓦多跑 60% 智能体",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "163fa4aa28ffe53b9d7b9845",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585188.htm",
-    "title": "中国AI需求旺盛却迟迟未放开大规模进口 60万颗英伟达H200滞留香港",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "6640c8d31351ab2c86561abc",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585188.htm",
-    "title": "中国AI需求旺盛却迟迟未放开大规模进口 60万颗英伟达H200滞留香港",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "c698775e940561919d8b0e52",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585178.htm",
-    "title": "全球DRAM市场第三季度收入暴增369% AI浪潮推动存储产业进入新周期",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "87b0e4b2434fa1984f46713d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585178.htm",
-    "title": "全球DRAM市场第三季度收入暴增369% AI浪潮推动存储产业进入新周期",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "e22dbd46f83ccc4b896194ac",
-    "url": "https://www.ithome.com/1/023/017.htm",
-    "title": "英伟达庆祝首款支持 CUDA 显卡 GeForce 8800 GTX 诞生 20 周年，同步推出纪念游戏带 PC 玩家重返 2006 年",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "adef4a6ad78fb3bdfc397e4c",
-    "url": "https://www.ithome.com/1/023/017.htm",
-    "title": "英伟达庆祝首款支持 CUDA 显卡 GeForce 8800 GTX 诞生 20 周年，同步推出纪念游戏带 PC 玩家重返 2006 年",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "de8ecf537bbf8ef63837a435",
-    "url": "https://news.mydrivers.com/1/1163/1163573.htm",
-    "title": "iPad mini 8正式开卖：苹果最强芯片搭配60Hz屏 5499元起",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "5a86c66d6a6e58995f761939",
-    "url": "https://news.mydrivers.com/1/1163/1163573.htm",
-    "title": "iPad mini 8正式开卖：苹果最强芯片搭配60Hz屏 5499元起",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "86e4d87385b407899816f001",
-    "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
-    "title": "每个字节的性能更高：全栈协同设计如何解决人工智能的内存挑战",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "64f1c2c63f3c4b292a020aee",
-    "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
-    "title": "每个字节的性能更高：全栈协同设计如何解决人工智能的内存挑战",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "2edf8bfb32858da2f6620cb6",
-    "url": "https://newsroom.amd.com/news/amd-builds-classical-foundation-quantum-future/",
-    "title": "AMD 为量子未来奠定经典基础",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "5bb81767985199eeb8feef51",
-    "url": "https://newsroom.amd.com/news/amd-builds-classical-foundation-quantum-future/",
-    "title": "AMD 为量子未来奠定经典基础",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "39a8d46de69878d353712627",
-    "url": "https://www.solidot.org/story?sid=85805",
-    "title": "Bazzite 45 释出",
-    "source": "Solidot",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "861d25ef19ea590ad2a5e501",
-    "url": "https://www.solidot.org/story?sid=85805",
-    "title": "Bazzite 45 释出",
-    "source": "Solidot",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "109a880bab995975d28955a2",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585182.htm",
-    "title": "Meta警告数据中心建设阻力上升 政治反弹或影响AI未来扩张计划",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "05c0fac0514b48add859e4ac",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1585182.htm",
-    "title": "Meta警告数据中心建设阻力上升 政治反弹或影响AI未来扩张计划",
-    "source": "cnBeta",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "b2d99e4cda547e8da7881037",
-    "url": "https://www.tmtpost.com/8195129.html",
-    "title": "1亿卖“闲置”预增利5500万，康惠股份用存量资产换转型时间",
-    "source": "钛媒体",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "1ddc7e151cecfc59d3e389af",
-    "url": "https://www.tmtpost.com/8195129.html",
-    "title": "1亿卖“闲置”预增利5500万，康惠股份用存量资产换转型时间",
-    "source": "钛媒体",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "ccdda2cb5ffc1beaf729948e",
-    "url": "https://www.ifanr.com/1687989?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "MacBook Pro 能触屏了，但这只是它最小的升级｜附选购指南",
-    "source": "爱范儿",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "43edb4a03f60efe039ea6727",
-    "url": "https://www.ifanr.com/1687989?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "MacBook Pro 能触屏了，但这只是它最小的升级｜附选购指南",
-    "source": "爱范儿",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "4b25f616941f396abe0436f0",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-06/doc-inixtxky8319669.shtml",
-    "title": "美国股指期货下跌行情持续，预示亚洲市场开盘将表现低迷",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "23ab8cdeeb588517c71d7969",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-06/doc-inixtxky8319669.shtml",
-    "title": "美国股指期货下跌行情持续，预示亚洲市场开盘将表现低迷",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "cbd18d9aa0c8119a68223478",
-    "url": "https://www.ithome.com/1/023/004.htm",
-    "title": "云存储服务提供商 Dropbox 计划收购 Tigris Data，拓展企业开发者 AI 存储服务",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "d7890e9b96773ac901bc23df",
-    "url": "https://www.ithome.com/1/023/004.htm",
-    "title": "云存储服务提供商 Dropbox 计划收购 Tigris Data，拓展企业开发者 AI 存储服务",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "25fa4dd18ec78a48a9233cc0",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "title": "为负责任的人工智能基础设施设定新标准",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "8b30170e32af00f5737ec26d",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "title": "为负责任的人工智能基础设施设定新标准",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "b1feafc8620ed538b62a3022",
-    "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-    "title": "Vera 提供两全其美：最高的吞吐量和最快的代理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "51c5f7c0530ac9613406c68e",
-    "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-    "title": "Vera 提供两全其美：最高的吞吐量和最快的代理",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "3088120c9a3e94a01833745a",
-    "url": "https://www.tmtpost.com/8194579.html",
-    "title": "具身大脑行业迎来“终极反派”",
-    "source": "钛媒体",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "e36431a935bbeea4561ac164",
-    "url": "https://www.tmtpost.com/8194579.html",
-    "title": "具身大脑行业迎来“终极反派”",
-    "source": "钛媒体",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "c901b8aaf8806ed9f69b5533",
-    "url": "https://www.ifanr.com/1687750?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果收紧员工Token预算/手机越卖越贵，全球手机出货量降19%/雷军：小米机器人在工厂「实习」8小时",
-    "source": "爱范儿",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "9df18241246589ff17fa1ec2",
-    "url": "https://www.ifanr.com/1687750?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜苹果收紧员工Token预算/手机越卖越贵，全球手机出货量降19%/雷军：小米机器人在工厂「实习」8小时",
-    "source": "爱范儿",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "d7ef06a9f4abd5fde7675d58",
-    "url": "https://news.mydrivers.com/1/1163/1163581.htm",
-    "title": "22999元起！苹果首款触屏MacBook Pro正式开售：首搭灵动岛 发光Logo回归",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "9c6498744d07dbd7ae2b370a",
-    "url": "https://news.mydrivers.com/1/1163/1163581.htm",
-    "title": "22999元起！苹果首款触屏MacBook Pro正式开售：首搭灵动岛 发光Logo回归",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "b2543b5d0aa328e6364bdc1b",
-    "url": "https://news.mydrivers.com/1/1163/1163567.htm",
-    "title": "英伟达庆祝GeForce 8800 GTX与CUDA诞生20周年：带领PC玩家重返2006年",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "b791f56267b1490338c23b13",
-    "url": "https://news.mydrivers.com/1/1163/1163567.htm",
-    "title": "英伟达庆祝GeForce 8800 GTX与CUDA诞生20周年：带领PC玩家重返2006年",
-    "source": "快科技",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "9c6e67cc65141fc07bcb20be",
-    "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
-    "title": "Dropbox 以 3.5 亿美元收购 Tigris Data，以加强其人工智能基础设施",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "0b21e4eb2244bf933c1254e4",
-    "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
-    "title": "Dropbox 以 3.5 亿美元收购 Tigris Data，以加强其人工智能基础设施",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "d408c290bf66ec62318f065d",
-    "url": "https://www.ithome.com/1/023/020.htm",
-    "title": "22999 元起：苹果首款触屏 MacBook Pro 正式开售，可选 M5 Pro/M5 Max 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "0b8ee7ef6c62c8fb9be8e5fa",
-    "url": "https://www.ithome.com/1/023/020.htm",
-    "title": "22999 元起：苹果首款触屏 MacBook Pro 正式开售，可选 M5 Pro/M5 Max 芯片",
-    "source": "IT之家",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "e944b7536cec799b63e475c1",
-    "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
-    "title": "开放权重向导：Chris Alexiuk 通过开放模型让人工智能变得简单",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "c79379b9f4cea59843ed8b23",
-    "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
-    "title": "开放权重向导：Chris Alexiuk 通过开放模型让人工智能变得简单",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "f5a829f9a8eba31c4c2583ae",
-    "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
-    "title": "Box 利用 Nvidia 的 Nemotron 开发新的代理优先内容检索系统",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "d9e7392db431273e5669d8b3",
-    "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
-    "title": "Box 利用 Nvidia 的 Nemotron 开发新的代理优先内容检索系统",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "c38349f00863334ecd6e87f2",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/",
-    "title": "《霍格沃茨遗产》在 GeForce NOW 上获得神奇的 NVIDIA DLSS 5 升级",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "aaf8b2e409576895650c367a",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/",
-    "title": "《霍格沃茨遗产》在 GeForce NOW 上获得神奇的 NVIDIA DLSS 5 升级",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "14e90e72d3401ddf817f6448",
-    "url": "https://openai.com/index/introducing-gpt-6-cyber",
-    "title": "GPT-6 Cyber​​：推进一致的网络安全代理的前沿",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
-    "id": "00399db0b8b8b67243e13807",
-    "url": "https://openai.com/index/introducing-gpt-6-cyber",
-    "title": "GPT-6 Cyber​​：推进一致的网络安全代理的前沿",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-06T07:10:19.693038+08:00"
-  },
-  {
     "id": "bc7f00debef3268f25c7a1d2",
     "url": "https://www.ithome.com/1/023/606.htm",
     "title": "消息称微软不再续签甲骨文 AI 算力租赁协议，重新评估超 800 亿美元云合作",
@@ -2546,5 +2182,369 @@
     "title": "国家发展改革委奋进“十五五”系列新闻发布会 介绍共建“一带一路”有关情况",
     "source": "国家发展改革委",
     "sent_at": "2026-11-12T07:10:29.237806+08:00"
+  },
+  {
+    "id": "54fb45238d2c781521294549",
+    "url": "https://news.mydrivers.com/1/1165/1165413.htm",
+    "title": "英伟达CEO黄仁勋辞职给竞争对手送机会！郭明錤：谷歌TPU有望成为最大赢家",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "248cf94c1b716552a77f9aa4",
+    "url": "https://news.mydrivers.com/1/1165/1165413.htm",
+    "title": "英伟达CEO黄仁勋辞职给竞争对手送机会！郭明錤：谷歌TPU有望成为最大赢家",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "4b12fcf6de09f3d93d473752",
+    "url": "https://www.ithome.com/1/026/437.htm",
+    "title": "黄仁勋辞任英伟达 CEO 重创全球 AI 概念股，AMD、博通逆势上涨",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "5dc667175c56b525acd7a390",
+    "url": "https://www.ithome.com/1/026/437.htm",
+    "title": "黄仁勋辞任英伟达 CEO 重创全球 AI 概念股，AMD、博通逆势上涨",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "3715eabb96a73502e012ebb9",
+    "url": "https://news.mydrivers.com/1/1165/1165408.htm",
+    "title": "黄仁勋辞职前马斯克已公开示好！直言能聘请老黄将是自己荣幸",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "03f89715ddff281d56b1cdb6",
+    "url": "https://news.mydrivers.com/1/1165/1165408.htm",
+    "title": "黄仁勋辞职前马斯克已公开示好！直言能聘请老黄将是自己荣幸",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "1abec257d31ec64c524c0b10",
+    "url": "https://news.mydrivers.com/1/1165/1165404.htm",
+    "title": "黄仁勋离开英伟达会去哪！王腾一句话点燃猜想：马斯克需要他",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "407015cd9585a041805a4ca1",
+    "url": "https://news.mydrivers.com/1/1165/1165404.htm",
+    "title": "黄仁勋离开英伟达会去哪！王腾一句话点燃猜想：马斯克需要他",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "72f2aec57c15b152e3102901",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhp3705374.shtml",
+    "title": "AI应用场景开始分层 半导体产业链上下游寻找新突破口",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "4b940e7dd1fd8d1218705161",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhp3705374.shtml",
+    "title": "AI应用场景开始分层 半导体产业链上下游寻找新突破口",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "5849b74f559a58490c127b9b",
+    "url": "https://news.mydrivers.com/1/1165/1165402.htm",
+    "title": "魔改版英伟达RTX 5090现身中国闲鱼！标价648万元 96G显存",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "a8234b99623076c3f5b61cd8",
+    "url": "https://news.mydrivers.com/1/1165/1165402.htm",
+    "title": "魔改版英伟达RTX 5090现身中国闲鱼！标价648万元 96G显存",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "302c6c4f32162e505af8bbae",
+    "url": "https://news.mydrivers.com/1/1165/1165394.htm",
+    "title": "PC快活不下去了 厂商抵制内存、SSD硬盘涨价：成功了一半",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "939cd1c227eb6059532e074d",
+    "url": "https://news.mydrivers.com/1/1165/1165394.htm",
+    "title": "PC快活不下去了 厂商抵制内存、SSD硬盘涨价：成功了一半",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "95da5d32c2fa75729fc2b6d8",
+    "url": "https://news.mydrivers.com/1/1165/1165393.htm",
+    "title": "英伟达内部动荡之际 AMD、博通等竞争对手股价上涨",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "067b04a299cf422d8554687f",
+    "url": "https://news.mydrivers.com/1/1165/1165393.htm",
+    "title": "英伟达内部动荡之际 AMD、博通等竞争对手股价上涨",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "691e777b1c81182701c14ed3",
+    "url": "https://news.mydrivers.com/1/1165/1165400.htm",
+    "title": "黄仁勋正式辞职！游戏玩家慌了：RTX显卡未来怎么办",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "7e2ff7588ddef71167c26807",
+    "url": "https://news.mydrivers.com/1/1165/1165400.htm",
+    "title": "黄仁勋正式辞职！游戏玩家慌了：RTX显卡未来怎么办",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "07a62a8bb6b160cd51f5174a",
+    "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "title": "正在展开的黄仁勋丑闻：时间表",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "967c4f06ef1c73456e5a12a8",
+    "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "title": "正在展开的黄仁勋丑闻：时间表",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "9f013c93cc6d3ab716683d46",
+    "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/",
+    "title": "AMD 推出适用于人工智能和科学计算的 Instinct MI400 系列",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "288397cf3a1c6d6fbdc8b5c6",
+    "url": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/",
+    "title": "AMD 推出适用于人工智能和科学计算的 Instinct MI400 系列",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "33d4ade39da030e171c66df3",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/11/12/detail_2026111210051850.html",
+    "title": "新易盛：订单交付需求持续增长 1.6T光模块进入持续放量阶段",
+    "source": "中国证券报",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "1fc0911774c2b1922f647e76",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/11/12/detail_2026111210051850.html",
+    "title": "新易盛：订单交付需求持续增长 1.6T光模块进入持续放量阶段",
+    "source": "中国证券报",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "ad0af090ec9ea9041a8e232a",
+    "url": "https://www.solidot.org/story?sid=85866",
+    "title": "电视厂商回应有关监视的提问",
+    "source": "Solidot",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "063d6c992357ad2c483a0b2c",
+    "url": "https://www.solidot.org/story?sid=85866",
+    "title": "电视厂商回应有关监视的提问",
+    "source": "Solidot",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "9f9ef1f7c9cc007bd12568f5",
+    "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
+    "title": "Nebius 计划支出 400 亿美元测试 Neocloud 策略",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "a088a71b3857f892e192862a",
+    "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
+    "title": "Nebius 计划支出 400 亿美元测试 Neocloud 策略",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "e8e39ab9408009a0034928b8",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhn8071461.shtml",
+    "title": "经济日报金观平：延伸产业链实现算力“价值输出”",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "74095cbbd165d44e3bfbd910",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhn8071461.shtml",
+    "title": "经济日报金观平：延伸产业链实现算力“价值输出”",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "dcdaad331bde331f53df75bf",
+    "url": "https://www.ithome.com/1/026/451.htm",
+    "title": "黄仁勋辞职后续：美国司法部对英伟达启动多项调查，包括反垄断调查",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "8ea3e48a72b302dd1d4edffd",
+    "url": "https://www.ithome.com/1/026/451.htm",
+    "title": "黄仁勋辞职后续：美国司法部对英伟达启动多项调查，包括反垄断调查",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "55948ed3bf833b6d8da15044",
+    "url": "https://news.mydrivers.com/1/1165/1165403.htm",
+    "title": "趁NV/Intel病 AMD有机会雄起：28年推A14工艺Zen7处理器",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "99b73ba70447936f8831ae7c",
+    "url": "https://news.mydrivers.com/1/1165/1165403.htm",
+    "title": "趁NV/Intel病 AMD有机会雄起：28年推A14工艺Zen7处理器",
+    "source": "快科技",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "07169d6df82c0a87c9be3951",
+    "url": "https://www.ithome.com/1/026/455.htm",
+    "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "dc0d62c5d8a419aec4a9bac6",
+    "url": "https://www.ithome.com/1/026/455.htm",
+    "title": "超 740 亿美元砸向 AI：马斯克的 SpaceX 不光造火箭，还要建超级算力帝国",
+    "source": "IT之家",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "d6d60c42af657de25ee5d0e2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586136.htm",
+    "title": "SpaceX计划在亚利桑那州和德克萨斯州投资740亿美元建设数据中心项目",
+    "source": "cnBeta",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "44b9d8a80d151daf3bf4bdb0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586136.htm",
+    "title": "SpaceX计划在亚利桑那州和德克萨斯州投资740亿美元建设数据中心项目",
+    "source": "cnBeta",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "8601ae80aabfb31a904c4cb1",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhp3697250.shtml",
+    "title": "SpaceX计划在亚利桑那州和德克萨斯州投资740亿美元扩充算力",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "1b6cf7e441fd209a499bd405",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-13/doc-iniypvhp3697250.shtml",
+    "title": "SpaceX计划在亚利桑那州和德克萨斯州投资740亿美元扩充算力",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "060998b06f0b91737cbc6e3a",
+    "url": "https://www.tmtpost.com/8203405.html",
+    "title": "阿里巴巴芯片部门进军香港，云计算仍受阻",
+    "source": "钛媒体",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "238c7de553296be4369cb145",
+    "url": "https://www.tmtpost.com/8203405.html",
+    "title": "阿里巴巴芯片部门进军香港，云计算仍受阻",
+    "source": "钛媒体",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "bd79903a17a4b8df7ffd328a",
+    "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
+    "title": "黄仁勋的退出让英伟达对开源的支持受到质疑",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "3a5162cf5ac737529fe0c663",
+    "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
+    "title": "黄仁勋的退出让英伟达对开源的支持受到质疑",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "cf8aede2b245e7bec292d7ba",
+    "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
+    "title": "Hugging Face 首席执行官誓言在黄仁勋退出后继续为开源人工智能而奋斗",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "5f6739d2c50945214e2651a7",
+    "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
+    "title": "Hugging Face 首席执行官誓言在黄仁勋退出后继续为开源人工智能而奋斗",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "ce1eab2bbb5c79a9e4f64049",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+    "title": "黄仁勋丑闻还没有结束",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "49d27aed96f3c36adb7fd5a4",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+    "title": "黄仁勋丑闻还没有结束",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "ed8dc20742e8870df2b87cc1",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
+    "title": "云中的新黎明：《战锤 40,000：战争黎明 IV》即将登陆 GeForce",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "711c64b7cbf569e0ab923e53",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
+    "title": "云中的新黎明：《战锤 40,000：战争黎明 IV》即将登陆 GeForce",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "32df4f7d6cd40e27c8a7412b",
+    "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
+    "title": "民主党发起英伟达调查，针对黄仁勋与特朗普的“计划”写了一封措辞严厉的信",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
+  },
+  {
+    "id": "ccfb796722e5c65121a4d5b5",
+    "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
+    "title": "民主党发起英伟达调查，针对黄仁勋与特朗普的“计划”写了一封措辞严厉的信",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-13T07:10:29.991227+08:00"
   }
 ]
