@@ -1,23 +1,6 @@
 [
   {
     "run_date": "2026-10-27",
-    "started_at": "2026-10-27T07:10:21.203271+08:00",
-    "finished_at": "2026-10-27T07:14:21.237615+08:00",
-    "collected_count": 175,
-    "deduped_count": 58,
-    "selected_count": 26,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "工业和信息化部: HTTPSConnectionPool(host='www.miit.gov.cn', port=443): Read timed out. (read timeout=15)",
-      "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
-      "Deduplicated 2 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-10-27",
     "started_at": "2026-10-27T08:03:54.050995+08:00",
     "finished_at": "2026-10-27T08:03:54.051337+08:00",
     "collected_count": 0,
@@ -1624,5 +1607,18 @@
       "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
       "Deduplicated 6 repeated item(s)."
     ]
+  },
+  {
+    "run_date": "2026-11-16",
+    "started_at": "2026-11-16T08:20:42.536502+08:00",
+    "finished_at": "2026-11-16T08:20:42.536771+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
+    "errors": []
   }
 ]
