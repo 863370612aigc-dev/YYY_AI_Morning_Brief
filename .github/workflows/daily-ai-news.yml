@@ -10,6 +10,11 @@ concurrency:
   cancel-in-progress: false
 
 on:
+  # Independent scheduler updates only this file after checking delivery/run status.
+  # Ordinary code/state commits do not send mail. Same lock and sent_on guard apply.
+  push:
+    branches: [main]
+    paths: [data/dispatch_request.json]
   schedule:
     # GitHub 的 schedule 是"尽力而为"：高峰期会整场丢弃，且不会留下任何 run 记录。
     # 2026-08-07 就是这么漏发的——当天两个班次全部没有被派发，Actions 页面上看不出异常。
@@ -71,7 +76,33 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Validate independent trigger
+        id: trigger
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PYTHON'
+          import json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          allowed = True
+          if os.environ['EVENT_NAME'] == 'push':
+              try:
+                  with open('data/dispatch_request.json', encoding='utf-8') as f:
+                      request = json.load(f)
+                  if not isinstance(request, dict):
+                      request = {}
+              except (OSError, ValueError):
+                  request = {}
+              today = datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat()
+              allowed = request.get('report_date') == today and request.get('action') == 'send_if_missing'
+              print(f'Independent trigger: report_date={request.get("report_date")}, allowed={allowed}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'allowed={str(allowed).lower()}\n')
+          PYTHON
+
       - name: Run newsletter script
+        if: steps.trigger.outputs.allowed == 'true'
         env:
           REPORT_TIMEZONE: Asia/Shanghai
           REPORT_SEND_TIME: "06:00"
@@ -157,3 +188,4 @@ jobs:
           python -m src.main --alert \
             "本次运行失败（run ${{ github.run_id }}）。后续班次会自动重试；若今天始终没收到日报，请查看 Actions 日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             || echo "Alert email could not be sent."
+
