@@ -2546,5 +2546,369 @@
     "title": "NVIDIA DGX Spark 开发套件将办公桌变成超级计算实验室",
     "source": "NVIDIA 官方博客",
     "sent_at": "2026-11-17T11:07:55.211707+08:00"
+  },
+  {
+    "id": "5caf88499442e8e84d2b3d57",
+    "url": "https://news.mydrivers.com/1/1166/1166523.htm",
+    "title": "国产AI内存还在追：HBM4预计2028年问世、无EUV仍是挑战",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "7a03b5edf7b70da6a8888dec",
+    "url": "https://news.mydrivers.com/1/1166/1166523.htm",
+    "title": "国产AI内存还在追：HBM4预计2028年问世、无EUV仍是挑战",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "9aced6c6b13aa7f442749dc9",
+    "url": "https://news.mydrivers.com/1/1166/1166528.htm",
+    "title": "涨太狠之后遭遇反噬 内存、SSD硬盘全面砍单：跌幅多达10%",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "30da8da4294aeaa63e6f621e",
+    "url": "https://news.mydrivers.com/1/1166/1166528.htm",
+    "title": "涨太狠之后遭遇反噬 内存、SSD硬盘全面砍单：跌幅多达10%",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "9a3657fa9231ad4c6f4937f6",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-18/doc-inizayrr7151060.shtml",
+    "title": "新云算力厂商在英伟达财报公布后盘后上涨，CoreWeave涨超2%，Nebius涨超3%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "2f266dcb5b75ad18080d7bf1",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-18/doc-inizayrr7151060.shtml",
+    "title": "新云算力厂商在英伟达财报公布后盘后上涨，CoreWeave涨超2%，Nebius涨超3%。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "b5bc1542334922a1bca731f5",
+    "url": "https://www.ithome.com/1/028/545.htm",
+    "title": "英伟达董事会设立国家安全与出口管制监督委员会",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "bd5760a778245a839bda26a5",
+    "url": "https://www.ithome.com/1/028/545.htm",
+    "title": "英伟达董事会设立国家安全与出口管制监督委员会",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "d7e2db2f00e5dd0f20bbbccd",
+    "url": "https://news.mydrivers.com/1/1166/1166538.htm",
+    "title": "黄仁勋辞任CEO后 英伟达首次重大调整！成立国家安全与出口管制监督委员会",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "def599f7badb2bbefeed74f1",
+    "url": "https://news.mydrivers.com/1/1166/1166538.htm",
+    "title": "黄仁勋辞任CEO后 英伟达首次重大调整！成立国家安全与出口管制监督委员会",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "49e988fe944963bc5d3565b3",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+    "title": "随着科学进入代理时代，Ian Buck 在 SC26 上拉开了 NVIDIA 一周的序幕",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "ef456c2279b4b72388e2ce39",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+    "title": "随着科学进入代理时代，Ian Buck 在 SC26 上拉开了 NVIDIA 一周的序幕",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "1822855a4662eb070eb97980",
+    "url": "https://www.ithome.com/1/028/529.htm",
+    "title": "亚马逊 AWS 将向黑石出售并回租 50 亿美元数据中心资产",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "729d745d3a4d0c3a447429ca",
+    "url": "https://www.ithome.com/1/028/529.htm",
+    "title": "亚马逊 AWS 将向黑石出售并回租 50 亿美元数据中心资产",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "82ea6eede543f3bf57030e43",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-18/doc-inizayrp4987721.shtml",
+    "title": "英伟达云计算协议总额达320亿美元。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "ea58f66c787a54bc60ecd847",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-18/doc-inizayrp4987721.shtml",
+    "title": "英伟达云计算协议总额达320亿美元。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "b5b219d65f4f012ba6969a09",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586824.htm",
+    "title": "马斯克称SpaceX的业务预测完全不依赖OpenAI订单",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "825fca718b4da0490953d421",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586824.htm",
+    "title": "马斯克称SpaceX的业务预测完全不依赖OpenAI订单",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "c119a5dd25c7172b2980d304",
+    "url": "https://www.ithome.com/1/028/532.htm",
+    "title": "黄仁勋卸任英伟达 CEO 后 X 账号企业徽章等被移除，马斯克回应免费恢复蓝标",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "8ed01b0866f3334d2a2512e9",
+    "url": "https://www.ithome.com/1/028/532.htm",
+    "title": "黄仁勋卸任英伟达 CEO 后 X 账号企业徽章等被移除，马斯克回应免费恢复蓝标",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "894e60815f1a96c33bfde85d",
+    "url": "https://www.ithome.com/1/028/567.htm",
+    "title": "大疆多款产品“如期”涨价：涉 Osmo Pocket 4/4P/Nano，最高涨 560 元",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "f9ea16cd9809c7304a966f74",
+    "url": "https://www.ithome.com/1/028/567.htm",
+    "title": "大疆多款产品“如期”涨价：涉 Osmo Pocket 4/4P/Nano，最高涨 560 元",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "f3f790fdeeb04c547b6f3731",
+    "url": "https://news.mydrivers.com/1/1166/1166536.htm",
+    "title": "存储疯涨扛不住了！大疆Pocket 4系列今起正式涨价 最高涨560元",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "c862107e1d5e3717964d1bfd",
+    "url": "https://news.mydrivers.com/1/1166/1166536.htm",
+    "title": "存储疯涨扛不住了！大疆Pocket 4系列今起正式涨价 最高涨560元",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "8ade39f3ee73725a56139882",
+    "url": "https://news.mydrivers.com/1/1166/1166530.htm",
+    "title": "董明珠APEC现场邀合作！力荐格力机器人零件：你要什么就提供什么",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "4a5b71187e023226847927d6",
+    "url": "https://news.mydrivers.com/1/1166/1166530.htm",
+    "title": "董明珠APEC现场邀合作！力荐格力机器人零件：你要什么就提供什么",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "d0618b8a1dabe52180b04cd0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586822.htm",
+    "title": "哈佛研究发出警告：美国数据中心耗电量或远超预估 已超过智利全国用电水平",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "0308dce4976b21851bd91ade",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586822.htm",
+    "title": "哈佛研究发出警告：美国数据中心耗电量或远超预估 已超过智利全国用电水平",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "dfda05b28c79b1efe2420171",
+    "url": "https://www.ithome.com/1/028/561.htm",
+    "title": "靠机器人缓解成本压力，通用汽车计划到 2028 年将北美工厂自动化规模提升 20%",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "a6150a7f0a382b633ce4e215",
+    "url": "https://www.ithome.com/1/028/561.htm",
+    "title": "靠机器人缓解成本压力，通用汽车计划到 2028 年将北美工厂自动化规模提升 20%",
+    "source": "IT之家",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "00724067c39bb2af1596e615",
+    "url": "https://news.mydrivers.com/1/1166/1166532.htm",
+    "title": "每车人工成本涨575美元！通用押宝机器人 2028年自动化加20%",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "80afe0a95bd939b254a7cf49",
+    "url": "https://news.mydrivers.com/1/1166/1166532.htm",
+    "title": "每车人工成本涨575美元！通用押宝机器人 2028年自动化加20%",
+    "source": "快科技",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "230e5c6f17b9315081943928",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586808.htm",
+    "title": "RTX 5090返修后电源接口脱落 零售商再次拒保",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "e8237d63f52702fb21d6178a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1586808.htm",
+    "title": "RTX 5090返修后电源接口脱落 零售商再次拒保",
+    "source": "cnBeta",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "9eaedfe9eb8a0d087651ef5d",
+    "url": "https://www.solidot.org/story?sid=85907",
+    "title": "美国超大规模数据中心的用电量与部分州的总用电量相当",
+    "source": "Solidot",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "8567ae30bc58e3cc1ecc5cf3",
+    "url": "https://www.solidot.org/story?sid=85907",
+    "title": "美国超大规模数据中心的用电量与部分州的总用电量相当",
+    "source": "Solidot",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "8cb27e5a378e1665d9a6dafd",
+    "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+    "title": "AMD 完成对 Taalas 的收购，推进人工智能推理创新",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "ac7277c88308c8cf69fc9659",
+    "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+    "title": "AMD 完成对 Taalas 的收购，推进人工智能推理创新",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "b16a598086e446c0e216f599",
+    "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
+    "title": "据报道，美国证券交易委员会（SEC）在黄仁勋退出之际调查英伟达",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "7044059d3b701205b35bc3cf",
+    "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
+    "title": "据报道，美国证券交易委员会（SEC）在黄仁勋退出之际调查英伟达",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "6fbd9862eca578a21577cf78",
+    "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
+    "title": "黄仁勋表示，如果被允许重新担任 Nvidia 首席执行官，他将感到“荣幸”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "d8fda4b892fcb440549491ea",
+    "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
+    "title": "黄仁勋表示，如果被允许重新担任 Nvidia 首席执行官，他将感到“荣幸”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "9fdb7eafd9b743622657deb8",
+    "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
+    "title": "英伟达第三季度财报达到预期目标，却没有提及整个黄仁勋事件",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "0d9ff722974b501549661c01",
+    "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
+    "title": "英伟达第三季度财报达到预期目标，却没有提及整个黄仁勋事件",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "825618225fbb1ec86e2f5604",
+    "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
+    "title": "美国司法部表示正在调查 Megaspeed",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "e7774c82c8d439947eb53ff3",
+    "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
+    "title": "美国司法部表示正在调查 Megaspeed",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "327034ed1b49f420bffe5c87",
+    "url": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
+    "title": "黄仁勋表示他愿意重新担任 Nvidia 首席执行官",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "fb5484f0eb490563223591a1",
+    "url": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
+    "title": "黄仁勋表示他愿意重新担任 Nvidia 首席执行官",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "ae3d9685f670ac125fb39004",
+    "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+    "title": "科技界领袖确信黄仁勋的退出是针对他的阴谋",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "29b3db7e3af3c5e87465379e",
+    "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+    "title": "科技界领袖确信黄仁勋的退出是针对他的阴谋",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "0e7f690aa4ff229bd2e8f275",
+    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+    "title": "利用人工智能加强北约和盟国的网络防御",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
+  },
+  {
+    "id": "08ac90e84a15e34ec8fe1240",
+    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+    "title": "利用人工智能加强北约和盟国的网络防御",
+    "source": "OpenAI News",
+    "sent_at": "2026-11-18T05:55:45.795116+08:00"
   }
 ]
