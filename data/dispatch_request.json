@@ -1,6 +1,6 @@
 {
-  "report_date": "2000-01-01",
-  "action": "disabled",
-  "requested_at": "2026-11-17",
-  "reason": "Initialize independent trigger; no dispatch requested"
+  "report_date": "2026-11-18",
+  "action": "send_if_missing",
+  "requested_at": "2026-11-17T21:55:20Z",
+  "reason": "independent morning fallback"
 }
