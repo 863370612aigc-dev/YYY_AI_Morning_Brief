@@ -51,6 +51,14 @@ python -m src.main --force-refresh    # 忽略已发送去重记录，重新生�
 
 `--skip-llm` 可跳过 LLM（未配置 key 时本来就会自动跳过）。
 
+### 怎样判断当天的日报已发出
+
+正式日报发给多个地址时，只有邮件服务器对所有收件地址都确认接受，当天日志才会记为发信成功。收件箱的实际到达时间请以邮箱记录为准。
+
+- 测试邮件单独记录。当天即使先发了测试邮件，正式日报仍会按计划发送。
+- 如果部分地址被拒，下一班只补发给被拒的地址。全部地址确认接受后，后续班次跳过。
+- 如果邮件提交时断线、服务器的最终回执不确定，该地址当天暂停自动补发，手动 `--force-refresh` 也遵守此限制。请按日报主题、日期和收件地址核对邮箱或服务商记录，再决定是否需要人工补发。
+
 ## 必填环境变量
 
 ```env
@@ -76,7 +84,7 @@ LLM_MODEL=gpt-4.1-mini
 
 - **五个班次**：UTC `20:44 / 21:17 / 22:03 / 23:38 / 02:26`（北京 04:44 / 05:17 / 06:03 / 07:38 / 10:26）。GitHub 实测排队延迟 50~80 分钟，主班次实际落在北京时间 05:40~06:05
 - 当天已成功发送时，后续班次由 `monitor.sent_on` 幂等守卫直接跳过（空跑约 15 秒），**不会重复发送**
-- 支持手动 `Run workflow`，`force_refresh=true` 可忽略去重记录重发当天邮件
+- 支持手动 `Run workflow`。当天已完整发信时，`force_refresh=true` 可重新发一份。上次发信尚未全部确认时，仍按逐地址回执决定补发范围。
 - 需要在仓库 `Settings -> Secrets and variables -> Actions` 配置：`SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、`SMTP_PASSWORD`、`RECIPIENT_EMAIL`，以及可选的 `SENDER_EMAIL`、`GMAIL_APP_PASSWORD`、`LLM_API_BASE`、`LLM_API_KEY`、`LLM_MODEL`
 - 运行后自动把 `data/seen_items.json`、`data/run_logs.json` 提交回仓库用于跨天去重；push 被拒时会 rebase 重试最多 5 次（丢掉这次提交就等于丢掉"今天已发送"的记录，下一班次会重复发送）
 

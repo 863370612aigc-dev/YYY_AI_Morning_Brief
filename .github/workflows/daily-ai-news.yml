@@ -186,6 +186,6 @@ jobs:
           REPORT_TIMEZONE: Asia/Shanghai
         run: |
           python -m src.main --alert \
-            "本次运行失败（run ${{ github.run_id }}）。后续班次会自动重试；若今天始终没收到日报，请查看 Actions 日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            "本次运行失败（run ${{ github.run_id }}）。请查看运行记录。若发信回执不确定，请核对收件箱或邮件服务商记录，系统将暂停向相应地址补发。${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             || echo "Alert email could not be sent."
 

@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+import hashlib
 from datetime import datetime, timedelta
 from typing import Any
 
@@ -27,8 +28,39 @@ ON_TIME_DEADLINE = "07:30"
 
 
 def sent_on(report_date: str, logs: list[dict[str, Any]] | None = None) -> bool:
-    """当天是否已成功发过一封真实（非 dry-run）邮件。"""
+    """当天是否有正式日报的完整发信成功记录。"""
     return successful_entry(report_date, logs) is not None
+
+
+def is_newsletter(entry: dict[str, Any]) -> bool:
+    # 历史记录未区分测试和日报，保留原有成功判定，避免升级后重复投递。
+    return entry.get("run_kind", "newsletter") == "newsletter" and not entry.get("dry_run")
+
+
+def recipient_id(address: str) -> str:
+    local, domain = address.rsplit("@", 1)
+    return hashlib.sha256(f"{local}@{domain.lower()}".encode("utf-8")).hexdigest()
+
+
+def recipient_history(report_date: str, logs: list[dict[str, Any]]) -> dict[str, str]:
+    """合并当天正式日报的逐地址回执。显式重发的批次从独立的一组回执开始。"""
+    receipts: dict[str, str] = {}
+    for entry in logs:
+        if entry.get("run_date") == report_date and is_newsletter(entry):
+            if entry.get("delivery_restart"):
+                receipts.clear()
+            receipts.update(entry.get("recipient_outcomes", {}))
+    return receipts
+
+
+def receipt_summary(receipts: dict[str, str]) -> str:
+    states = list(receipts.values())
+    parts = [f"邮件服务器已接受 {states.count('accepted')} 个收件地址"]
+    if "refused" in states:
+        parts.append(f"明确拒收 {states.count('refused')} 个，可向这些地址单独补发")
+    if "unknown" in states:
+        parts.append(f"回执不确定 {states.count('unknown')} 个，已暂停向这些地址补发，请核对邮箱或服务商记录")
+    return "，".join(parts) + "。"
 
 
 def successful_entry(
@@ -37,8 +69,8 @@ def successful_entry(
     for entry in logs if logs is not None else load_logs():
         if (
             entry.get("run_date") == report_date
-            and entry.get("email_sent")
-            and not entry.get("dry_run")
+            and entry.get("email_sent") is True
+            and is_newsletter(entry)
         ):
             return entry
     return None
@@ -54,14 +86,17 @@ def last_success_date(logs: list[dict[str, Any]] | None = None) -> str:
     dates = [
         str(entry.get("run_date") or "")
         for entry in (logs if logs is not None else load_logs())
-        if entry.get("email_sent") and not entry.get("dry_run")
+        if entry.get("email_sent") is True and is_newsletter(entry)
     ]
     return max(dates) if dates else ""
 
 
-def missed_dates(now: datetime, lookback_days: int = 14) -> list[str]:
+def missed_dates(
+    now: datetime, lookback_days: int = 14, logs: list[dict[str, Any]] | None = None
+) -> list[str]:
     """回看最近 N 天，列出没有成功投递记录的日期（不含今天之前尚未开始记录的日期）。"""
-    logs = load_logs()
+    if logs is None:
+        logs = load_logs()
     if not logs:
         return []
     first_logged = min(str(entry.get("run_date") or "9999-99-99") for entry in logs)
@@ -76,7 +111,7 @@ def missed_dates(now: datetime, lookback_days: int = 14) -> list[str]:
 
 
 def send_alert(subject: str, lines: list[str]) -> None:
-    """告警邮件走同一套 SMTP（含 Gmail 备用通道），确保异常一定能被看到。"""
+    """告警使用相同的 SMTP 判定，调用方可报告告警发送失败。"""
     body_lines = "".join(
         f'<div style="padding:6px 0;font-size:14px;line-height:1.7;color:#3a4557;">· {line}</div>'
         for line in lines
@@ -93,7 +128,9 @@ def send_alert(subject: str, lines: list[str]) -> None:
         "请结合当日运行记录和收件时间核查。</div></div></body></html>"
     )
     text = "盘前情报投递告警\n\n" + "\n".join(f"- {line}" for line in lines)
-    send_email(subject, html, text)
+    outcomes = send_email(subject, html, text)
+    if not outcomes or any(state != "accepted" for state in outcomes.values()):
+        raise RuntimeError(f"告警邮件未获得全部收件地址的成功回执。{receipt_summary(outcomes)}")
 
 
 def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, list[str]]:
@@ -106,7 +143,11 @@ def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, l
     today_entry = successful_entry(today, logs)
     if require_today and today_entry is None:
         healthy = False
-        notes.append(f"今天（{today}）没有任何成功投递记录。")
+        receipts = recipient_history(today, logs)
+        if receipts:
+            notes.append(f"今天（{today}）日报发信尚未全部确认。{receipt_summary(receipts)}")
+        else:
+            notes.append(f"今天（{today}）没有任何成功投递记录。")
     elif today_entry is not None:
         sent_at = delivery_time(today_entry)
         if sent_at and sent_at > ON_TIME_DEADLINE:
@@ -118,7 +159,12 @@ def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, l
                 "备用定时触发可减少排队影响，实际收件时间仍以邮箱记录为准。"
             )
         elif sent_at:
-            notes.append(f"今天的日报已于 {sent_at} 正常送达。")
+            notes.append(f"今天的日报已于 {sent_at} 完成发信。")
+        if any(entry.get("run_date") == today and entry.get("delivery_restart") for entry in logs):
+            receipts = recipient_history(today, logs)
+            if any(state != "accepted" for state in receipts.values()):
+                healthy = False
+                notes.append(f"当天首份日报已有完整记录，后续手动重发尚未全部确认。{receipt_summary(receipts)}")
 
     last = last_success_date(logs)
     if last:
@@ -134,8 +180,8 @@ def run_health_check(now: datetime, require_today: bool = True) -> tuple[bool, l
         healthy = False
         notes.append("运行日志里没有任何成功投递记录。")
 
-    recent_missed = missed_dates(now, lookback_days=7)
+    recent_missed = missed_dates(now, lookback_days=7, logs=logs)
     if recent_missed:
-        notes.append(f"最近 7 天漏发日期：{', '.join(recent_missed)}。")
+        notes.append(f"最近 7 天缺少完整发信记录的日期：{', '.join(recent_missed)}。")
 
     return healthy, notes

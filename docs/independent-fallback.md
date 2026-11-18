@@ -28,8 +28,8 @@ Recommended scheduler checkpoints: 05:55 initial check; 06:10 and 06:25 follow-u
 - A push request with a stale date, invalid JSON, wrong action, or missing file skips the newsletter step. Its date is checked after checkout, at execution time, preventing a delayed prior-day request from sending the next day's report.
 - Scheduled and manual runs retain their old behavior.
 - All production paths share daily-ai-news-${{ github.ref }} and cancel-in-progress=false. Checkout uses the latest branch so a waiting run sees the previous run's saved success. Do not cancel an active send to improve timing.
-- Normal main execution skips before collection if sent_on(today) is true. Dry runs do not mark a successful delivery.
-- force_refresh intentionally bypasses the existing guard. The fallback MUST NOT use it.
+- Normal main execution skips before collection if sent_on(today) is true. A test message has separate receipts. Only full SMTP acceptance of the newsletter records daily success.
+- After partial acceptance the next run sends only to addresses with a definite rejection or no previous attempt. Addresses with an uncertain receipt are held for manual verification for the report date, including on force_refresh. After a complete delivery force_refresh explicitly starts a new copy. The fallback must always use the normal run.
 - The current implementation is not transactional exactly-once delivery. SMTP may accept a message before a timeout, process crash, or failed state persistence. A failed run with "Email sent", uncertain SMTP response, interrupted send step, or unsuccessful Persist run state requires checking Gmail/available receipts and logs before another request. Do not treat missing run_logs success as conclusive non-delivery after such failures.
 - A definite pre-send failure can be retried after it completes, provided the latest state still has no success and no other active run.
 - Do not enqueue repeated runs behind a stuck job. If no completion within roughly 15 minutes, investigate and notify the owner; do not auto-cancel, bypass the lock, or force-refresh.
