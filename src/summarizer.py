@@ -2,20 +2,36 @@ from __future__ import annotations
 
 import json
 import os
+import re
+from datetime import datetime
 from typing import Any
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from zoneinfo import ZoneInfo
 
 import requests
 
-from .catalyst_analyzer import summarize_catalysts
+from .catalyst_analyzer import group_catalysts
 from .normalizer import NewsItem
+from .deduplicator import normalize_title
 from .sector_mapper import build_sector_signals, pick_focus_directions
-from .utils import clean_text, sanitize_error
+from .utils import clean_text, parse_datetime, sanitize_error
 
 
 DISCLAIMER = (
     "免责声明：本邮件内容仅基于公开信息、官方公告及合规数据源进行整理，用于行业研究和信息参考，"
     "不构成任何证券投资建议、买卖建议、收益承诺或决策依据。市场有风险，投资需谨慎。"
     "请结合上市公司公告、监管文件、财报和专业投研判断后自行决策。"
+)
+
+BEIJING = ZoneInfo("Asia/Shanghai")
+TRACKING_QUERY_KEYS = {"fbclid", "gclid", "mc_cid", "mc_eid", "igshid"}
+
+# 只在标题明确提到相应事件时给出阅读问题。它不是新闻来源的陈述。
+READING_QUESTIONS = (
+    (r"(?:预计|计划).{0,16}(?:问世|量产|投产|交付|出货)", "这个时间表是谁给出的？原文提到哪些条件还要满足？"),
+    (r"拟收购|完成.{0,25}收购|达成收购协议|同意收购", "交易到了签约还是交割阶段？原文披露了哪些交易条件？"),
+    (r"中标|签订.{0,12}(?:订单|合同)", "公告确认了什么金额和交付期？哪些还要等正式合同？"),
+    (r"成立.{0,18}委员会|设立.{0,18}委员会", "委员会获得了哪些具体职责？原文有没有宣布新的执行措施？"),
 )
 
 
@@ -36,8 +52,17 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
     sector_signals = build_sector_signals(items, context.get("sector_config", {}))
     focus_directions = pick_focus_directions(sector_signals)
     report_items = [item_to_report_entry(item) for item in items]
+    lead_entries = [
+        {**entry, "_published_at_source": item.published_at}
+        for item, entry in zip(items, report_items)
+    ]
     sections = group_report_items(report_items)
-    catalysts = summarize_catalysts(items)
+    grouped_catalysts = group_catalysts(items)
+    catalyst_entries = {
+        label: [{"title": item.title, "source": item.source, "url": item.url, "related_sources": item.related_sources}
+                for item in members]
+        for label, members in grouped_catalysts.items()
+    }
     us_market = context.get("us_market", {})
     china_ai50 = context.get("china_ai50", {})
     cn_leaders = context.get("cn_leaders", {})
@@ -61,6 +86,7 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
         "briefing": build_briefing(
             items, sections, sector_signals, us_market, china_ai50, capital_flow, sector_matrix
         ),
+        "lead_stories": build_lead_stories(lead_entries),
         "us_market": us_market,
         "kr_market": kr_market,
         "kr_news": kr_news,
@@ -72,7 +98,8 @@ def build_rule_report(items: list[NewsItem], report_date: str, context: dict[str
         "events": events,
         "sector_signals": sector_signals,
         "focus_directions": focus_directions,
-        "catalysts": catalysts,
+        "catalysts": {label: [row["title"] for row in rows] for label, rows in catalyst_entries.items()},
+        "catalyst_entries": catalyst_entries,
         "items": report_items,
         "sections": sections,
         "stock_radar": build_stock_radar(report_items),
@@ -324,7 +351,7 @@ def short_text(value: Any, limit: int = 40) -> str:
 
 def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
     summary = clean_text(item.summary_raw, 110)
-    if not summary or summary == clean_text(item.title, 150):
+    if not summary or normalized_title(summary) == normalized_title(item.title):
         summary = ""
     if item.category == "policy" or item.policy_department:
         section = "policy"
@@ -336,6 +363,7 @@ def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
         "title": clean_text(item.title, 120),
         "source": item.source,
         "url": item.url,
+        "related_sources": item.related_sources,
         "published_at": format_published(item.published_at),
         "category": display_category(item),
         "section": section,
@@ -354,14 +382,108 @@ def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
 
 
 def format_published(raw: str | None) -> str:
+    parsed = parse_published(raw)
+    return parsed.strftime("%Y-%m-%d %H:%M") if parsed else ""
+
+
+def parse_published(raw: str | None) -> datetime | None:
     if not raw:
-        return ""
-    text = str(raw)
-    if "T" in text:
-        date_part = text.split("T", 1)[0]
-        time_part = text.split("T", 1)[1][:5]
-        return f"{date_part} {time_part}"
-    return text[:16]
+        return None
+    parsed = parse_datetime(raw)
+    if parsed is None or parsed.tzinfo is None:
+        return None
+    return parsed.astimezone(BEIJING)
+
+
+def normalized_title(value: Any) -> str:
+    return normalize_title(str(value or ""))
+
+
+def canonical_story_url(raw: Any) -> str | None:
+    try:
+        parts = urlsplit(str(raw or "").strip())
+        if parts.scheme.lower() not in {"http", "https"} or not parts.hostname or parts.username is not None:
+            return None
+        if any(char.isspace() for char in parts.netloc):
+            return None
+        query = [
+            (key, value)
+            for key, value in parse_qsl(parts.query, keep_blank_values=True)
+            if not key.lower().startswith("utm_") and key.lower() not in TRACKING_QUERY_KEYS
+        ]
+        sina_fallback = parts.hostname == "finance.sina.com.cn" and parts.path.rstrip("/") == "/7x24"
+        fragment = urlencode([(k, v) for k, v in parse_qsl(parts.fragment) if k == "id"]) if sina_fallback else ""
+        path = parts.path if sina_fallback else (parts.path.rstrip("/") or "/")
+        return urlunsplit(
+            (
+                parts.scheme.lower(),
+                parts.netloc.lower(),
+                path,
+                urlencode(sorted(query)),
+                fragment,
+            )
+        )
+    except ValueError:
+        return None
+
+
+def build_lead_stories(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Select up to three source-backed stories without inventing report facts."""
+    candidates: list[dict[str, Any]] = []
+    for entry in entries:
+        title = str(entry.get("title") or "").strip()
+        source = str(entry.get("source") or "").strip()
+        url = canonical_story_url(entry.get("url"))
+        if not title or not source or source.casefold() == "unknown" or not url:
+            continue
+        published = parse_published(entry.get("_published_at_source", entry.get("published_at")))
+        question = next((question for pattern, question in READING_QUESTIONS if re.search(pattern, title)), "")
+        candidates.append({"entry": entry, "url": url, "published": published, "check": question})
+
+    stories: list[dict[str, Any]] = []
+    used_sources: set[str] = set()
+    used_sections: set[str] = set()
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+    while candidates and len(stories) < 3:
+        choice = max(candidates, key=lambda row: (
+            row["published"] is not None,
+            int(row["entry"].get("source") not in used_sources) + int(row["entry"].get("section") not in used_sections),
+            int(row["entry"].get("score") or 0),
+            bool(row["check"]),
+            bool(row["entry"].get("summary")),
+            row["published"] or datetime.min.replace(tzinfo=BEIJING),
+        ))
+        candidates.remove(choice)
+        entry = choice["entry"]
+        url = choice["url"]
+        title_key = normalized_title(entry.get("title"))
+        if url in seen_urls or (len(title_key) >= 8 and title_key in seen_titles):
+            continue
+        seen_urls.add(url)
+        if len(title_key) >= 8:
+            seen_titles.add(title_key)
+        used_sources.add(entry["source"])
+        used_sections.add(entry.get("section", ""))
+        published = choice["published"]
+        title = str(entry.get("title") or "")
+        summary = clean_text(entry.get("summary"), 110)
+        if not summary or normalized_title(summary) == normalized_title(title):
+            summary = ""
+        story = {
+            "title": title,
+            "source": str(entry.get("source") or ""),
+            "url": str(entry.get("url") or ""),
+            "published_at": published.strftime("%Y-%m-%d %H:%M") if published else "",
+            "summary": summary,
+            "section": str(entry.get("section") or ""),
+        }
+        if choice["check"]:
+            story["check"] = choice["check"]
+        if entry.get("related_sources"):
+            story["related_sources"] = entry["related_sources"]
+        stories.append(story)
+    return stories
 
 
 def group_report_items(items: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
@@ -400,6 +522,7 @@ def build_stock_radar(report_items: list[dict[str, Any]]) -> list[dict[str, Any]
                         "title": short_text(entry.get("title"), 42),
                         "url": entry.get("url"),
                         "source": entry.get("source"),
+                        "related_sources": entry.get("related_sources") or [],
                     }
                 )
     ranked = sorted(radar.values(), key=lambda slot: len(slot["headlines"]), reverse=True)

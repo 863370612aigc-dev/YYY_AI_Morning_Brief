@@ -27,6 +27,7 @@ class NewsItem:
     policy_department: str = ""
     impact: str = ""
     risk: str = ""
+    related_sources: list[dict[str, str]] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

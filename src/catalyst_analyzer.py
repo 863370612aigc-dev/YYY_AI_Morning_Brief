@@ -49,9 +49,9 @@ def infer_event_type(catalysts: list[str]) -> str:
     return catalysts[0] if catalysts else "产业催化"
 
 
-def summarize_catalysts(items: list[NewsItem]) -> dict[str, list[str]]:
+def group_catalysts(items: list[NewsItem]) -> dict[str, list[NewsItem]]:
     """每条资讯只归入优先级最高的一个催化桶，避免同一标题反复出现。"""
-    buckets: dict[str, list[str]] = {
+    buckets: dict[str, list[NewsItem]] = {
         "政策催化": [],
         "风险催化": [],
         "订单/业绩催化": [],
@@ -79,6 +79,11 @@ def summarize_catalysts(items: list[NewsItem]) -> dict[str, list[str]]:
     for item in items:
         key = primary_bucket(item)
         if key and len(buckets[key]) < 3:
-            buckets[key].append(item.title)
+            buckets[key].append(item)
 
     return {key: values for key, values in buckets.items() if values}
+
+
+def summarize_catalysts(items: list[NewsItem]) -> dict[str, list[str]]:
+    """Title-only form retained for consumers of earlier reports."""
+    return {label: [item.title for item in entries] for label, entries in group_catalysts(items).items()}

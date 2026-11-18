@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import urldefrag
+from urllib.parse import urldefrag, urlsplit
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -136,12 +136,27 @@ def is_recent(dt: datetime | None, now: datetime, hours: int) -> bool:
         dt = dt.replace(tzinfo=now.tzinfo)
     else:
         dt = dt.astimezone(now.tzinfo)
-    return now - dt <= timedelta(hours=hours)
+    return timedelta(0) <= now - dt <= timedelta(hours=hours)
 
 
 def normalize_url(url: str) -> str:
     clean_url, _ = urldefrag((url or "").strip())
     return clean_url
+
+
+def http_url(value: Any) -> str:
+    """Return the original clickable URL, preserving the article path, query and fragment."""
+    url = str(value or "").strip()
+    if not url or any(char.isspace() or ord(char) < 32 for char in url):
+        return ""
+    try:
+        parts = urlsplit(url)
+        if parts.scheme in {"http", "https"} and parts.hostname and parts.username is None:
+            _ = parts.port  # Reject invalid ports along with malformed bracketed hosts.
+            return url
+    except ValueError:
+        pass
+    return ""
 
 
 def keyword_in_text(keyword: str, text_lower: str) -> bool:

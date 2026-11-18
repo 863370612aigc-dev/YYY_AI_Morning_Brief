@@ -183,6 +183,13 @@ def _kr_section(report: dict[str, Any]) -> dict[str, Any] | None:
     return {"id": "kr", "title": "韩国股市", "items": items}
 
 
+def _event_links(story: dict[str, Any]) -> dict[str, Any]:
+    """url 是主报道。跨来源事件附上其余原文，同一行即可切换来源。"""
+    if not story.get("related_sources"):
+        return {}
+    return {"source": story.get("source", ""), "related_sources": story["related_sources"]}
+
+
 def _news_items(rows: list[Any], limit: int, tag_key: str = "source") -> list[dict[str, Any]]:
     """资讯条目。一律不给 level —— 新闻本身没有涨跌方向，上色是编出来的语义。"""
     out: list[dict[str, Any]] = []
@@ -198,6 +205,7 @@ def _news_items(rows: list[Any], limit: int, tag_key: str = "source") -> list[di
                 "text": title,
                 "url": str(row.get("url") or "").strip(),
                 "level": "",
+                **_event_links(row),
             }
         )
         if len(out) >= limit:
@@ -420,24 +428,22 @@ def _flow_section(report: dict[str, Any]) -> dict[str, Any] | None:
 
 
 def _catalyst_section(report: dict[str, Any]) -> dict[str, Any] | None:
-    """10 今日催化剂图谱：六类催化各归各桶。
-
-    跟邮件一样只给标题、不给链接 —— 桶里的标题是原文标题，而带链接的那份
-    在 report["items"] 里已经被截断过，两边对不齐；硬凑一个链接不如不给。
-    """
-    buckets = report.get("catalysts") or {}
+    """同一催化事件占一行，旧报告仅有标题时照常显示。"""
+    buckets = report.get("catalyst_entries", report.get("catalysts")) or {}
     if not isinstance(buckets, dict):
         return None
 
     items: list[dict[str, Any]] = []
     for key, values in buckets.items():
         label = str(key or "").strip()
-        for title in (values or [])[:_CATALYSTS_PER_BUCKET]:
-            text = str(title or "").strip()
+        for story in (values or [])[:_CATALYSTS_PER_BUCKET]:
+            row = story if isinstance(story, dict) else {"title": story}
+            text = str(row.get("title") or "").strip()
             if not text:
                 continue
             # 「风险催化」跟盘前导读里的风险条目同一个规矩：只有风险给警示色带
-            items.append({"tag": label, "text": text, "level": "warning" if "风险" in label else ""})
+            items.append({"tag": label, "text": text, "level": "warning" if "风险" in label else "",
+                          "url": row.get("url", ""), **_event_links(row)})
 
     if not items:
         return None
@@ -523,7 +529,23 @@ def _sections(report: dict[str, Any]) -> list[dict[str, Any]]:
     sections: list[dict[str, Any]] = []
 
     briefing = [row for row in (report.get("briefing") or []) if isinstance(row, dict)]
-    if briefing:
+    if "lead_stories" in report:
+        guide = []
+        for story in report["lead_stories"]:
+            published = story["published_at"]
+            when = f"{published} 北京时间" if published else "发布时间未核实"
+            text = story["title"]
+            if story["summary"]:
+                text += " — " + story["summary"]
+            if story.get("check"):
+                text += "　读原文时可核对 · " + story["check"]
+            guide.append({"tag": f"{story['source']} · {when}", "text": text, "url": story["url"], "level": "",
+                          **_event_links(story)})
+        sections.append({
+            "id": "briefing", "title": "盘前要闻",
+            "items": guide or [{"tag": "", "text": "本期暂无可列入导读的原文。", "level": ""}],
+        })
+    elif briefing:
         sections.append(
             {
                 "id": "briefing",
@@ -618,9 +640,11 @@ def build_brief_payload(
 ) -> dict[str, Any]:
     code_table = _name_to_code(*configs)
     sources = sorted({
-        str(item.get("source") or "").strip()
+        str(article["source"]).strip()
         for item in (report.get("items") or [])
-        if isinstance(item, dict) and str(item.get("source") or "").strip()
+        if isinstance(item, dict)
+        for article in [item, *(item.get("related_sources") or [])]
+        if isinstance(article, dict) and str(article.get("source") or "").strip()
     })
     return {
         "date": str(report.get("report_date") or ""),

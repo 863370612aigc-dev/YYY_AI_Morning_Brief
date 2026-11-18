@@ -1,3 +1,43 @@
+{% macro market_rows(report) %}
+<tr>
+  <td colspan="2" style="padding-top:18px;">
+    <div style="font-size:11px;font-weight:700;color:#c8a45c;letter-spacing:3px;">今日核心结论</div>
+    <div style="padding-top:8px;font-size:15.5px;line-height:1.8;color:#f4f7fb;font-weight:600;">{{ report.one_line_conclusion }}</div>
+  </td>
+</tr>
+<tr>
+  <td colspan="2" style="padding-top:20px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+      <tr>
+        {% set us_indices = report.us_market.indices if report.us_market and report.us_market.indices else [] %}
+        {% for index in us_indices[:2] %}
+        <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+          <div style="font-size:15px;font-weight:800;color:{% if index.direction == 'up' %}#ff9d94{% elif index.direction == 'down' %}#52d69a{% else %}#b8c4d9{% endif %};">{{ index.change_pct or '--' }}</div>
+          <div style="padding-top:3px;font-size:11px;color:#7f92b3;">{{ index.short or index.name }}</div>
+        </td>
+        <td width="8" style="font-size:0;">&nbsp;</td>
+        {% endfor %}
+        <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+          {% if report.china_ai50 and report.china_ai50.data_available %}
+          <div style="font-size:15px;font-weight:800;color:{% if report.china_ai50.avg_pct > 0.005 %}#ff9d94{% elif report.china_ai50.avg_pct < -0.005 %}#52d69a{% else %}#b8c4d9{% endif %};">{{ report.china_ai50.avg_pct_text }}</div>
+          {% else %}
+          <div style="font-size:15px;font-weight:800;color:#b8c4d9;">--</div>
+          {% endif %}
+          <div style="padding-top:3px;font-size:11px;color:#7f92b3;">中国AI50</div>
+        </td>
+        <td width="8" style="font-size:0;">&nbsp;</td>
+        <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
+          <div style="font-size:15px;font-weight:800;color:#e8eef7;">{{ report['items'] | length }} 条</div>
+          <div style="padding-top:3px;font-size:11px;color:#7f92b3;">今日精选情报</div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+{% endmacro %}
+{% macro related_rows(sources) %}
+{% for related in sources %}<div style="padding-top:5px;font-size:12px;color:#5b6b84;">其他报道 · <a href="{{ related.url }}" style="color:#1a56db;text-decoration:none;">{{ related.source or '来源未注明' }}</a>{% if related.title %} <span style="font-size:11px;color:#98a4b8;">{{ related.title }}</span>{% endif %}</div>{% endfor %}
+{% endmacro %}
 <!doctype html>
 <html lang="zh-CN">
   <head>
@@ -10,6 +50,7 @@
          导致客户端整体缩小或横向裁切。窄屏下改为上下堆叠。
          不支持 style 标签的客户端只是保持双栏，不会排版错乱。 */
       @media only screen and (max-width:520px) {
+        table.email-shell { width:100% !important; max-width:640px !important; }
         td.kr-col { display:block !important; width:100% !important;
                     padding-left:0 !important; padding-right:0 !important; }
         td.kr-col + td.kr-col { padding-top:14px !important; }
@@ -18,66 +59,59 @@
   </head>
   <body style="margin:0;padding:0;background:#edf0f5;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
     <!-- 收件箱预览文字 -->
-    <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">{{ report.one_line_conclusion }}</div>
+    <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">{{ report.lead_stories[0].title if report.lead_stories else report.one_line_conclusion }}</div>
 
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#edf0f5;">
       <tr>
         <td align="center" style="padding:24px 10px 40px;">
-          <table role="presentation" width="640" cellspacing="0" cellpadding="0" style="width:640px;max-width:100%;">
+          <table role="presentation" width="640" cellspacing="0" cellpadding="0" class="email-shell" style="width:100%;max-width:640px;">
 
             <!-- ============ 头部：品牌 + 日期 + 核心结论 ============ -->
             <tr>
-              <td style="background:#0f2440;border-radius:16px;padding:30px 30px 26px;">
+              <td style="background:#0f2440;border-radius:16px;padding:20px 22px;">
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                   <tr>
-                    <td style="font-size:21px;font-weight:800;color:#ffffff;letter-spacing:1px;">AI产业链盘前情报</td>
-                    <td align="right" style="font-size:10px;font-weight:700;color:#c8a45c;letter-spacing:2px;">PRE-MARKET BRIEF</td>
+                    <td style="font-size:21px;font-weight:800;color:#ffffff;letter-spacing:1px;" colspan="2">AI产业链盘前情报</td>
                   </tr>
                   <tr>
-                    <td colspan="2" style="padding-top:6px;font-size:13px;color:#8fa3c2;">{{ date_display }} · {{ report.subtitle }}</td>
+                    <td colspan="2" style="padding-top:6px;font-size:13px;color:#bccbe0;">{{ date_display }} · {{ report.subtitle }}</td>
                   </tr>
+                  {% if report.lead_stories is not defined %}
                   <tr><td colspan="2" style="padding-top:18px;border-bottom:1px solid #24395c;"></td></tr>
-                  <tr>
-                    <td colspan="2" style="padding-top:18px;">
-                      <div style="font-size:11px;font-weight:700;color:#c8a45c;letter-spacing:3px;">今日核心结论</div>
-                      <div style="padding-top:8px;font-size:15.5px;line-height:1.8;color:#f4f7fb;font-weight:600;">{{ report.one_line_conclusion }}</div>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td colspan="2" style="padding-top:20px;">
-                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
-                        <tr>
-                          {% set us_indices = report.us_market.indices if report.us_market and report.us_market.indices else [] %}
-                          {% for index in us_indices[:2] %}
-                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
-                            <div style="font-size:15px;font-weight:800;color:{% if index.direction == 'up' %}#ff9d94{% elif index.direction == 'down' %}#52d69a{% else %}#b8c4d9{% endif %};">{{ index.change_pct or '--' }}</div>
-                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">{{ index.short or index.name }}</div>
-                          </td>
-                          <td width="8" style="font-size:0;">&nbsp;</td>
-                          {% endfor %}
-                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
-                            {% if report.china_ai50 and report.china_ai50.data_available %}
-                            <div style="font-size:15px;font-weight:800;color:{% if report.china_ai50.avg_pct > 0.005 %}#ff9d94{% elif report.china_ai50.avg_pct < -0.005 %}#52d69a{% else %}#b8c4d9{% endif %};">{{ report.china_ai50.avg_pct_text }}</div>
-                            {% else %}
-                            <div style="font-size:15px;font-weight:800;color:#b8c4d9;">--</div>
-                            {% endif %}
-                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">中国AI50</div>
-                          </td>
-                          <td width="8" style="font-size:0;">&nbsp;</td>
-                          <td width="25%" style="padding:10px 6px;background:#182f52;border-radius:10px;text-align:center;">
-                            <div style="font-size:15px;font-weight:800;color:#e8eef7;">{{ report['items'] | length }} 条</div>
-                            <div style="padding-top:3px;font-size:11px;color:#7f92b3;">今日精选情报</div>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
+                  {{ market_rows(report) }}
+                  {% endif %}
                 </table>
               </td>
             </tr>
 
-            <!-- ============ 盘前导读 ============ -->
-            {% if report.briefing %}
+            <!-- ============ 盘前要闻 / 旧报告导读 ============ -->
+            {% if report.lead_stories is defined %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="font-size:16px;font-weight:800;color:#16233c;">盘前要闻</td>
+                  </tr>
+                  {% if report.lead_stories %}
+                  {% for story in report.lead_stories %}
+                  <tr>
+                    <td style="padding:12px 0;{% if not loop.first %}border-top:1px solid #dfe6eb;{% endif %}">
+                      {% if story.url %}<a href="{{ story.url }}" style="font-size:16px;font-weight:700;line-height:1.55;color:#173e66;text-decoration:underline;">{{ story.title }}</a>{% else %}<span style="font-size:14.5px;font-weight:800;line-height:1.6;color:#16233c;">{{ story.title }}</span>{% endif %}
+                      <div style="padding-top:5px;font-size:12px;color:#52667b;">{{ story.source or '来源未注明' }} · {% if story.published_at %}{{ story.published_at }}（北京时间）{% else %}发布时间未核实{% endif %}{% if story.section %} · {{ story.section }}{% endif %}</div>
+                      {% if story.summary %}<div style="padding-top:6px;font-size:13px;line-height:1.7;color:#46536b;">{{ story.summary }}</div>{% endif %}
+                      {% if story.check %}<div style="padding-top:5px;font-size:13px;line-height:1.6;color:#405470;">读原文时可核对 · {{ story.check }}</div>{% endif %}
+                      {{ related_rows(story.related_sources) }}
+                    </td>
+                  </tr>
+                  {% endfor %}
+                  {% else %}
+                  <tr><td style="padding-top:14px;font-size:13px;line-height:1.7;color:#5b6b84;">本期暂无可列入导读的原文。</td></tr>
+                  {% endif %}
+                </table>
+              </td>
+            </tr>
+            {% elif report.briefing %}
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
               <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
@@ -102,6 +136,13 @@
                 </table>
               </td>
             </tr>
+            {% endif %}
+
+            {% if report.lead_stories is defined %}
+            <tr><td style="height:12px;font-size:0;">&nbsp;</td></tr>
+            <tr><td style="background:#0f2440;border-radius:16px;padding:4px 22px 20px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0">{{ market_rows(report) }}</table>
+            </td></tr>
             {% endif %}
 
             <!-- ============ 板块作战地图 ============ -->
@@ -593,6 +634,7 @@
                       <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
                       <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }}{% if item.policy_department and item.policy_department != item.source %} · {{ item.policy_department }}{% endif %}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
                       {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      {{ related_rows(item.related_sources) }}
                       <div style="margin-top:8px;padding:7px 12px;background:#faf7f0;border-left:3px solid #c8a45c;font-size:12.5px;line-height:1.65;color:#5c4d28;">{{ item.impact }}</div>
                       <div style="padding-top:7px;"><a href="{{ item.url }}" style="font-size:12px;color:#1a56db;text-decoration:none;">阅读原文 →</a></div>
                     </td>
@@ -623,6 +665,7 @@
                       <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
                       <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }} · {{ item.event_type }}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
                       {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      {{ related_rows(item.related_sources) }}
                       {% if item.matched_stocks %}
                       <div style="padding-top:7px;">
                         {% for stock in item.matched_stocks[:4] %}
@@ -663,6 +706,7 @@
                       <a href="{{ item.url }}" style="font-size:14.5px;font-weight:700;line-height:1.6;color:#16233c;text-decoration:none;">{{ item.title }}</a>
                       <div style="padding-top:5px;font-size:11.5px;color:#98a4b8;">{{ item.source }} · {{ item.event_type }}{% if item.sectors %} · {{ item.sectors[:3] | join('、') }}{% endif %}</div>
                       {% if item.summary %}<div style="padding-top:7px;font-size:13px;line-height:1.7;color:#46536b;">{{ item.summary }}</div>{% endif %}
+                      {{ related_rows(item.related_sources) }}
                       <div style="padding-top:7px;"><a href="{{ item.url }}" style="font-size:12px;color:#1a56db;text-decoration:none;">阅读原文 →</a></div>
                     </td>
                   </tr>
@@ -694,6 +738,7 @@
                       <span style="font-size:11.5px;color:#98a4b8;padding-left:6px;">{{ slot.sector }}{% if slot.market == 'CN' %} · A股{% else %} · 美股{% endif %}</span>
                       {% for headline in slot.headlines %}
                       <div style="padding-top:6px;font-size:13px;line-height:1.6;color:#3a4557;">· <a href="{{ headline.url }}" style="color:#3a4557;text-decoration:none;">{{ headline.title }}</a> <span style="font-size:11px;color:#98a4b8;">{{ headline.source }}</span></div>
+                      {{ related_rows(headline.related_sources) }}
                       {% endfor %}
                     </td>
                   </tr>
@@ -704,7 +749,32 @@
             {% endif %}
 
             <!-- ============ 10 催化剂图谱 ============ -->
-            {% if report.catalysts %}
+            {% if report.catalyst_entries %}
+            <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
+            <tr>
+              <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="border-left:4px solid #c8a45c;padding-left:12px;">
+                      <span style="font-size:12px;font-weight:800;color:#c8a45c;">10</span>
+                      <span style="font-size:16px;font-weight:800;color:#16233c;padding-left:6px;">今日催化剂图谱</span>
+                    </td>
+                  </tr>
+                  {% for key, values in report.catalyst_entries.items() %}
+                  <tr>
+                    <td style="padding:12px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
+                      <span style="display:inline-block;padding:3px 10px;background:#f2ecdf;color:#8a6d2f;font-size:11.5px;font-weight:700;border-radius:5px;">{{ key }}</span>
+                      {% for value in values %}
+                      <div style="padding-top:6px;font-size:13px;line-height:1.6;color:#46536b;">· {% if value.url %}<a href="{{ value.url }}" style="color:#46536b;text-decoration:underline;">{{ value.title }}</a>{% else %}{{ value.title }}{% endif %} <span style="font-size:11px;color:#98a4b8;">{{ value.source or '来源未注明' }}</span></div>
+                      {{ related_rows(value.related_sources) }}
+                      {% endfor %}
+                    </td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </td>
+            </tr>
+            {% elif report.catalysts %}
             <tr><td style="height:14px;font-size:0;">&nbsp;</td></tr>
             <tr>
               <td style="background:#ffffff;border:1px solid #e3e8f0;border-radius:16px;padding:24px 28px;">
@@ -719,9 +789,7 @@
                   <tr>
                     <td style="padding:12px 0 0;{% if not loop.first %}border-top:1px solid #f0f3f8;{% endif %}">
                       <span style="display:inline-block;padding:3px 10px;background:#f2ecdf;color:#8a6d2f;font-size:11.5px;font-weight:700;border-radius:5px;">{{ key }}</span>
-                      {% for value in values %}
-                      <div style="padding-top:6px;font-size:13px;line-height:1.6;color:#46536b;">· {{ value }}</div>
-                      {% endfor %}
+                      {% for value in values %}<div style="padding-top:6px;font-size:13px;line-height:1.6;color:#46536b;">· {{ value }}</div>{% endfor %}
                     </td>
                   </tr>
                   {% endfor %}

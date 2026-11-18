@@ -121,12 +121,14 @@ def source_trust_score(item: NewsItem) -> int:
 def timeliness_score(item: NewsItem, now: datetime) -> int:
     published = parse_datetime(item.published_at)
     if not published:
-        return 4
+        return 0
     if published.tzinfo is None:
         published = published.replace(tzinfo=now.tzinfo)
     else:
         published = published.astimezone(now.tzinfo)
-    hours = max(0.0, (now - published).total_seconds() / 3600)
+    hours = (now - published).total_seconds() / 3600
+    if hours < 0:
+        return 0
     if hours <= 24:
         return 10
     if hours <= 72:
