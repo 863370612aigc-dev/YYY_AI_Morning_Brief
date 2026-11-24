@@ -1,369 +1,5 @@
 [
   {
-    "id": "3c581d12556ded2d353dc501",
-    "url": "https://news.mydrivers.com/1/1166/1166331.htm",
-    "title": "暴涨607%只是前菜！内存大厂预警：2027年有钱也难拿货",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "7a14369e77ca6e369452e1fa",
-    "url": "https://news.mydrivers.com/1/1166/1166331.htm",
-    "title": "暴涨607%只是前菜！内存大厂预警：2027年有钱也难拿货",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "bf21d3bae279cb3a15e4bdb1",
-    "url": "https://news.mydrivers.com/1/1166/1166307.htm",
-    "title": "350W打600W还赢5.9倍！英特尔新卡专攻英伟达的FP64短板",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "06efc94c6c4371caa8429f82",
-    "url": "https://news.mydrivers.com/1/1166/1166307.htm",
-    "title": "350W打600W还赢5.9倍！英特尔新卡专攻英伟达的FP64短板",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "caaf0a2411d7c3e1426b3ea0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586670.htm",
-    "title": "NVIDIA发布Rubin HPC GPU 加速科学、工程及分析领域的智能体应用",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "01b65c09d64a3c33dad35cbb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586670.htm",
-    "title": "NVIDIA发布Rubin HPC GPU 加速科学、工程及分析领域的智能体应用",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "cba2a5e3b49d5751aaff8fbe",
-    "url": "https://news.mydrivers.com/1/1166/1166322.htm",
-    "title": "397万采购1台AI服务器！联想开天中标：标配8块海光GPU",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "acd7b2f15188207de411205e",
-    "url": "https://news.mydrivers.com/1/1166/1166322.htm",
-    "title": "397万采购1台AI服务器！联想开天中标：标配8块海光GPU",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "95ad4e173166eca57378b2eb",
-    "url": "https://news.mydrivers.com/1/1166/1166318.htm",
-    "title": "众筹价超1万元！美国厂商推出新款Linux手机：配中国8核RISC-V芯片",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "3c724333fe5be309e359bb00",
-    "url": "https://news.mydrivers.com/1/1166/1166318.htm",
-    "title": "众筹价超1万元！美国厂商推出新款Linux手机：配中国8核RISC-V芯片",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "8935536e33631299c6c733b1",
-    "url": "https://news.mydrivers.com/1/1166/1166310.htm",
-    "title": "黄仁勋遗产规划曝光：价值92亿美元英伟达股票主要惠及其两位子女",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "e311f75ee29cbf7452ee29dc",
-    "url": "https://news.mydrivers.com/1/1166/1166310.htm",
-    "title": "黄仁勋遗产规划曝光：价值92亿美元英伟达股票主要惠及其两位子女",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "bb580ab477b5d84bcfed26f1",
-    "url": "https://news.mydrivers.com/1/1166/1166299.htm",
-    "title": "美国出手：拟封堵中国企业通过海外数据中心远程获取算力的渠道",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "a4e3719a43a98fea02212641",
-    "url": "https://news.mydrivers.com/1/1166/1166299.htm",
-    "title": "美国出手：拟封堵中国企业通过海外数据中心远程获取算力的渠道",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "0bd91d25d36f29d8f350be96",
-    "url": "https://www.ithome.com/1/028/089.htm",
-    "title": "极摩客推出 M10 迷你主机：AMD 锐龙 5 6600H，板载 24GB LPDDR5",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "5d8fa7e1dccb1444f824fe11",
-    "url": "https://www.ithome.com/1/028/089.htm",
-    "title": "极摩客推出 M10 迷你主机：AMD 锐龙 5 6600H，板载 24GB LPDDR5",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "0bc3cdae80fdb99e718570a2",
-    "url": "https://www.ithome.com/1/028/065.htm",
-    "title": "谷歌第七代自研 Ironwood TPU 交卷：8192 颗集群约 102 秒达标 DeepSeek-V3 预训练",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "2cf52f40097cc96af01b4705",
-    "url": "https://www.ithome.com/1/028/065.htm",
-    "title": "谷歌第七代自研 Ironwood TPU 交卷：8192 颗集群约 102 秒达标 DeepSeek-V3 预训练",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "cd31579cccc94e19b164b6ac",
-    "url": "https://news.mydrivers.com/1/1166/1166305.htm",
-    "title": "中国纯CPU打赢美国GPU霸权！灵晟蝉联世界第一",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "75949545d26061c0f3b13d38",
-    "url": "https://news.mydrivers.com/1/1166/1166305.htm",
-    "title": "中国纯CPU打赢美国GPU霸权！灵晟蝉联世界第一",
-    "source": "快科技",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "a988d50adfbeb4cb0a76d7c0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586650.htm",
-    "title": "美国政府拟封堵中国企业通过海外数据中心远程获取算力的渠道",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "8699280f7a208f5b2c94d7a0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586650.htm",
-    "title": "美国政府拟封堵中国企业通过海外数据中心远程获取算力的渠道",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "4c9c656647cd3a23c71c8cf6",
-    "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-    "title": "全球最先进的人工智能基础设施供应链如何创造未来",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "3f9654e5b5bc303bd8f90aea",
-    "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-    "title": "全球最先进的人工智能基础设施供应链如何创造未来",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "1d9f84a1774659ade8b8e71d",
-    "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-    "title": "CUDA 20 周年：该平台如何改变科学计算",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "8a4d4e0a961ff6cb22607f85",
-    "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-    "title": "CUDA 20 周年：该平台如何改变科学计算",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "9332b18c5744f2a0ae4c6613",
-    "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-    "title": "NVIDIA 宣布推出 Rubin HPC — 一款可加速科学、工程和分析代理的新型 GPU",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "8af5cf5ae480d14177eb478e",
-    "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-    "title": "NVIDIA 宣布推出 Rubin HPC — 一款可加速科学、工程和分析代理的新型 GPU",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "b83bd1ab5e3cd5176163dd79",
-    "url": "https://www.tmtpost.com/8207932.html",
-    "title": "黄离开英伟达。中国人工智能买家和供应商接下来将感受它",
-    "source": "钛媒体",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "1eb2d005a770316954d9b849",
-    "url": "https://www.tmtpost.com/8207932.html",
-    "title": "黄离开英伟达。中国人工智能买家和供应商接下来将感受它",
-    "source": "钛媒体",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "b98a703bda2a5d9dbecded6b",
-    "url": "https://www.solidot.org/story?sid=85902",
-    "title": "微软称下一代 Xbox 游戏机能玩 PC 游戏",
-    "source": "Solidot",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "1d4e8bca4dbd81576b887887",
-    "url": "https://www.solidot.org/story?sid=85902",
-    "title": "微软称下一代 Xbox 游戏机能玩 PC 游戏",
-    "source": "Solidot",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "3595877652e9053deadf477c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586672.htm",
-    "title": "三星将在德克萨斯州为SpaceX生产芯片",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "9ce40ee19bc3e7c8edd681e6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586672.htm",
-    "title": "三星将在德克萨斯州为SpaceX生产芯片",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "d2589c33389b1e7488e0c7dd",
-    "url": "https://www.tmtpost.com/8207624.html",
-    "title": "【钛晨报】涉比亚迪、“蔚小理”、小米等，17家重点车企供应商账期将接受评估；消息人士称360市场负责人被带走调查；金饰克价较年内高点跌去530元",
-    "source": "钛媒体",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "fba4d50e8db46f99a1875431",
-    "url": "https://www.tmtpost.com/8207624.html",
-    "title": "【钛晨报】涉比亚迪、“蔚小理”、小米等，17家重点车企供应商账期将接受评估；消息人士称360市场负责人被带走调查；金饰克价较年内高点跌去530元",
-    "source": "钛媒体",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "0b281fe456c0e5b213a547d4",
-    "url": "https://www.ithome.com/1/028/102.htm",
-    "title": "VAIO 在日本率先为笔记本电脑提供免费意外保修，为期 1 年",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "06c2cfe6304065d3ff09f9a5",
-    "url": "https://www.ithome.com/1/028/102.htm",
-    "title": "VAIO 在日本率先为笔记本电脑提供免费意外保修，为期 1 年",
-    "source": "IT之家",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "be1a562410d44808aca9e816",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586652.htm",
-    "title": "​微软披露Microsoft 365大规模故障根因：三项因素叠加 逾八成网关服务器失去响应",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "1229e222097e5ed4ba4fec51",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586652.htm",
-    "title": "​微软披露Microsoft 365大规模故障根因：三项因素叠加 逾八成网关服务器失去响应",
-    "source": "cnBeta",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "b3fb6951514f0ca834f82ef9",
-    "url": "https://www.solidot.org/story?sid=85903",
-    "title": "微软称一个隐藏的 Windows Bug 触发了持续逾一天的宕机事故",
-    "source": "Solidot",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "9b2d8dcecaf011fbab48960a",
-    "url": "https://www.solidot.org/story?sid=85903",
-    "title": "微软称一个隐藏的 Windows Bug 触发了持续逾一天的宕机事故",
-    "source": "Solidot",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "fc3a56c14a550ef5b6bcf5f1",
-    "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-    "title": "Lambda 借助 NVIDIA Photonics 提高 AI 工厂的弹性和效率",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "a7cee44a70f2e7aba1eb7d51",
-    "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-    "title": "Lambda 借助 NVIDIA Photonics 提高 AI 工厂的弹性和效率",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "5a338c56f325da9cb4008695",
-    "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-    "title": "Sam Altman谈没有黄仁勋的英伟达：这个行业会“很好”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "3c88694bf5baa0b88275f560",
-    "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-    "title": "Sam Altman谈没有黄仁勋的英伟达：这个行业会“很好”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "b696bf684c37a1c04a6f8dc0",
-    "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-    "title": "Vera Rubin 凭借领先性能首次亮相，NVIDIA 横扫 MLPerf 训练和端点",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "3ad59cdd71e5c178f05c513d",
-    "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-    "title": "Vera Rubin 凭借领先性能首次亮相，NVIDIA 横扫 MLPerf 训练和端点",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "970d377277e32883700dc221",
-    "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-    "title": "NVIDIA CUDA-X 库为代理提供加速科学发现的工具",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "bb4c7686db5f7c6459b4b2e2",
-    "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-    "title": "NVIDIA CUDA-X 库为代理提供加速科学发现的工具",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "0f13e34240505e908ad0305d",
-    "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-    "title": "NVIDIA DGX Spark 开发套件将办公桌变成超级计算实验室",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
-    "id": "f5def6645d896baafbf60e73",
-    "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-    "title": "NVIDIA DGX Spark 开发套件将办公桌变成超级计算实验室",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-17T11:07:55.211707+08:00"
-  },
-  {
     "id": "5caf88499442e8e84d2b3d57",
     "url": "https://news.mydrivers.com/1/1166/1166523.htm",
     "title": "国产AI内存还在追：HBM4预计2028年问世、无EUV仍是挑战",
@@ -2910,5 +2546,369 @@
     "title": "特朗普为黄仁勋设计了一次危险的复出",
     "source": "The Verge AI",
     "sent_at": "2026-11-24T07:10:21.878760+08:00"
+  },
+  {
+    "id": "629f4db0c2d26a5928805445",
+    "url": "https://news.mydrivers.com/1/1168/1168277.htm",
+    "title": "黄仁勋回归只是开始！NVIDIA 11天权力风暴落幕：真正的赢家出现了",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "d9e572f0fa9b320edac7919d",
+    "url": "https://news.mydrivers.com/1/1168/1168277.htm",
+    "title": "黄仁勋回归只是开始！NVIDIA 11天权力风暴落幕：真正的赢家出现了",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "bc8cb1fc6b866d37ed1caa00",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-25/doc-inizwwnr1847606.shtml",
+    "title": "戴尔：客户近期将预算优先用于服务器和存储，选择推迟部分与PC相关的更新。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "446df9b0860dc1228dd0e42e",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-25/doc-inizwwnr1847606.shtml",
+    "title": "戴尔：客户近期将预算优先用于服务器和存储，选择推迟部分与PC相关的更新。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "903b24e1b378bbc0f76252dd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587876.htm",
+    "title": "NVIDIA机器人工程师表示自己“可能行动得太快了” 并愿意考虑重返公司",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "d559ea32c13681e0eccbbe7a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587876.htm",
+    "title": "NVIDIA机器人工程师表示自己“可能行动得太快了” 并愿意考虑重返公司",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "9056ac76d93ac590c7f85c39",
+    "url": "https://www.solidot.org/story?sid=85978",
+    "title": "Windows Server 移除对 32 位应用的支持",
+    "source": "Solidot",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "0fa67ac653d05355703c3a69",
+    "url": "https://www.solidot.org/story?sid=85978",
+    "title": "Windows Server 移除对 32 位应用的支持",
+    "source": "Solidot",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "baec35e0ddfe71cb851631f4",
+    "url": "https://news.mydrivers.com/1/1168/1168294.htm",
+    "title": "国产产能暴涨24% SSD价格真撑不住了：明年一路下跌",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "9985935baa002c436a134bf1",
+    "url": "https://news.mydrivers.com/1/1168/1168294.htm",
+    "title": "国产产能暴涨24% SSD价格真撑不住了：明年一路下跌",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "705e2f863bb64bd5d9761865",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587846.htm",
+    "title": "马斯克：模型竞争不过，不如卖算力",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "b7dd2d3208e4f5613994c47d",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587846.htm",
+    "title": "马斯克：模型竞争不过，不如卖算力",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "7e27dacff5489e22ad7fdce7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587848.htm",
+    "title": "高盛：黄仁勋回归尚不足以推动芯片股基本面反转 警惕空头回补驱动的短期反弹",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "2fd35b43c62aaeaf74973ded",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587848.htm",
+    "title": "高盛：黄仁勋回归尚不足以推动芯片股基本面反转 警惕空头回补驱动的短期反弹",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "66f5e75057e7fe21772b49be",
+    "url": "https://news.mydrivers.com/1/1168/1168282.htm",
+    "title": "小鹏IRON机器人秀新绝活！能拿书、倒酒、自己充电：明天现场接受检验",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "5b6fb7a88d9cdb5bfb6381d5",
+    "url": "https://news.mydrivers.com/1/1168/1168282.htm",
+    "title": "小鹏IRON机器人秀新绝活！能拿书、倒酒、自己充电：明天现场接受检验",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "c3c9b9813697a2a715961944",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587852.htm",
+    "title": "朝鲜推出首个官方生成式AI聊天机器人“智慧之泉” 仅可回答科学与技术类问题",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "ec3e8b62b27bc88251ecbf55",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587852.htm",
+    "title": "朝鲜推出首个官方生成式AI聊天机器人“智慧之泉” 仅可回答科学与技术类问题",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "12c59ba26b36aeef585a117a",
+    "url": "https://news.mydrivers.com/1/1168/1168298.htm",
+    "title": "Zen6架构CPU性能一个顶俩 AMD依然良心：价格只贵60%",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "dd1774e38b9b7ed561019f69",
+    "url": "https://news.mydrivers.com/1/1168/1168298.htm",
+    "title": "Zen6架构CPU性能一个顶俩 AMD依然良心：价格只贵60%",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "352ca41f41cfcf5a0a29d58e",
+    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+    "title": "亚马逊收购 Decart 是为了利用软件来缩小与 Nvidia 的芯片差距",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "23edd20b3228db54237a59ca",
+    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+    "title": "亚马逊收购 Decart 是为了利用软件来缩小与 Nvidia 的芯片差距",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "196808c39edc3c105f0c98ee",
+    "url": "https://www.tmtpost.com/8216634.html",
+    "title": "编造检验记录，宝莱特华北唯一透析粉液基地遭飞检停产",
+    "source": "钛媒体",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "969fc678a1e65106fa6ff487",
+    "url": "https://www.tmtpost.com/8216634.html",
+    "title": "编造检验记录，宝莱特华北唯一透析粉液基地遭飞检停产",
+    "source": "钛媒体",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "52a4115b2b49131e6958ae24",
+    "url": "https://www.tmtpost.com/8216503.html",
+    "title": "10.5亿现金全资拿下银球科技，斯菱智驱机器人转型再下重注",
+    "source": "钛媒体",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "efd69bcbc90b367bf6364348",
+    "url": "https://www.tmtpost.com/8216503.html",
+    "title": "10.5亿现金全资拿下银球科技，斯菱智驱机器人转型再下重注",
+    "source": "钛媒体",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "c711a8fe247c2db213664cde",
+    "url": "https://news.mydrivers.com/1/1168/1168279.htm",
+    "title": "芯片厂缺26万人！三星SK海力士扩产 韩国让退伍军人顶上",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "4c0a3dee017a8cf2b9914587",
+    "url": "https://news.mydrivers.com/1/1168/1168279.htm",
+    "title": "芯片厂缺26万人！三星SK海力士扩产 韩国让退伍军人顶上",
+    "source": "快科技",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "ada488e5ee593e71aeb0c8d5",
+    "url": "https://www.ifanr.com/1691119?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜黄仁勋回归，英伟达股价一夜暴涨31%/《复仇者联盟5》发布终极预告/3399起，荣耀700系列发布",
+    "source": "爱范儿",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "23741a88ecb65dbbef296582",
+    "url": "https://www.ifanr.com/1691119?utm_source=rss&utm_medium=rss&utm_campaign=",
+    "title": "早报｜黄仁勋回归，英伟达股价一夜暴涨31%/《复仇者联盟5》发布终极预告/3399起，荣耀700系列发布",
+    "source": "爱范儿",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "f8f1fd405f44473e52499722",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587868.htm",
+    "title": "美国商务部将新加坡AI公司Megaspeed列入贸易黑名单",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "e2511220a588819c549f2c40",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1587868.htm",
+    "title": "美国商务部将新加坡AI公司Megaspeed列入贸易黑名单",
+    "source": "cnBeta",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "8084483bd615230c749c4524",
+    "url": "https://www.ithome.com/1/031/883.htm",
+    "title": "首款四卡三待大折叠：华为 Mate X8 通信能力公开，支持星闪 E2.0、eSIM、北斗卫星消息等",
+    "source": "IT之家",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "d59f3b577c73042b43c26359",
+    "url": "https://www.ithome.com/1/031/883.htm",
+    "title": "首款四卡三待大折叠：华为 Mate X8 通信能力公开，支持星闪 E2.0、eSIM、北斗卫星消息等",
+    "source": "IT之家",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "4f252e2c0c6b40ccd9472253",
+    "url": "https://www.ithome.com/1/031/871.htm",
+    "title": "十铨推出 S845 系列嵌入式 SATA 固态硬盘，基于 3000 P/E BiCS5 TLC",
+    "source": "IT之家",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "61d183d55dfe94bb90ef05f9",
+    "url": "https://www.ithome.com/1/031/871.htm",
+    "title": "十铨推出 S845 系列嵌入式 SATA 固态硬盘，基于 3000 P/E BiCS5 TLC",
+    "source": "IT之家",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "9b7f0538ab9342259f2c86b6",
+    "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
+    "title": "黄仁勋 Deepfakes 是新的热门 AI 技术",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "7f1c4cc2cacc287f75841ae4",
+    "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
+    "title": "黄仁勋 Deepfakes 是新的热门 AI 技术",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "555529a69b5d605cd299198c",
+    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+    "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他重新受聘“不是真的”",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "106ba551a57986e1708e4ebc",
+    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+    "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他重新受聘“不是真的”",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "38ea5b66d259522356b1fd73",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+    "title": "英伟达首席执行官黄仁勋回来了。接下来会发生什么？",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "8fb2ffede98cbb41f716fb6a",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+    "title": "英伟达首席执行官黄仁勋回来了。接下来会发生什么？",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "a919734a680de1b27cada568",
+    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+    "title": "在全体会议上，黄仁勋感谢白宫并表示他正在接受治疗",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "c4ecc8ddfcab0e3d9b10414d",
+    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+    "title": "在全体会议上，黄仁勋感谢白宫并表示他正在接受治疗",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "4ce697c6dbd75e8a8795f7ef",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+    "title": "欢迎来到精英有罪不罚，黄仁勋",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "b813093d9223d0b63463560c",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+    "title": "欢迎来到精英有罪不罚，黄仁勋",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "a18f6caa7fc18d5b78fd6852",
+    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+    "title": "沃尔玛与 Meta 合作，为人工智能代理 Muse 带来黑色星期五优惠",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "7f0efdacd23783f9c1558c3f",
+    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+    "title": "沃尔玛与 Meta 合作，为人工智能代理 Muse 带来黑色星期五优惠",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "08a6094b9f24b3f9375f2a62",
+    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+    "title": "Meta 将其 Muse AI 助手直接引入 Instagram DM",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "47681fce33d5d452206013ac",
+    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+    "title": "Meta 将其 Muse AI 助手直接引入 Instagram DM",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "a72cc3aa1f3d17c03694eaff",
+    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+    "title": "Anthropic 推出 Claude Ship，让 AI 代理审查、修复和批准代码更改",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
+  },
+  {
+    "id": "134214da8202f1376b45ea0d",
+    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+    "title": "Anthropic 推出 Claude Ship，让 AI 代理审查、修复和批准代码更改",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-25T05:55:28.873754+08:00"
   }
 ]
