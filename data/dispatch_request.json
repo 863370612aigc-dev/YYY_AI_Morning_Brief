@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-11-25",
+  "report_date": "2026-11-26",
   "action": "send_if_missing",
-  "requested_at": "2026-11-24T21:55:08Z",
+  "requested_at": "2026-11-25T21:55:28.634Z",
   "reason": "independent morning fallback"
 }
