@@ -1,369 +1,5 @@
 [
   {
-    "id": "66ac6b624b987d80be88a55f",
-    "url": "https://news.mydrivers.com/1/1166/1166823.htm",
-    "title": "AMD花194亿收购Taalas：GPU可以不用HBM、性能50倍于N卡",
-    "source": "快科技",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "34b1dccaaeda19771de651a4",
-    "url": "https://news.mydrivers.com/1/1166/1166823.htm",
-    "title": "AMD花194亿收购Taalas：GPU可以不用HBM、性能50倍于N卡",
-    "source": "快科技",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "521707b3af6311e89e5ac8ea",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586996.htm",
-    "title": "JEDEC首次展示下一代DDR6内存技术标准 速率最高可达17600MT/s",
-    "source": "cnBeta",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "6106b4964e6ef44a6aea7fb3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586996.htm",
-    "title": "JEDEC首次展示下一代DDR6内存技术标准 速率最高可达17600MT/s",
-    "source": "cnBeta",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "d7ed39f761da16e47ee18b75",
-    "url": "https://www.ithome.com/1/029/084.htm",
-    "title": "AMD 推出 Instinct MI450X 显卡加速器：MI455X 同核心规格，显存降至 288GB HBM4",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "c4ea2f9f79f3123d62d6b8da",
-    "url": "https://www.ithome.com/1/029/084.htm",
-    "title": "AMD 推出 Instinct MI450X 显卡加速器：MI455X 同核心规格，显存降至 288GB HBM4",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "44198b9e85e100a7460e6d30",
-    "url": "https://www.ifanr.com/1689915?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜黄仁勋称愿重返英伟达/李飞飞加入AMD，向苏姿丰直接汇报/红果短剧治理肖像侵权",
-    "source": "爱范儿",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "74360daa9b0f9ee4a26ca8cc",
-    "url": "https://www.ifanr.com/1689915?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜黄仁勋称愿重返英伟达/李飞飞加入AMD，向苏姿丰直接汇报/红果短剧治理肖像侵权",
-    "source": "爱范儿",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "1296ebe1003ba1c65cf44744",
-    "url": "https://www.ithome.com/1/029/111.htm",
-    "title": "微星 RTX Spark 迷你主机 EdgeMesa N AI+ 上市：64GB + 1TB 售 33999 元",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "4ffb29f4798f407b88901832",
-    "url": "https://www.ithome.com/1/029/111.htm",
-    "title": "微星 RTX Spark 迷你主机 EdgeMesa N AI+ 上市：64GB + 1TB 售 33999 元",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "8900a7570ec56f8b16c4af53",
-    "url": "https://www.ithome.com/1/029/119.htm",
-    "title": "一款路由器故障导致全美航班停飞，FAA 停用 60 余台设备并叫停后续安装",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "b2a75603a1f17f90c2d2cf84",
-    "url": "https://www.ithome.com/1/029/119.htm",
-    "title": "一款路由器故障导致全美航班停飞，FAA 停用 60 余台设备并叫停后续安装",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "48e9141cd374a724404996bd",
-    "url": "https://www.ithome.com/1/029/093.htm",
-    "title": "铭凡 5L 台式机 T5 Max-388 上市：48GB + 1TB，到手价 9699 元",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "381baaf84b062d7f4a1faf19",
-    "url": "https://www.ithome.com/1/029/093.htm",
-    "title": "铭凡 5L 台式机 T5 Max-388 上市：48GB + 1TB，到手价 9699 元",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "a9ef6dbadc6b0013c70d2fb0",
-    "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-    "title": "NVIDIA RTX Spark 紧凑型台式机现已推出",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "76a784de267f72d2a18c310c",
-    "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-    "title": "NVIDIA RTX Spark 紧凑型台式机现已推出",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "85929c838b8914a065e511cb",
-    "url": "https://www.ithome.com/1/029/088.htm",
-    "title": "商汤 2026 年前三季度营收 37.92 亿元，同比增长 30.4%",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "74e34e9ca83802e72d24a94d",
-    "url": "https://www.ithome.com/1/029/088.htm",
-    "title": "商汤 2026 年前三季度营收 37.92 亿元，同比增长 30.4%",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "7ac23d1a913e68b2269236c0",
-    "url": "https://www.ithome.com/1/029/116.htm",
-    "title": "马斯克“怒怼”奥尔特曼：SpaceX 预计不会从 OpenAI 处获得任何收入",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "6fb0629d680369834adf74df",
-    "url": "https://www.ithome.com/1/029/116.htm",
-    "title": "马斯克“怒怼”奥尔特曼：SpaceX 预计不会从 OpenAI 处获得任何收入",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "74c0733a749e7c26edf3859a",
-    "url": "https://www.ithome.com/1/029/115.htm",
-    "title": "SpaceXAI 在美国密西西比州的 AI 数据中心泄漏约 20m³ 丙二醇",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "6a1cbc45260609f21e781c6b",
-    "url": "https://www.ithome.com/1/029/115.htm",
-    "title": "SpaceXAI 在美国密西西比州的 AI 数据中心泄漏约 20m³ 丙二醇",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "ecf3ca5a4f67c938fa27f37f",
-    "url": "https://www.ithome.com/1/029/087.htm",
-    "title": "消息称三星电子计划在 CES 2027 发布 2 款人形机器人",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "6a758f1f7bfc0c791c671ebd",
-    "url": "https://www.ithome.com/1/029/087.htm",
-    "title": "消息称三星电子计划在 CES 2027 发布 2 款人形机器人",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "dd17c69e065b56bf25becb20",
-    "url": "https://www.tmtpost.com/8209375.html",
-    "title": "第一批打工的人形机器人，有的已经失业了",
-    "source": "钛媒体",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "06c861449e1c610aa840ce41",
-    "url": "https://www.tmtpost.com/8209375.html",
-    "title": "第一批打工的人形机器人，有的已经失业了",
-    "source": "钛媒体",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "cbe541898e205d5ca3850da2",
-    "url": "https://www.ithome.com/1/029/117.htm",
-    "title": "哈啰调整 Robotaxi 组织架构：整合成立“模型开发与数据闭环部”，由 CEO 杨磊直接负责",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "c46ec4bef3f333808f3eea5d",
-    "url": "https://www.ithome.com/1/029/117.htm",
-    "title": "哈啰调整 Robotaxi 组织架构：整合成立“模型开发与数据闭环部”，由 CEO 杨磊直接负责",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "fb2d8f4f5c27d0f81ce3db7b",
-    "url": "https://www.ithome.com/1/029/083.htm",
-    "title": "我国首款电动商用飞机装上“中国心”，中国科学院电工所自研推进电机系统完成实飞验证",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "3ffda0acb465493c2ead594a",
-    "url": "https://www.ithome.com/1/029/083.htm",
-    "title": "我国首款电动商用飞机装上“中国心”，中国科学院电工所自研推进电机系统完成实飞验证",
-    "source": "IT之家",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "eaeb1e564c509a5a9ad387a4",
-    "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-    "title": "OpenAI 首席执行官 Sam Altman 表示“很难想象没有 Jensen 的人工智能行业”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "2827f8917ce6e06bb6df1d7b",
-    "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-    "title": "OpenAI 首席执行官 Sam Altman 表示“很难想象没有 Jensen 的人工智能行业”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "260c82756d9dfac250e61a34",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586998.htm",
-    "title": "AI模型发现Java重大安全漏洞 美国政府紧急敦促企业全面更新系统",
-    "source": "cnBeta",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "d0d8e3ef9abd3e06cdfc5292",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1586998.htm",
-    "title": "AI模型发现Java重大安全漏洞 美国政府紧急敦促企业全面更新系统",
-    "source": "cnBeta",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "7132415e461f71d944225970",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-    "title": "如果没有人工智能的糖爹来掌管，英伟达会是什么样子？",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "973a7121b315daa4623b9703",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-    "title": "如果没有人工智能的糖爹来掌管，英伟达会是什么样子？",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "fcf93c416202eb38a45dd0e1",
-    "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-    "title": "英伟达不再向中国出售人工智能芯片",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "5c8fd3cd7e45875c7b3015af",
-    "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-    "title": "英伟达不再向中国出售人工智能芯片",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "0b46b14976844591408dc6f8",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/11/18/detail_2026111810052992.html",
-    "title": "九大实景赛题聚焦真实工业场景 江苏省具身智能揭榜巡回大赛苏州赛启动报名",
-    "source": "中国证券报",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "37d55ab136df09eb7eadfc55",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/11/18/detail_2026111810052992.html",
-    "title": "九大实景赛题聚焦真实工业场景 江苏省具身智能揭榜巡回大赛苏州赛启动报名",
-    "source": "中国证券报",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "4546d2f009c0f33e9f2b93d9",
-    "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
-    "title": "帕尔默·拉基 (Palmer Luckey) 认为中国“很高兴詹森下台”，因此他希望被驱逐的英伟达首席执行官复职",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "ce639055cbaf9ffac82568ff",
-    "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
-    "title": "帕尔默·拉基 (Palmer Luckey) 认为中国“很高兴詹森下台”，因此他希望被驱逐的英伟达首席执行官复职",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "92c4470851babd486be209c6",
-    "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-    "title": "Nvidia 澄清何时会（或不会）继续为 neoclouds 提供资金",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "9d1b5a62fa9e95bb285a834a",
-    "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-    "title": "Nvidia 澄清何时会（或不会）继续为 neoclouds 提供资金",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "b330164a6f0ccccf334136f6",
-    "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-    "title": "Nvidia 的初创公司股份激增至 $65B，但黄仁勋的退出使未来的交易受到质疑",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "6cf5b07470c2c5e5eec400bc",
-    "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-    "title": "Nvidia 的初创公司股份激增至 $65B，但黄仁勋的退出使未来的交易受到质疑",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "ddb45fad21371efcf8bde560",
-    "url": "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
-    "title": "英伟达的下一步是什么？任何不会动摇这艘令人难以置信的盈利船的事情",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "010fbcc812446e46d740d524",
-    "url": "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
-    "title": "英伟达的下一步是什么？任何不会动摇这艘令人难以置信的盈利船的事情",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "e367b873185b44a5ce7c7d43",
-    "url": "https://news.mydrivers.com/1/1166/1166828.htm",
-    "title": "CPU也能战未来 NVIDIA称自研Vera优化后IPC性能提升39%",
-    "source": "快科技",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "fbf0cc8f770727bb20a758cb",
-    "url": "https://news.mydrivers.com/1/1166/1166828.htm",
-    "title": "CPU也能战未来 NVIDIA称自研Vera优化后IPC性能提升39%",
-    "source": "快科技",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "4270e297502a029b32d7c31b",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-    "title": "还记得前沿人工智能暂停吗？芯片公司也没有",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
-    "id": "b01ad05c8268a23875d8648a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-    "title": "还记得前沿人工智能暂停吗？芯片公司也没有",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-19T05:57:20.389149+08:00"
-  },
-  {
     "id": "f5f5acbd1d1953b80f304203",
     "url": "https://www.cnbeta.com.tw/articles/tech/1587122.htm",
     "title": "Anthropic创全球最大IPO纪录 全球半导体股集体上涨",
@@ -2910,5 +2546,369 @@
     "title": "即使是最好的人工智能代理也会在日常生活中挣扎",
     "source": "TechCrunch AI",
     "sent_at": "2026-11-26T05:55:41.983405+08:00"
+  },
+  {
+    "id": "eb1a508a325be54076659bec",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588112.htm",
+    "title": "铠侠携手英伟达完成概念验证：144块SSD将GPU内存扩展至1PB以上",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "fb00dadbd91b65fffc7279c2",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588112.htm",
+    "title": "铠侠携手英伟达完成概念验证：144块SSD将GPU内存扩展至1PB以上",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "a075691b5c3942f7049f3a58",
+    "url": "https://www.ithome.com/1/033/116.htm",
+    "title": "消息称马斯克为采购存储芯片曾主动提出为三星工厂提供融资担保，被李在镕拒绝",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "55169b6887ea4958135c6ead",
+    "url": "https://www.ithome.com/1/033/116.htm",
+    "title": "消息称马斯克为采购存储芯片曾主动提出为三星工厂提供融资担保，被李在镕拒绝",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "4906a80b3b338dc53464e025",
+    "url": "https://www.ithome.com/1/033/093.htm",
+    "title": "Counterpoint：2026 年第三季度美国智能手机出货量同比下降 9%，苹果份额升至 57%",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "69664bed94726b519a5c6a24",
+    "url": "https://www.ithome.com/1/033/093.htm",
+    "title": "Counterpoint：2026 年第三季度美国智能手机出货量同比下降 9%，苹果份额升至 57%",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "979e22972f743c1451fecf67",
+    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+    "title": "英伟达暂停向东南亚供应芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "a6eb451484efb5f183413174",
+    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+    "title": "英伟达暂停向东南亚供应芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "2217346594ec53b30e19fcb7",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588108.htm",
+    "title": "华为发布新一代HBM设计 数据引脚密度翻倍 力图突破带宽瓶颈",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "d8ea7fb15a8da6636360af3e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588108.htm",
+    "title": "华为发布新一代HBM设计 数据引脚密度翻倍 力图突破带宽瓶颈",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "f0f39c177f30a8347512965a",
+    "url": "https://www.solidot.org/story?sid=85998",
+    "title": "FCC 批准 SpaceX 发射 100 万颗轨道数据中心卫星",
+    "source": "Solidot",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "47693859ee580c3b740d12ce",
+    "url": "https://www.solidot.org/story?sid=85998",
+    "title": "FCC 批准 SpaceX 发射 100 万颗轨道数据中心卫星",
+    "source": "Solidot",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "19fa13bc3bed251724cc3456",
+    "url": "https://www.ithome.com/1/033/124.htm",
+    "title": "华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "585b52ea32c327d26f5b0203",
+    "url": "https://www.ithome.com/1/033/124.htm",
+    "title": "华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "1be267dc2def8c49bbecd9d6",
+    "url": "https://www.ithome.com/1/033/118.htm",
+    "title": "华为：从市场来看，对 L2 辅助驾驶的需求将长期存在",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "86ea248f88ae5c534e1366cc",
+    "url": "https://www.ithome.com/1/033/118.htm",
+    "title": "华为：从市场来看，对 L2 辅助驾驶的需求将长期存在",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "1cfeebd6cb6a4d287ae9fc4d",
+    "url": "https://www.tmtpost.com/8218433.html",
+    "title": "一家100人的AI公司，凭什么被英伟达、Anthropic、亚马逊抬到75亿？",
+    "source": "钛媒体",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "5714263dc409edc1dc4616fb",
+    "url": "https://www.tmtpost.com/8218433.html",
+    "title": "一家100人的AI公司，凭什么被英伟达、Anthropic、亚马逊抬到75亿？",
+    "source": "钛媒体",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "c403f28575b9917227d74253",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588110.htm",
+    "title": "三星计划2028年前在芯片工厂引入无人车、自动驾驶机器人与机械臂",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "9121197ce8b20b3a88b2e5ab",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588110.htm",
+    "title": "三星计划2028年前在芯片工厂引入无人车、自动驾驶机器人与机械臂",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "73cdb910137827e68699731d",
+    "url": "https://www.tmtpost.com/8218607.html",
+    "title": "阿里加速转向国产算力的核心逻辑，被严重误读了",
+    "source": "钛媒体",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "ac5db4bbcaf38fb725d2a5f8",
+    "url": "https://www.tmtpost.com/8218607.html",
+    "title": "阿里加速转向国产算力的核心逻辑，被严重误读了",
+    "source": "钛媒体",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "24c9fb94478d0510c52c9bb9",
+    "url": "https://news.mydrivers.com/1/1168/1168916.htm",
+    "title": "韩国赚了太多钱 美国再次点名三星海力士：两家垄断全球70%内存",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "c5b325eca037145aa72bf599",
+    "url": "https://news.mydrivers.com/1/1168/1168916.htm",
+    "title": "韩国赚了太多钱 美国再次点名三星海力士：两家垄断全球70%内存",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "dc455aaeb7e8d1830efab327",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-27/doc-inkacksq7882578.shtml",
+    "title": "日本JERA计划在发电厂附近建设Anthropic和Meta数据中心。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "89c8f9ab594045e55169bf52",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-27/doc-inkacksq7882578.shtml",
+    "title": "日本JERA计划在发电厂附近建设Anthropic和Meta数据中心。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "ffe3b2c0bc615cc5441c1ff7",
+    "url": "https://www.ifanr.com/1695212?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "Robotaxi 即将开启无人运营、机器人脱稿演讲，小鹏科技日迎来了自己的「奇点时刻」",
+    "source": "爱范儿",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "7dcd11be795628a00c078326",
+    "url": "https://www.ifanr.com/1695212?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "Robotaxi 即将开启无人运营、机器人脱稿演讲，小鹏科技日迎来了自己的「奇点时刻」",
+    "source": "爱范儿",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "c8ebcec82d83a23f9a5998f1",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588096.htm",
+    "title": "英特尔Nova Lake桌面处理器规格曝光 Core Ultra 4000系列或于2027年2月底亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "18a64463b022e84fac3def3e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588096.htm",
+    "title": "英特尔Nova Lake桌面处理器规格曝光 Core Ultra 4000系列或于2027年2月底亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "3f792b2d03a9c1107bd5a648",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/11/26/detail_2026112610054950.html",
+    "title": "从实验室走进车间 继峰股份子公司继巧智能攻关机器人柔性操作",
+    "source": "中国证券报",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "332f28564c999917d7e3c57b",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/11/26/detail_2026112610054950.html",
+    "title": "从实验室走进车间 继峰股份子公司继巧智能攻关机器人柔性操作",
+    "source": "中国证券报",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "d7b28b808e94d828093f0148",
+    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+    "title": "标准普尔考虑因治理和“关键人物”风险而下调英伟达信用评级",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "7f4fa953e3b942399966ebf1",
+    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+    "title": "标准普尔考虑因治理和“关键人物”风险而下调英伟达信用评级",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "d303a719935804f50422e51d",
+    "url": "https://www.ifanr.com/1695128?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜手机厂商集体下调明年出货目标，曝小米降幅达25%/小鹏悠游开启主驾无人载客/宕机后，微软进入「红色警报」",
+    "source": "爱范儿",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "57cf36852f85fefbb4c61118",
+    "url": "https://www.ifanr.com/1695128?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜手机厂商集体下调明年出货目标，曝小米降幅达25%/小鹏悠游开启主驾无人载客/宕机后，微软进入「红色警报」",
+    "source": "爱范儿",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "76298937763dcb0a71e7f3c6",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588098.htm",
+    "title": "Google将Mozilla Firefox官网标记为垃圾信息",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "e7f614cf033baee182e7e3da",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588098.htm",
+    "title": "Google将Mozilla Firefox官网标记为垃圾信息",
+    "source": "cnBeta",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "21bea2b57da4c99fe9b99d0e",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-27/doc-inkacksp1095568.shtml",
+    "title": "摩根大通分析师在一份报告中写道：在两位数盈利增长、低廉估值、超卖起点以及结构性人工智能（AI）资本支出顺风的支撑下，新兴",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "f43dc8d64d88123e1b4de994",
+    "url": "https://finance.sina.com.cn/7x24/2026-11-27/doc-inkacksp1095568.shtml",
+    "title": "摩根大通分析师在一份报告中写道：在两位数盈利增长、低廉估值、超卖起点以及结构性人工智能（AI）资本支出顺风的支撑下，新兴",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "6c66e560ca287335458f223a",
+    "url": "https://www.ithome.com/1/033/126.htm",
+    "title": "因隐私问题，荷兰多个组织要求法院叫停 Meta 智能眼镜销售",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "49776481f2657fc986743804",
+    "url": "https://www.ithome.com/1/033/126.htm",
+    "title": "因隐私问题，荷兰多个组织要求法院叫停 Meta 智能眼镜销售",
+    "source": "IT之家",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "6f809f85e0c6eee5ff99df93",
+    "url": "https://www.solidot.org/story?sid=85999",
+    "title": "图库平台充斥着生成式 AI 图像",
+    "source": "Solidot",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "63c4ef074bfe8736661ea50c",
+    "url": "https://www.solidot.org/story?sid=85999",
+    "title": "图库平台充斥着生成式 AI 图像",
+    "source": "Solidot",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "f0fb8230617af2878264a0b5",
+    "url": "https://news.mydrivers.com/1/1168/1168914.htm",
+    "title": "华为乾崑联手宁德时 代巧克力换电：一键直达换电工位 自动补能",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "b3d352c6abb3b32861d03a24",
+    "url": "https://news.mydrivers.com/1/1168/1168914.htm",
+    "title": "华为乾崑联手宁德时 代巧克力换电：一键直达换电工位 自动补能",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "594f79eb84677121e30c3bff",
+    "url": "https://news.mydrivers.com/1/1168/1168908.htm",
+    "title": "华为引望发布“星驰”：明年超10款新车将搭载 它和乾崑智驾有何不同？",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "1430205641b07e7e7ad1d935",
+    "url": "https://news.mydrivers.com/1/1168/1168908.htm",
+    "title": "华为引望发布“星驰”：明年超10款新车将搭载 它和乾崑智驾有何不同？",
+    "source": "快科技",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "b81da0547893b26212f11b72",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "title": "Grand Theft Auto VI 证明了为什么效率不是一种美德",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "ea4d6823d12b83264b7b105f",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "title": "Grand Theft Auto VI 证明了为什么效率不是一种美德",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "e51b021662e92d608165a6d2",
+    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "title": "42 个州的 AG 正试图阻止 Character.AI 出售用户的聊天内容",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "6775116b45376a7d094a2202",
+    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "title": "42 个州的 AG 正试图阻止 Character.AI 出售用户的聊天内容",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-27T05:55:50.875619+08:00"
   }
 ]
