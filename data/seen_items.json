@@ -1,369 +1,5 @@
 [
   {
-    "id": "f5f5acbd1d1953b80f304203",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587122.htm",
-    "title": "Anthropic创全球最大IPO纪录 全球半导体股集体上涨",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "fafc64c0fface5fe53036a34",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587122.htm",
-    "title": "Anthropic创全球最大IPO纪录 全球半导体股集体上涨",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "173657db6572a954a2f5aa10",
-    "url": "https://www.tmtpost.com/8210830.html",
-    "title": "国产芯片正在准备三级跳",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "fd659a9805e5b674c61e1855",
-    "url": "https://www.tmtpost.com/8210830.html",
-    "title": "国产芯片正在准备三级跳",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "f7f1290e262d7c87915d62ec",
-    "url": "https://news.mydrivers.com/1/1167/1167127.htm",
-    "title": "黄仁勋被拒回归后！微软高管：英伟达风波将促使客户考虑采用其他公司AI芯片",
-    "source": "快科技",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "1a37bf9ccd4936ec9e3c8dcd",
-    "url": "https://news.mydrivers.com/1/1167/1167127.htm",
-    "title": "黄仁勋被拒回归后！微软高管：英伟达风波将促使客户考虑采用其他公司AI芯片",
-    "source": "快科技",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "ddfc7847c009466f22a7462e",
-    "url": "https://www.tmtpost.com/8210657.html",
-    "title": "国产GPU，风浪越大鱼越贵",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "48988465f99ee8b43c606c28",
-    "url": "https://www.tmtpost.com/8210657.html",
-    "title": "国产GPU，风浪越大鱼越贵",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "027de8983dc616c93747726d",
-    "url": "https://www.ithome.com/1/029/688.htm",
-    "title": "AI 模型大幅降低古籍数字化成本：识别 1000 页内容费用已不到 0.1 美元",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "8a7a1c7714e42c6bb97c8fe0",
-    "url": "https://www.ithome.com/1/029/688.htm",
-    "title": "AI 模型大幅降低古籍数字化成本：识别 1000 页内容费用已不到 0.1 美元",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "d7548e7ddd8b2edd5bf0487a",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-20/doc-inizinvq7353772.shtml",
-    "title": "美国行业协会拉响警报：全球PCB短缺危机正在蔓延 供应紧张局面或持续至2028年年中",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "0fda27a01fda1c36ad2f5f58",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-20/doc-inizinvq7353772.shtml",
-    "title": "美国行业协会拉响警报：全球PCB短缺危机正在蔓延 供应紧张局面或持续至2028年年中",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "1fbaae0c3ffb18e8c78aacd8",
-    "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "title": "正在展开的黄仁勋丑闻：时间表",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "967c4f06ef1c73456e5a12a8",
-    "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "title": "正在展开的黄仁勋丑闻：时间表",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "6d6d2595d0a8d5d830278df6",
-    "url": "https://newsroom.amd.com/news/amd-unsloth-bring-npu-support-agentic-ai-applications/",
-    "title": "AMD 和 Unsloth 为 100 多个代理 AI 应用程序提供 NPU 支持",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "3c84997aa2a70d544875d39a",
-    "url": "https://newsroom.amd.com/news/amd-unsloth-bring-npu-support-agentic-ai-applications/",
-    "title": "AMD 和 Unsloth 为 100 多个代理 AI 应用程序提供 NPU 支持",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "c08e9637c0f9ebcfde3b0cdf",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587130.htm",
-    "title": "蓝色起源将于2029年发射搭载Google AI服务器的卫星",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "8c90d1983ccb45ae72eeb5fb",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587130.htm",
-    "title": "蓝色起源将于2029年发射搭载Google AI服务器的卫星",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "4e04de69e937f0a8d611f5aa",
-    "url": "https://www.ithome.com/1/029/702.htm",
-    "title": "吴泳铭：阿里“2032 年全球数据中心规模超 20GW”目标或下调",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "21e81d15a843758678a245f0",
-    "url": "https://www.ithome.com/1/029/702.htm",
-    "title": "吴泳铭：阿里“2032 年全球数据中心规模超 20GW”目标或下调",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "25f7304ee2278d2336266f2b",
-    "url": "https://www.ithome.com/1/029/682.htm",
-    "title": "阿里巴巴 CEO 吴泳铭：2027、2028 年将是中国算力最紧缺的两年",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "278aedea69bee8fcac114f24",
-    "url": "https://www.ithome.com/1/029/682.htm",
-    "title": "阿里巴巴 CEO 吴泳铭：2027、2028 年将是中国算力最紧缺的两年",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "439d6e38687a754b9427f828",
-    "url": "https://news.mydrivers.com/1/1167/1167126.htm",
-    "title": "阿里Q2财报出炉：营收2715.2亿元 AI年化收入突破100亿美元",
-    "source": "快科技",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "d19f230e84fda550c09e97bc",
-    "url": "https://news.mydrivers.com/1/1167/1167126.htm",
-    "title": "阿里Q2财报出炉：营收2715.2亿元 AI年化收入突破100亿美元",
-    "source": "快科技",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "762d7fdbfb5d9d1ea633e0b8",
-    "url": "https://www.tmtpost.com/8211622.html",
-    "title": "从英伟达到苹果、微软：同样拥抱AI，为什么企业的财富命运截然不同？",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "6cbc572f550d7156f7d5bbce",
-    "url": "https://www.tmtpost.com/8211622.html",
-    "title": "从英伟达到苹果、微软：同样拥抱AI，为什么企业的财富命运截然不同？",
-    "source": "钛媒体",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "1e90e928c71fc90be36e296d",
-    "url": "https://www.solidot.org/story?sid=85937",
-    "title": "IEA 警告称到 2030 年数据中心碳排放量将增加七成",
-    "source": "Solidot",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "3580763a19478e9b0c44e798",
-    "url": "https://www.solidot.org/story?sid=85937",
-    "title": "IEA 警告称到 2030 年数据中心碳排放量将增加七成",
-    "source": "Solidot",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "99171258676b1be2ee49f5a5",
-    "url": "https://www.ithome.com/1/029/695.htm",
-    "title": "谷歌与蓝色起源合作，计划 2029 年发射 AI 服务器卫星",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "d2e3c7072806dbc4647362fa",
-    "url": "https://www.ithome.com/1/029/695.htm",
-    "title": "谷歌与蓝色起源合作，计划 2029 年发射 AI 服务器卫星",
-    "source": "IT之家",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "36bc207225e9e41f8c82581f",
-    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-    "title": "NVIDIA 和 Microsoft 将加速计算从 Azure 扩展到 Windows PC",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "580c4779654b9bf14ffae389",
-    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-    "title": "NVIDIA 和 Microsoft 将加速计算从 Azure 扩展到 Windows PC",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "ca08d55369e0c6b60eb3a3ae",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587148.htm",
-    "title": "英特尔公布D270加速器成绩单 部分专业计算性能最高领先英伟达近六倍",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "3f166b1acbf49c42e2e86b98",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587148.htm",
-    "title": "英特尔公布D270加速器成绩单 部分专业计算性能最高领先英伟达近六倍",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "221ddeeaf2e7e05d97f571a0",
-    "url": "https://www.ifanr.com/1690255?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
-    "source": "爱范儿",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "6a36d42b4319e78faed5facc",
-    "url": "https://www.ifanr.com/1690255?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜GTA6开售，评分破纪录/大疆多款相机涨价/豆包工作三个月日活破800万",
-    "source": "爱范儿",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "5beef147a7815df463331e9f",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "234c6fd56330798891d52de6",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "fccdcfe4ef973e559d4ed187",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587158.htm",
-    "title": "NAND闪存现货价格两周内下滑约20% 消费需求疲软成为主因",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "a0c5194749adc28bd859edbf",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587158.htm",
-    "title": "NAND闪存现货价格两周内下滑约20% 消费需求疲软成为主因",
-    "source": "cnBeta",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "68453fac506508fdc559b79d",
-    "url": "https://www.solidot.org/story?sid=85932",
-    "title": "黄仁勋的下台可能削弱开放权重模型让闭源模型受益",
-    "source": "Solidot",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "1a0fafa127d29945600bcf28",
-    "url": "https://www.solidot.org/story?sid=85932",
-    "title": "黄仁勋的下台可能削弱开放权重模型让闭源模型受益",
-    "source": "Solidot",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "ddb4b8e8befa63e4944ce484",
-    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-    "title": "Anthropic的IPO让AI的循环融资热潮经受考验",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "e14b6cc897b6d55347443e06",
-    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-    "title": "Anthropic的IPO让AI的循环融资热潮经受考验",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "81bcb470e238c85caf4cf0fd",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
-    "title": "当季流媒体和优惠：GeForce NOW 推出黑色星期五优惠",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "4a5caa1e17ae2fcf69d1161c",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
-    "title": "当季流媒体和优惠：GeForce NOW 推出黑色星期五优惠",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "108d95f376814446edb6b674",
-    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-    "title": "微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 解释为何要求 6 万名员工辞职",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "136b2964f2bddecaab3c6ab1",
-    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-    "title": "微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 解释为何要求 6 万名员工辞职",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "afb1f8fc849417dafc40566f",
-    "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-    "title": "萨蒂亚·纳德拉 (Satya Nadella) 担心人工智能网络攻击，称许多关键基础设施“无法修补”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "d655640783ec9f6f33043190",
-    "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-    "title": "萨蒂亚·纳德拉 (Satya Nadella) 担心人工智能网络攻击，称许多关键基础设施“无法修补”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "b5b2890766e5da552ea917c0",
-    "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-    "title": "我让苹果永远倾听的人工智能总结了我两周的生活",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
-    "id": "1bc09196f0ce2bf1a36b0691",
-    "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-    "title": "我让苹果永远倾听的人工智能总结了我两周的生活",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-20T05:56:41.674741+08:00"
-  },
-  {
     "id": "3a850ed1e435365c58614cb3",
     "url": "https://www.tmtpost.com/8212798.html",
     "title": "阿里发布2027年Q2财报：阿里云AI收入增长53%，即时零售减亏",
@@ -2910,5 +2546,369 @@
     "title": "42 个州的 AG 正试图阻止 Character.AI 出售用户的聊天内容",
     "source": "The Verge AI",
     "sent_at": "2026-11-27T05:55:50.875619+08:00"
+  },
+  {
+    "id": "0e49da07b94822481913028c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588246.htm",
+    "title": "华为预告其高带宽内存设计可超越三星、SK海力士与美光 但实际验证仍待时日",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "e7aa7d70ec99b7d0f3f3e7ba",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588246.htm",
+    "title": "华为预告其高带宽内存设计可超越三星、SK海力士与美光 但实际验证仍待时日",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "c1e5853f04bb90743a359069",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588260.htm",
+    "title": "英伟达最新Blackwell服务器现身上海数据中心 与Megaspeed有关",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "2f7fd48f675455dd1ca30c19",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588260.htm",
+    "title": "英伟达最新Blackwell服务器现身上海数据中心 与Megaspeed有关",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "e0e307a5257e7b8be568434a",
+    "url": "https://www.ithome.com/1/033/766.htm",
+    "title": "Origin Code 预告 Vortex Evo DDR5 内存模组，EXPO ULL 认证",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "4f9da5c385736e822f9d87d1",
+    "url": "https://www.ithome.com/1/033/766.htm",
+    "title": "Origin Code 预告 Vortex Evo DDR5 内存模组，EXPO ULL 认证",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "2405bf6a9ab5a8324815e705",
+    "url": "https://news.mydrivers.com/1/1169/1169206.htm",
+    "title": "美国禁令倒逼 国产AI芯片加速崛起！两年后市占率88%、五年出货狂增6倍多",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "b648e495a006b8410796b566",
+    "url": "https://news.mydrivers.com/1/1169/1169206.htm",
+    "title": "美国禁令倒逼 国产AI芯片加速崛起！两年后市占率88%、五年出货狂增6倍多",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "ef487306f1729df7188b123d",
+    "url": "https://www.tmtpost.com/8216813.html",
+    "title": "英伟达暂停向东南亚四国交付AI服务器，全球供给缺口或将扩大？",
+    "source": "钛媒体",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "8ad6b3ca16d960a8b6338148",
+    "url": "https://www.tmtpost.com/8216813.html",
+    "title": "英伟达暂停向东南亚四国交付AI服务器，全球供给缺口或将扩大？",
+    "source": "钛媒体",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "4817b1308f5fc3f94847250a",
+    "url": "https://www.ithome.com/1/033/744.htm",
+    "title": "智元：精灵 G2 机器人在龙旗科技产线正式承担喇叭 BOX 安装任务并实现并线生产",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "5c89f7a684938d6cb17b955a",
+    "url": "https://www.ithome.com/1/033/744.htm",
+    "title": "智元：精灵 G2 机器人在龙旗科技产线正式承担喇叭 BOX 安装任务并实现并线生产",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "350b1e486d44729ffe14c5c0",
+    "url": "https://www.solidot.org/story?sid=86015",
+    "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
+    "source": "Solidot",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "79644fdc92c60b0ea42f53d7",
+    "url": "https://www.solidot.org/story?sid=86015",
+    "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
+    "source": "Solidot",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "e001568aa0d03cb2a3918a16",
+    "url": "https://www.ithome.com/1/033/753.htm",
+    "title": "千里科技印奇：智驾业务将聚焦两至三家头部车企，从车型定义阶段参与开发",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "4c5f47b4d89a444f30664c28",
+    "url": "https://www.ithome.com/1/033/753.htm",
+    "title": "千里科技印奇：智驾业务将聚焦两至三家头部车企，从车型定义阶段参与开发",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "9789b0e1a85d3ed0f8fb2a36",
+    "url": "https://www.ithome.com/1/033/748.htm",
+    "title": "美团王兴：与微信小微合作按计划推进，预计明年 AI 资本开支将低于今年",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "ef5e4303a4b304bbb51c8bff",
+    "url": "https://www.ithome.com/1/033/748.htm",
+    "title": "美团王兴：与微信小微合作按计划推进，预计明年 AI 资本开支将低于今年",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "12d8dd7f7c731a2fca2c702b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588230.htm",
+    "title": "沃尔沃工人正手把手教人形机器人上岗",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "4d479904e73c234dfa74940a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588230.htm",
+    "title": "沃尔沃工人正手把手教人形机器人上岗",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "cb8e80b9225ffffed7497c89",
+    "url": "https://www.ithome.com/1/033/739.htm",
+    "title": "消息称徕卡 Q3 43 Monochrom 黑白相机 12 月 3 日发布，定价 7490 欧元",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "1b2ecf16dd2e73cd9e819551",
+    "url": "https://www.ithome.com/1/033/739.htm",
+    "title": "消息称徕卡 Q3 43 Monochrom 黑白相机 12 月 3 日发布，定价 7490 欧元",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "0e80092c3585048f6f1976d5",
+    "url": "https://news.mydrivers.com/1/1169/1169215.htm",
+    "title": "三星刷新闪存层数纪录！全球首款500层以上NAND诞生 容量提升50%",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "462c62c705782b0ade783f87",
+    "url": "https://news.mydrivers.com/1/1169/1169215.htm",
+    "title": "三星刷新闪存层数纪录！全球首款500层以上NAND诞生 容量提升50%",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "6b00b56b1bb592f52bacb89f",
+    "url": "https://www.solidot.org/story?sid=86014",
+    "title": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
+    "source": "Solidot",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "ac19a0d8474be3959941e684",
+    "url": "https://www.solidot.org/story?sid=86014",
+    "title": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
+    "source": "Solidot",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "945d7dd444d25a8c952dbe30",
+    "url": "https://www.ithome.com/1/033/769.htm",
+    "title": "华擎推出旗舰一体式液冷 Taichi AQUA 360 LCD：引入分体式设计",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "adf1f31874ea4c2478a29a67",
+    "url": "https://www.ithome.com/1/033/769.htm",
+    "title": "华擎推出旗舰一体式液冷 Taichi AQUA 360 LCD：引入分体式设计",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "9f52c6ff4772d0866d50f7c2",
+    "url": "https://www.ithome.com/1/033/737.htm",
+    "title": "消息称三星开发出全球首款 500 层以上 NAND 闪存：单芯片容量提升 50%，理论单位成本降三成",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "8897b196a62992e6033e6d6a",
+    "url": "https://www.ithome.com/1/033/737.htm",
+    "title": "消息称三星开发出全球首款 500 层以上 NAND 闪存：单芯片容量提升 50%，理论单位成本降三成",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "96808cfe01a7ed96af60f5af",
+    "url": "https://www.tmtpost.com/8220163.html",
+    "title": "天元重工募投项目加码智能制造，提质增效与新业务机会打开未来成长空间",
+    "source": "钛媒体",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "ebd4f48c36c1498c5e406f13",
+    "url": "https://www.tmtpost.com/8220163.html",
+    "title": "天元重工募投项目加码智能制造，提质增效与新业务机会打开未来成长空间",
+    "source": "钛媒体",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "f0e5687c1b3157e6763b009a",
+    "url": "https://news.mydrivers.com/1/1169/1169202.htm",
+    "title": "中国距离EUV光刻机还有多远！ASML CEO富凯：还要追赶10至15年",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "f7b7d7bf0ad43fa4922d52d2",
+    "url": "https://news.mydrivers.com/1/1169/1169202.htm",
+    "title": "中国距离EUV光刻机还有多远！ASML CEO富凯：还要追赶10至15年",
+    "source": "快科技",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "d2465ceac7321bfa7b1226a0",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588252.htm",
+    "title": "三星刷新闪存层数纪录 全球首款500层以上NAND诞生 容量提升50%",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "1f958d2471fd8f9014181950",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588252.htm",
+    "title": "三星刷新闪存层数纪录 全球首款500层以上NAND诞生 容量提升50%",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "fc6ce37901d4e71a579e720b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588232.htm",
+    "title": "黑客攻破美国空军旗舰云计算平台Cloud One",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "087d2df4b85e1e4740d8dd0f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588232.htm",
+    "title": "黑客攻破美国空军旗舰云计算平台Cloud One",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "c0785fbd5141a4d0de3deae1",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588254.htm",
+    "title": "中国距离EUV光刻机还有多远 ASML CEO富凯：还要追赶10至15年",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "54b30986858e6df2f958ecfd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588254.htm",
+    "title": "中国距离EUV光刻机还有多远 ASML CEO富凯：还要追赶10至15年",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "2930996240e735ec7e11567c",
+    "url": "https://www.ithome.com/1/033/763.htm",
+    "title": "防考生利用 AI 作弊，韩国学校抢购金属探测器",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "fc7474b2307ef1d2b31cc43d",
+    "url": "https://www.ithome.com/1/033/763.htm",
+    "title": "防考生利用 AI 作弊，韩国学校抢购金属探测器",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "b798dd90891d085116e043d9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588264.htm",
+    "title": "OpenAI反诉苹果窃取商业机密",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "7bd97778b38ce0c1ef1f82dd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588264.htm",
+    "title": "OpenAI反诉苹果窃取商业机密",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "7f7ad431eb35d241884ee784",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588250.htm",
+    "title": "担忧AI影响教育 美国多个学区禁用谷歌AI功能",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "b92df8a93601ec71fcae821a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588250.htm",
+    "title": "担忧AI影响教育 美国多个学区禁用谷歌AI功能",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "ca2d01aaa87890e85882b19c",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588242.htm",
+    "title": "活动人士要求Anthropic标注“AI可能杀死所有人” 绝食抗议进入第三天",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "8dbdc391972fa54b7268f717",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588242.htm",
+    "title": "活动人士要求Anthropic标注“AI可能杀死所有人” 绝食抗议进入第三天",
+    "source": "cnBeta",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "1fcdedb114e73681c2921bfb",
+    "url": "https://www.ithome.com/1/033/755.htm",
+    "title": "上海警方破获一起购物卡充值诈骗案，骗子谎称“4 万元可安排入职英伟达”",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "44454a8729011537309af3dd",
+    "url": "https://www.ithome.com/1/033/755.htm",
+    "title": "上海警方破获一起购物卡充值诈骗案，骗子谎称“4 万元可安排入职英伟达”",
+    "source": "IT之家",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "1d140bb3b26b0663e87bbf53",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "title": "Android 的 DIY 小部件带有一点氛围编码的乐趣",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
+  },
+  {
+    "id": "5fd3a09612ff8629a15b3866",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "title": "Android 的 DIY 小部件带有一点氛围编码的乐趣",
+    "source": "The Verge AI",
+    "sent_at": "2026-11-28T05:56:30.997559+08:00"
   }
 ]
