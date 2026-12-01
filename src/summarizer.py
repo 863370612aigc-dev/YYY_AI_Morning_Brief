@@ -349,10 +349,39 @@ def short_text(value: Any, limit: int = 40) -> str:
     return text
 
 
+SUMMARY_BUDGET = 180
+_SUMMARY_END = re.compile(r"(?:[。！？]+|[!?]+(?=\s|$))[”’」』）)]*")
+_CUT_END = re.compile(r"(?:…+|\.{3,}|[,，、:：;；])(?:[\s”’」』）)\]]*)$")
+_QUALIFYING_TAIL = re.compile(
+    r"但|然而|澄清|否认|辟谣|前提|除非|取决于|预计|计划|拟|或将|可能|有望|据称|据报道|消息称|传闻|"
+    r"尚|仍|未|仅|暂|并非|不|更正|驳斥|如果|若|待.{0,8}(?:确认|审批)|"
+    r"\b(?:but|however|only|if|unless|pending|not|yet|denied|subject to)\b", re.I,
+)
+
+
+def reader_summary(value: str, title: str) -> str:
+    """Keep source wording intact. Show only a complete excerpt or leave the article link."""
+    text = clean_text(value)
+    if len(text) > SUMMARY_BUDGET or _CUT_END.search(text):
+        # The feed may already end mid-sentence. Do not split decimal numbers,
+        # abbreviations or a sentence at a comma to squeeze it onto the card.
+        ends = [m.end() for m in _SUMMARY_END.finditer(text) if m.end() <= SUMMARY_BUDGET]
+        if not ends:
+            return ""
+        end = ends[-1]
+        if _QUALIFYING_TAIL.search(text[end:]):
+            return ""
+        text = text[:end]
+        pairs = (("（", "）"), ("(", ")"), ("“", "”"), ("「", "」"))
+        if any(text.count(left) != text.count(right) for left, right in pairs):
+            return ""
+    if text.rstrip("。.!！?？").casefold() == title.rstrip("。.!！?？").casefold():
+        return ""
+    return text
+
+
 def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
-    summary = clean_text(item.summary_raw, 110)
-    if not summary or normalized_title(summary) == normalized_title(item.title):
-        summary = ""
+    summary = reader_summary(item.summary_raw, item.title)
     if item.category == "policy" or item.policy_department:
         section = "policy"
     elif item.language == "zh":
@@ -360,7 +389,7 @@ def item_to_report_entry(item: NewsItem) -> dict[str, Any]:
     else:
         section = "overseas"
     return {
-        "title": clean_text(item.title, 120),
+        "title": clean_text(item.title),
         "source": item.source,
         "url": item.url,
         "related_sources": item.related_sources,
@@ -438,7 +467,8 @@ def build_lead_stories(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
             continue
         published = parse_published(entry.get("_published_at_source", entry.get("published_at")))
         question = next((question for pattern, question in READING_QUESTIONS if re.search(pattern, title)), "")
-        candidates.append({"entry": entry, "url": url, "published": published, "check": question})
+        candidates.append({"entry": entry, "url": url, "published": published, "check": question,
+                           "summary": reader_summary(entry.get("summary") or "", title)})
 
     stories: list[dict[str, Any]] = []
     used_sources: set[str] = set()
@@ -451,7 +481,7 @@ def build_lead_stories(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
             int(row["entry"].get("source") not in used_sources) + int(row["entry"].get("section") not in used_sections),
             int(row["entry"].get("score") or 0),
             bool(row["check"]),
-            bool(row["entry"].get("summary")),
+            bool(row["summary"]),
             row["published"] or datetime.min.replace(tzinfo=BEIJING),
         ))
         candidates.remove(choice)
@@ -467,15 +497,12 @@ def build_lead_stories(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
         used_sections.add(entry.get("section", ""))
         published = choice["published"]
         title = str(entry.get("title") or "")
-        summary = clean_text(entry.get("summary"), 110)
-        if not summary or normalized_title(summary) == normalized_title(title):
-            summary = ""
         story = {
             "title": title,
             "source": str(entry.get("source") or ""),
             "url": str(entry.get("url") or ""),
             "published_at": published.strftime("%Y-%m-%d %H:%M") if published else "",
-            "summary": summary,
+            "summary": choice["summary"],
             "section": str(entry.get("section") or ""),
         }
         if choice["check"]:
