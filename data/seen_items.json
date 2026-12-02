@@ -1,369 +1,5 @@
 [
   {
-    "id": "629f4db0c2d26a5928805445",
-    "url": "https://news.mydrivers.com/1/1168/1168277.htm",
-    "title": "黄仁勋回归只是开始！NVIDIA 11天权力风暴落幕：真正的赢家出现了",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "d9e572f0fa9b320edac7919d",
-    "url": "https://news.mydrivers.com/1/1168/1168277.htm",
-    "title": "黄仁勋回归只是开始！NVIDIA 11天权力风暴落幕：真正的赢家出现了",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "bc8cb1fc6b866d37ed1caa00",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-25/doc-inizwwnr1847606.shtml",
-    "title": "戴尔：客户近期将预算优先用于服务器和存储，选择推迟部分与PC相关的更新。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "446df9b0860dc1228dd0e42e",
-    "url": "https://finance.sina.com.cn/7x24/2026-11-25/doc-inizwwnr1847606.shtml",
-    "title": "戴尔：客户近期将预算优先用于服务器和存储，选择推迟部分与PC相关的更新。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "903b24e1b378bbc0f76252dd",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587876.htm",
-    "title": "NVIDIA机器人工程师表示自己“可能行动得太快了” 并愿意考虑重返公司",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "d559ea32c13681e0eccbbe7a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587876.htm",
-    "title": "NVIDIA机器人工程师表示自己“可能行动得太快了” 并愿意考虑重返公司",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "9056ac76d93ac590c7f85c39",
-    "url": "https://www.solidot.org/story?sid=85978",
-    "title": "Windows Server 移除对 32 位应用的支持",
-    "source": "Solidot",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "0fa67ac653d05355703c3a69",
-    "url": "https://www.solidot.org/story?sid=85978",
-    "title": "Windows Server 移除对 32 位应用的支持",
-    "source": "Solidot",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "baec35e0ddfe71cb851631f4",
-    "url": "https://news.mydrivers.com/1/1168/1168294.htm",
-    "title": "国产产能暴涨24% SSD价格真撑不住了：明年一路下跌",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "9985935baa002c436a134bf1",
-    "url": "https://news.mydrivers.com/1/1168/1168294.htm",
-    "title": "国产产能暴涨24% SSD价格真撑不住了：明年一路下跌",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "705e2f863bb64bd5d9761865",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587846.htm",
-    "title": "马斯克：模型竞争不过，不如卖算力",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "b7dd2d3208e4f5613994c47d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587846.htm",
-    "title": "马斯克：模型竞争不过，不如卖算力",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "7e27dacff5489e22ad7fdce7",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587848.htm",
-    "title": "高盛：黄仁勋回归尚不足以推动芯片股基本面反转 警惕空头回补驱动的短期反弹",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "2fd35b43c62aaeaf74973ded",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587848.htm",
-    "title": "高盛：黄仁勋回归尚不足以推动芯片股基本面反转 警惕空头回补驱动的短期反弹",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "66f5e75057e7fe21772b49be",
-    "url": "https://news.mydrivers.com/1/1168/1168282.htm",
-    "title": "小鹏IRON机器人秀新绝活！能拿书、倒酒、自己充电：明天现场接受检验",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "5b6fb7a88d9cdb5bfb6381d5",
-    "url": "https://news.mydrivers.com/1/1168/1168282.htm",
-    "title": "小鹏IRON机器人秀新绝活！能拿书、倒酒、自己充电：明天现场接受检验",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "c3c9b9813697a2a715961944",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587852.htm",
-    "title": "朝鲜推出首个官方生成式AI聊天机器人“智慧之泉” 仅可回答科学与技术类问题",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "ec3e8b62b27bc88251ecbf55",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587852.htm",
-    "title": "朝鲜推出首个官方生成式AI聊天机器人“智慧之泉” 仅可回答科学与技术类问题",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "12c59ba26b36aeef585a117a",
-    "url": "https://news.mydrivers.com/1/1168/1168298.htm",
-    "title": "Zen6架构CPU性能一个顶俩 AMD依然良心：价格只贵60%",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "dd1774e38b9b7ed561019f69",
-    "url": "https://news.mydrivers.com/1/1168/1168298.htm",
-    "title": "Zen6架构CPU性能一个顶俩 AMD依然良心：价格只贵60%",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "352ca41f41cfcf5a0a29d58e",
-    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-    "title": "亚马逊收购 Decart 是为了利用软件来缩小与 Nvidia 的芯片差距",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "23edd20b3228db54237a59ca",
-    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-    "title": "亚马逊收购 Decart 是为了利用软件来缩小与 Nvidia 的芯片差距",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "196808c39edc3c105f0c98ee",
-    "url": "https://www.tmtpost.com/8216634.html",
-    "title": "编造检验记录，宝莱特华北唯一透析粉液基地遭飞检停产",
-    "source": "钛媒体",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "969fc678a1e65106fa6ff487",
-    "url": "https://www.tmtpost.com/8216634.html",
-    "title": "编造检验记录，宝莱特华北唯一透析粉液基地遭飞检停产",
-    "source": "钛媒体",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "52a4115b2b49131e6958ae24",
-    "url": "https://www.tmtpost.com/8216503.html",
-    "title": "10.5亿现金全资拿下银球科技，斯菱智驱机器人转型再下重注",
-    "source": "钛媒体",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "efd69bcbc90b367bf6364348",
-    "url": "https://www.tmtpost.com/8216503.html",
-    "title": "10.5亿现金全资拿下银球科技，斯菱智驱机器人转型再下重注",
-    "source": "钛媒体",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "c711a8fe247c2db213664cde",
-    "url": "https://news.mydrivers.com/1/1168/1168279.htm",
-    "title": "芯片厂缺26万人！三星SK海力士扩产 韩国让退伍军人顶上",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "4c0a3dee017a8cf2b9914587",
-    "url": "https://news.mydrivers.com/1/1168/1168279.htm",
-    "title": "芯片厂缺26万人！三星SK海力士扩产 韩国让退伍军人顶上",
-    "source": "快科技",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "ada488e5ee593e71aeb0c8d5",
-    "url": "https://www.ifanr.com/1691119?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜黄仁勋回归，英伟达股价一夜暴涨31%/《复仇者联盟5》发布终极预告/3399起，荣耀700系列发布",
-    "source": "爱范儿",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "23741a88ecb65dbbef296582",
-    "url": "https://www.ifanr.com/1691119?utm_source=rss&utm_medium=rss&utm_campaign=",
-    "title": "早报｜黄仁勋回归，英伟达股价一夜暴涨31%/《复仇者联盟5》发布终极预告/3399起，荣耀700系列发布",
-    "source": "爱范儿",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "f8f1fd405f44473e52499722",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587868.htm",
-    "title": "美国商务部将新加坡AI公司Megaspeed列入贸易黑名单",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "e2511220a588819c549f2c40",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1587868.htm",
-    "title": "美国商务部将新加坡AI公司Megaspeed列入贸易黑名单",
-    "source": "cnBeta",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "8084483bd615230c749c4524",
-    "url": "https://www.ithome.com/1/031/883.htm",
-    "title": "首款四卡三待大折叠：华为 Mate X8 通信能力公开，支持星闪 E2.0、eSIM、北斗卫星消息等",
-    "source": "IT之家",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "d59f3b577c73042b43c26359",
-    "url": "https://www.ithome.com/1/031/883.htm",
-    "title": "首款四卡三待大折叠：华为 Mate X8 通信能力公开，支持星闪 E2.0、eSIM、北斗卫星消息等",
-    "source": "IT之家",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "4f252e2c0c6b40ccd9472253",
-    "url": "https://www.ithome.com/1/031/871.htm",
-    "title": "十铨推出 S845 系列嵌入式 SATA 固态硬盘，基于 3000 P/E BiCS5 TLC",
-    "source": "IT之家",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "61d183d55dfe94bb90ef05f9",
-    "url": "https://www.ithome.com/1/031/871.htm",
-    "title": "十铨推出 S845 系列嵌入式 SATA 固态硬盘，基于 3000 P/E BiCS5 TLC",
-    "source": "IT之家",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "9b7f0538ab9342259f2c86b6",
-    "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-    "title": "黄仁勋 Deepfakes 是新的热门 AI 技术",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "7f1c4cc2cacc287f75841ae4",
-    "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-    "title": "黄仁勋 Deepfakes 是新的热门 AI 技术",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "555529a69b5d605cd299198c",
-    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他重新受聘“不是真的”",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "106ba551a57986e1708e4ebc",
-    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他重新受聘“不是真的”",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "38ea5b66d259522356b1fd73",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-    "title": "英伟达首席执行官黄仁勋回来了。接下来会发生什么？",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "8fb2ffede98cbb41f716fb6a",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-    "title": "英伟达首席执行官黄仁勋回来了。接下来会发生什么？",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "a919734a680de1b27cada568",
-    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "title": "在全体会议上，黄仁勋感谢白宫并表示他正在接受治疗",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "c4ecc8ddfcab0e3d9b10414d",
-    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "title": "在全体会议上，黄仁勋感谢白宫并表示他正在接受治疗",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "4ce697c6dbd75e8a8795f7ef",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-    "title": "欢迎来到精英有罪不罚，黄仁勋",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "b813093d9223d0b63463560c",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-    "title": "欢迎来到精英有罪不罚，黄仁勋",
-    "source": "The Verge AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "a18f6caa7fc18d5b78fd6852",
-    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "title": "沃尔玛与 Meta 合作，为人工智能代理 Muse 带来黑色星期五优惠",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "7f0efdacd23783f9c1558c3f",
-    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "title": "沃尔玛与 Meta 合作，为人工智能代理 Muse 带来黑色星期五优惠",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "08a6094b9f24b3f9375f2a62",
-    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "title": "Meta 将其 Muse AI 助手直接引入 Instagram DM",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "47681fce33d5d452206013ac",
-    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "title": "Meta 将其 Muse AI 助手直接引入 Instagram DM",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "a72cc3aa1f3d17c03694eaff",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "title": "Anthropic 推出 Claude Ship，让 AI 代理审查、修复和批准代码更改",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
-    "id": "134214da8202f1376b45ea0d",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "title": "Anthropic 推出 Claude Ship，让 AI 代理审查、修复和批准代码更改",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-11-25T05:55:28.873754+08:00"
-  },
-  {
     "id": "39ac6edbbf4e123a0fe475c4",
     "url": "https://www.cnbeta.com.tw/articles/tech/1587944.htm",
     "title": "NVIDIA芯片分销商正急于为大批高端GPU寻找新买家",
@@ -2910,5 +2546,369 @@
     "title": "从工厂车间到农田，机器人借助 NVIDIA 技术承担繁重的工作",
     "source": "NVIDIA 官方博客",
     "sent_at": "2026-12-02T03:33:20.473235+08:00"
+  },
+  {
+    "id": "8884243264ad58201b72b696",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588992.htm",
+    "title": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "b23a4c67a617f70ef4618ed9",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588992.htm",
+    "title": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "2708355d0c0b53a8cc2a9df9",
+    "url": "https://www.tmtpost.com/8224763.html",
+    "title": "2001年旧服务器白菜价甩卖，2026年旧显卡租金翻倍",
+    "source": "钛媒体",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "6e0564267b02434ffc4d31a0",
+    "url": "https://www.tmtpost.com/8224763.html",
+    "title": "2001年旧服务器白菜价甩卖，2026年旧显卡租金翻倍",
+    "source": "钛媒体",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "6167e1e3e10fd28be1e80ad8",
+    "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
+    "title": "AMD 任命 Jeff Wittich 领导数据中心 GPU 业务",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "1482b6051ded85c8df9818b6",
+    "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
+    "title": "AMD 任命 Jeff Wittich 领导数据中心 GPU 业务",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "ed74aa9af53273c5b1b0885a",
+    "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/",
+    "title": "AMD 和 HPE 为客户加速人工智能部署和企业现代化",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "1f28fe912c2b5fbf14f63586",
+    "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/",
+    "title": "AMD 和 HPE 为客户加速人工智能部署和企业现代化",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "80ed4d6ad1120013d1e7a4e1",
+    "url": "https://www.ithome.com/1/036/037.htm",
+    "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "18ce0f2b4c76d40ae788be75",
+    "url": "https://www.ithome.com/1/036/037.htm",
+    "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "ed5345faa03203c82b4737d3",
+    "url": "https://www.cnbeta.com.tw/articles/science/1588988.htm",
+    "title": "剑桥研究显示AI辅导学生功课的效果难敌真人教师",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "184c44160f3e54ffb8df4a50",
+    "url": "https://www.cnbeta.com.tw/articles/science/1588988.htm",
+    "title": "剑桥研究显示AI辅导学生功课的效果难敌真人教师",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "c0d805c75f3d8041a71e55f5",
+    "url": "https://www.ithome.com/1/036/008.htm",
+    "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "04440a7dd1457470bb031366",
+    "url": "https://www.ithome.com/1/036/008.htm",
+    "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "4347a2fe54d7a909876dccbe",
+    "url": "https://www.ithome.com/1/035/998.htm",
+    "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "610601f25485b0777731a5f3",
+    "url": "https://www.ithome.com/1/035/998.htm",
+    "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "86c386365f626804ca02eff3",
+    "url": "https://www.solidot.org/story?sid=86048",
+    "title": "亚马逊发布其首个开放权重模型 Ergo",
+    "source": "Solidot",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "b0f1edd9738fbb6295329f45",
+    "url": "https://www.solidot.org/story?sid=86048",
+    "title": "亚马逊发布其首个开放权重模型 Ergo",
+    "source": "Solidot",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "68c567c380dac9f501563b38",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsv2424585.shtml",
+    "title": "谷歌公司宣布170亿美元投资，用于开发美国佐治亚州Columbia县一个新的数据中心园区。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "9a240911c4568658d2ac05c1",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsv2424585.shtml",
+    "title": "谷歌公司宣布170亿美元投资，用于开发美国佐治亚州Columbia县一个新的数据中心园区。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "e1fd8cd1400e8ce33f83bc7f",
+    "url": "https://www.solidot.org/story?sid=86051",
+    "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+    "source": "Solidot",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "f80dcaa338db6a2073eebef9",
+    "url": "https://www.solidot.org/story?sid=86051",
+    "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+    "source": "Solidot",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "208b3a1dea49e9e649011000",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "title": "NVIDIA 的 Rev Lebaredian：美国工厂的复兴将人类与机器配对",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "5bbb23bdfe6ff06bbdae90a2",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "title": "NVIDIA 的 Rev Lebaredian：美国工厂的复兴将人类与机器配对",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "d0e9259108e0dd67377f30fe",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "title": "NVIDIA 的 Justin Boitano：为安全可靠的代理构建技术基础",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "b52a0791227add7c66b3c727",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "title": "NVIDIA 的 Justin Boitano：为安全可靠的代理构建技术基础",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "48e73841b742e24868596ea2",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "title": "AWS 首次在本地提供 Anthropic Claude",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "abe1d00196258cf24626dca6",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "title": "AWS 首次在本地提供 Anthropic Claude",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "f362db29f8a70105598eb865",
+    "url": "https://www.tmtpost.com/8226288.html",
+    "title": "黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀",
+    "source": "钛媒体",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "e5143bd34b1521632afe8a5c",
+    "url": "https://www.tmtpost.com/8226288.html",
+    "title": "黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀",
+    "source": "钛媒体",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "e50a71d79f37d81906df1750",
+    "url": "https://www.cnbeta.com.tw/articles/game/1589000.htm",
+    "title": "T2发起大规模DMCA删除行动 7800个《GTA6》PC移植版的GitHub代码库消失",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "4afe693823af711e289b6568",
+    "url": "https://www.cnbeta.com.tw/articles/game/1589000.htm",
+    "title": "T2发起大规模DMCA删除行动 7800个《GTA6》PC移植版的GitHub代码库消失",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "0c18e06107137a1123ac5248",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588984.htm",
+    "title": "AMD Zen 6桌面处理器频率或突破6.0GHz 爆料称将于CES 2027亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "990616f2ad86b46a0278dfba",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588984.htm",
+    "title": "AMD Zen 6桌面处理器频率或突破6.0GHz 爆料称将于CES 2027亮相",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "a58b563236f7ed13b40d850e",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "title": "NVIDIA 的 Kari Briski：开放模型正在推动“开发和构建软件的根本转变”",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "9082ed2469a97f36929ac3ef",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "title": "NVIDIA 的 Kari Briski：开放模型正在推动“开发和构建软件的根本转变”",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "1f282b975e7eca9219ac2091",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "title": "NVIDIA 的 Ian Buck：美国的 SI 基础设施正在国内构建，并将进入轨道",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "8afe2a537114fcb96e40d150",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "title": "NVIDIA 的 Ian Buck：美国的 SI 基础设施正在国内构建，并将进入轨道",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "019b4423fc9b0bdff1bbaf1f",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "title": "正在展开的黄仁勋丑闻：时间表",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "967c4f06ef1c73456e5a12a8",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "title": "正在展开的黄仁勋丑闻：时间表",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "7fc95f03902b829b7829a479",
+    "url": "https://www.ithome.com/1/035/999.htm",
+    "title": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "914f4f7d4050030ebb7113d7",
+    "url": "https://www.ithome.com/1/035/999.htm",
+    "title": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出",
+    "source": "IT之家",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "6f6c158ce2647a969d8c5968",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9204753.shtml",
+    "title": "报道称，美国部分家长提起诉讼，要求禁止谷歌Gemini人工智能进入学校。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "62fa7458ca466cc3dc7eaea7",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9204753.shtml",
+    "title": "报道称，美国部分家长提起诉讼，要求禁止谷歌Gemini人工智能进入学校。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "a6ccc727bec6311a06ac3830",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "title": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "c7546c14c19fba1dce59ac23",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "title": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "a58d4509d60f06d4c9e0f5f8",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588978.htm",
+    "title": "黄仁勋意外现身英伟达GTC华盛顿大会 结束国会作证后直达舞台",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "c5bcb7690658222e6ca3f670",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1588978.htm",
+    "title": "黄仁勋意外现身英伟达GTC华盛顿大会 结束国会作证后直达舞台",
+    "source": "cnBeta",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "618f6d9a1409ce04805fdb8f",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9202315.shtml",
+    "title": "英伟达首席执行官黄仁勋在GTC大会上结束演讲并离场。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "c49f3d36ecf86619d12523cf",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9202315.shtml",
+    "title": "英伟达首席执行官黄仁勋在GTC大会上结束演讲并离场。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "1d3a3824679f990d922339b3",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9201903.shtml",
+    "title": "英伟达首席执行官黄仁勋：在创造“新未来”的过程中，政府与产业界的合作至关重要。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
+  },
+  {
+    "id": "b37fc90c67b91cbe6b7e646f",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaunsw9201903.shtml",
+    "title": "英伟达首席执行官黄仁勋：在创造“新未来”的过程中，政府与产业界的合作至关重要。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-03T00:23:54.351122+08:00"
   }
 ]
