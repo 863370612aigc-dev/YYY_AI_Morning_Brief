@@ -1,22 +1,6 @@
 [
   {
     "run_date": "2026-11-16",
-    "started_at": "2026-11-16T07:10:27.125289+08:00",
-    "finished_at": "2026-11-16T07:13:06.441835+08:00",
-    "collected_count": 169,
-    "deduped_count": 49,
-    "selected_count": 26,
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": [
-      "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
-      "Deduplicated 6 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-11-16",
     "started_at": "2026-11-16T08:20:42.536502+08:00",
     "finished_at": "2026-11-16T08:20:42.536771+08:00",
     "collected_count": 0,
@@ -1764,6 +1748,20 @@
     "run_date": "2026-12-06",
     "started_at": "2026-12-06T12:15:54.846678+08:00",
     "finished_at": "2026-12-06T12:15:54.847093+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
+  },
+  {
+    "run_date": "2026-12-06",
+    "started_at": "2026-12-06T18:33:20.326082+08:00",
+    "finished_at": "2026-12-06T18:33:20.326522+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
