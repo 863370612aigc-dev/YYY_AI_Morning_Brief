@@ -1,369 +1,5 @@
 [
   {
-    "id": "e73a36a307eed62a4d7e55bd",
-    "url": "https://www.ithome.com/1/035/371.htm",
-    "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "792dfa29e1bb086b9f090bf7",
-    "url": "https://www.ithome.com/1/035/371.htm",
-    "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "38c35aacca94d0ae047fbcb7",
-    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "title": "NVIDIA 和 AWS 让 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "b8b50130c9f42fa71c5a6158",
-    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "title": "NVIDIA 和 AWS 让 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "b9d58cf99277112f381fe2d8",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-02/doc-inkasitw9573840.shtml",
-    "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "68641eca997aa71621cd7b6a",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-02/doc-inkasitw9573840.shtml",
-    "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "f9a4665f2c32785131daa820",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588802.htm",
-    "title": "AMD与Waymo今日宣布达成多年战略合作 引入大规模算力构建自动驾驶平台",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "3e1eda45658ebdf19b6e1025",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588802.htm",
-    "title": "AMD与Waymo今日宣布达成多年战略合作 引入大规模算力构建自动驾驶平台",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "29258d36313f802e9de72af5",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588804.htm",
-    "title": "英伟达CFO称公司发展势头未受动荡影响",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "cc2a777fef8c2f4300946eb2",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588804.htm",
-    "title": "英伟达CFO称公司发展势头未受动荡影响",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "1e302a4f8ee9333a6ca75459",
-    "url": "https://news.mydrivers.com/1/1170/1170055.htm",
-    "title": "苹果新机全系淘汰8GB内存！iPhone 18e首发9GB：看齐标准版",
-    "source": "快科技",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "20e6963b6bdabc523efcb6ee",
-    "url": "https://news.mydrivers.com/1/1170/1170055.htm",
-    "title": "苹果新机全系淘汰8GB内存！iPhone 18e首发9GB：看齐标准版",
-    "source": "快科技",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "1c8a7979f7d76820afc09da9",
-    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "title": "Nvidia 公布了专为 SpaceX 卫星设计的人工智能服务器，该卫星将于明年发射",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "ffb68c84f6dce95a7e5a6870",
-    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "title": "Nvidia 公布了专为 SpaceX 卫星设计的人工智能服务器，该卫星将于明年发射",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "fef8cb748b58119b3fefe5bc",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-02/doc-inkasitw9580043.shtml",
-    "title": "费城半导体指数日内涨5%",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "3fd41f879191b85b64f64cec",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-02/doc-inkasitw9580043.shtml",
-    "title": "费城半导体指数日内涨5%",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "0e735481699bc6bc488a3dd2",
-    "url": "https://www.solidot.org/story?sid=86038",
-    "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-    "source": "Solidot",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "de54123035f49b65336cf8d3",
-    "url": "https://www.solidot.org/story?sid=86038",
-    "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-    "source": "Solidot",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "4b2fcdb760ef8c000d462a48",
-    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-    "title": "NVIDIA 宣布推出模型风险基准，以帮助识别和减轻安全风险",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "584b6edc3db69c7145b8597f",
-    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-    "title": "NVIDIA 宣布推出模型风险基准，以帮助识别和减轻安全风险",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "7f2e9d74705433bf6b05d746",
-    "url": "https://www.ithome.com/1/035/331.htm",
-    "title": "蔚来李斌：明年四季度新能源渗透率有望突破 80%",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "e5e7b2e22c1f857919c2f4bb",
-    "url": "https://www.ithome.com/1/035/331.htm",
-    "title": "蔚来李斌：明年四季度新能源渗透率有望突破 80%",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "5c02afbaa7acd91111f3cda9",
-    "url": "https://www.tmtpost.com/8223860.html",
-    "title": "国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法",
-    "source": "钛媒体",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "3cc9e1180b8ba5fdb698feb5",
-    "url": "https://www.tmtpost.com/8223860.html",
-    "title": "国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法",
-    "source": "钛媒体",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "5ab632e6e71e2f4beccb262f",
-    "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
-    "source": "爱范儿",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "afcf8516cdfa24ea9130f193",
-    "url": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
-    "source": "爱范儿",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "3e6865841f3422967712d56b",
-    "url": "https://www.ithome.com/1/035/328.htm",
-    "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "5971ccde2754de84be225bdc",
-    "url": "https://www.ithome.com/1/035/328.htm",
-    "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "e84960b1a384cf73177eee4d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588770.htm",
-    "title": "英伟达据报已启动RTX 60“Rubin”显卡发布计划",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "6d4e836a623093e3f4fce5e7",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588770.htm",
-    "title": "英伟达据报已启动RTX 60“Rubin”显卡发布计划",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "08bb25673ab605b237d6edbb",
-    "url": "https://www.ithome.com/1/035/372.htm",
-    "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "d227297ff5946d95a0489623",
-    "url": "https://www.ithome.com/1/035/372.htm",
-    "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-    "source": "IT之家",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "0907c0a9898314b69e9a5a61",
-    "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
-    "source": "爱范儿",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "e3aec4e05c4e1dd793fb9e69",
-    "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
-    "source": "爱范儿",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "f77a1100868748e1d6781f08",
-    "url": "https://news.mydrivers.com/1/1170/1170049.htm",
-    "title": "SFX小体积新品！安耐美SPG 850W金牌ATX3.1全模电源发布 黑白配色可选",
-    "source": "快科技",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "ab5bce0cc186ddd858066c15",
-    "url": "https://news.mydrivers.com/1/1170/1170049.htm",
-    "title": "SFX小体积新品！安耐美SPG 850W金牌ATX3.1全模电源发布 黑白配色可选",
-    "source": "快科技",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "7e496722f9c531cf7f54f517",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588788.htm",
-    "title": "黄仁勋为国会对华芯片战略辩护 否认违反国家安全规定",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "6c524df59e9de9449b641359",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588788.htm",
-    "title": "黄仁勋为国会对华芯片战略辩护 否认违反国家安全规定",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "c154cc470083265fe99f4fbe",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588772.htm",
-    "title": "英伟达携手Cerebras达成多年战略合作 以Blackwell与Rubin服务器搭配晶圆级引擎",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "da86a72b6f9d21ac7161e4de",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1588772.htm",
-    "title": "英伟达携手Cerebras达成多年战略合作 以Blackwell与Rubin服务器搭配晶圆级引擎",
-    "source": "cnBeta",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "1fe865b94b32dec393be764f",
-    "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-    "title": "NVIDIA 本地 AI 系统让美国能够私密、安全地访问设备上运行的开源模型、代理和操作系统",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "e75685015c1fe5e6822601b5",
-    "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-    "title": "NVIDIA 本地 AI 系统让美国能够私密、安全地访问设备上运行的开源模型、代理和操作系统",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "0578a492dd719d53474689d4",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "title": "OpenAI 和 AWS 在 re:Invent 上扩大合作伙伴关系",
-    "source": "OpenAI News",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "dc4d47f9f1ffbad36465a3aa",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "title": "OpenAI 和 AWS 在 re:Invent 上扩大合作伙伴关系",
-    "source": "OpenAI News",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "a0301e55837439a5c8d3d5d3",
-    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "title": "NVIDIA 推动无线网络成为物理 AI 平台",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "da002b36d81ccd450b03b4de",
-    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "title": "NVIDIA 推动无线网络成为物理 AI 平台",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "b84e219ff43e3a585809fcd8",
-    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-    "title": "NVIDIA GeoNeMo 帮助开发人员构建代理以加速地理空间智能从地球到轨道的速度",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "04240ea7a528302b8219e913",
-    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-    "title": "NVIDIA GeoNeMo 帮助开发人员构建代理以加速地理空间智能从地球到轨道的速度",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "a8722a209a0e9f01b5eaecc9",
-    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "title": "随着 NVIDIA 和医疗保健领导者加快研究速度，患者距离更好的治疗又近了一步",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "7ddee39ff00a77b5f4bbdb0f",
-    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "title": "随着 NVIDIA 和医疗保健领导者加快研究速度，患者距离更好的治疗又近了一步",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "d180b694f5a096ddccb1cb5d",
-    "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-    "title": "从工厂车间到农田，机器人借助 NVIDIA 技术承担繁重的工作",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
-    "id": "85ce1289b1da019e99133561",
-    "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-    "title": "从工厂车间到农田，机器人借助 NVIDIA 技术承担繁重的工作",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-02T03:33:20.473235+08:00"
-  },
-  {
     "id": "8884243264ad58201b72b696",
     "url": "https://www.cnbeta.com.tw/articles/tech/1588992.htm",
     "title": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
@@ -2546,5 +2182,369 @@
     "title": "欢迎来到人工智能偏执时代",
     "source": "The Verge AI",
     "sent_at": "2026-12-08T05:55:31.576006+08:00"
+  },
+  {
+    "id": "283b31e2200b2bd096d300d8",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589932.htm",
+    "title": "起诉书称一名代表Megaspeed工作的中国籍CEO将NVIDIA的AI芯片转运至中国",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "0a9a984ce6d65be5a8b231c5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589932.htm",
+    "title": "起诉书称一名代表Megaspeed工作的中国籍CEO将NVIDIA的AI芯片转运至中国",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "3975e53c81f2279544827e5b",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589928.htm",
+    "title": "欧盟首次将云服务纳入监管 亚马逊和微软须在六个月内合规",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "1bfcf67aece62d5dbf712227",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589928.htm",
+    "title": "欧盟首次将云服务纳入监管 亚马逊和微软须在六个月内合规",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "f9ffac27586e5ff0b35e628f",
+    "url": "https://news.mydrivers.com/1/1171/1171836.htm",
+    "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
+    "source": "快科技",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "7a7181daa449f82415e08b83",
+    "url": "https://news.mydrivers.com/1/1171/1171836.htm",
+    "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
+    "source": "快科技",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "64adcb0bf4a2733881636c9a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589918.htm",
+    "title": "BIS收紧芯片管制 博主：已发布芯片影响不大",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "31b9249e205207dd197c7122",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589918.htm",
+    "title": "BIS收紧芯片管制 博主：已发布芯片影响不大",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "79b3077da6ec4be5200ef94d",
+    "url": "https://www.ithome.com/1/038/923.htm",
+    "title": "DXVK 3.2.1 版本发布，临时修复 RTX 50 系显卡可能卡死的问题",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "97064cdbe2a9a80933849b86",
+    "url": "https://www.ithome.com/1/038/923.htm",
+    "title": "DXVK 3.2.1 版本发布，临时修复 RTX 50 系显卡可能卡死的问题",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "9f7568ee16f16f3a43fc080f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589952.htm",
+    "title": "美国司法部指控Megaspeed涉嫌将英伟达AI芯片非法转运至中国",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "d5fbe06b34b86519ec575456",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589952.htm",
+    "title": "美国司法部指控Megaspeed涉嫌将英伟达AI芯片非法转运至中国",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "1bfd2fdcbd14641b450bb437",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589916.htm",
+    "title": "AI数据中心吞噬芯片产能 汽车厂商再度为芯片短缺做好应对",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "3f9f7228d28387c557adc4fd",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589916.htm",
+    "title": "AI数据中心吞噬芯片产能 汽车厂商再度为芯片短缺做好应对",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "38c30ce553f54322101dd58e",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-09/doc-inkcnmwv2831291.shtml",
+    "title": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "922803a42c573120b146b1db",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-09/doc-inkcnmwv2831291.shtml",
+    "title": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "6ca1551f4d08a79881a6b589",
+    "url": "https://www.ithome.com/1/038/944.htm",
+    "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "5d50a677b8c5341a9f0cdf06",
+    "url": "https://www.ithome.com/1/038/944.htm",
+    "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "63354ac741fc746dd03a4fba",
+    "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+    "source": "爱范儿",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "5777892d3248d67e60623a46",
+    "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+    "source": "爱范儿",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "096ea0c2cce507d95805d1fd",
+    "url": "https://www.ithome.com/1/038/935.htm",
+    "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "4765d731f320d74650f21973",
+    "url": "https://www.ithome.com/1/038/935.htm",
+    "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "d67dace02eca77b1500aacc5",
+    "url": "https://www.ithome.com/1/038/926.htm",
+    "title": "时创意推出企业级 DDR5 RDIMM 内存模组：单条 32~128GB，至高 6400MT/s",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "05457e1de22b345f0fa57484",
+    "url": "https://www.ithome.com/1/038/926.htm",
+    "title": "时创意推出企业级 DDR5 RDIMM 内存模组：单条 32~128GB，至高 6400MT/s",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "f62401e4976dea7975147595",
+    "url": "https://news.mydrivers.com/1/1171/1171830.htm",
+    "title": "DeepSeek完成第四笔机器人投资！新入股瓦力科技 成立仅数月就获资本加持",
+    "source": "快科技",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "55f3d01c94da2041e178ffad",
+    "url": "https://news.mydrivers.com/1/1171/1171830.htm",
+    "title": "DeepSeek完成第四笔机器人投资！新入股瓦力科技 成立仅数月就获资本加持",
+    "source": "快科技",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "25025594dc6fa89a437c25af",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589938.htm",
+    "title": "前三星研究员因18纳米DRAM技术泄密案被判5年监禁",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "3480e22cb33e5ebb4355deca",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1589938.htm",
+    "title": "前三星研究员因18纳米DRAM技术泄密案被判5年监禁",
+    "source": "cnBeta",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "87a842b1417381d99d373148",
+    "url": "https://www.solidot.org/story?sid=86110",
+    "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+    "source": "Solidot",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "49103ff9540290a43656f25c",
+    "url": "https://www.solidot.org/story?sid=86110",
+    "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+    "source": "Solidot",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "fdd1000885ca6ace590416e3",
+    "url": "https://www.ithome.com/1/038/943.htm",
+    "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "b59c5783903f4df5c5c97bbd",
+    "url": "https://www.ithome.com/1/038/943.htm",
+    "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "7f74b533d3c47e7025acb421",
+    "url": "https://www.ithome.com/1/038/936.htm",
+    "title": "日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "abff7393d08950c9f9b6fd1b",
+    "url": "https://www.ithome.com/1/038/936.htm",
+    "title": "日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给",
+    "source": "IT之家",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "6b138cfccbdce161d5775be2",
+    "url": "https://newsroom.amd.com/news/creative-strategies-research-supports-amd-full-stack-strategy/",
+    "title": "Creative Strategies 的研究支持 AMD 代理 AI 全栈战略",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "164125760023ddc773ab0db9",
+    "url": "https://newsroom.amd.com/news/creative-strategies-research-supports-amd-full-stack-strategy/",
+    "title": "Creative Strategies 的研究支持 AMD 代理 AI 全栈战略",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "f63e5d0156b1508041544337",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "title": "Perplexity 计算机在 NVIDIA 加速计算上运行，提高 NVIDIA 的生产效率",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "ad773b2efc60807fdcb67045",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "title": "Perplexity 计算机在 NVIDIA 加速计算上运行，提高 NVIDIA 的生产效率",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "c1892ef1eaabffa514c45764",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "title": "美国司法部将 Megaspeed 与涉嫌走私 Nvidia 芯片联系起来",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "6bf5cbac98e2501915024234",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "title": "美国司法部将 Megaspeed 与涉嫌走私 Nvidia 芯片联系起来",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "c1161beae27cd07e090fad35",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "title": "NVIDIA 供应商表示，美国制造业需要您",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "277d934ab90915458e8a6839",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "title": "NVIDIA 供应商表示，美国制造业需要您",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "1db277e961ee58c48959dd2d",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "title": "NVIDIA 开放模型邀请研究人员跨领域取得突破",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "47601c0cf2a22f07287ac214",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "title": "NVIDIA 开放模型邀请研究人员跨领域取得突破",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "490535f77451f3f6e4a88bc3",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "title": "有趣的事实：英伟达取代了安然公司在标准普尔 500 指数中的位置",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "6c9eb564bb2e132e610eaf50",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "title": "有趣的事实：英伟达取代了安然公司在标准普尔 500 指数中的位置",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "c4b8f21d7862f15d77182dcc",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "title": "美国指控 3 名男子将 Nvidia GPU 转售给 Megaspeed",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "1fe1281eb770baafcd1be1a2",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "title": "美国指控 3 名男子将 Nvidia GPU 转售给 Megaspeed",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "67b290abbf9bd3da9a46996b",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "title": "英伟达不断从记者那里发现芯片被盗用的情况",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "c0f7eaf3b4c35536dd531923",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "title": "英伟达不断从记者那里发现芯片被盗用的情况",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "b53b59c523b29b57d7a7eb0f",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "title": "微软表示“人类已经失去了对人工智能的控制”，是时候对此采取行动了",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
+  },
+  {
+    "id": "1a2b84f1dfb0b46721b723b1",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "title": "微软表示“人类已经失去了对人工智能的控制”，是时候对此采取行动了",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-09T05:55:08.802862+08:00"
   }
 ]
