@@ -1,19 +1,6 @@
 [
   {
     "run_date": "2026-11-18",
-    "started_at": "2026-11-18T10:35:05.428927+08:00",
-    "finished_at": "2026-11-18T10:35:05.429633+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient": "450623238@qq.com,863370612aigc@gmail.com",
-    "errors": []
-  },
-  {
-    "run_date": "2026-11-18",
     "started_at": "2026-11-18T10:56:49.238027+08:00",
     "finished_at": "2026-11-18T10:56:49.238462+08:00",
     "collected_count": 0,
@@ -1775,6 +1762,20 @@
     "run_date": "2026-12-08",
     "started_at": "2026-12-08T16:32:37.185917+08:00",
     "finished_at": "2026-12-08T16:32:37.186287+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
+  },
+  {
+    "run_date": "2026-12-08",
+    "started_at": "2026-12-08T21:25:12.837388+08:00",
+    "finished_at": "2026-12-08T21:25:12.837801+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
