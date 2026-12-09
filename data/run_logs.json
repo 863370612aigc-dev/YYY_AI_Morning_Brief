@@ -1,26 +1,6 @@
 [
   {
     "run_date": "2026-11-19",
-    "started_at": "2026-11-19T05:57:20.389149+08:00",
-    "finished_at": "2026-11-19T06:00:54.471916+08:00",
-    "collected_count": 183,
-    "deduped_count": 68,
-    "selected_count": 26,
-    "run_kind": "newsletter",
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient_outcomes": {
-      "b04c93b8eb396426f19cdbd7b8d88b9fc617a15e87c5ea0eb919f37ad5a8513a": "accepted",
-      "04c20036ca4e9b3fa1e58af15fbada44dd3354def1b50b4ae1a2f54604081b26": "accepted"
-    },
-    "errors": [
-      "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
-      "上海证券报: HTTPSConnectionPool(host='www.cnstock.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError( , 'Connection to www.cnstock.com timed out. (connect timeout=15)'))"
-    ]
-  },
-  {
-    "run_date": "2026-11-19",
     "started_at": "2026-11-19T09:59:00.702274+08:00",
     "finished_at": "2026-11-19T09:59:00.702936+08:00",
     "collected_count": 0,
@@ -1784,6 +1764,20 @@
     "run_date": "2026-12-09",
     "started_at": "2026-12-09T14:37:19.179597+08:00",
     "finished_at": "2026-12-09T14:37:19.179868+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
+  },
+  {
+    "run_date": "2026-12-09",
+    "started_at": "2026-12-09T15:53:21.562482+08:00",
+    "finished_at": "2026-12-09T15:53:21.562893+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
