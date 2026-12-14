@@ -1,369 +1,5 @@
 [
   {
-    "id": "eea3946c82fb684a0c42441d",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589574.htm",
-    "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "22193148b411254977edac8c",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589574.htm",
-    "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "7a701e1559b9d5fa8bd86afd",
-    "url": "https://news.mydrivers.com/1/1171/1171263.htm",
-    "title": "韩国忧心忡忡：内存技术领先中国仅2-3年 4F2新架构还被抢先",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "28318b7a764bde4058f0b4d1",
-    "url": "https://news.mydrivers.com/1/1171/1171263.htm",
-    "title": "韩国忧心忡忡：内存技术领先中国仅2-3年 4F2新架构还被抢先",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "d6ebf8feff35a08b1a9691fa",
-    "url": "https://news.mydrivers.com/1/1171/1171256.htm",
-    "title": "国产GPU迎来重大突破！摩尔线程完成2万卡交付：大模型训练集群成功点亮",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "53c5005aa19235ae12df1bcd",
-    "url": "https://news.mydrivers.com/1/1171/1171256.htm",
-    "title": "国产GPU迎来重大突破！摩尔线程完成2万卡交付：大模型训练集群成功点亮",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "c3cd054843760048554027a8",
-    "url": "https://news.mydrivers.com/1/1171/1171252.htm",
-    "title": "摩尔线程：20000卡全功能GPU产品已完成交付并集群点亮",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "f00d8a7a876493b1fa30d6d2",
-    "url": "https://news.mydrivers.com/1/1171/1171252.htm",
-    "title": "摩尔线程：20000卡全功能GPU产品已完成交付并集群点亮",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "5ea53e33909bb799350341fe",
-    "url": "https://news.mydrivers.com/1/1171/1171265.htm",
-    "title": "玩家先别高兴 AMD RNDA5旗舰显卡首发云市场：游戏市场太尴尬",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "c0c22287070772440e21ef29",
-    "url": "https://news.mydrivers.com/1/1171/1171265.htm",
-    "title": "玩家先别高兴 AMD RNDA5旗舰显卡首发云市场：游戏市场太尴尬",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "4878204dcf173beaafe9634e",
-    "url": "https://news.mydrivers.com/1/1171/1171264.htm",
-    "title": "45年前的DOS用上USB4和NVMe！大神给老Windows续命：锐龙9000也能跑",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "36306f24398c2b4f80611802",
-    "url": "https://news.mydrivers.com/1/1171/1171264.htm",
-    "title": "45年前的DOS用上USB4和NVMe！大神给老Windows续命：锐龙9000也能跑",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "db5195a21da9d1ad565731fb",
-    "url": "https://www.ithome.com/1/037/763.htm",
-    "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "c792e4aabd5aef6ed7079c31",
-    "url": "https://www.ithome.com/1/037/763.htm",
-    "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "6f660df58c74641c90926aa7",
-    "url": "https://www.ithome.com/1/037/786.htm",
-    "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "b6ae9102c619c3d6f0b5b867",
-    "url": "https://www.ithome.com/1/037/786.htm",
-    "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "2e455faaa52a8e9783ca6a0b",
-    "url": "https://www.ithome.com/1/037/777.htm",
-    "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "8006017425fb220fd9543043",
-    "url": "https://www.ithome.com/1/037/777.htm",
-    "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "0a94a041e5167a2d34ab4f7c",
-    "url": "https://www.tmtpost.com/8230850.html",
-    "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-    "source": "钛媒体",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "8b8f5c27c58716d05861f72a",
-    "url": "https://www.tmtpost.com/8230850.html",
-    "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-    "source": "钛媒体",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "3d4b81f29756e98be3896045",
-    "url": "https://www.tmtpost.com/8230425.html",
-    "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
-    "source": "钛媒体",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "bed4d342ee686f2dc526e067",
-    "url": "https://www.tmtpost.com/8230425.html",
-    "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
-    "source": "钛媒体",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "6215742e0c4333a82a27d0cd",
-    "url": "https://www.ithome.com/1/037/781.htm",
-    "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "2a338c4848786e96c9e9ea58",
-    "url": "https://www.ithome.com/1/037/781.htm",
-    "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "4355ac32e932dc40c390f001",
-    "url": "https://news.mydrivers.com/1/1171/1171237.htm",
-    "title": "三星DRAM资本支出大增200% 先进工艺成本不断增加",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "eda3bda85f7c206a9184fa12",
-    "url": "https://news.mydrivers.com/1/1171/1171237.htm",
-    "title": "三星DRAM资本支出大增200% 先进工艺成本不断增加",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "7e3496f7600e800fa7ec5d68",
-    "url": "https://news.mydrivers.com/1/1171/1171262.htm",
-    "title": "14.77万起！吉利星越L PLUS上市：激光雷达、后轮转向全安排上了",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "d2da8c4dca09b50762610916",
-    "url": "https://news.mydrivers.com/1/1171/1171262.htm",
-    "title": "14.77万起！吉利星越L PLUS上市：激光雷达、后轮转向全安排上了",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "50ccad6ae0738a6cd2d4189c",
-    "url": "https://news.mydrivers.com/1/1171/1171258.htm",
-    "title": "特斯拉FSD翻车视频冲上热搜！律师：车主脱手脱眼实测本身就违法",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "a7a4047019c8ccf16dc8a5c7",
-    "url": "https://news.mydrivers.com/1/1171/1171258.htm",
-    "title": "特斯拉FSD翻车视频冲上热搜！律师：车主脱手脱眼实测本身就违法",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "5a04c1dedaceb89b51d9b846",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "title": "司法部长托德·布兰奇 (Todd Blanche) 认为 Nvidia 没有犯下任何罪行",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "b863177738bb7ca328267264",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "title": "司法部长托德·布兰奇 (Todd Blanche) 认为 Nvidia 没有犯下任何罪行",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "8e57c5a9b3aea8db42dc950e",
-    "url": "https://news.mydrivers.com/1/1171/1171234.htm",
-    "title": "马斯克连发数帖回怼比尔盖茨：他是混蛋！美国国际开发署是其秘密资金",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "6d93a581a5d7a53f9f116745",
-    "url": "https://news.mydrivers.com/1/1171/1171234.htm",
-    "title": "马斯克连发数帖回怼比尔盖茨：他是混蛋！美国国际开发署是其秘密资金",
-    "source": "快科技",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "6cbbecb2a55cce94cce4b92f",
-    "url": "https://www.ithome.com/1/037/778.htm",
-    "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "42c2e02111e6922818a4a0f9",
-    "url": "https://www.ithome.com/1/037/778.htm",
-    "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "5cf913b2490d2261a85307d0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589608.htm",
-    "title": "消息称美国国家安全局正秘密推动放缓AI研发进程",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "12e957ffd13cd187b37a7537",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589608.htm",
-    "title": "消息称美国国家安全局正秘密推动放缓AI研发进程",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "d66c97d7932f97071c98466f",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589586.htm",
-    "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "4b85eac90c51846a2d767215",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589586.htm",
-    "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
-    "source": "cnBeta",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "f07698b61a9198586eba39a9",
-    "url": "https://www.ithome.com/1/037/788.htm",
-    "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "4a730d9b6238ed77e932332b",
-    "url": "https://www.ithome.com/1/037/788.htm",
-    "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "ea057b85e294c964dd110c63",
-    "url": "https://www.ithome.com/1/037/787.htm",
-    "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "cc4575c1f32b96c9070bc174",
-    "url": "https://www.ithome.com/1/037/787.htm",
-    "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
-    "source": "IT之家",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "2d5f451276cd678ec71e54f8",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "title": "苹果可以为人工智能代理建立一个应用商店",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "47a0a02eca5efa66f8d20897",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "title": "苹果可以为人工智能代理建立一个应用商店",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "2a85c7e34ed3dd7f116b953c",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "title": "Vibe-coding 初创公司 Anything 在估值达到 1 亿美元一年后关闭了其人工智能应用程序构建器",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "5e4f85b83ffff638414c8fd6",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "title": "Vibe-coding 初创公司 Anything 在估值达到 1 亿美元一年后关闭了其人工智能应用程序构建器",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "91ae6dc2d53c57a88fdd551b",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "title": "Pangram 首席执行官表示我们“不应该假装”其人工智能探测器“绝对可靠”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "c188a80dae14ab27985b42c1",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "title": "Pangram 首席执行官表示我们“不应该假装”其人工智能探测器“绝对可靠”",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "37a15557d782a08091a41497",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "title": "YouTube 正在取消人工智能音乐的货币化",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
-    "id": "80de18a79871ee96fd00d604",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "title": "YouTube 正在取消人工智能音乐的货币化",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-07T05:55:44.348943+08:00"
-  },
-  {
     "id": "52cc5cb35ac33ae4113b7ca7",
     "url": "https://news.mydrivers.com/1/1171/1171552.htm",
     "title": "仅0.6%成本绕过HBM卡脖子 国产大模型MiniMax开源MFlashKV优化技术",
@@ -2910,5 +2546,369 @@
     "title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
     "source": "IT之家",
     "sent_at": "2026-12-14T00:12:29.119893+08:00"
+  },
+  {
+    "id": "075d1ae7a3c38d3ab9b40bb4",
+    "url": "https://www.ithome.com/1/041/809.htm",
+    "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "f063284975b69e2f7652e7ea",
+    "url": "https://www.ithome.com/1/041/809.htm",
+    "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "ec31fd1554c909e98fa9f641",
+    "url": "https://www.solidot.org/story?sid=86157",
+    "title": "微软 Azure 云储存服务宕机 11 小时",
+    "source": "Solidot",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "f2e785cfa8cef147dda1b6b6",
+    "url": "https://www.solidot.org/story?sid=86157",
+    "title": "微软 Azure 云储存服务宕机 11 小时",
+    "source": "Solidot",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "da846bcc9e24e961c401f8d9",
+    "url": "https://www.ithome.com/1/041/762.htm",
+    "title": "1999 元起：ANBERNIC 安伯尼克 RG DDS 双屏掌机开启预售",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "77558ab37a53faae7c352b39",
+    "url": "https://www.ithome.com/1/041/762.htm",
+    "title": "1999 元起：ANBERNIC 安伯尼克 RG DDS 双屏掌机开启预售",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "034f860ee3d14646e5c19e67",
+    "url": "https://www.ithome.com/1/041/784.htm",
+    "title": "华为云：中国 TOP30 车企中已有 95% 选择华为云，承载联网车辆数超 7000 万",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "56d274a8f558fa8d21f0f92d",
+    "url": "https://www.ithome.com/1/041/784.htm",
+    "title": "华为云：中国 TOP30 车企中已有 95% 选择华为云，承载联网车辆数超 7000 万",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "ab73315753a6e9ff3944ee93",
+    "url": "https://www.ithome.com/1/041/810.htm",
+    "title": "美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "3f404abdf5e168ad484352e4",
+    "url": "https://www.ithome.com/1/041/810.htm",
+    "title": "美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "b53bdf22f29caa93e91c43b9",
+    "url": "https://www.ithome.com/1/041/805.htm",
+    "title": "数字人民币身份 DCID 上线，即将分批向用户开放",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "928f5601b15c1fdaa802f9a9",
+    "url": "https://www.ithome.com/1/041/805.htm",
+    "title": "数字人民币身份 DCID 上线，即将分批向用户开放",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "515238345a885fa3fbd8f166",
+    "url": "https://www.ithome.com/1/041/779.htm",
+    "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "385ae90334740e8fdf025d5d",
+    "url": "https://www.ithome.com/1/041/779.htm",
+    "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "0a512767b2cb16f2c8512f21",
+    "url": "https://www.ithome.com/1/041/764.htm",
+    "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "9416bbe2d5ee36249f164b24",
+    "url": "https://www.ithome.com/1/041/764.htm",
+    "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+    "source": "IT之家",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "9224e1a8942a81ad971b6a72",
+    "url": "https://www.tmtpost.com/8239961.html",
+    "title": "智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议",
+    "source": "钛媒体",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "4dfb30669f4a71bc4bc9474c",
+    "url": "https://www.tmtpost.com/8239961.html",
+    "title": "智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议",
+    "source": "钛媒体",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "21883964ca920ff709f01eef",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590742.htm",
+    "title": "DeepSeek更新V4.1-Flash-1214模型 英伟达与昇腾950DT联合训练",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "b8dbbd6b2189dbbe9e9eff0a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590742.htm",
+    "title": "DeepSeek更新V4.1-Flash-1214模型 英伟达与昇腾950DT联合训练",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "753f06bdc4db4339fd31cbc0",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "title": "当人工智能模型不断完善时，公司应该投资什么？",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "41bb9a6f8c15c90dcbef8aca",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "title": "当人工智能模型不断完善时，公司应该投资什么？",
+    "source": "NVIDIA 官方博客",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "1921ced1a090e6ab94c69498",
+    "url": "https://www.stcn.com/article/detail/4380766.html",
+    "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+    "source": "证券时报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "7eac876884db04d0065a4161",
+    "url": "https://www.stcn.com/article/detail/4380766.html",
+    "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+    "source": "证券时报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "85f1f2649178db7cf6207e16",
+    "url": "https://www.cnstock.com/commonDetail/842703",
+    "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问 要闻 · 出口管制 4小时前",
+    "source": "上海证券报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "b9cd097c05d990a8bfbe7279",
+    "url": "https://www.cnstock.com/commonDetail/842703",
+    "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问 要闻 · 出口管制 4小时前",
+    "source": "上海证券报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "ed18beea0fbd254d5cc574ce",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/12/14/detail_2026121410059116.html",
+    "title": "智动力与韩国MHS签约 深化布局液冷赛道",
+    "source": "中国证券报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "6a0f840e169072f2c9c35dfb",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/12/14/detail_2026121410059116.html",
+    "title": "智动力与韩国MHS签约 深化布局液冷赛道",
+    "source": "中国证券报",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "58afe145887b304c77db4158",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590738.htm",
+    "title": "三家厂商已排产3070 Ti 最快月底出货",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "e9796de0b723743a1affb309",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590738.htm",
+    "title": "三家厂商已排产3070 Ti 最快月底出货",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "f86012c9a415a73fd2628081",
+    "url": "https://www.solidot.org/story?sid=86159",
+    "title": "调查显示 92% 的 Web 开发者使用 AI",
+    "source": "Solidot",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "8a9135f85338fcc6e266f65d",
+    "url": "https://www.solidot.org/story?sid=86159",
+    "title": "调查显示 92% 的 Web 开发者使用 AI",
+    "source": "Solidot",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "0269b256a4cbb08e5ccf96a6",
+    "url": "https://www.tmtpost.com/8239986.html",
+    "title": "【Fintech 周报】高盛预计中国银行股将继续跑赢大盘；基金密集上调风险等级",
+    "source": "钛媒体",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "36e703f7b1f2dd4a1e5da010",
+    "url": "https://www.tmtpost.com/8239986.html",
+    "title": "【Fintech 周报】高盛预计中国银行股将继续跑赢大盘；基金密集上调风险等级",
+    "source": "钛媒体",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "9943ce3ed4af8791b71aa363",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590754.htm",
+    "title": "三星HBM4E内存将于2027年3月量产 进度大幅提前",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "fddebd91c23d0363d4019205",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590754.htm",
+    "title": "三星HBM4E内存将于2027年3月量产 进度大幅提前",
+    "source": "cnBeta",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "928fba6edf3f0519c3ffb5d7",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-15/doc-inkecuhc2222482.shtml",
+    "title": "黄仁勋和英伟达代表不在二十国集团晚宴宾客名单上。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "942294878e840035df1be5e5",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-15/doc-inkecuhc2222482.shtml",
+    "title": "黄仁勋和英伟达代表不在二十国集团晚宴宾客名单上。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "a2ef0593e3f569ef6f3fc680",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-15/doc-inkecufx2802827.shtml",
+    "title": "微软表示，已确认影响多个Microsoft 365服务的问题由西欧Azure DNS网络问题引起，该问题现已解决。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "193369a868982e8bc8fe0533",
+    "url": "https://finance.sina.com.cn/7x24/2026-12-15/doc-inkecufx2802827.shtml",
+    "title": "微软表示，已确认影响多个Microsoft 365服务的问题由西欧Azure DNS网络问题引起，该问题现已解决。",
+    "source": "新浪财经7x24",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "147ee710fd9342b7d31e5f34",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "title": "Claude用户最大的诉求是AI安全",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "f7e9aa57e9ffbc7bae381ee1",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "title": "Claude用户最大的诉求是AI安全",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "a169ae359371af10b98fdd00",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "title": "Gemini AI 正在进行缪斯般的代理改造",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "48e376c9ffd57ab8c20a41b8",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "title": "Gemini AI 正在进行缪斯般的代理改造",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "7ce666b206b068e8f985d5ce",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "title": "谷歌新的 Gemini 代理将挑战 Muse 和 Instinct",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "0d842bd86867f5142e479e15",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "title": "谷歌新的 Gemini 代理将挑战 Muse 和 Instinct",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "34e3f7bbc21577ad158e3541",
+    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "title": "出版商表示，Meta 计划进行图书扫描操作，以训练人工智能阅读数百万本书",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "61cdfd502d2a3dda6d418a31",
+    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "title": "出版商表示，Meta 计划进行图书扫描操作，以训练人工智能阅读数百万本书",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "4d2081e7300d2add14783428",
+    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "title": "Stack Overflow 的老板坚称它不会消亡",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "a8ffc95083b3ba9156ea63e2",
+    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "title": "Stack Overflow 的老板坚称它不会消亡",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "a8f9f6b7470cac8adbd50b47",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "title": "苹果首席执行官 John Ternus 表示，他“一天多次”使用人工智能，而不仅仅是 Siri",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "b377ce3bb305e9cf4f4e62ab",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "title": "苹果首席执行官 John Ternus 表示，他“一天多次”使用人工智能，而不仅仅是 Siri",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-15T01:41:05.783586+08:00"
   }
 ]
