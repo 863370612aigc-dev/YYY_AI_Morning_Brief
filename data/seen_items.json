@@ -1,369 +1,5 @@
 [
   {
-    "id": "52cc5cb35ac33ae4113b7ca7",
-    "url": "https://news.mydrivers.com/1/1171/1171552.htm",
-    "title": "仅0.6%成本绕过HBM卡脖子 国产大模型MiniMax开源MFlashKV优化技术",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "0fe6717f695074f5cef8619d",
-    "url": "https://news.mydrivers.com/1/1171/1171552.htm",
-    "title": "仅0.6%成本绕过HBM卡脖子 国产大模型MiniMax开源MFlashKV优化技术",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "d691a381b7fb0def0c6015d1",
-    "url": "https://news.mydrivers.com/1/1171/1171556.htm",
-    "title": "功耗飙到3000W 下代NVIDIA显卡Feynman又是一头猛兽",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "312da7aaf83aa7bd2e843dc9",
-    "url": "https://news.mydrivers.com/1/1171/1171556.htm",
-    "title": "功耗飙到3000W 下代NVIDIA显卡Feynman又是一头猛兽",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "dabd667443ce49336adfcd64",
-    "url": "https://news.mydrivers.com/1/1171/1171561.htm",
-    "title": "英伟达GPU需求下滑之际 马斯克公开求购：迫切需要更多GB300",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "b3a669dd50fb6ac6bf6cb4ac",
-    "url": "https://news.mydrivers.com/1/1171/1171561.htm",
-    "title": "英伟达GPU需求下滑之际 马斯克公开求购：迫切需要更多GB300",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "9b8082d31c5d5d12b7c739a5",
-    "url": "https://www.ithome.com/1/038/282.htm",
-    "title": "TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营收环比 +48.2%",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "54d9c5da032b3701a5aa33c9",
-    "url": "https://www.ithome.com/1/038/282.htm",
-    "title": "TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营收环比 +48.2%",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "65389d3b6da428c9fcaeb6a9",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589764.htm",
-    "title": "万斯称黄仁勋国会作证所述表明美国应加强出口管制",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "dbb64dbfaabe1ba91ab6eb4b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589764.htm",
-    "title": "万斯称黄仁勋国会作证所述表明美国应加强出口管制",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "e231a6ca526ee8bc527bcd01",
-    "url": "https://www.ithome.com/1/038/297.htm",
-    "title": "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "1eb38a0a3a3d0afe2077ae31",
-    "url": "https://www.ithome.com/1/038/297.htm",
-    "title": "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "de0291e864ff1b6f428660d9",
-    "url": "https://news.mydrivers.com/1/1171/1171546.htm",
-    "title": "博主一张图总结2026年手机圈：iPhone 17从5999元涨到6799元 太魔幻了",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "17e93fd489ca5d1938cae292",
-    "url": "https://news.mydrivers.com/1/1171/1171546.htm",
-    "title": "博主一张图总结2026年手机圈：iPhone 17从5999元涨到6799元 太魔幻了",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "60d55340617bbc9eeb841589",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589738.htm",
-    "title": "三星据称再度大幅上调DRAM价格 第四季度价格较第三季度再涨约20%",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "23933b858158a31608d0df7a",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589738.htm",
-    "title": "三星据称再度大幅上调DRAM价格 第四季度价格较第三季度再涨约20%",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "566ae8744de17de1ec41414c",
-    "url": "https://www.ithome.com/1/038/307.htm",
-    "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "2be9d7d1760adb2d1600db73",
-    "url": "https://www.ithome.com/1/038/307.htm",
-    "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "4927f82a0a5a3c286a5fbdc6",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589760.htm",
-    "title": "长鑫HBM3E内存据称已于11月进入量产 但当前良率仅为40%",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "37f4412d6ddee2d62a0e6cc2",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1589760.htm",
-    "title": "长鑫HBM3E内存据称已于11月进入量产 但当前良率仅为40%",
-    "source": "cnBeta",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "f3ce020785b14be694deb896",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "title": "Nvidia、微软和 OpenAI 联手连接人工智能代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "0922bfc2018fc3eadfa8e422",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "title": "Nvidia、微软和 OpenAI 联手连接人工智能代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "e0271c398093424d93eaff25",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkckarx3218754.shtml",
-    "title": "美股收盘：三大股指集体收跌",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "5f78aac6fc2e6df86742022f",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkckarx3218754.shtml",
-    "title": "美股收盘：三大股指集体收跌",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "7df99c185a1332bba7aa851d",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkckhxy6224330.shtml",
-    "title": "市场消息：SK海力士考虑将存内计算技术用于下一代HBM。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "b81170a1e2be1e880335f2e6",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkckhxy6224330.shtml",
-    "title": "市场消息：SK海力士考虑将存内计算技术用于下一代HBM。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "aa21cef6cf233d22330c78f2",
-    "url": "https://news.mydrivers.com/1/1171/1171545.htm",
-    "title": "英伟达、OpenAI联手押注贝索斯！蓝色起源首次引入外部资本 估值超1400亿美元",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "215e1355fd18569304efc1d8",
-    "url": "https://news.mydrivers.com/1/1171/1171545.htm",
-    "title": "英伟达、OpenAI联手押注贝索斯！蓝色起源首次引入外部资本 估值超1400亿美元",
-    "source": "快科技",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "0af6c09a9a4e033d82759eee",
-    "url": "https://www.ithome.com/1/038/280.htm",
-    "title": "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "7ff4354b62157bc6d7f8ee9b",
-    "url": "https://www.ithome.com/1/038/280.htm",
-    "title": "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "25e08989eeb469a03d4bc17a",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "title": "英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "2d978258576ef8e5769613bf",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "title": "英伟达与北京监管机构的秘密协议帮助中国人工智能实验室迎头赶上",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "8ae7f3646042b402e7154116",
-    "url": "https://www.ithome.com/1/038/311.htm",
-    "title": "苹果 visionOS 27.3 RC 发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "1cc84576d8cca88d6450593c",
-    "url": "https://www.ithome.com/1/038/311.htm",
-    "title": "苹果 visionOS 27.3 RC 发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "0873b8c21d9b50bc50380a67",
-    "url": "https://www.ithome.com/1/038/310.htm",
-    "title": "苹果 macOS 27.3 RC 发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "e24faace2143107c4e3296b4",
-    "url": "https://www.ithome.com/1/038/310.htm",
-    "title": "苹果 macOS 27.3 RC 发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "1791d14b4db8b95f45152ece",
-    "url": "https://www.ithome.com/1/038/308.htm",
-    "title": "苹果 iPadOS 26.7.4 正式版发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "cfecd3346b2993d25cfdfd50",
-    "url": "https://www.ithome.com/1/038/308.htm",
-    "title": "苹果 iPadOS 26.7.4 正式版发布",
-    "source": "IT之家",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "9a483903b86f169fbd20a6c8",
-    "url": "https://www.tmtpost.com/8231597.html",
-    "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-    "source": "钛媒体",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "455a82802455f1726a3eadce",
-    "url": "https://www.tmtpost.com/8231597.html",
-    "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-    "source": "钛媒体",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "ad1a1b1b52c362283e331004",
-    "url": "https://www.tmtpost.com/8231483.html",
-    "title": "华锐精密拟7.2亿收购明和通达加码PCB钻针，刀具提价红利渐弱、协同待验证 ｜并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "29dad1fa083a0b2ea56f6490",
-    "url": "https://www.tmtpost.com/8231483.html",
-    "title": "华锐精密拟7.2亿收购明和通达加码PCB钻针，刀具提价红利渐弱、协同待验证 ｜并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "1a4f72ed59273d62fedce730",
-    "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-    "source": "爱范儿",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "25419fe038fec6c1727fc0a3",
-    "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-    "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-    "source": "爱范儿",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "06d90a7d2132de6c5d876356",
-    "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-    "title": "AMD 收购 Robotec.ai 以推进物理 AI 和机器人模拟",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "17335fad683bc036f59513db",
-    "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-    "title": "AMD 收购 Robotec.ai 以推进物理 AI 和机器人模拟",
-    "source": "AMD Newsroom",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "659e4dfa9d3fb8ce6c261a06",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "5f0575dd2683dad2773f480b",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "title": "由于法官拒绝封存 ChatGPT 对话，OpenAI 寻求驳回校园枪击诉讼",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "99aa42efd920fcb460fd78d3",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "title": "Suno 希望通过新厂牌重新定义人工智能生成的音乐",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "0f97ce7f32e1dcefc3992f83",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "title": "Suno 希望通过新厂牌重新定义人工智能生成的音乐",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "1157ce15155ee67a2c9cd7f8",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "title": "欢迎来到人工智能偏执时代",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
-    "id": "ef84993d8d6c7349d213734c",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "title": "欢迎来到人工智能偏执时代",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-08T05:55:31.576006+08:00"
-  },
-  {
     "id": "283b31e2200b2bd096d300d8",
     "url": "https://www.cnbeta.com.tw/articles/tech/1589932.htm",
     "title": "起诉书称一名代表Megaspeed工作的中国籍CEO将NVIDIA的AI芯片转运至中国",
@@ -2910,5 +2546,369 @@
     "title": "苹果首席执行官 John Ternus 表示，他“一天多次”使用人工智能，而不仅仅是 Siri",
     "source": "The Verge AI",
     "sent_at": "2026-12-15T01:41:05.783586+08:00"
+  },
+  {
+    "id": "5af1518012096358e6b3a846",
+    "url": "https://www.tmtpost.com/8241123.html",
+    "title": "闪存现货已跌两成，这波存储涨价还有多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "a5542e1d823ff716529f852c",
+    "url": "https://www.tmtpost.com/8241123.html",
+    "title": "闪存现货已跌两成，这波存储涨价还有多久？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "dbd4289ae0ad1c607d6fe54d",
+    "url": "https://www.ithome.com/1/042/490.htm",
+    "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "9b4ff3aca55b48b09aee60ed",
+    "url": "https://www.ithome.com/1/042/490.htm",
+    "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "bd8d0a5c7e9b66cd3a3facd6",
+    "url": "https://www.ithome.com/1/042/512.htm",
+    "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "6b910147e1e5a09020855a3e",
+    "url": "https://www.ithome.com/1/042/512.htm",
+    "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "80605a873b7d2098614b1b12",
+    "url": "https://www.solidot.org/story?sid=86166",
+    "title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "a93aa9c860529e473406b2f6",
+    "url": "https://www.solidot.org/story?sid=86166",
+    "title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "c8734f48eaf016e42d9ae881",
+    "url": "https://www.ithome.com/1/042/480.htm",
+    "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "57f15aa62e1698d56152c16f",
+    "url": "https://www.ithome.com/1/042/480.htm",
+    "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "4c00bcc67a153e9d8388a90c",
+    "url": "https://www.tmtpost.com/8239519.html",
+    "title": "从制造到调用，187页报告，拆解中美算力布局",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "8d5fec81ae4c782de794ecaa",
+    "url": "https://www.tmtpost.com/8239519.html",
+    "title": "从制造到调用，187页报告，拆解中美算力布局",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "92c381c01f34e8c498cc73b8",
+    "url": "https://www.tmtpost.com/8241541.html",
+    "title": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "51b7c571aeda780b359e53a8",
+    "url": "https://www.tmtpost.com/8241541.html",
+    "title": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "e808bc6fc7d7f55fc55cf6ae",
+    "url": "https://www.ithome.com/1/042/468.htm",
+    "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "a438ab15bfc119930dd510ee",
+    "url": "https://www.ithome.com/1/042/468.htm",
+    "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "a53d195a3caed45d7dc9907e",
+    "url": "https://www.ithome.com/1/042/501.htm",
+    "title": "OpenAI：2027 年将成为智能体企业元年",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "f7cc743a002271537bea4820",
+    "url": "https://www.ithome.com/1/042/501.htm",
+    "title": "OpenAI：2027 年将成为智能体企业元年",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "1bb900e8979448e5821ab475",
+    "url": "https://www.tmtpost.com/8242003.html",
+    "title": "幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的|并购一线",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "9e1a4b287fb01e72d15f5899",
+    "url": "https://www.tmtpost.com/8242003.html",
+    "title": "幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的|并购一线",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "1d8fc3c56bf2987acd4f543c",
+    "url": "https://www.tmtpost.com/8241782.html",
+    "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "0e0beda13d5619da00777bd0",
+    "url": "https://www.tmtpost.com/8241782.html",
+    "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "cb0b66ffa90845f4c4e41a86",
+    "url": "https://www.tmtpost.com/8241348.html",
+    "title": "2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "bb1a9e09fd32b520aaaff120",
+    "url": "https://www.tmtpost.com/8241348.html",
+    "title": "2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "253c67d594d8bcdcc9d9adec",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590934.htm",
+    "title": "三星公布UFS 5.0存储技术细节：顺序读取速度达10.8GB/s 功耗降低40%",
+    "source": "cnBeta",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "9a0898cdc59f5254b6bd37fa",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590934.htm",
+    "title": "三星公布UFS 5.0存储技术细节：顺序读取速度达10.8GB/s 功耗降低40%",
+    "source": "cnBeta",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "4af54235033843365e929e4d",
+    "url": "https://www.solidot.org/story?sid=86170",
+    "title": "针对微软 IIS 漏洞的攻击在扩大",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "ce4099c32aece0354ba92875",
+    "url": "https://www.solidot.org/story?sid=86170",
+    "title": "针对微软 IIS 漏洞的攻击在扩大",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "6043eb3673f217d2459262d5",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "title": "据报道，英伟达暂停向中国出口人工智能芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "2564815ccc7ca271b548d69e",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "title": "据报道，英伟达暂停向中国出口人工智能芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "e818a8ac823d6cfca177b138",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "title": "Perplexity 估值达 35B 美元，Nvidia 参与",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "7bf9f0b1a41b492249265737",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "title": "Perplexity 估值达 35B 美元，Nvidia 参与",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "4eb79bb9cc22d2c62b1472d5",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590932.htm",
+    "title": "NVIDIA Shield TV 2曝光 4GB内存+原生AV1解码",
+    "source": "cnBeta",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "1462869256094d06a3cc1231",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590932.htm",
+    "title": "NVIDIA Shield TV 2曝光 4GB内存+原生AV1解码",
+    "source": "cnBeta",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "b614dacc701a2053782e9913",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "title": "Kara 筹集了 820 万美元，用实验室制造的钻石冷却 AI 芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "327a3691f05ae42d3203ae8e",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "title": "Kara 筹集了 820 万美元，用实验室制造的钻石冷却 AI 芯片",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "22162d103fd5b520d582fe3e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "title": "微软前高管乔·贝尔菲奥里 (Joe Belfiore) 带着新的人工智能应用程序回归",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "59644c86b270e635bd471c3e",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "title": "微软前高管乔·贝尔菲奥里 (Joe Belfiore) 带着新的人工智能应用程序回归",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "e91ce9a5c2956e64c878d69d",
+    "url": "https://www.solidot.org/story?sid=86169",
+    "title": "AI 如何影响哈佛的 Math 55 课",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "6df6b9ad8f74b2f245efdd87",
+    "url": "https://www.solidot.org/story?sid=86169",
+    "title": "AI 如何影响哈佛的 Math 55 课",
+    "source": "Solidot",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "bceb97847b9d0db6f9927b1b",
+    "url": "https://www.ithome.com/1/042/469.htm",
+    "title": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "32b27c42b15b93806650b498",
+    "url": "https://www.ithome.com/1/042/469.htm",
+    "title": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
+    "source": "IT之家",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "c2212ada8cb53f000789b633",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "571a85f80a5b9b6902b17444",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "297804c941d40c1c012f72d7",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "人工智能的使用正在加速。公司之间的差距也是如此。",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "9ce5fe12a10920fd84f9a7ef",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "人工智能的使用正在加速。公司之间的差距也是如此。",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "07658956d3a447949aaa42a8",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "title": "保险是答案吗？",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "37dad16315b735506b75360f",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "title": "保险是答案吗？",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "29af788cd2ea3f59e35a1dee",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "OpenAI 声称 ChatGPT 将比 Skydive 更快地使用您的计算机",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "b247f6ef67eb5077a546f82f",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "OpenAI 声称 ChatGPT 将比 Skydive 更快地使用您的计算机",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "f16d5e3c445ecb9a2837a11e",
+    "url": "https://www.tmtpost.com/8241990.html",
+    "title": "DeepSeek 在华为芯片上训练模型，加强人工智能代理",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
+  },
+  {
+    "id": "6606385ab810592b09fc595b",
+    "url": "https://www.tmtpost.com/8241990.html",
+    "title": "DeepSeek 在华为芯片上训练模型，加强人工智能代理",
+    "source": "钛媒体",
+    "sent_at": "2026-12-16T01:00:59.444128+08:00"
   }
 ]
