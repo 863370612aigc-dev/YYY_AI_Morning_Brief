@@ -1,369 +1,5 @@
 [
   {
-    "id": "c70d45099b866b6b056582d1",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590406.htm",
-    "title": "三星美国2纳米计划遇阻 台积电与特斯拉掀起抢人大战",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "c93c7fe8f13c36ab56e66177",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590406.htm",
-    "title": "三星美国2纳米计划遇阻 台积电与特斯拉掀起抢人大战",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "bd999392ad06cf1d15b7f40e",
-    "url": "https://www.ithome.com/1/040/783.htm",
-    "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "02ee78bfd12fae70cf7bda5d",
-    "url": "https://www.ithome.com/1/040/783.htm",
-    "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "bdf1d72b697db0eab989e809",
-    "url": "https://www.ithome.com/1/040/747.htm",
-    "title": "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "d66effe8a3234cb02109a298",
-    "url": "https://www.ithome.com/1/040/747.htm",
-    "title": "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "763adda02b9edd8b47fa227b",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590386.htm",
-    "title": "NAND闪存价格持续下跌 国际大厂重新评估扩产计划",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "9ceffb7e4cce33b92e7ec92e",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590386.htm",
-    "title": "NAND闪存价格持续下跌 国际大厂重新评估扩产计划",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "9f311df0c0b2a4ad99a22c89",
-    "url": "https://www.ithome.com/1/040/760.htm",
-    "title": "899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "276d77a102c28bf92d2b36da",
-    "url": "https://www.ithome.com/1/040/760.htm",
-    "title": "899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "80f3dc09e1a1c9d1c019324c",
-    "url": "https://www.ithome.com/1/040/749.htm",
-    "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "11d2f987d6a901ef1f6a97dc",
-    "url": "https://www.ithome.com/1/040/749.htm",
-    "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "2111b11501065bc72008e953",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590388.htm",
-    "title": "研究人员让阿里2350亿参数大模型在普通电脑上运行 无GPU加速 内存仅32GB",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "db6a2e7687a439ad9aed2697",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590388.htm",
-    "title": "研究人员让阿里2350亿参数大模型在普通电脑上运行 无GPU加速 内存仅32GB",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "a526fcf21cfad6699d337d83",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590394.htm",
-    "title": "比尔·盖茨：随着AI普及 网络攻击将“每周发生”",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "7dfb82a4b3fd44ec7e129b66",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590394.htm",
-    "title": "比尔·盖茨：随着AI普及 网络攻击将“每周发生”",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "191d9c42e660f2b3fe89effc",
-    "url": "https://www.solidot.org/story?sid=86144",
-    "title": "一高危 Windows 漏洞正被大规模利用",
-    "source": "Solidot",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "0a5e52d46be7b75ffcc46074",
-    "url": "https://www.solidot.org/story?sid=86144",
-    "title": "一高危 Windows 漏洞正被大规模利用",
-    "source": "Solidot",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "86ef34ccaa301bb7a9897838",
-    "url": "https://www.ithome.com/1/040/781.htm",
-    "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "8403c1861f1b3e72d84eec7f",
-    "url": "https://www.ithome.com/1/040/781.htm",
-    "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相",
-    "source": "IT之家",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "e8544b8f6590873b2117b698",
-    "url": "https://www.tmtpost.com/8237630.html",
-    "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "97c53a591a8e1097f0d0d148",
-    "url": "https://www.tmtpost.com/8237630.html",
-    "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "c887f1ace5190c08e5b908f9",
-    "url": "https://www.tmtpost.com/8237373.html",
-    "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "29ce79f2705d0936b45c55c5",
-    "url": "https://www.tmtpost.com/8237373.html",
-    "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "8d72ec42536953c079c5db04",
-    "url": "https://www.tmtpost.com/8237183.html",
-    "title": "机器人赛道，突然挤满了大模型公司",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "d22af8c9aae753cb4779beb8",
-    "url": "https://www.tmtpost.com/8237183.html",
-    "title": "机器人赛道，突然挤满了大模型公司",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "112adf609011bd79697462d0",
-    "url": "https://www.tmtpost.com/8237260.html",
-    "title": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "9fadbd987cb1183ca4ee1958",
-    "url": "https://www.tmtpost.com/8237260.html",
-    "title": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
-    "source": "钛媒体",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "d23d64966351d271d9234a63",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590416.htm",
-    "title": "日本政府资助AI机器人陪伴独居老人 情感依赖引发争议",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "c43320dc1897d378fd67eef0",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590416.htm",
-    "title": "日本政府资助AI机器人陪伴独居老人 情感依赖引发争议",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "9c2e259a60f162bd22394133",
-    "url": "https://www.cnbeta.com.tw/articles/science/1590414.htm",
-    "title": "NASA“奥德赛”号火星轨道器燃料耗尽 25年传奇任务落幕",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "7b2c64b761cffdcd0f7aa75a",
-    "url": "https://www.cnbeta.com.tw/articles/science/1590414.htm",
-    "title": "NASA“奥德赛”号火星轨道器燃料耗尽 25年传奇任务落幕",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "7804b92909f2b635c33d47ae",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590408.htm",
-    "title": "随着人工智能普及，比尔盖茨称网络攻击将会“每周都发生”",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "6c221f5938f0d5235496bfaa",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1590408.htm",
-    "title": "随着人工智能普及，比尔盖茨称网络攻击将会“每周都发生”",
-    "source": "cnBeta",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "b9382a098cc3bf6a4ce4f2c8",
-    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "title": "黄仁勋表示，英伟达将“保留人工智能云系统的所有权”，以打击芯片走私",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "279e91cafe5e6b730f62f49d",
-    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "title": "黄仁勋表示，英伟达将“保留人工智能云系统的所有权”，以打击芯片走私",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "5beef147a7815df463331e9f",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "234c6fd56330798891d52de6",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "title": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-    "source": "NVIDIA 官方博客",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "011107cbb7b9664c006e680e",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "title": "英伟达的股价完全回吐了黄涨的涨幅",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "70af85d2a82d321362e96ee9",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "title": "英伟达的股价完全回吐了黄涨的涨幅",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "f556b4ec62ae5c11375383db",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "title": "这是黄仁勋阻止 Nvidia 芯片转移的计划",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "000bb91ad9c6a840d64ddc1d",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "title": "这是黄仁勋阻止 Nvidia 芯片转移的计划",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "9d5126d864ba81b80001584e",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "de457356e500a16b61d901cf",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "614cdcfa2c6d4773419ee9ea",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "title": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "31d4ae01771038154cd3d5bc",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "title": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "11ef95ff670bb277983f5c8f",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "title": "Chrome 中的 Gemini 现在可以自动应用保存的 AI 技能",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "d8f33ac43e13183b1b807a03",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "title": "Chrome 中的 Gemini 现在可以自动应用保存的 AI 技能",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "a894a8967ae817681e2b1c2f",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "title": "谷歌的新 Gemini 转录模型直接内置于该应用程序中",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "d96d580b1b77f2ded4037cdd",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "title": "谷歌的新 Gemini 转录模型直接内置于该应用程序中",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "3ba506ed22e3b9baecbc7806",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "title": "性、毒品和安全许可：人工智能国有化的麻烦",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
-    "id": "c8b7a41b4f507255822cf01f",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "title": "性、毒品和安全许可：人工智能国有化的麻烦",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-12T02:22:19.523054+08:00"
-  },
-  {
     "id": "600eeb477e307a28404802a5",
     "url": "https://www.ithome.com/1/041/045.htm",
     "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
@@ -2546,5 +2182,369 @@
     "title": "人们正在病毒般地将 GPT-6.3 Astra 变成监控机器",
     "source": "The Verge AI",
     "sent_at": "2026-12-18T06:10:19.360424+08:00"
+  },
+  {
+    "id": "cf5d80f6a0a90f11ebf20263",
+    "url": "https://www.ithome.com/1/044/333.htm",
+    "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "34333d41ca530f799aaf883d",
+    "url": "https://www.ithome.com/1/044/333.htm",
+    "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "4942969396c3656fb2e13079",
+    "url": "https://news.mydrivers.com/1/1174/1174524.htm",
+    "title": "2026年全球内存市场大变局：三星重回第一 中国厂商抢肉吃",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "96f9a2821a75dc81ab068b88",
+    "url": "https://news.mydrivers.com/1/1174/1174524.htm",
+    "title": "2026年全球内存市场大变局：三星重回第一 中国厂商抢肉吃",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "4e137128d5b1bbeddc54696e",
+    "url": "https://news.mydrivers.com/1/1174/1174512.htm",
+    "title": "全球DRAM市场重新洗牌！三星以38%份额有望重夺第一：长鑫存储市占率升至9%",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "7c06c847298b2fd7ccd58322",
+    "url": "https://news.mydrivers.com/1/1174/1174512.htm",
+    "title": "全球DRAM市场重新洗牌！三星以38%份额有望重夺第一：长鑫存储市占率升至9%",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "889c7cc0b8a3c41a6077300f",
+    "url": "https://www.ithome.com/1/044/335.htm",
+    "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "dc5b1a92c3f4de08a554ddc8",
+    "url": "https://www.ithome.com/1/044/335.htm",
+    "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "68f45a021063290a65436ef4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591478.htm",
+    "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "c22dc54c9e54830d4903caab",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591478.htm",
+    "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "a57bd75a8c33cd57dbe2e738",
+    "url": "https://www.ithome.com/1/044/341.htm",
+    "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "a8f90d87897426c5373e05fb",
+    "url": "https://www.ithome.com/1/044/341.htm",
+    "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "a8b86cf4f954dbe15b8be803",
+    "url": "https://news.mydrivers.com/1/1174/1174508.htm",
+    "title": "小米空气净化器走过12年 销量突破2800万台",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "c9041439fbb0e56bb67dc22b",
+    "url": "https://news.mydrivers.com/1/1174/1174508.htm",
+    "title": "小米空气净化器走过12年 销量突破2800万台",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "88243b2551bd3a7bd598ae39",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "我们如何在 ChatGPT 中构建智能 UI",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "cb7a590143faa093790f30cb",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "我们如何在 ChatGPT 中构建智能 UI",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "7b43a2848116f663fba946c4",
+    "url": "https://www.ithome.com/1/044/313.htm",
+    "title": "联想异能者 Mini 800 5G 小平板上架：8.8 英寸 165Hz、天玑 8300",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "e13c80d82a0f08a036e65d92",
+    "url": "https://www.ithome.com/1/044/313.htm",
+    "title": "联想异能者 Mini 800 5G 小平板上架：8.8 英寸 165Hz、天玑 8300",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "66ea53a242d3f57136010bbf",
+    "url": "https://www.tmtpost.com/8245518.html",
+    "title": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "165b10bde449f8f95cece3f6",
+    "url": "https://www.tmtpost.com/8245518.html",
+    "title": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "41dc52edc30b3988bfb8e323",
+    "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+    "title": "由 AMD 提供支持的 Lux 超级计算机加速美国科学和主权人工智能的发展",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "c8ed93c8789f27de68f52900",
+    "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+    "title": "由 AMD 提供支持的 Lux 超级计算机加速美国科学和主权人工智能的发展",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "ede5b4bd370d0dc5b6efb247",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591468.htm",
+    "title": "微软用AI将老工具改用Rust重写 Teams、Outlook和Copilot仍是网页应用",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "ee834bf8aeaee47b92266ebe",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591468.htm",
+    "title": "微软用AI将老工具改用Rust重写 Teams、Outlook和Copilot仍是网页应用",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "3d7a20c9a6917e0201f90f15",
+    "url": "https://news.mydrivers.com/1/1174/1174518.htm",
+    "title": "英伟达放出图形渲染大招！6000万株植物实时光追：仅占6GB显存",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "d7b3aa2de11a2b3921e6cf77",
+    "url": "https://news.mydrivers.com/1/1174/1174518.htm",
+    "title": "英伟达放出图形渲染大招！6000万株植物实时光追：仅占6GB显存",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "3529af05f8f8fc6105e98c02",
+    "url": "https://news.mydrivers.com/1/1174/1174501.htm",
+    "title": "双11还没卖过10月 11月扫地机器人线上销量大跌27.9%",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "5909ba626e0ed4b019b68092",
+    "url": "https://news.mydrivers.com/1/1174/1174501.htm",
+    "title": "双11还没卖过10月 11月扫地机器人线上销量大跌27.9%",
+    "source": "快科技",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "5c37bda21705a388f12fb9b8",
+    "url": "https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/",
+    "title": "Lux 超级计算机启用支持创世纪任务（事件重播）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "c217004b7f576b0ce6b265f8",
+    "url": "https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/",
+    "title": "Lux 超级计算机启用支持创世纪任务（事件重播）",
+    "source": "AMD Newsroom",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "4ab173b5665e1e27d7e86534",
+    "url": "https://www.solidot.org/story?sid=86204",
+    "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+    "source": "Solidot",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "bc5cc9c1e72f077982d0f633",
+    "url": "https://www.solidot.org/story?sid=86204",
+    "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+    "source": "Solidot",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "e0e4cf9457cd5c2fa150d110",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591474.htm",
+    "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "cc906be89a23475e5f9f3a2a",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591474.htm",
+    "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "bc4d33253385b0d0cd8f23b1",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591462.htm",
+    "title": "ChatGPT Dots登陆iPhone、Mac与Apple Watch 新增三项功能",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "23ddde6eac202cad690fb08f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591462.htm",
+    "title": "ChatGPT Dots登陆iPhone、Mac与Apple Watch 新增三项功能",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "ae7bbc057883dd421bb18103",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591458.htm",
+    "title": "微软将Outlook日历小组件带到iPhone锁屏界面",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "47e23ed87932dddd14487dd4",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1591458.htm",
+    "title": "微软将Outlook日历小组件带到iPhone锁屏界面",
+    "source": "cnBeta",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "88f5bfc0a828ea1a25fbd3da",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "16b7c539aa8b126afd035dce",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "30dd089c7018698e7ce40642",
+    "url": "https://www.ithome.com/1/044/345.htm",
+    "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "067973d804d33d646120032d",
+    "url": "https://www.ithome.com/1/044/345.htm",
+    "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+    "source": "IT之家",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "59a3bc9939b05d6be576fd5b",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "推出具有全双工视频的 GPT-Live-1.2",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "ba584529de0e341f530fbcc8",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "推出具有全双工视频的 GPT-Live-1.2",
+    "source": "OpenAI News",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "89e5ed66400dbe232190aa39",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "title": "OpenAI 向 ChatGPT 添加实时视频聊天",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "6032244def0cc5bccba2208d",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "title": "OpenAI 向 ChatGPT 添加实时视频聊天",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "7d4d9ecdf3e686847ec4d8d3",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "title": "Anthropic 希望科学家测试克劳德的数千项生物学“发现”",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "b3a0c713eb9b6466291df851",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "title": "Anthropic 希望科学家测试克劳德的数千项生物学“发现”",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "f7a0e2eee2b39cf8f707fb7a",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "title": "Anthropic 希望加快人工智能的发展步伐。华尔街押注于加速发展。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "4cc1fcad929e61e67ab033d4",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "title": "Anthropic 希望加快人工智能的发展步伐。华尔街押注于加速发展。",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "9f85da13e9371d8e1530c39d",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "title": "Meta 的大型人工智能数据中心正在考验国会的新许可法",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
+  },
+  {
+    "id": "48390ff0fddc517aff9f27a8",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "title": "Meta 的大型人工智能数据中心正在考验国会的新许可法",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-19T06:10:24.686030+08:00"
   }
 ]

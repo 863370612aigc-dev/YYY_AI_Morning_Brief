@@ -1,20 +1,6 @@
 [
   {
     "run_date": "2026-11-27",
-    "started_at": "2026-11-27T11:39:47.951707+08:00",
-    "finished_at": "2026-11-27T11:39:47.952174+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "run_kind": "newsletter",
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient_outcomes": {},
-    "errors": []
-  },
-  {
-    "run_date": "2026-11-27",
     "started_at": "2026-11-27T12:06:46.585407+08:00",
     "finished_at": "2026-11-27T12:06:46.585810+08:00",
     "collected_count": 0,
@@ -1775,5 +1761,24 @@
     "force_refresh": false,
     "recipient_outcomes": {},
     "errors": []
+  },
+  {
+    "run_date": "2026-12-19",
+    "started_at": "2026-12-19T06:10:24.686030+08:00",
+    "finished_at": "2026-12-19T06:12:54.397139+08:00",
+    "collected_count": 197,
+    "deduped_count": 51,
+    "selected_count": 26,
+    "run_kind": "newsletter",
+    "email_sent": true,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {
+      "b04c93b8eb396426f19cdbd7b8d88b9fc617a15e87c5ea0eb919f37ad5a8513a": "accepted",
+      "04c20036ca4e9b3fa1e58af15fbada44dd3354def1b50b4ae1a2f54604081b26": "accepted"
+    },
+    "errors": [
+      "Deduplicated 2 repeated item(s)."
+    ]
   }
 ]
