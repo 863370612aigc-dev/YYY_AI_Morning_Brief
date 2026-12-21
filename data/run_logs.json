@@ -1,26 +1,6 @@
 [
   {
     "run_date": "2026-11-30",
-    "started_at": "2026-11-30T05:55:55.035007+08:00",
-    "finished_at": "2026-11-30T05:58:57.719596+08:00",
-    "collected_count": 161,
-    "deduped_count": 34,
-    "selected_count": 26,
-    "run_kind": "newsletter",
-    "email_sent": true,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient_outcomes": {
-      "b04c93b8eb396426f19cdbd7b8d88b9fc617a15e87c5ea0eb919f37ad5a8513a": "accepted",
-      "04c20036ca4e9b3fa1e58af15fbada44dd3354def1b50b4ae1a2f54604081b26": "accepted"
-    },
-    "errors": [
-      "证券时报: HTTPSConnectionPool(host='www.stcn.com', port=443): Read timed out. (read timeout=15)",
-      "Deduplicated 1 repeated item(s)."
-    ]
-  },
-  {
-    "run_date": "2026-11-30",
     "started_at": "2026-11-30T10:11:33.016371+08:00",
     "finished_at": "2026-11-30T10:11:33.017254+08:00",
     "collected_count": 0,
@@ -1771,6 +1751,20 @@
     "run_date": "2026-12-21",
     "started_at": "2026-12-21T09:08:47.646272+08:00",
     "finished_at": "2026-12-21T09:08:47.646610+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
+  },
+  {
+    "run_date": "2026-12-21",
+    "started_at": "2026-12-21T10:36:59.275451+08:00",
+    "finished_at": "2026-12-21T10:36:59.275774+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
