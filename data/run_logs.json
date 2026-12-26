@@ -1,20 +1,6 @@
 [
   {
     "run_date": "2026-12-06",
-    "started_at": "2026-12-06T09:53:00.652866+08:00",
-    "finished_at": "2026-12-06T09:53:00.653645+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "run_kind": "newsletter",
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient_outcomes": {},
-    "errors": []
-  },
-  {
-    "run_date": "2026-12-06",
     "started_at": "2026-12-06T10:26:10.996272+08:00",
     "finished_at": "2026-12-06T10:26:10.996685+08:00",
     "collected_count": 0,
@@ -1770,5 +1756,19 @@
     "errors": [
       "翻译接口不可用，6 条内容保留原文（已依次尝试 clients5、google-gtx、mymemory）。"
     ]
+  },
+  {
+    "run_date": "2026-12-27",
+    "started_at": "2026-12-27T07:59:49.510586+08:00",
+    "finished_at": "2026-12-27T07:59:49.511050+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
   }
 ]
