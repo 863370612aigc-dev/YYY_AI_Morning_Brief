@@ -1,20 +1,6 @@
 [
   {
     "run_date": "2026-12-05",
-    "started_at": "2026-12-05T12:42:18.001102+08:00",
-    "finished_at": "2026-12-05T12:42:18.001356+08:00",
-    "collected_count": 0,
-    "deduped_count": 0,
-    "selected_count": 0,
-    "run_kind": "newsletter",
-    "email_sent": false,
-    "dry_run": false,
-    "force_refresh": false,
-    "recipient_outcomes": {},
-    "errors": []
-  },
-  {
-    "run_date": "2026-12-05",
     "started_at": "2026-12-05T18:54:22.275927+08:00",
     "finished_at": "2026-12-05T18:54:22.276345+08:00",
     "collected_count": 0,
@@ -1761,6 +1747,20 @@
     "run_date": "2026-12-26",
     "started_at": "2026-12-26T10:12:39.655195+08:00",
     "finished_at": "2026-12-26T10:12:39.655590+08:00",
+    "collected_count": 0,
+    "deduped_count": 0,
+    "selected_count": 0,
+    "run_kind": "newsletter",
+    "email_sent": false,
+    "dry_run": false,
+    "force_refresh": false,
+    "recipient_outcomes": {},
+    "errors": []
+  },
+  {
+    "run_date": "2026-12-26",
+    "started_at": "2026-12-26T11:19:34.362157+08:00",
+    "finished_at": "2026-12-26T11:19:34.362684+08:00",
     "collected_count": 0,
     "deduped_count": 0,
     "selected_count": 0,
