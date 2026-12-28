@@ -1,369 +1,5 @@
 [
   {
-    "id": "7b4597df70dca5c5179bc5b1",
-    "url": "https://www.ithome.com/1/045/400.htm",
-    "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "fc91665c9fb56a794c565215",
-    "url": "https://www.ithome.com/1/045/400.htm",
-    "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "658900518f17854dd4d4b8fc",
-    "url": "https://www.ithome.com/1/045/398.htm",
-    "title": "三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "20b00acbc5763e13383a5fb2",
-    "url": "https://www.ithome.com/1/045/398.htm",
-    "title": "三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "9cc470ea3ff962447f580f85",
-    "url": "https://news.mydrivers.com/1/1175/1175012.htm",
-    "title": "英特尔GPU未上市先爆单！单一客户承诺采购近147.5亿元",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "bb1dbe8ced32c9b3c8a7a982",
-    "url": "https://news.mydrivers.com/1/1175/1175012.htm",
-    "title": "英特尔GPU未上市先爆单！单一客户承诺采购近147.5亿元",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "a6f4d4be465a45359aa92ae2",
-    "url": "https://news.mydrivers.com/1/1175/1175026.htm",
-    "title": "1颗DRAM就够了！江波龙发布首款LPDIMM内存：功耗直降60% 速率最高7500MT/s",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "d2101bd3d8101aa3a39c56de",
-    "url": "https://news.mydrivers.com/1/1175/1175026.htm",
-    "title": "1颗DRAM就够了！江波龙发布首款LPDIMM内存：功耗直降60% 速率最高7500MT/s",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "cada02c711b033ca84f187e6",
-    "url": "https://news.mydrivers.com/1/1175/1175030.htm",
-    "title": "闪存芯片犯难：跌价太少没人感兴趣 曾经单季价格暴跌40%",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "9c8203386a942caf0850c13f",
-    "url": "https://news.mydrivers.com/1/1175/1175030.htm",
-    "title": "闪存芯片犯难：跌价太少没人感兴趣 曾经单季价格暴跌40%",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "1ca8fe183f06a4498a588c7c",
-    "url": "https://www.ithome.com/1/045/387.htm",
-    "title": "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "2a5a15a70f47fe6fdd5bc4dd",
-    "url": "https://www.ithome.com/1/045/387.htm",
-    "title": "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "3f17c9b00fbbbc15d27276c3",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1591892.htm",
-    "title": "三星瞄准2027年底HBM4E月产能逼近16万片晶圆",
-    "source": "cnBeta",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "4e6ff15f655817128a136c77",
-    "url": "https://www.cnbeta.com.tw/articles/tech/1591892.htm",
-    "title": "三星瞄准2027年底HBM4E月产能逼近16万片晶圆",
-    "source": "cnBeta",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "23c24475d7fd3cb0cfb02a45",
-    "url": "https://www.solidot.org/story?sid=86217",
-    "title": "Linux 7.4 释出",
-    "source": "Solidot",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "86b591185e73963d22a3797f",
-    "url": "https://www.solidot.org/story?sid=86217",
-    "title": "Linux 7.4 释出",
-    "source": "Solidot",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "50bf491c440bda00d969d2aa",
-    "url": "https://www.ithome.com/1/045/412.htm",
-    "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "6c0c6c2eeff0587a03a6248a",
-    "url": "https://www.ithome.com/1/045/412.htm",
-    "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "c727e46362aa22c1d4349902",
-    "url": "https://news.mydrivers.com/1/1175/1175016.htm",
-    "title": "神操作！仅用34元树莓派：英伟达A30X GPU核心数几乎翻倍",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "244e1330dd07b8971932677e",
-    "url": "https://news.mydrivers.com/1/1175/1175016.htm",
-    "title": "神操作！仅用34元树莓派：英伟达A30X GPU核心数几乎翻倍",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "105f9f96326d6bec6fad8979",
-    "url": "https://news.mydrivers.com/1/1175/1175033.htm",
-    "title": "全球AI算力美国独占72%：中国仅10% 单卡性能是关键",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "8a6dd0d9b698339e3769c0b5",
-    "url": "https://news.mydrivers.com/1/1175/1175033.htm",
-    "title": "全球AI算力美国独占72%：中国仅10% 单卡性能是关键",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "f605e90331a6b8bb5c1d6ddf",
-    "url": "https://news.mydrivers.com/1/1175/1175022.htm",
-    "title": "中国大算力 收网！",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "3e3de8f720fcddc0b28faabb",
-    "url": "https://news.mydrivers.com/1/1175/1175022.htm",
-    "title": "中国大算力 收网！",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "f26981a4d98c5857e436c091",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-22/doc-inkexwmz7369134.shtml",
-    "title": "市场消息：人工智能芯片出口管制法案有望在众议院获得最终通过。众议院正在就参议院已批准的芯片出口管制法案进行投票。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "d83444b6e82a6ab25ccf04ab",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-22/doc-inkexwmz7369134.shtml",
-    "title": "市场消息：人工智能芯片出口管制法案有望在众议院获得最终通过。众议院正在就参议院已批准的芯片出口管制法案进行投票。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "2b462ffe25631b68e67298be",
-    "url": "https://www.tmtpost.com/8239087.html",
-    "title": "3130万亿Token之后，失衡的账本与换轨的底座",
-    "source": "钛媒体",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "baaf844f1add1cd94830e42f",
-    "url": "https://www.tmtpost.com/8239087.html",
-    "title": "3130万亿Token之后，失衡的账本与换轨的底座",
-    "source": "钛媒体",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "e5ea0507e62d2c33fd0c4d17",
-    "url": "https://news.mydrivers.com/1/1175/1175020.htm",
-    "title": "四年前的AMD旗舰又出新卡！国产厂商放话：要做最便宜的24GB显卡",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "9b70138c9ebb883c6284e83a",
-    "url": "https://news.mydrivers.com/1/1175/1175020.htm",
-    "title": "四年前的AMD旗舰又出新卡！国产厂商放话：要做最便宜的24GB显卡",
-    "source": "快科技",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "da2761b35ecd8ff3d91ab291",
-    "url": "https://www.ithome.com/1/045/399.htm",
-    "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "69b1844f69b6f815161b8920",
-    "url": "https://www.ithome.com/1/045/399.htm",
-    "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
-    "source": "IT之家",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "9b3ea8748fb9b5c308139770",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-22/doc-inkexwne8412836.shtml",
-    "title": "美国众议院通过芯片出口管制法案，并送交特朗普。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "0615b62d7d9902efd46717e9",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-22/doc-inkexwne8412836.shtml",
-    "title": "美国众议院通过芯片出口管制法案，并送交特朗普。",
-    "source": "新浪财经7x24",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "330def6cec5a330b5f472c23",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "title": "Instinct 是第一个有权访问亚马逊列表的人工智能代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "84e58a7dc98ad6041344e043",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "title": "Instinct 是第一个有权访问亚马逊列表的人工智能代理",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "2284c5388eab7a5b64d2c20b",
-    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "title": "AI 代理 Instinct 现在可以让你浏览亚马逊，但你需要使用 Alexa 来结账",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "6b7f45c7d58267791552b8d7",
-    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "title": "AI 代理 Instinct 现在可以让你浏览亚马逊，但你需要使用 Alexa 来结账",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "d6a857fefe9d04c76ddcd1bc",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "title": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中获利",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "57f9f76e712a11a457ad4025",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "title": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中获利",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "b7ae0ce2c9fb739e5aa3353f",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "title": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "91ebb5bd2ef2937299b8aaff",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "title": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "9935b53850acd7226995d226",
-    "url": "https://openai.com/index/voyager",
-    "title": "OpenAI Voyager 简介",
-    "source": "OpenAI News",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "73ffc4ecae556bd59825c71a",
-    "url": "https://openai.com/index/voyager",
-    "title": "OpenAI Voyager 简介",
-    "source": "OpenAI News",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "81af4077ca019f918755461a",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "title": "OpenAI 寻求 GPT-Ada 的合作伙伴，这是一个强大的未发布的人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "8e13355a38529ca7b7ef891c",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "title": "OpenAI 寻求 GPT-Ada 的合作伙伴，这是一个强大的未发布的人工智能模型",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "5a897c624745392118bd0194",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "title": "OpenAI 认为“困惑”可能有助于限制人工智能的速度——研究人员发现了一些盲点",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "75653c02246445c722d05c60",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "title": "OpenAI 认为“困惑”可能有助于限制人工智能的速度——研究人员发现了一些盲点",
-    "source": "TechCrunch AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "07e44abd1b4fe77c222568d8",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "title": "OpenAI 称实验性人工智能模型意外训练了“女儿”并写诗",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "3497dff8f319e721973b1de5",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "title": "OpenAI 称实验性人工智能模型意外训练了“女儿”并写诗",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "48563e6cfd429872f5552660",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "title": "Anthropic 推出新模型，对人工智能研究有争议的限制",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
-    "id": "adee2df42de2297354b0e58b",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "title": "Anthropic 推出新模型，对人工智能研究有争议的限制",
-    "source": "The Verge AI",
-    "sent_at": "2026-12-22T06:10:14.144715+08:00"
-  },
-  {
     "id": "048e6f6f5c98aa8591eec1ca",
     "url": "https://www.ithome.com/1/045/946.htm",
     "title": "摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期",
@@ -2546,5 +2182,369 @@
     "title": "2026 年亚太地区网络高度戒备",
     "source": "TechCrunch AI",
     "sent_at": "2026-12-28T06:10:19.597039+08:00"
+  },
+  {
+    "id": "b6c312e278549ce26c9bff89",
+    "url": "https://news.mydrivers.com/1/1176/1176602.htm",
+    "title": "40%的成本都是内存 PC电脑没法玩了：大家都不买 销量暴跌22%",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "63a73d9a7fdca95030a58cbb",
+    "url": "https://news.mydrivers.com/1/1176/1176602.htm",
+    "title": "40%的成本都是内存 PC电脑没法玩了：大家都不买 销量暴跌22%",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "618838861a2484b8006699eb",
+    "url": "https://www.ithome.com/1/048/777.htm",
+    "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "fdb673e42735ad27d6536320",
+    "url": "https://www.ithome.com/1/048/777.htm",
+    "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "88493ea63062d3128cfe5067",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592968.htm",
+    "title": "AI巨头高薪招聘数据中心社区事务经理 Anthropic年薪最高29.5万美元",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "a565d1f0ced315fc93d300c8",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592968.htm",
+    "title": "AI巨头高薪招聘数据中心社区事务经理 Anthropic年薪最高29.5万美元",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "d37e195d373928a72b18a19e",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592982.htm",
+    "title": "Modder解锁英伟达RTX 40系显卡被屏蔽的CUDA核心 RTX 4090可多出512个",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "381f2937ae1a332b9dbcf808",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592982.htm",
+    "title": "Modder解锁英伟达RTX 40系显卡被屏蔽的CUDA核心 RTX 4090可多出512个",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "5972935d3e00f9936cf180ed",
+    "url": "https://www.ithome.com/1/048/780.htm",
+    "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "e9c830596e646b827f12d62c",
+    "url": "https://www.ithome.com/1/048/780.htm",
+    "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "3a66866b1be149f279a12878",
+    "url": "https://www.ithome.com/1/048/773.htm",
+    "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "18c0138b8a10f469999efd81",
+    "url": "https://www.ithome.com/1/048/773.htm",
+    "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "54148db14c00c7b28a25a751",
+    "url": "https://www.ithome.com/1/048/766.htm",
+    "title": "图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "a9440e929b85b937428d2c99",
+    "url": "https://www.ithome.com/1/048/766.htm",
+    "title": "图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "cbe0a5b6434e54e0f4ae3d38",
+    "url": "https://www.tmtpost.com/8255344.html",
+    "title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "36ef7979d82d979c7aff3038",
+    "url": "https://www.tmtpost.com/8255344.html",
+    "title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "bcea1d21a4d7b78c126ae1ea",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592980.htm",
+    "title": "SK Hynix探索将3D DRAM直接堆叠于计算芯片之上 HBM后继技术浮出水面",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "dd1296a6113ca9763799d84f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1592980.htm",
+    "title": "SK Hynix探索将3D DRAM直接堆叠于计算芯片之上 HBM后继技术浮出水面",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "7921d764c2a1cbb1a83f1d8f",
+    "url": "https://www.tmtpost.com/8255029.html",
+    "title": "谁在卖造人形机器人的机器？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "b7d14156856eeb0ffcb14f72",
+    "url": "https://www.tmtpost.com/8255029.html",
+    "title": "谁在卖造人形机器人的机器？",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "1af4a0d393c3bd352c31761c",
+    "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+    "source": "爱范儿",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "335dd95ea8a83917747bb9f0",
+    "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+    "source": "爱范儿",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "730d54c704c0b99c8ff649ff",
+    "url": "https://news.mydrivers.com/1/1176/1176582.htm",
+    "title": "宇树全开源灵巧手新技能！仿真环境学会转笔 普通摄像头就能遥控22个自由度",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "d8a6eadd9090d474e7e89b10",
+    "url": "https://news.mydrivers.com/1/1176/1176582.htm",
+    "title": "宇树全开源灵巧手新技能！仿真环境学会转笔 普通摄像头就能遥控22个自由度",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "977b8ca3ad9941ae0b84eee6",
+    "url": "https://news.mydrivers.com/1/1176/1176600.htm",
+    "title": "《人民日报》回顾2026年26个瞬间：荣耀机器人闪电半马破纪录入选",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "d91b1f7f8aaeac76ffa393da",
+    "url": "https://news.mydrivers.com/1/1176/1176600.htm",
+    "title": "《人民日报》回顾2026年26个瞬间：荣耀机器人闪电半马破纪录入选",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "b970a30164dbffb4e7d1034e",
+    "url": "https://www.ithome.com/1/048/808.htm",
+    "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "af500de643931da020d3fe5b",
+    "url": "https://www.ithome.com/1/048/808.htm",
+    "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "248933ae672ee791bbb47cb2",
+    "url": "https://www.tmtpost.com/8254939.html",
+    "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "c942a147fba24c52b5ffa496",
+    "url": "https://www.tmtpost.com/8254939.html",
+    "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+    "source": "钛媒体",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "471e746a3b42add86b3b39d7",
+    "url": "https://news.mydrivers.com/1/1176/1176591.htm",
+    "title": "MiniMax新一代AI大模型在路上：算力够用到8万亿大模型、但不会急推",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "47533e34e7b02c718e99cd7e",
+    "url": "https://news.mydrivers.com/1/1176/1176591.htm",
+    "title": "MiniMax新一代AI大模型在路上：算力够用到8万亿大模型、但不会急推",
+    "source": "快科技",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "3ba14dc14e4d8ba90b1244b3",
+    "url": "https://www.ithome.com/1/048/787.htm",
+    "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "bfa7f98934884cb9175475ed",
+    "url": "https://www.ithome.com/1/048/787.htm",
+    "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "01c6616753a61688b906669f",
+    "url": "https://www.ithome.com/1/048/784.htm",
+    "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "5edea5cb59386ed0bf584f39",
+    "url": "https://www.ithome.com/1/048/784.htm",
+    "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
+    "source": "IT之家",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "90fc9b7cc9d8f0980f7ce83f",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1593000.htm",
+    "title": "英特尔将在2029年前继续稳居ASML High-NA EUV光刻机最大买家",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "fcabb308d2709e873397c7ef",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1593000.htm",
+    "title": "英特尔将在2029年前继续稳居ASML High-NA EUV光刻机最大买家",
+    "source": "cnBeta",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "8cf8d23d5763ab305c1dbcea",
+    "url": "https://www.solidot.org/story?sid=86274",
+    "title": "自然网站因网络攻击下线四天",
+    "source": "Solidot",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "f2f9aa9aab1152d2088cd102",
+    "url": "https://www.solidot.org/story?sid=86274",
+    "title": "自然网站因网络攻击下线四天",
+    "source": "Solidot",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "54e26f838491972df5411dfa",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "b2c05bb7c03d30275da315b5",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "018aafb49a16e42e3851c205",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "猜词游戏能否控制人工智能？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "f8990145a1d09afb583bf356",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "猜词游戏能否控制人工智能？",
+    "source": "TechCrunch AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "7998aa4757501d6d13b41d59",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "title": "AI竞赛走向何方？",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "086409370748db05827ff22b",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "title": "AI竞赛走向何方？",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "cff45173d5416087ebe555e5",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "title": "特朗普拒绝签署更严格的人工智能出口管制法案，但将让它成为法律",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "69bf8b84a13f0f489fedf190",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "title": "特朗普拒绝签署更严格的人工智能出口管制法案，但将让它成为法律",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "5a5a3ce35c17703f7934de00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "title": "我已准备好将我的收件箱交给人工智能",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "ee69cbd1565d15bc9fdf6fe5",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "title": "我已准备好将我的收件箱交给人工智能",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "9cddf240f6998b29f6b7a19d",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "title": "人工智能打破了我们对书面世界的信心",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
+  },
+  {
+    "id": "8bffff57e4c63625c91d49a8",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "title": "人工智能打破了我们对书面世界的信心",
+    "source": "The Verge AI",
+    "sent_at": "2026-12-29T06:10:17.513384+08:00"
   }
 ]
